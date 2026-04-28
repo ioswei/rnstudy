@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--内容部分，带刷新-->
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_market_activity_brand_home_refresh_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_brand_home_title"
+        app:srlEnableLoadMore="false">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            
+            <!--内容部分-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!--banner-->
+                <com.sisyphe.market.view.BrandHomeBannerView
+                    android:id="@id/lib_market_activity_brand_home_banner_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--热门关注榜-->
+                <com.sisyphe.market.view.BrandHomeHotConcernView
+                    android:id="@id/lib_market_activity_brand_home_hot_concern_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_activity_brand_home_banner_view" />
+
+                <!--新品畅销榜-->
+                <com.sisyphe.market.view.BrandHomeNewBookView
+                    android:id="@id/lib_market_activity_brand_home_new_book_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_activity_brand_home_hot_concern_view" />
+
+                <!--分类畅销榜-->
+                <com.sisyphe.market.view.BrandHomeCategoryView
+                    android:id="@id/lib_market_activity_brand_home_category_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_activity_brand_home_new_book_view" />
+
+                <!--主题畅销榜-->
+                <com.sisyphe.market.view.BrandHomeThemeView
+                    android:id="@id/lib_market_activity_brand_home_theme_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_activity_brand_home_category_view" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    <!--标题部分-->
+    <com.sisyphe.framework.view.NormalTitleView
+        android:id="@id/lib_market_activity_brand_home_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

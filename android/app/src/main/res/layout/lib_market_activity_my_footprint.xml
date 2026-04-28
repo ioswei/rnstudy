@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_my_footprint_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_market_activity_my_footprint_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_market_ic_nav_back_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_activity_my_footprint_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/black"
+            android:textSize="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="浏览历史（234）" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <FrameLayout
+        android:id="@id/lib_market_activity_my_footprint_year_indicator"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#F7F7F7"
+        android:paddingTop="24dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_my_footprint_action_bar">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_market_activity_my_footprint_calendar_left_button"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="left"
+            android:layout_marginLeft="16dp"
+            android:background="@drawable/lib_market_ic_activity_my_footprint_calendar_month_indicator_stroke"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_market_ic_activity_my_footprint_calendar_indicator_left"
+            app:tint="@android:color/black" />
+
+        <TextView
+            android:id="@id/lib_market_activity_my_footprint_calendar_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="2022年4月"
+            android:textColor="#333333"
+            android:textSize="16dp" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_market_activity_my_footprint_calendar_right_button"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="right"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_market_ic_activity_my_footprint_calendar_indicator_stroke"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_market_ic_activity_my_footprint_calendar_indicator_right"
+            app:tint="@android:color/black" />
+
+    </FrameLayout>
+
+    <com.haibin.calendarview.CalendarLayout
+        android:id="@id/lib_market_activity_my_footprint_calendar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F7F7F7"
+        android:orientation="vertical"
+        android:paddingTop="20dp"
+        app:calendar_content_view_id="@id/lib_market_activity_my_footprint_refresh_view"
+        app:default_status="shrink"
+        app:gesture_mode="disabled"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_my_footprint_year_indicator">
+
+        <com.haibin.calendarview.CalendarView
+            android:id="@id/lib_market_activity_my_footprint_calendar_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:paddingBottom="8dp"
+            app:calendar_height="36dp"
+            app:current_day_text_color="@color/lib_framework_yellow"
+            app:day_text_size="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:month_view="com.sisyphe.framework.view.FootprintMonthView"
+            app:month_view_show_mode="mode_only_current"
+            app:scheme_text_color="@android:color/black"
+            app:select_mode="single_mode"
+            app:selected_text_color="@android:color/white"
+            app:selected_theme_color="#FF046626"
+            app:week_bar_view="com.sisyphe.framework.view.FootprintCalendarWeekBar"
+            app:week_view="com.sisyphe.framework.view.FootprintWeekView" />
+
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout
+            android:id="@id/lib_market_activity_my_footprint_refresh_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/white">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_market_activity_my_footprint_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never"
+                android:paddingTop="4dp" />
+
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    </com.haibin.calendarview.CalendarLayout>
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_market_activity_my_footprint_fold_button"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_market_ic_activity_my_footprint_calendar_indicator_stroke"
+        android:scaleType="centerInside"
+        android:translationZ="0.01dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="#999999"
+        tools:src="@drawable/lib_market_ic_activity_my_footprint_calendar_indicator_downward" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_my_footprint_empty_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_my_footprint_calendar_layout"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@id/lib_market_activity_my_footprint_empty_view_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/lib_framework_v2_no_data"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.3" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="暂无内容，先看看别的吧"
+            android:textColor="#40000000"
+            android:textSize="15dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_activity_my_footprint_empty_view_icon" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

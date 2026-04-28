@@ -1,0 +1,470 @@
+/* 
+ Localizable.strings
+ SISYPHE
+
+ Created by 西西弗文化传播有限公司 on 2019/10/31.
+ Copyright © 2019 西西弗文化传播有限公司. All rights reserved.
+ */
+
+/*登录*/
+"Login.MobileField.Placeholder" = "请输入您的手机号";
+"Login.PassWordField.Placeholder" = "请输入密码";
+"Login.RegistButton.Title" = "立即注册";
+"Login.ForgetButton.Title" = "忘记密码？";
+"Login.LoginButton.Title" = "登 录";
+"SignIn.Button.Switch" = "其他登录方式";
+"SignIn.Button.OneLogin.Title" = "本机号码一键登录/注册";
+/*注册*/
+"Regist.Navigation.Title" = "注册";
+"Regist.RegistButton.Title" = "注册";
+/*绑定手机号*/
+"Bind.Navigation.Title" = "绑定手机号";
+"Bind.ConfirmButton.Title" = "绑定";
+"Bind.SetPass.Title" = "设置密码";
+"Bind.SaveButton.Title" = "保 存";
+/*重置密码*/
+"Reset.Navigation.Title" = "设置新密码";
+/*注册-绑定手机号-重置密码*/
+"Common.MobileField.Placeholder" = "请输入您的手机号";
+"Common.CurrentLoginMobileField.Placeholder" = "请输入当前账户的手机号码";
+"Common.PassWordField.Placeholder" = "请输入密码(6-24位)";
+"Common.PassWordFieldAgain.Placeholder" = "请确认密码(6-24位)";
+"Common.CodeField.Placeholder" = "请输入验证码";
+"Common.CodeButton.Title" = "获取验证码";
+"Common.CodeButton.ResendTitle" = "重新获取验证码";
+"Common.ConfirmButton.Title" = "确定";
+/*登录-注册*/
+"User.Rule.Title" = "已完成阅读并同意";
+"User.Rule.Protocol" = "《用户协议》";
+"User.Rule.Privacy" = "《隐私政策》";
+"User.Protocol.Title" = "西西弗APP用户协议";
+"User.CancelAcount.Title" = "西西弗APP账号注销须知";
+"User.Cancellation.Risk.Title" = "注销提交风险须知";
+"User.Privacy.Title" = "西西弗APP隐私政策";
+"User.Rule.ThirdPart.Title" = "第三方信息共享清单";
+"User.Rule.community.Title" = "社区公约";
+"User.Rule.cards.Title" = "卡包功能授权协议";
+"User.Rule.cardAuthorization.Title" = "储值卡授权协议";
+"User.Rule.cardsUseIntroduce.Title" = "储值卡使用说明";
+"User.Rule.familyCardsUseIntroduce.Title" = "亲情卡使用说明";
+"User.Rule.familyCardsAgreement.Title" = "亲情卡使用协议";
+"User.Rule.cardAssociation.Title" = "西西弗储值卡章程";
+"User.Rule.childProtectionPolicy.Title" = "西西弗儿童个人信息保护政策";
+"User.Rule.realnameAgreement.Title" = "西西弗App实名须知";
+"User.Integral.Service.Title" = "西西弗积分服务协议";
+"User.Integral.Rule.Title" = "西西弗用户积分规则";
+"User.Cultural.User.Title" = "西西弗文化活动用户协议";
+"User.Cultural.Real.Title" = "西西弗文化活动实名须知";
+"User.Collection.Info.Title" = "西西弗APP收集个人信息清单";
+"User.Coupons.Rule.Title" = "优惠券规则说明";
+/*用户注销*/
+"Cancellation.Check.Account.Title" = "账号处于安全状态";
+"Cancellation.Check.Account" = "账号处于正常状态，没有发生被盗、被封等风险";
+"Cancellation.Check.Dispute.Title" = "账号无任何进行中的纠纷";
+"Cancellation.Check.Dispute" = "账号无尚未被处理的举报或被举报记录、被举报成功已超过7天";
+"Cancellation.Check.Order.Title" = "账号内无未完成状态订单";
+"Cancellation.Check.Order" = "不存在订单状态为待发货、已部分发货、待收货、售后中、确认收货时间<15天的订单（确认订单后，15天内用户还有申请售后的权益）";
+"Cancellation.Check.Assets.Title" = "账号内财产已结清";
+"Cancellation.Check.Assets" = "卡包内无尚有余额的阅读卡、礼品卡。如有，请前往“我的卡包”进行解绑操作；如果您的卡为电子卡，将不支持解绑，需将余额使用完毕，或联系您购卡的门店或工作人员，申请退卡内余额。\n如有余额的卡为您购买的尚未绑定的电子卡，请前往“我的卡包”-“已购电子卡”复制兑换码赠送他人，或联系您购卡的门店或工作人员，申请退卡内余额";
+"Cancellation.Check.Local.Title" = "确认账号信息、会员权益、订单、内容等信息将被删除";
+"Cancellation.Check.Local" = "需手动确认该账户在西西弗内的身份、实名信息以及会员权益、虚拟资产、订单记录、内容、关注关系等信息注销后将被删除";
+"Cancellation.Alert.Assets1" = "该账号在西西弗的账号信息、身份信息、会员权益（线上+线下，该项将直接影响您的线下门店权益）";
+"Cancellation.Alert.Assets2" = "如已实名认证，将删除该账号的实名信息";
+"Cancellation.Alert.Assets3" = "该账号下在西西弗的虚拟财产（积分、优惠券等）、交易记录";
+"Cancellation.Alert.Content1" = "该账号在西西弗发布的所有内容";
+"Cancellation.Alert.Content2" = "该账号在西西弗点赞、收藏的内容、参与的文化活动信息";
+"Cancellation.Alert.Content3" = "该账号在西西弗的关注关系以及好友对话私信内容";
+"Cancellation.Retain.Tip.Title" = "温馨提示";
+"Cancellation.Retain.Tip.Content" = "您的账户中绑定有储值卡，如注销，卡片实名信息将被删除。根据相关法律规定，余额超过1000元的储值卡必须进行实名认证，如您之后充值较大金额，届时需要绑定一个新账号作为实名认证方式。\n如果您的储值卡为实体卡，注销后该卡将与该账号解绑，实体卡本身依旧可以正常充值使用；如果为电子卡，注销后该卡将被作废，无法再次使用";
+
+/*个人中心*/
+"Mine.History.Title" = "浏览历史";
+"Mine.Adress.Title" = "收货地址";
+"Mine.Comment.Title" = "评论";
+"Mine.Collect.Title" = "收藏";
+"Mine.ShopCart.Title" = "购物车";
+"Mine.Order.Title" = "我的订单";
+"Mine.Message.Title" = "消息";
+"Mine.CustomerService.Title" = "我的客服";
+"Mine.Setting.Title" = "设置";
+/*设置*/
+"Setting.UserInfo.Title" = "个人信息";
+"Setting.Safe.Title" = "账号安全";
+"Setting.Privacy.Title" = "隐私设置";
+"Setting.General.Title" = "通用设置";
+"Setting.QA.Title" = "常见问题";
+"Setting.Kefu.Title" = "联系客服";
+"Setting.Feedback.Title" = "帮助与反馈";
+"Setting.Contact.Title" = "联系客服";
+"Setting.Review.Title" = "去给好评";
+"Setting.About.Title" = "关于我们";
+"Setting.Task.Title" = "批量采购";
+"Setting.About.CompanyLicenseTitle" = "营业执照";
+"Setting.LogoutButton.Title" = "退出登录";
+
+/*实名认证*/
+"Setting.RealName.Header" = "西西弗APP的账号实名认证主要用于您在平台使用阅读卡、礼品卡的相关功能。我们将采取严格的信息保护措施，确保您的个人信息安全。";
+"RealName.Delete.Title" = "删除实名认证信息";
+"RealName.Delete.Description" = "删除实名信息，可能会对您有以下影响，请您再次确认是否要删除实名信息";
+"RealName.Delete.Content.Title" = "如您绑定了阅读卡或礼品卡，卡片实名信息将被删除，这将导致：";
+"RealName.Delete.Content1" = "1. 卡包功能将无法使用。后续如需使用卡包，需要再次实名认证。";
+"RealName.Delete.Content2" = "2. 根据相关法律规定，余额超过1000元的阅读卡必须进行实名认证，因此您前往门店充值时卡余额将无法超过1000元，如充值较大金额，届时需要绑定一个新账号作为实名认证方式。";
+
+/*帮助与反馈*/
+"Help.Feadback.Ttile" = "反馈意见";
+"Help.cancellationAcount.Ttile" = "注销账号";
+"Account.Cancellation.Description" = "很遗憾，西西弗不能继续为您提供服务，期待与您的下一次相遇。注销账号前，我们需要确认一些信息，以保证您的账号、财产安全。";
+"Account.Cancellation.Retain" = "系统检测到您的账户还有以下资产及权益，确认要放弃这些权益吗？";
+"Account.Cancellation.Label1" = "很遗憾，您的账号将被注销，西西弗不能继续为您提供服务，期待与您再次相遇。";
+"Account.Cancellation.Label2" = "如有任何疑问，可联系我们的客服，客服电话：023-63266028（周一至周五，早上9点至下午6点）。";
+"Account.Cancellation.Label3" = "";
+
+/*反馈意见*/
+"Feadback.TextView.Placeholder" = "请输入您的宝贵意见";
+"Feadback.SubmitBtton.Title" = "提交";
+/*账号安全*/
+"Safe.Set.Password" = "设置密码";
+"Safe.Modify.Password" = "修改密码";
+"Safe.Modify.Confirm" = "确定修改";
+"Safe.Modify.Mobile" = "修改手机号";
+"Safe.Bind.Weixin" = "绑定微信";
+"Safe.Bind.Apple" = "绑定苹果";
+"Safe.Bind.Begin" = "去绑定";
+"Safe.Bind.End" = "已绑定";
+/*修改密码*/
+"Password.MobileButton.Title" = "修改手机号";
+"Password.NewField.Placeholder" = "请输入新密码";
+"Password.AgainField.Placeholder" = "请确认新密码";
+"Password.ConfirmButton.Title" = "确认修改";
+/*修改手机号*/
+"Mobile.MobileField.Placeholder" = "请输入新手机号码";
+"Mobile.NextButton.Title" = "下一步";
+"Mobile.ConfirmButton.Title" = "确认";
+/*个人信息*/
+"Person.Navigation.Title" = "个人信息";
+"Person.Avator.Title" = "头像";
+"Person.Nick.Title" = "昵称";
+"Person.Gender.Title" = "性别";
+"Person.GenderSelect.Title" = "选择性别";
+"Person.Gender.Man" = "男";
+"Person.Gender.Woman" = "女";
+"Nick.SaveButton.Title" = "保存";
+"Avator.Album" = "相册";
+"Avator.TakePhoto" = "拍照";
+"Avator.Cancel" = "取消";
+"Avator.Change.Title" = "更换";
+/*消息*/
+"Message.Navigation.Title" = "消息通知";
+/*优惠券*/
+"Coupon.Navigation.Title" = "优惠券";
+"Coupon.Detail.Title" = "优惠券详情";
+"Coupon.Tips.Title" = "请向收银员出示优惠码";
+"KnowButton.Title" = "我知道了";
+/*购物车*/
+"Cart.Navigation.Title" = "购物车";
+"Cart.Shortage.Title" = "缺货";
+"Cart.Min.Title" = "数量不能再少啦";
+"Cart.Max.Title" = "数量超过范围";
+"Cart.None.Zero.Title" = "商品数量不能为0";
+"Cart.Less.Title" = "库存不足";
+"Cart.Loss.Title" = "已失效";
+"Cart.AllButton.Title" = "全选";
+"Cart.AllButton.Cancel.Title" = "全选";
+"Cart.Coupon.Title" = "（满99元包邮）";
+"Cart.Total.Title" = "合计";
+"Cart.SubmitButton.Title" = "去结算";
+"Cart.DeleteButton.Title" = "删除";
+"Cart.StockLess.Title" = "该商品库存不足";
+"Cart.Manage.Title.Normal" = "管理";
+"Cart.Manage.Title.Selected" = "完成";
+
+/*确认订单*/
+"OrderConfirm.Navigation.Title" = "订单确认";
+"OrderConfirm.Insert.Address" = "新增收货地址";
+"OrderConfirm.SubmitButton.Title" = "付款";
+"OrderConfirm.SureButton.Title" = "确定";
+"OrderConfirm.Goods.Price" = "商品原价";
+"OrderConfirm.Goods.Freight" = "运费";
+"OrderConfirm.Goods.Discount" = "优惠金额";
+"OrderConfirm.Money.Pay" = "实际支付";
+"OrderConfirm.Integral" = "积分";
+"Integral.Explain" = "积分说明";
+/*发票*/
+"Invoice.Title" = "发票";
+"Invoice.Navigation.Title" = "开票详情";
+"Invoice.None" = "不需要";
+"Invoice.Person" = "个人或事业单位";
+"Invoice.Enterprise" = "企业";
+"Invoice.Name" = "姓      名";
+"Invoice.Name.PlaceHolder" = "请输入姓名";
+"Invoice.Email" = "电子邮箱";
+"Invoice.Email.PlaceHolder" = "请输入电子邮箱";
+"Invoice.Company" = "公司名称";
+"Invoice.Company.PlaceHolder" = "请输入公司名称";
+"Invoice.Nubmer" = "税      号";
+"Invoice.Nubmer.PlaceHolder" = "请输入税号";
+"Invoice.SaveButton.Title" = "确定";
+
+"Order.Remark.None" = "无备注";
+
+/*商品列表*/
+"Goods.Navigation.Title" = "商品列表";
+"Goods.Number.Title" = "共%@件";
+/*支付方式*/
+"Pay.Weixin.Title" = "微信支付";
+"Pay.AliPay.Title" = "支付宝支付";
+/*地址管理*/
+"Address.Navigation.Title" = "地址管理";
+"Address.Default" = "默认";
+"Address.Insert.Title" = "新增地址";
+"Address.Edit.Title" = "编辑地址";
+"Address.Consignee" = "收 件 人";
+"Address.Consignee.PlaceHolder" = "请输入姓名";
+"Address.Mobile" = "联系电话";
+"Address.Mobile.PlaceHolder" = "请输入电话";
+"Address.Location" = "所在地区";
+"Address.Location.PlaceHolder" = "选择地区";
+"Address.Location.Detail" = "详细地址";
+"Address.Location.DetailPlaceHolder" = "请输入详细地址";
+"Address.SetDefault.Title" = "设为默认地址";
+"Address.Save.Title" = "保存";
+"Address.Empty.Title" = "暂无地址，来新增一个吧";
+"Address.Limit.Explain" = "可配送区域仅限中国大陆，港澳台地区暂不可配送";
+"Address.Area.Title" = "选择地区";
+"Address.Area.Province" = "请选择省";
+"Address.Area.City" = "请选择城市";
+"Address.Area.Area" = "请选择地区";
+"Address.Area.Street" = "请选择街道";
+///订单
+"Order.Navigation.Title" = "我的订单";
+"Order.Title.All" = "全部";
+"Order.Title.Unpay" = "待付款";
+"Order.Title.UnSend" = "待发货";
+"Order.Title.Refunding" = "退款中";
+"Order.Title.UnRecive" = "待收货";
+"Order.Title.Finished" = "已完成";
+"Order.Title.Replace" = "退款/售后";
+"Order.Title.Cancel" = "已取消";
+"Order.Look.Detail" = "查看详情";
+"Order.Cancel.Title" = "取消订单";
+"Order.GoPay" = "立即支付";
+"Order.Confirm.Recive" = "确认收货";
+"Order.Express" = "订单追踪";
+"Order.Close" = "交易取消";
+"Order.Detail.Title" = "订单详情";
+"Order.Detail.Time" = "订单将在%@后关闭";
+"Order.Create.Number" = "订单编号:";
+"Order.Create.Time" = "下单时间:";
+"Order.Pay.Type" = "支付方式:";
+"Order.Pay.Number" = "交易号:";
+"Order.Confirm.Cancel" = "确定不要了吗?";
+"Cancel.Reason.UnBuy" = "我不想买了";
+"Cancel.Reason.Error" = "信息填写错误，重新下单";
+"Cancel.Reason.Other" = "其他原因";
+"Cancel.Reason" = "取消理由:%@";
+"Cancel.Confirm.Title" = "去意已决";
+"Cancel.Revoke.Title" = "暂不取消";
+"Order.Payed.UnSend" = "已付款，等待发货";
+"Order.Payed.Tips" = "请耐心等待我们正在为您加速备货";
+"Order.Send.UnRecive" = "已发货，等待签收";
+"Order.Request.After" = "申请售后";
+/// 支付
+"Pay.Title" = "支付";
+"Pay.Title.Waiting" = "等待支付结果";
+"Pay.Result.Waiting" = "支付中";
+"Pay.Result.Title" = "支付结果";
+"Pay.Result.Success" = "支付成功";
+"Pay.Result.Failed" = "支付失败";
+"Pay.Result.Continue" = "继续看看";
+"Pay.Result.Look" = "查看订单";
+"Pay.Result.Back" = "返回商城";
+"Pay.Result.Reset" = "重新支付";
+"Pay.Waiting.Tips" = "正在等待支付结果返回，如果您已付款成功可以在“我的-我的订单”页面查看订单进度";
+"Pay.Success.Tips" = "确认收货后7天，将获得%@积分";
+"Pay.Failed.Tips" = "请尽快完成付款，否则订单会在30分钟内取消";
+///物流
+"Express.Navigation.Title" = "物流详情";
+"Express.Company" = "快递公司:  %@";
+"Express.Number" = "物流单号:   %@";
+"Express.Contact" = "联系物流:  %@";
+///售后
+"After.Going" = "售后中";
+"After.Cancel" = "取消售后";
+"After.Post.Confirm" = "邮寄确认";
+"After.Replace.Success" = "换货成功";
+"After.Return.Success" = "退货成功";
+"After.Failed" = "售后失败";
+"After.Close" = "售后已关闭";
+"After.ReturnPay.Success" = "退款成功";
+"After.Type.Title" = "选择售后类型";
+"After.Type.Replace" = "仅换货";
+"After.Type.Return" = "退货退款";
+"After.Type.Refund" = "仅退款";
+"After.SubmitButton.Title" = "提交";
+"After.Photo.Title" = "上传凭证";
+"After.Finished.Title" = "已售后";
+"After.Ing.Title" = "进行中";
+"After.Status.Accept" = "客服受理";
+"After.Accept.Title" = "售后客服正在审核中";
+"After.Accept.Tips" = "我们会尽快为你处理";
+"After.Reject.Title" = "售后申请被拒绝";
+"After.Reject.Tips" = "理由：%@";
+"After.Reject.Reset" = "重新申诉";
+///订单信息
+"Order.Info.Address" = "收货地址：%@";
+"Order.Info.OrderNo" = "订单编号：%@";
+"Order.Info.CreateTime" = "下单时间：%@";
+"Order.Info.PayType" = "支付方式：%@";
+"Order.Info.TradeNo" = "交易号：%@";
+"Order.Info.ServiceNo" = "维权服务号：%@";
+"Order.Info.ServiceType" = "服务类型：%@";
+"Order.Info.RepalceExplain" = "换货说明：%@";
+"Order.Info.ReturnExplain" = "退货说明：%@";
+"Order.Info.RefundExplain" = "退款说明：%@";
+"Order.Info.RefundAmount" = "退款金额：%@";
+///换货
+"Replace.Goods.Title" = "换货申请";
+"Replace.Select.Placeholder" = "请选择需要更换的商品";
+"Replace.Explain" = "换货说明";
+"Replace.Explain.Placeholder" = "请输入换货说明";
+"Replace.Rule" = "  西西弗承诺自签收之日起，可享受7天内换货（支持无理由换货），质量问题产生的换货，消费者无需寄回商品。";
+"Replace.Status.Progress" = "换货中";
+"Replace.Progress.Title" = "客服审核完成，已重新发货";
+"Replace.Progress.Tips" = "货物正在途中，请耐心等待";
+"Replace.Progress.LookExpress" = "查看发货订单";
+"Replace.Status.Finished" = "换货完成";
+"Replace.Finished.Title" = "已完成换货";
+"Replace.Finished.Tips" = "本次换货已结束";
+"Replace.Status.Finished" = "换货完成";
+///退货
+"Return.Goods.Title" = "退货申请";
+"Return.Select.Placeholder" = "请选择需要退货的商品";
+"Return.Explain" = "退货说明: ";
+"Return.Explain.Placeholder" = "为尽快处理您的售后申请，请填写详细描述。";
+"Return.Status.Back" = "寄回商品";
+"Return.Back.Title" = "客服审核完成，等待您的寄回";
+"Return.Back.Tips" = "请尽快进行邮寄确认";
+"Return.Back.AddressTips" = "请你将物品邮寄至";
+"Return.Back.Person" = "收件人";
+"Return.Status.Recive" = "官方收货";
+"Return.Recive.Title" = "等待官方收货";
+"Return.Recive.Tips" = "货物正在途中，请耐心等待";
+///退款
+"Refund.Title" = "退款申请";
+"Refund.Select.Placeholder" = "请选择需要退款的商品";
+"Refund.Explain" = "退款说明: ";
+"Refund.Explain.Placeholder" = "为尽快处理您的售后申请，请填写详细描述。";
+"Refund.Status.Finished" = "完成退款";
+"Refund.Finished.Title" = "已退款";
+"Refund.Finished.Tips" = "退款金额将于1-3个工作日退回，可能存在延迟，以支付宝或微信实际到账为准。";
+"Refund.Expect.Amount" = "预计退款金额";
+"Refund.Amount" = "退款总金额";
+"Refund.Reject.Reset" = "重新申诉";
+///快递信息
+"Express.Company.NavigationTitle" = "选择快递公司";
+"Express.Company.Title" = "快递公司";
+"Express.Company.Placehodler" = "请选择快递公司";
+"Express.Number.Title" = "快递单号";
+"Express.Number.Placehodler" = "请输入快递单号";
+/// 书详情
+"Book.AboutTheme.Title" = "主题推荐";
+"Book.Desc.Title" = "简介";
+"Book.DescNote.Title" = "以下主题提到了这本书";
+"Book.Buy.Title" = "立即购买";
+"Book.AddCart.Title" = "加入购物车";
+"Book.Advance.Title" = "参与预售";
+"Book.WantBuy.Title" = "想买    ";
+"Book.IWantBuy.Title" = "我想买";
+"Book.Out.Title" = "等待补货";
+"Book.OutNote.Title" = "到货提醒";
+"Book.FreeDeliver.Title" = "(满99元包邮) 合计";
+/// 主题详情
+"Share.Number.Title" = "分享 %@";
+"Like.Number.Title" = "点赞%@";
+"Comment.Number.Title" = "评论%@";
+"Theme.ArticleShare.Title" = "文章分享";
+"Theme.GoodsShare.Title" = "商品分享";
+"Theme.PosterShare.Title" = "海报分享";
+// 扫一扫 会员码
+"Member.Code.Note" = "请向收银员出示会员码";
+"Member.Code.Title" = "会员码";
+"Member.Store.Title" = "门店查询";
+"Scan.Title" = "扫一扫";
+//评论
+"Comment.Navigation.Title" = "评论";
+"Comment.Delete.Title" = "删除评论";
+"Comment.Delete.Note" = "确认要删除评论吗？ 删除之后将无法恢复。";
+"Comment.Delete.Confirm" = "确认删除";
+"Comment.Delete.Cancle" = "暂不删除";
+"Comment.Placeholder" = "说点什么吧";
+//精选
+"Choiceness.All.ToMenuOpen" = "查看更多分类";
+"Choiceness.All.ToMenuClose" = "收起";
+// 搜索
+"Search.Keywords.Empty" = "搜索关键字不能为空";
+
+// 问闻书店
+"WinWill.Designer.Said" = "
+四年前，当我们决定要搬迁至这栋新的总部办公楼的时候，我们就在想，这个三层楼的半独栋建筑，我们应该怎样用好它。那时西西弗总部的人数总共才两百多，单就办公来说空间相对宽裕，于是我们说，要不在一楼开家店吧。这个主意迅速获得了所有人的附赞，也因此就拉开了这家店的创作序幕。
+
+但开一家什么样的店呢？
+
+在探索完善西西弗书店模型的过程中，我们总是在标准化运营的框架下，尝试着书店的种种演化的可能。然而在体系化运作的约束下，对于商业环境中的连锁店，我们的调整和尝试需要是审慎而细微的。而这个新办公场所的一楼，给了我们一个全新的环境条件：独立、临街的落位，略轻松的运营成本，邻近总部的丰富资源，似乎让我们看到了一种更加大胆的可能性。
+
+最终我们觉得，我们想开一家有一些不一样的西西弗，想开一家从空间结构到主题内容，从动线规划到商品组合，从形式到运营，从外观到内涵，都有点“任性”的定制店。
+
+它的“任性”，首先就表现在，它甚至都不叫“西西弗书店”。
+
+既然要不一样，那就索性连名字也不一样。各种绞尽脑汁和稀奇古怪的创意纷纷折戟，老金一次酒桌饭后的即兴起意，一个名字蹦了出来：问闻。
+
+书店想去表达的内容，是放眼全球的文明汇聚、人类华彩和理性光辉，无论是主题内容的视觉表达，还是图书商品的主题细分，如此宽宏的视野与信息密度，我们需要容纳在仅仅930平方的面积之中！不仅如此，我们还需要让这小小的空间保持较强的探索发现感、阅读的沉浸感和游逛的乐趣。这大概是在设计阶段遇到的第一个难题。如何在不牺牲空间舒适度的前提下最大程度提升空间利用效率、保留文化内容和商品品种，我们为此尝试了不计其数的方案，最终实现了文化元素与空间审美的融合统一，在立体空间结构和动线分流中形成层叠、递进的空间秩序，达到了园林般移步换景的曲折的美，在通透与隐蔽的交替中回归阅读的深沉和纯粹。
+
+空间形态和卖场规划截然不同于我们标准店型，这使得店内的所有道具需要全部重新设计，形式、结构、功能，甚至细微到螺丝、固定件，都需要设计到。一个一个道具概念的提出，一遍一遍地调整细化图纸，一次又一次地跟生产供应商沟通，一件一件地选材打样确认，填充了筹备期的全过程。
+
+不只是道具，为匹配空间主题文化内容，在不破坏产品运营核心逻辑的条件下，我们对图书、文创、咖啡的产品进行了专属差异化定位。尤其是图书，舍弃了全国标准店通用的、历经十年持续完善的分类结构，在不到三个月的时间里，为这家店从零开始建设了一套全新的、深度定制的主题类目，在几十万种公司商品库中挑选出适配这家店的几万个品种。繁琐和细密的程度，至今回望仍觉难以想像。
+
+最最巨大的挑战，仍然来自于“天地问闻”的主题内容创作和设计。
+
+哪怕是表现文明历程中的一个小小的浪花，都需要严谨而适度的素材去支撑。除了搜罗各种图书，世界知名博物馆网站、学术网站也是常常光顾的地方。我们的一位设计师说，那段时间每天在上班的公交车上，都在学习四大文明古国的历史知识。我们当然知道，不仅有古文明，还有传播史、工业革命史、文字学、书籍设计、世界符号、机器的历史背景和机械结构、神话故事……而最耗神的是，在纷繁的资料和文化元素中，要选择出适配主题的、合适的时代背景的、适于进行视觉呈现的内容，作为参考，再进行创作。我们震撼于印刷机器和打字机的工学之美，于是采用手绘临摹的方式复刻了它们的机械结构；我们觉得哲学家的思想源流逻辑关系不好表现，于是干脆自己创作了一幅树状家族谱系图。
+
+如果说视觉设计的难题在于形式表达，那么内容本身、尤其是文字内容，就是一件真正称得上卷帙浩繁的工作了。为了将书店每一个设计想法完整呈现，视觉设计往往都需要文字的加入。虽然主题是明确的，但聚焦同一主题的文字以及符号，在人类文明进程中亮点浩如烟海，有万千排列组合。我们选什么？该如何选？从哪里下手，一时间都找不到头绪。在无数次沟通后，负责文字内容的小伙伴，先建立了八个板块的完整内容体系，再进一步垂直拆分，把感性的“文本”理性管理，对应到每一个单位面积呈现什么文字内容，具体到多少字、符号，再定向搜罗。整个文字内容创作过程中，属地面“天地千问”的概念实现最为“折腾”，总共历时两年多的时间，从最开始创意点的提出，到最终所有“问题”的定稿，前后经历了多次逻辑上的颠覆，数次推倒重来。通过这些工作，哲学历史天文地理物理生物……这些“硬核”领域都快被团队碰了个遍。
+
+海量、超高难度的文字创作也给后续的校对工作提出了挑战。正因为我们需要从世界范围内大量引用各国古今文字和符号，不仅要逐字逐句核校，还需要查阅出处，仔细核实引文是否是真原文，细节到连视觉图形里的内容，都要符合时间和场景的设定。
+
+西西弗的新店设计，都是由西西弗的设计团队而非聘请外部设计师完成的，而西西弗的“设计团队”，严格来说并不只有几位空间和软装设计师。模式、设计、产品、内容、文化、拓展、营运等等，这些重要的中心职能都有伙伴参与其中，有的负责概念和创意，有的负责规划，有的负责内容创作，有的负责设计和实现，有的负责核校把关……甚至是经常出现跨领域的交叉补充。正是由于“设计师”的多元和团队“群架”作战，我们才能在全面打造一家店时，在不同的方向上尽可能地深入钻研。尤其这家问闻书店，可说是集结了这些“设计师”们最大努力和当前最高才智的共同结晶。
+
+值得强调的是，这些都是在支撑我们的连锁店常态业务的同时并行发生的。这家店原定2020年开业，席卷世界的疫情打乱了全部的业务节奏，问闻书店项目也被迫搁置了相当长的时间。参与项目的很多部门本身还有着支撑常态业务的本职，当我们重启项目时，设计团队的这些伙伴，正在全力帮助门店前端业务复苏和改善。在错综复杂的项目线条中，我们的设计力、商品主题策划力、内容策划力、项目统筹力、管理力、协同力，经历了巨大的考验和锤炼。团队的成长、承担和默契，是开启这家店让我们收获的最大价值之一。
+
+我们为什么要这么“费劲”地去开一家店？
+
+在书和阅读这件事上，我们可说有一种固执，源自西西弗企业价值根源的一种执着。书店在我们看来，是一种连接场，一端连接着人类共有的知识、思想、他者的思考与生命体验，一端连接着每一位阅读者的发问、见闻、所思所想。思考是精神得以强大的起点，我们希望让读者在书店里，能够收获丰实的当下、开启未来的精神强大。也因此，我们不希望我们的店只有轻薄空泛的主题概念，也不希望仅仅是形式的堆砌，更不希望出现虚假和错误的信息误导读者。开书店，我们是认真的；关于阅读推动，我们是严谨而扎实的。
+
+这家问闻书店，在文化与商业的天平上，我们给了它文化一端更多的倾斜。希望尽我们所能，提供好的空间、好的书，好的服务、好的文化活动，成为一家好的书店，在周围的“天地”环抱之中，开启和保留一处文化的天地，寄托一份文化小愿景。
+
+这家店是属于读者的店，也是属于西西弗员工的店。它的创生，本就是西西弗团队共同驱动的结果，开店筹备的过程，也是团队集体承担的过程。这是西西弗第一次挑战户外独立建筑的改造施工，许多的未知和困难。楼下每一阶段的进展和调整，楼上的团队都切身感知，我们都能清晰记起那些震耳轰鸣、沟通靠吼的日子。进场开货上架，来自60多个部门的伙伴热火朝天加入其中；每天上下班路过，我们是欣喜而期待的。亲历和参与，是我们迎接这家店的本色。
+
+在设计初期，我们对它的概念设想还有很多很多，大多数天马行空的想象，受制于物理条件、成本、技术实现能力、设计的取舍、内容难度、团队时间精力等等诸多因素，我们在过程中不得不选择阶段性放弃。但能肯定的是，这家店直到开业的今日，仍然是个我们心目中的“半成品”，有非常丰富和广阔的成长空间，这也是一家我们会持续“折腾”下去、持续成长的店。
+
+最终，这个店是什么？我们忽然发现哪怕是我们自己，也难以给它一个完整的定义概括。它是西西弗的总部直属定制店，对我们来说，它是实验场、文化自留地，是我们对书店边界的探索和精神表达；对读者来说，它是书店、文化休闲公园，是人文积淀包围的空间结构场、思考者的栖息地和图书馆藏，是文化作品的微型展览馆、文化活动聚集地……
+
+走进这间书店的人，是开阔自由的。藏量丰满的图书，多元的内容，给人思想驰骋的沃土，在这里，我们窥见世界的1%。哪怕是人类文明壮阔进程中的微小一瞥，乃至一个问号，一段思绪，一种闻识，也许就在个体身上完成了思维的开天辟地。那些认识世界的观念、文明进程的闪光、个体的生命体验、人类的思想见闻，那些历史你我都不在场，而这个空间域，让我们听到他们的声音，个体与个体，在精神的深远处相聚。
+
+问闻之间，口耳之门。人类渺小至今也强大至今，平凡至今也非凡至今。通过阅读的桥梁，历阅感悟于大千；向外无尽的探索，向内无限的求证，都是完成自我超越的过程。以思想为石，筑造内心的坚韧与深邃。问真闻切中，阅见深我。
+
+现在，问闻的大门，已经向你打开。
+";
+
+// 隐私设置
+"Privacy.Location.Title" = "允许西西弗访问位置信息权限";
+"Privacy.Location.Description" = "用于为您推荐附近的西西弗书店、文化活动";
+"Privacy.Notification.Title" = "允许西西弗访问消息通知权限";
+"Privacy.Notification.Description" = "用于通知您重要消息、推荐优质内容";
+"Privacy.Camera.Title" = "允许西西弗访问系统相机权限";
+"Privacy.Camera.Description" = "用于拍照来修改头像与个人背景图、客服反馈";
+"Privacy.Microphone.Title" = "允许西西弗访问麦克风权限";
+"Privacy.Microphone.Description" = "用于使用客服功能时，拍摄视频时的声音录入";
+"Privacy.Album.Title" = "允许西西弗访问系统相册权限";
+"Privacy.Album.Description" = "用于修改头像与背景图、保存图片、客服反馈";
+
+// 商城-西西弗寄语
+"Mall.Message" = "有人用阅读拥抱时间，灵魂得以舒展青春；有人以阅读积累财富，获得知识以感知幸福；有人与阅读交流情感，人生从此不再孤独。生活是场漫漫旅程，充满未知与起伏，西西弗始终以阅读伴你同行。";

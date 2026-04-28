@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintHeight_min="74dp"
+    tools:padding="32dp">
+
+    <ImageView
+        android:id="@id/lib_read_layout_calendar_coupon_mask_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@mipmap/lib_read_ic_dragon_coupon_bg" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_layout_calendar_coupon_value_box"
+        android:layout_width="82dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.BarlowFontTextView
+            android:id="@id/lib_read_layout_calendar_coupon_money_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="2dp"
+            android:layout_marginBottom="5dp"
+            android:text="¥"
+            android:textColor="#046626"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_coupon_money"
+            app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_coupon_money"
+            app:typeFont="BOLD_ITALIC" />
+
+        <com.sisyphe.framework.widget.BarlowFontTextView
+            android:id="@id/lib_read_layout_calendar_coupon_money"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#046626"
+            android:textSize="32dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFont="BOLD_ITALIC"
+            tools:text="20" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_coupon_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="104dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="16dp"
+        android:textColor="#2C2F2D"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="图书\n满120立减20元" />
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_coupon_start_time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginRight="16dp"
+        android:textColor="#999999"
+        android:textSize="8dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_layout_calendar_coupon_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_coupon_title"
+        tools:text="有效期：2024.01.01 16:17:09至" />
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_coupon_end_time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:paddingBottom="10dp"
+        android:textColor="#999999"
+        android:textSize="8dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_layout_calendar_coupon_start_time"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_coupon_start_time"
+        tools:text="2024.05.01 16:17:09" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

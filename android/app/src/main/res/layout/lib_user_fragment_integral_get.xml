@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="12dp"
+    android:layout_height="match_parent">
+
+    <View
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_40"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_user_integral_list_fragment_tv_usable"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:paddingLeft="@dimen/lib_framework_dimen_10"
+        android:paddingRight="@dimen/lib_framework_dimen_10"
+        android:text="已生效"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/topBar"
+        app:layout_constraintTop_toTopOf="@id/topBar"
+        app:st_textColor="#7a7a7a"
+        app:st_textSelectedColor="#046626" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_user_integral_list_fragment_tv_useless"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginStart="6dp"
+        android:gravity="center"
+        android:paddingLeft="@dimen/lib_framework_dimen_10"
+        android:paddingRight="@dimen/lib_framework_dimen_10"
+        android:text="待生效"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/topBar"
+        app:layout_constraintStart_toEndOf="@+id/lib_user_integral_list_fragment_tv_usable"
+        app:layout_constraintTop_toTopOf="@id/topBar"
+        app:st_textColor="#7a7a7a"
+        app:st_textSelectedColor="#046626" />
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_user_integral_fragment_smart_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topBar">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:background="@drawable/lib_user_shape_white_radius_8"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.sisyphe.framework.view.FailedView
+                android:id="@id/lib_user_integral_list_fragment_failed"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

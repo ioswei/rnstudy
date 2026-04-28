@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="16dp"
+    android:paddingTop="12dp"
+    android:paddingRight="14dp">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_list_constraint_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintEnd_toStartOf="@id/lib_mirror_adapter_campaign_mirror_store_list_indicator_view"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_mirror_adapter_campaign_mirror_store_list_campaign_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:layout_marginEnd="8dp"
+            android:textColor="#2B382F"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/lib_mirror_adapter_campaign_mirror_store_list_store_name"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="初音未来限量黑胶唱片开售" />
+
+        <TextView
+            android:id="@id/lib_mirror_adapter_campaign_mirror_store_list_store_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:maxWidth="105dp"
+            android:ellipsize="end"
+            android:layout_marginEnd="6dp"
+            android:gravity="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#333333"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_list_campaign_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_adapter_campaign_mirror_store_list_campaign_name"
+            tools:text="问闻书店（西西弗总部概念店）" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_list_indicator_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/lib_mirror_ic_arrow_right_dark"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_list_constraint_layout"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_adapter_campaign_mirror_store_list_constraint_layout"
+        app:tint="@android:color/black" />
+
+    <View
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_list_divided"
+        android:layout_width="0dp"
+        android:layout_height=".5dp"
+        android:layout_marginTop="12dp"
+        android:background="#E6E6E6"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_list_constraint_layout" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

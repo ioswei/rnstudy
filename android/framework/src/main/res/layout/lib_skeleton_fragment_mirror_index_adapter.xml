@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/lib_framework_dimen_12">
+
+    <View
+        android:id="@+id/bg1"
+        android:layout_width="match_parent"
+        android:layout_height="126dp"
+        android:layout_marginStart="@dimen/lib_framework_dimen_16"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+        android:background="@drawable/lib_skeleton_shape_white_radius_8"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/view1"
+        android:layout_width="128dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:layout_marginStart="@dimen/lib_framework_dimen_18"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+        app:layout_constraintStart_toStartOf="@id/bg1"
+        app:layout_constraintTop_toTopOf="@id/bg1" />
+
+    <View
+        android:layout_width="16dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="12dp"
+        android:background="@color/lib_framework_skeleton_color"
+        app:layout_constraintLeft_toLeftOf="@id/view1"
+        app:layout_constraintTop_toBottomOf="@id/view1" />
+
+    <View
+        android:id="@+id/view3"
+        android:layout_width="160dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/lib_framework_skeleton_color"
+        app:layout_constraintLeft_toLeftOf="@id/view1"
+        app:layout_constraintTop_toBottomOf="@id/view1" />
+
+    <View
+        android:layout_width="16dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="12dp"
+        android:background="@color/lib_framework_skeleton_color"
+        app:layout_constraintStart_toStartOf="@id/view1"
+        app:layout_constraintTop_toBottomOf="@id/view3" />
+
+    <View
+        android:id="@+id/view5"
+        android:layout_width="108dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/lib_framework_skeleton_color"
+        app:layout_constraintStart_toStartOf="@id/view1"
+        app:layout_constraintTop_toBottomOf="@id/view3" />
+
+    <View
+        android:layout_width="48dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_18"
+        app:layout_constraintStart_toStartOf="@id/view1"
+        app:layout_constraintTop_toBottomOf="@id/view5" />
+
+    <View
+        android:id="@+id/view6"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_36"
+        android:layout_marginEnd="76dp"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_36"
+        android:background="@color/lib_framework_skeleton_color"
+        app:layout_constraintBottom_toBottomOf="@id/bg1"
+        app:layout_constraintEnd_toEndOf="@id/bg1"
+        app:layout_constraintTop_toTopOf="@id/bg1" />
+
+    <View
+        android:layout_width="38dp"
+        android:layout_height="@dimen/lib_framework_dimen_16"
+        android:background="@color/lib_framework_skeleton_color"
+        app:layout_constraintBottom_toBottomOf="@id/bg1"
+        app:layout_constraintEnd_toEndOf="@id/bg1"
+        app:layout_constraintStart_toEndOf="@id/view6"
+        app:layout_constraintTop_toTopOf="@id/bg1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

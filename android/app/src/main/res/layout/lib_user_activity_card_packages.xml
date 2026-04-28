@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lib_framework_background"
+    tools:context=".activity.card.CardPackagesActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_fragment_card_packages_bottom_bg"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:fitsSystemWindows="false">
+
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:id="@+id/toolbar_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="-77dp"
+                android:background="#FFD0D0D0"
+                app:layout_scrollFlags="scroll|enterAlwaysCollapsed|exitUntilCollapsed">
+
+                <!--头部背景和文字-->
+                <include layout="@layout/lib_user_activity_card_packages_header_new" />
+
+                <!--头部标题-->
+                <androidx.appcompat.widget.Toolbar
+                    android:id="@+id/toolbar"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@android:color/transparent"
+                    android:fitsSystemWindows="true"
+                    android:padding="0dp"
+                    app:contentInsetStart="0dp"
+                    app:contentInsetStartWithNavigation="0dp"
+                    app:layout_collapseMode="pin">
+
+                    <!--                    &lt;!&ndash;标题Bar&ndash;&gt;-->
+                    <!--                    <include layout="@layout/lib_user_activity_card_packages_title_bar" />-->
+
+                </androidx.appcompat.widget.Toolbar>
+
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+            <!--悬浮Tab导航-->
+            <include layout="@layout/lib_user_activity_card_packages_float_bar" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/lib_user_activity_card_packages_scroll_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/white"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <com.sisyphe.framework.view.NoSlideViewPager
+                    android:id="@id/lib_user_activity_card_packages_view_pager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <View
+        android:id="@id/lib_user_activity_card_packages_skeleton"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--标题Bar-->
+    <include layout="@layout/lib_user_activity_card_packages_title_bar" />
+
+    <View
+        android:id="@id/lib_user_fragment_card_packages_bottom_bg"
+        android:layout_width="match_parent"
+        android:layout_height="78dp"
+        android:background="@color/lib_framework_white"
+        android:elevation="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+    <!--默认样式-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_user_fragment_card_packages_bottom_single"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="13dp"
+        android:layout_marginRight="16dp"
+        android:elevation="32dp"
+        app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_bottom_bg"
+        tools:visibility="visible">
+
+        <!--亲情卡-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_fragment_card_packages_bind_family_card_btn_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="23dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_fragment_card_packages_bind_new_single"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_user_fragment_card_packages_family_card_single"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/lib_framework_dimen_2"
+                android:gravity="center"
+                android:paddingTop="11dp"
+                android:paddingBottom="11dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:st_radius="@dimen/lib_framework_dimen_4"
+                app:st_strokeColor="#046626"
+                app:st_strokeWidth="0.5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:drawableLeft="@mipmap/lib_user_card_package_bind_family"
+                android:drawablePadding="@dimen/lib_framework_dimen_4"
+                android:focusable="false"
+                android:text="赠送亲情卡"
+                android:textColor="#046626"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_fragment_card_packages_family_card_single"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_fragment_card_packages_family_card_single"
+                app:layout_constraintRight_toRightOf="@id/lib_user_fragment_card_packages_family_card_single"
+                app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_family_card_single" />
+
+
+            <TextView
+                android:id="@id/lib_user_fragment_card_packages_family_card_single_new_fun"
+                android:layout_width="40dp"
+                android:layout_height="15dp"
+                android:background="@drawable/lib_user_button_family_card_red_new"
+                android:paddingLeft="6dp"
+                android:paddingTop="1dp"
+                android:paddingRight="6dp"
+                android:paddingBottom="1dp"
+                android:text="新功能"
+                android:textColor="#FFFFFF"
+                android:textSize="9dp"
+                android:visibility="invisible"
+                app:layout_constraintRight_toRightOf="@id/lib_user_fragment_card_packages_family_card_single"
+                app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_family_card_single"
+                tools:visibility="visible" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--绑定新卡-->
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_user_fragment_card_packages_bind_new_single"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_fragment_card_packages_bind_family_card_btn_container"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_radius="@dimen/lib_framework_dimen_4"
+            app:st_strokeColor="#046626"
+            app:st_strokeWidth="0.5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="false"
+            android:drawableLeft="@mipmap/lib_user_card_package_bind_new_normal"
+            android:drawablePadding="@dimen/lib_framework_dimen_4"
+            android:focusable="false"
+            android:text="绑定新卡"
+            android:textColor="#046626"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_fragment_card_packages_bind_new_single"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_fragment_card_packages_bind_new_single"
+            app:layout_constraintRight_toRightOf="@id/lib_user_fragment_card_packages_bind_new_single"
+            app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_bind_new_single" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--单绑定样式-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_user_fragment_card_packages_bottom_two"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="13dp"
+        android:layout_marginRight="16dp"
+        android:elevation="32dp"
+        app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_bottom_bg"
+        tools:visibility="gone">
+
+        <!--亲情卡-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_fragment_card_packages_bind_family_card_single_btn_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="23dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_fragment_card_packages_bind_new"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_user_fragment_card_packages_family_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/lib_framework_dimen_2"
+                android:gravity="center"
+                android:paddingTop="11dp"
+                android:paddingBottom="11dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:st_radius="@dimen/lib_framework_dimen_4"
+                app:st_strokeColor="#046626"
+                app:st_strokeWidth="0.5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:drawableLeft="@mipmap/lib_user_card_package_bind_family"
+                android:drawablePadding="@dimen/lib_framework_dimen_4"
+                android:focusable="false"
+                android:text="赠送亲情卡"
+                android:textColor="#046626"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_fragment_card_packages_family_card"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_fragment_card_packages_family_card"
+                app:layout_constraintRight_toRightOf="@id/lib_user_fragment_card_packages_family_card"
+                app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_family_card" />
+
+            <TextView
+                android:id="@id/lib_user_fragment_card_packages_family_card_new_fun"
+                android:layout_width="40dp"
+                android:layout_height="15dp"
+                android:background="@drawable/lib_user_button_family_card_red_new"
+                android:paddingLeft="6dp"
+                android:paddingTop="1dp"
+                android:paddingRight="6dp"
+                android:paddingBottom="1dp"
+                android:text="新功能"
+                android:textColor="#FFFFFF"
+                android:textSize="9dp"
+                android:visibility="invisible"
+                app:layout_constraintRight_toRightOf="@id/lib_user_fragment_card_packages_family_card"
+                app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_family_card"
+                tools:visibility="visible" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--绑定新卡-->
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@id/lib_user_fragment_card_packages_bind_new"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:drawablePadding="@dimen/lib_framework_dimen_2"
+            android:gravity="center"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_fragment_card_packages_bind_family_card_single_btn_container"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_radius="@dimen/lib_framework_dimen_4"
+            app:st_strokeColor="#046626"
+            app:st_strokeWidth="0.5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="false"
+            android:drawableLeft="@mipmap/lib_user_card_package_bind_new_normal"
+            android:drawablePadding="@dimen/lib_framework_dimen_4"
+            android:focusable="false"
+            android:text="绑定新卡"
+            android:textColor="#046626"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_fragment_card_packages_bind_new"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_fragment_card_packages_bind_new"
+            app:layout_constraintRight_toRightOf="@id/lib_user_fragment_card_packages_bind_new"
+            app:layout_constraintTop_toTopOf="@id/lib_user_fragment_card_packages_bind_new" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_user_activity_card_packages_faile"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="60dp"
+        android:elevation="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="gone" />
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_user_activity_card_packages_loading"
+        android:layout_width="120dp"
+        android:layout_height="90dp"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center"
+        android:background="@drawable/lib_framework_shape_loading_bg"
+        android:elevation="32dp"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="book_flipping_green.json"
+        app:lottie_loop="true"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

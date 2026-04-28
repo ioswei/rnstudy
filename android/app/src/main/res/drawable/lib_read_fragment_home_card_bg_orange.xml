@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="345dp" android:height="233dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="0.5dp" android:color="@color/lib_framework_tag_button_orange" />
+            <solid android:color="@color/lib_framework_tag_button_light_orange" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</selector>

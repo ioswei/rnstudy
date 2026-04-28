@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:descendantFocusability="afterDescendants">
+
+    <!--顶部背景-->
+    <View
+        android:id="@id/lib_market_home_top_background"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/lib_market_home_focus_banner_gradient"
+        app:layout_constraintDimensionRatio="375:248"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--通用搜索栏-->
+    <com.sisyphe.framework.widget.GeneralSearchBarView
+        android:id="@id/lib_market_home_search_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@mipmap/lib_framework_gradient_purple"
+        tools:layout_height="60dp"
+        tools:layout_marginTop="45dp" />
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_market_home_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_home_search_bar"
+        app:srlEnableLoadMore="false">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!--复杂滚动控件（支持吸顶和列表跟随），此处吸顶上部直接滚出，底部列表跟随吸顶滚动-->
+            <androidx.coordinatorlayout.widget.CoordinatorLayout
+                android:id="@id/lib_market_home_coordinator"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.google.android.material.appbar.AppBarLayout
+                    android:id="@id/lib_market_home_app_bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    app:elevation="0dp"
+                    app:layout_behavior="com.sisyphe.market.widget.AppBarLayoutBehavior"
+                    tools:background="@color/lib_framework_red">
+
+                    <com.google.android.material.appbar.CollapsingToolbarLayout
+                        android:id="@+id/lib_market_home_content_collapsing"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_scrollFlags="scroll|exitUntilCollapsed">
+
+                        <!--滑出内容，布局存放位置-->
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <!--Banner焦点图-->
+                            <com.sisyphe.market.fragment.view.MarketHomeBannerView
+                                android:id="@id/lib_market_home_content_banner"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_marginTop="4dp"
+                                app:layout_constraintDimensionRatio="375:174"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                tools:background="@mipmap/lib_framework_gradient_green" />
+
+                            <!--金刚区-->
+                            <com.sisyphe.market.fragment.view.MarketHomeKingView
+                                android:id="@id/lib_market_home_content_king"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="#FFFFFF"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_banner"
+                                tools:background="@mipmap/lib_framework_gradient_purple" />
+
+                            <!--配置楼层-活动楼层-样式一（单一样式）\样式二（三种样式）\样式三（三种样式）-->
+                            <com.sisyphe.market.fragment.view.MarketHomeActConfigView
+                                android:id="@id/lib_market_home_content_act_model"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_king" />
+
+                            <!--固定楼层-营销活动楼层（促销活动楼层，列表），金刚区优惠按钮锚点位置-->
+                            <com.sisyphe.market.fragment.view.MarketHomeSellView
+                                android:id="@id/lib_market_home_content_sell"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_act_model" />
+
+                            <!--固定位置楼层-新人专区-->
+                            <com.sisyphe.market.fragment.view.MarketHomeNewPeopleView
+                                android:id="@id/lib_market_home_content_new_people"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_sell" />
+
+                            <!--固定位置楼层-榜单，金刚区热门按钮锚点位置-->
+                            <com.sisyphe.market.fragment.view.MarketHomeChartsView
+                                android:id="@id/lib_market_home_content_charts"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_new_people" />
+
+                            <!--固定位置楼层-热搜词（大家都在看）-->
+                            <com.sisyphe.market.fragment.view.MarketHomeHotWordsView
+                                android:id="@id/lib_market_home_content_hot_words"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_charts" />
+
+                            <!--固定位置楼层-热门策划楼层-->
+                            <com.sisyphe.market.fragment.view.MarketHomeHotPlanView
+                                android:id="@id/lib_market_home_content_hot_plan"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="#FFFFFF"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_hot_words"
+                                tools:background="@mipmap/lib_framework_gradient_yellow" />
+
+                            <!--精选分类楼层标题-->
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@id/lib_market_home_content_category_floor"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="#FFFFFF"
+                                android:paddingTop="24dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_home_content_hot_plan">
+
+                                <com.sisyphe.framework.widget.SongTypefaceTextView
+                                    android:id="@id/lib_market_home_content_category_title"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="16dp"
+                                    android:text="精选分类"
+                                    android:textColor="#000000"
+                                    android:textSize="22dp"
+                                    app:layout_constraintLeft_toLeftOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent"
+                                    app:typeFace="BOLD" />
+
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+
+                    <!--吸顶内容，布局存放位置-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent">
+
+                        <com.sisyphe.market.fragment.view.MarketHomeCategoryCeilingTableView
+                            android:id="@id/lib_market_home_ceiling_table_indicator"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </com.google.android.material.appbar.AppBarLayout>
+
+                <!--列表内容，布局存放位置-->
+                <com.scwang.smart.refresh.layout.SmartRefreshLayout
+                    android:id="@+id/lib_market_home_load_more"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFFBEC"
+                    app:layout_behavior="com.sisyphe.market.activity.view.RecyclerViewBehavior"
+                    tools:background="@android:color/transparent">
+
+                    <!--配置楼层-分类运营楼层（热门分类，四种样式，列表）需要吸顶，金刚区分类按钮锚点位置-->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_market_home_content_ceiling_recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:overScrollMode="never"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+            </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    <!--骨架屏-->
+    <View
+        android:id="@id/lib_market_home_skeleton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="gone" />
+
+    <!--失败-->
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_market_home_fail_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        tools:visibility="gone" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

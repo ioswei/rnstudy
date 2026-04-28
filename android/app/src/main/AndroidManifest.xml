@@ -1,0 +1,1345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission
+        android:name="android.permission.INJECT_EVENTS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="getui.permission.GetuiService.com.sisyphe.mobile" />
+
+    <permission
+        android:name="getui.permission.GetuiService.com.sisyphe.mobile"
+        android:protectionLevel="normal"
+        tools:replace="android:protectionLevel" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission
+        android:name="android.permission.VIBRATE"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.RECORD_AUDIO"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.CHANGE_NETWORK_STATE"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.KILL_BACKGROUND_PROCESSES"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.FLASHLIGHT"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED"
+        tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+
+    <queries package="com.sisyphe.mobile">
+        <!-- 微信 -->
+        <package android:name="com.tencent.mm" />
+        <!-- 高德 -->
+        <package android:name="com.autonavi.minimap" />
+        <!-- 百度 -->
+        <package android:name="com.baidu.BaiduMap" />
+        <!-- 腾讯 -->
+        <package android:name="com.tencent.map" />
+        <!-- 支付宝正式环境 -->
+        <package android:name="com.eg.android.AlipayGphone" />
+        <!-- 支付宝沙箱环境 -->
+        <package android:name="com.eg.android.AlipayGphoneRC" />
+        <package android:name="hk.alipay.wallet" />
+        <package android:name="com.sina.weibo" />
+
+        <intent>
+            <action android:name="com.getui.sdk.action" />
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+        <intent>
+            <action android:name="android.media.action.ACTION_VIDEO_CAPTURE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".MainApplication"
+        android:allowBackup="false"
+        android:allowNativeHeapPointerTagging="false"
+        android:enableOnBackInvokedCallback="true"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:theme="@style/app_activityTheme"
+        android:usesCleartextTraffic="true"
+        tools:ignore="AllowBackup,GoogleAppIndexingWarning,UnusedAttribute,LockedOrientationActivity"
+        tools:replace="label,android:allowBackup">
+
+        <activity
+            android:name=".activity.CommodityMaterialActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name=".activity.StoreIndexActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundAiActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Transparent"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundAiRecommendationActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundCouponActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundHeavyRecommendActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundDiscountsActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundDetailActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundMemberShipActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundDetailSearchActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/AppTheme.Transparent" />
+
+        <!--        <activity-->
+        <!--            android:name="com.sisyphe.mobile.activity.shop_around.ShopAroundExclusiveActivity"-->
+        <!--            android:exported="false"-->
+        <!--            android:launchMode="standard"-->
+        <!--            android:theme="@style/app_activityTheme" />-->
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.shop_around.MainPushGoodsActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:theme="@style/app_activityTheme" />
+
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="ratio_float" />
+        <meta-data
+            android:name="design_width_in_dp"
+            android:value="375" />
+        <meta-data
+            android:name="design_height_in_dp"
+            android:value="640" />
+        <meta-data
+            android:name="PUSH_APPID"
+            android:value="" />
+        <meta-data
+            android:name="TD_APP_ID"
+            android:value="D7A174D74C594045A3918621FBF4211E" />
+        <meta-data
+            android:name="TD_CHANNEL_ID"
+            android:value="HOME" /> <!-- 银联支付相关start -->
+        <meta-data
+            android:name="CurrentEnvironment"
+            android:value="PROD"> <!-- PROD or TEST -->
+        </meta-data>
+        <meta-data
+            android:name="PPPaySDK"
+            android:value="true" />
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/SisypheTheme.AppCompat.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="@string/growingio_url_scheme" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activity.IndexActivity"
+            android:alwaysRetainTaskState="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_app_activityTheme_noAnim"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden">
+            <meta-data
+                android:name="android.notch_support"
+                android:value="true" />
+            <meta-data
+                android:name="notch.config"
+                android:value="portrait|landscape" />
+        </activity>
+        <activity
+            android:name=".SchemeActivity"
+            android:exported="true"
+            android:launchMode="singleInstancePerTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden">
+            <intent-filter android:label="legacy_scheme">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="com.sisyphe.mobile.splash"
+                    android:scheme="scheme" />
+            </intent-filter>
+            <intent-filter android:label="sisyphe_scheme">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="v1"
+                    android:scheme="sisyphe" />
+            </intent-filter>
+            <intent-filter android:label="sisyphe_cn_scheme">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="m.sisyphe.cn"
+                    android:pathPrefix="/v1"
+                    android:scheme="https" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.sisyphe.app.view.ReactEntranceActivity"
+            android:theme="@style/app_activityTheme" />
+
+        <activity android:name="com.sisyphe.app.view.AboutUsActivityForRN" />
+        <activity android:name="com.sisyphe.app.view.AddAddressActivityForRN" />
+        <activity android:name="com.sisyphe.app.view.AppActivityForRN" />
+        <activity android:name="com.sisyphe.app.view.IntegralProductListActivity" />
+
+        <activity
+            android:name="com.sisyphe.app.view.ReactContainerActivityForRN"
+            android:exported="true" />
+
+        <activity
+            android:name="com.sisyphe.order.activity.IntegralOrderConfirmActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.order.activity.IntegralOrderResultActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.order.activity.IntegralOrderDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.user.activity.MessageNewCenterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.order.activity.IntegralAfterSaleListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.app.view.HelpFeedBackActivityForRN"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity android:name="com.sisyphe.app.view.DebugScreenActivity" />
+
+        <activity
+            android:name=".view.ActivityWebActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme"
+            android:windowSoftInputMode="adjustUnspecified" />
+        <activity
+            android:name="com.king.zxing.CaptureActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name=".WebsiteActivity"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name=".ShowImageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name=".wxapi.WXCallbackEntryActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:taskAffinity="com.sisyphe.mobile"
+            android:theme="@style/AppTheme.MainActivity" />
+        <activity
+            android:name=".TouristActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SimilarityActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/similarity_activityTheme" />
+        <activity
+            android:name=".jsBridge.LegoCommentEditorActivity"
+            android:theme="@style/AppTheme.Transparent"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+
+        <activity
+            android:name=".jsBridge.LegoTimePickerActivity"
+            android:theme="@style/AppTheme.Transparent"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.ai.AiConversationActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_app_ai_activityTheme"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+<!--        <activity-->
+<!--            android:name="com.sisyphe.mobile.activity.ai.AiConversationForShopActivity"-->
+<!--            android:exported="true"-->
+<!--            android:screenOrientation="portrait"-->
+<!--            android:theme="@style/lib_user_transparentTheme"-->
+<!--            android:windowSoftInputMode="adjustResize">-->
+<!--            <intent-filter>-->
+<!--                <action android:name="android.intent.action.VIEW" />-->
+<!--                <category android:name="android.intent.category.DEFAULT" />-->
+<!--            </intent-filter>-->
+<!--        </activity>-->
+
+        <activity
+            android:name="com.sisyphe.mobile.activity.ai.AiMessageHistoryActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.sisyphe.culture.activity.CultureDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.CultureSessionListActivity"
+            android:exported="false"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.CultureInfoApplyActivity"
+            android:exported="false"
+            android:theme="@style/app_activityTheme"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity
+            android:name="com.sisyphe.culture.activity.CultureApplySuccessActivity"
+            android:exported="false"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.MyApplicantListActivity"
+            android:exported="false"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.culture.activity.SubscriberManagementActivity"
+            android:exported="false"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.culture.activity.MyCultureListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.CalendarCultureListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.AreaCultureListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.RealNameRuleActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.CultureListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.culture.activity.CultureGalleryPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_culture_activityThemeForCompose.Dark" />
+
+        <activity
+            android:name="com.sisyphe.market.activity.ProductDetailWithGiftsActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_market_activityTheme.Immersive" />
+
+        <activity
+            android:name="com.sisyphe.market.activity.ProductCategoryListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ShowPicActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_market_activityTheme.Immersive" />
+        <activity
+            android:name="com.sisyphe.market.activity.ProductListActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" /> <!-- <activity -->
+
+        <activity
+            android:name="com.sisyphe.market.activity.BrandHomeActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.HotBrandDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.NewBookBrandDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.CategoryBrandDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ThemeBrandDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.AnnualBrandDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.GoodsPreferentialDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.MarketCategoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.MyFootprintActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ChildrenHallBrandListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ChildrenHallBrandProductListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.GroupProductListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_market_activityTheme.Immersive" />
+        <activity
+            android:name="com.sisyphe.market.activity.GiftsListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.market.activity.ThemeSearchBookAnimActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ThemeSearchBookThemeListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.SearchChildrenActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_search_SearchAppTheme"
+            android:windowSoftInputMode="adjustResize|stateVisible" />
+        <activity
+            android:name="com.sisyphe.market.activity.ChildrenCategoryActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ChildrenCategoryProductListActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ChildrenGoodsListActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.OtherVersionBookListActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.NormalMuseumActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.CulturalMuseumBrandDetailActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.CulturalMuseumImportantActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ProductList2NewBookActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.ChildrenBookActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mobile.activity.AnimeDetailActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mobile.activity.AnimeDoingsActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.CulturalActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.MarketHomeCategoryDetailActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mobile.activity.HeavyAggregateActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:theme="@style/app_activityTheme" />
+        <activity
+            android:name="com.sisyphe.market.activity.AuthorListSheetActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_market_transparentTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.order.activity.OrderListSearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_SearchAppTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.order.activity.shopping.ShoppingCartActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.NewShoppingCartActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OrderListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.InvoiceListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.InvoiceViewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OnlineAfterSaleOrderDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OnlineAfterSaleOrderRecordListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.ApplyAfterSaleActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.ApplyAfterSaleListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OnlineOrderDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OfflineOrderDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OfflineAfterSaleOrderRecordListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OfflineAfterSaleOrderDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OfflineOrderDetailTicketPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OrderLogisticsListActivity"
+            android:exported="false"
+            android:hardwareAccelerated="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.OrderLogisticsDetailActivity"
+            android:exported="false"
+            android:hardwareAccelerated="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.shopping.ConfirmOrderActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.shopping.ProductPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.ApplyAfterSalePostBackActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.shopping.OrderCashierActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.shopping.EmptyOrderCashierActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_no_title_full_screen" />
+        <activity
+            android:name="com.sisyphe.order.activity.shopping.OrderPayResultActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.ApplyAfterSaleConfirmActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.sisyphe.order.activity.AfterSaleOrderListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mobile.wxapi.WXPayEntryActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:taskAffinity="com.sisyphe.mobile"
+            android:theme="@style/AppTheme.MainActivity" />
+        <activity
+            android:name="com.sisyphe.mobile.alipay.AlipayMiniProgramCallbackActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="sisyphe.qmfpppay" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.sisyphe.order.activity.ReceiptActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.ApplyAfterSaleMoreProductActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.order.activity.ApplyAfterSaleProductPreviewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_order_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.CalendarAnimActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.CalendarDragonWordAchievementActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.CalendarAchievementActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.CalendarDragonWordAchievementHistoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.ArticleDetailActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden" />
+        <activity
+            android:name="com.sisyphe.read.activities.ArticleCategoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.VideoDetailActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden" />
+        <activity
+            android:name="com.sisyphe.read.activities.BookExtractCommentActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.NewBookActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.read.activities.CalendarEasterEggRecordListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_read_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.ReportUserActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.LicenseActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme.Immersive" />
+        <activity
+            android:name="com.sisyphe.user.activity.MyFavoritesListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.RealNameActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_transparentTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.user.activity.LogoutProtocolActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalInfoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.AccountSecurityActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityThemeForCompose.Dark" />
+
+        <activity
+            android:name="com.sisyphe.user.RealNameAuthorizationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.user.activity.RealNameAuthorizationDeleteConfirmActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.IntegralListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.ModifyPersonalIntroduceActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.sisyphe.user.ModifyPasswordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.sisyphe.user.CheckOriginPhoneActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.sisyphe.user.ModifyPhoneActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalPrivacySettingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalFollowActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.ModifyNickNameActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.AddressManageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.AddressNewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.UserMemberCodeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.CouponListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.ExchangeCouponActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.integral.PersonalIntegralActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.integral.IntegralLuckyDrawActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalInfoCheckActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalMaterialActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalMaterialDownloadActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.DeviceInfoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.integral.PersonalIntegralRecordConversionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.integral.PersonalIntegralConversionDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.integral.PersonalIntegralSuccessfullyDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.LogoutAccount2AssetsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.LogoutAccount2RetainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.LogoutAccount2SuccessfullyActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.LogoutAccount2ReasonActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.PersonalInfo2RegisterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.CardPackagesActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.CardDetailActivity"
+            android:exported="false"
+            android:label="储值卡详情"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.CardOperationLogActivity"
+            android:exported="false"
+            android:label="储值卡操作记录查询"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.FeedBackActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.user.AboutUsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityThemeForCompose.Dark" />
+        <activity
+            android:name="com.sisyphe.user.activity.AuthorGoodsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.AuthorDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.ECardPurchasedActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.integral.LuckyDrawRecordsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.UserMedalActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.UpdateInterceptorDialogActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme.Dialog.NoActionBar" />
+        <activity
+            android:name="com.sisyphe.user.activity.ThumbUpCommentsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.GeneralSettingActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.GeneralVideoSettingActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.FamilyCardRecordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.FamilyCardDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.card.FamilyCardOperationLogActivity"
+            android:exported="false"
+            android:label="储值卡操作记录查询"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.HelpFeedBackActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.GiftRecordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.user.activity.CouponGiveActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_user_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillQuestionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillTalkActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillIntroductionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.StoreDetailErrorActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.AllCategoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.GoodsListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.SearchGoodsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_SearchAppTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.mirror.SearchGoodsResultActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.mirror.SearchStoreActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_SearchAppTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.mirror.FindBookForRn"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_transparentTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillHotThemeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillHotThemeTagActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillProductsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.MirrorWinWillCategoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.WinWillTenThemeActivityX"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.activity.MirrorStoreHomeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.activity.StoreCategoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.mirror.WinWillStoreHomeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.activity.WinWillStoreCategoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.TravelStoreActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.mirror.AreaGoodsListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_mirror_activityTheme" />
+        <activity
+            android:name="com.sisyphe.indoormap.IndoorMapShowActivity"
+            android:exported="false"
+            android:theme="@style/lib_indoor_theme_activity_animation_light" />
+        <activity
+            android:name="com.sisyphe.indoormap.IndoorMapSearchActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustNothing|stateHidden" />
+
+        <service
+            android:name=".push.PushService"
+            android:exported="false"
+            android:label="PushService"
+            android:process=":pushservice" />
+        <service
+            android:name=".push.IntentService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <receiver
+            android:name=".widget.SisypheAppWidgetProvider"
+            android:exported="true"
+            android:label="Ai+阅历+会员码">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sisyphe_app_widget" />
+        </receiver>
+    </application>
+
+</manifest>

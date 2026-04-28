@@ -1,0 +1,398 @@
+<resources>
+    <color name="lib_framework_card_font_title_black_color">#FF333333</color>
+    <color name="lib_framework_card_font_title_white_color">#FFFFFFFF</color>
+    <color name="lib_framework_card_font_desc_white_color">#FFEEEEEE</color>
+    <color name="lib_framework_card_font_desc_gray_color">#FF666666</color>
+    <color name="lib_framework_card_font_tag_gray_color">#FFD8D8D8</color>
+    <color name="lib_framework_text_primary_white">#E6FFFFFF</color>
+    <color name="lib_framework_FF004F23">#FF004F23</color>
+
+    <!--  背景色  -->
+    <color name="lib_framework_background">#FFFAFAFA</color>
+    <!--  背景色  -->
+    <color name="lib_framework_background_two">#FFFCFCFC</color>
+    <!--  背景色  -->
+    <color name="lib_framework_background_three">#33000000</color>
+    <!--  分割线色  -->
+    <color name="lib_framework_divide">#FFF0F0F0</color>
+    <!--  骨架图色  -->
+    <color name="lib_framework_skeleton_color">#FFF2F2F2</color>
+    <!--  骨架图闪光色  -->
+    <color name="lib_framework_shimmer_color">#ffffff</color>
+    <!--  价格文字颜色  -->
+    <color name="lib_framework_price_color">#C50000</color>
+    <!--  主题绿颜色  -->
+    <color name="lib_framework_theme_color">#046626</color>
+    <!--  滑动条颜色  -->
+    <color name="lib_framework_indicator_color">#048726</color>
+
+    <color name="lib_framework_green">#046626</color>
+    <color name="lib_framework_red">#C50000</color>
+    <color name="lib_framework_yellow">#FFC9A063</color>
+    <color name="lib_framework_orange">#FFDFA450</color>
+    <color name="lib_framework_blue">#FF4285F4</color>
+    <color name="lib_framework_purple">#ffaa66cc</color>
+
+    <color name="lib_framework_gray">#FF7A7A7A</color>
+
+    <color name="lib_framework_darker_gray">#aaa</color>
+    <color name="lib_framework_black">#000</color>
+    <color name="lib_framework_black_two">#101010</color>
+
+    <color name="lib_framework_gray_999999">#999999</color>
+    <color name="lib_framework_white">#ffffff</color>
+    <color name="lib_framework_white_light">#80FFFFFF</color>
+
+    <color name="lib_framework_gray_D8D8D8">#D8D8D8</color>
+
+
+    <color name="lib_framework_transparent">@android:color/transparent</color>
+
+    <color name="lib_framework_tag_button_orange">#D7A462</color>
+    <color name="lib_framework_tag_button_light_orange">#1AD7A462</color>
+    <color name="lib_framework_tag_button_light_orange_bg">#1AD7A462</color>
+
+    <color name="lib_framework_indicator_green">#048726</color>
+    <color name="lib_framework_tag_button_green">#046626</color>
+    <color name="lib_framework_tag_button_gray">#CCCCCC</color>
+    <color name="lib_framework_tag_button_light_green">#1A046626</color>
+    <color name="lib_framework_tag_button_light_green_bg">#EDF4F0</color>
+
+    <color name="lib_framework_tag_button_red">#E91331</color>
+    <color name="lib_framework_tag_button_light_red">#1AE91331</color>
+
+    <color name="lib_framework_skeleton_gray">#FFF2F2F2</color>
+
+    <color name="lib_framework_expand_color">#D7A462</color>
+
+    <color name="lib_framework_ic_color_recommend0">#F2E7E6</color>
+    <color name="lib_framework_ic_color_recommend1">#EDEADF</color>
+    <color name="lib_framework_ic_color_recommend2">#E1EBEE</color>
+    <color name="lib_framework_ic_color_recommend3">#E9F1E4</color>
+    <color name="lib_framework_ic_color_recommend4">#E2E1F0</color>
+    <color name="lib_framework_ic_color_recommend5">#F1F1F1</color>
+
+    <color name="lib_framework_ic_color_card_red">#FFF9F9</color>
+    <color name="lib_framework_ic_color_card_blue">#F0F6FC</color>
+    <color name="lib_framework_ic_color_card_yellow">#FFFAF5</color>
+    <color name="lib_framework_ic_color_card_purple">#FCF9FF</color>
+    <color name="lib_framework_ic_color_card_green">#F5FBF6</color>
+    <color name="lib_framework_ic_color_card_default">#FFFDF5</color>
+
+    <color name="lib_framework_ic_color_drawer_red">#F6EEEE</color>
+    <color name="lib_framework_ic_color_drawer_blue">#E0EAF3</color>
+    <color name="lib_framework_ic_color_drawer_yellow">#FBF3E7</color>
+    <color name="lib_framework_ic_color_drawer_purple">#F3EEF6</color>
+    <color name="lib_framework_ic_color_drawer_green">#E9F5EB</color>
+    <color name="lib_framework_ic_color_drawer_default">#FAF5E7</color>
+    <color name="lib_framework_ic_color_search_base_color">#F7F7F7</color>
+
+    <color name="lib_login_colorPrimary">#A1CA94</color>
+    <color name="lib_login_colorPrimaryDark">#FFA1CA94</color>
+    <color name="lib_login_colorAccent">#FFA1CA94</color>
+    <color name="lib_authorization_color_187641">#FF187641</color>
+    <color name="lib_authorization_color_2C5840">#FF2C5840</color>
+    <color name="lib_authorization_color_046626">#046626</color>
+
+    <color name="lib_comments_text_primary_3">#7A7A7A</color>
+    <color name="lib_comments_text_primary_4">#E6000000</color>
+    <color name="lib_comments_text_red_1">#FFE91331</color>
+    <color name="lib_comments_text_red_E91331">#E91331</color>
+    <color name="lib_comments_text_black">#000000</color>
+    <color name="lib_comments_text_white">#FFFFFF</color>
+    <color name="lib_comments_text_transparent">#00000000</color>
+
+    <color name="lib_im_theme">#00511D</color>
+    <color name="lib_im_one_level_title_black_color">#000000</color>
+    <color name="lib_im_white_color">#ffffff</color>
+    <color name="lib_im_actionbar_green_color">#44765B</color>
+    <color name="lib_im_gray_color">#999999</color>
+    <color name="lib_im_gray_space_color">#FAFAFA</color>
+    <color name="lib_im_edit_stroke_normal_color">#FFC8C8C8</color>
+    <color name="lib_im_edit_stroke_check_color">#FF00511D</color>
+    <color name="lib_im_indicator_normal_color">#7A7A7A</color>
+    <color name="lib_im_read_normal_color">#E91331</color>
+    <color name="lib_im_order_success_color">#27AB62</color>
+    <color name="lib_im_order_failure_color">#DD2914</color>
+    <color name="lib_im_slider_click_color">#DFA450</color>
+    <color name="lib_im_receipt_green_color">#5E825E</color>
+    <color name="lib_im_receipt_yellow_color">#C89839</color>
+    <color name="lib_message_action_bar_gray_text_color">#333333</color>
+    <color name="lib_message_theme">#00511D</color>
+    <color name="lib_message_base_red">#E91331</color>
+    <color name="lib_message_base_gray_text_color">#999999</color>
+    <color name="lib_message_base_gray_line_color">#FFCCCCCC</color>
+    <color name="lib_message_base_yellow_text_color">#E2A255</color>
+    <color name="lib_message_base_yellow2_text_color">#D7A462</color>
+    <color name="lib_message_chat_function_text_color">#666666</color>
+    <color name="lib_message_left_chat_item_text_color">#111111</color>
+    <color name="lib_message_80_transparent_black">#80000000</color>
+    <color name="lib_message_link_color">#3758E6</color>
+    <color name="lib_message_fafafa">#FAFAFA</color>
+
+
+    <!--通用 颜色-->
+    <color name="sobot_white">#FFFFFF</color>
+    <!--主题色-->
+    <color name="sobot_common_green">#0DAEAF</color>
+    <!--通用 背景颜色-->
+    <color name="sobot_common_bg">#F8F9FA</color>
+    <!--链接色 富文本、多轮消息体模板的“查看详情”-->
+    <color name="sobot_common_blue">#4D9DFE</color>
+    <!--警告色-->
+    <color name="sobot_common_red">#F06A7C</color>
+    <!--链接色 右边气泡中-->
+    <color name="sobot_common_yellow">#FFEEAA</color>
+    <!--通告正文-->
+    <color name="sobot_common_tuhuanse">#99734C</color>
+    <!--公告链接色-->
+    <color name="sobot_common_hese">#E67F17</color>
+    <!--主要文本色 大部分界面里的黑色文字-->
+    <color name="sobot_common_gray1">#515A7C</color>
+    <!--次要文本色-->
+    <color name="sobot_common_gray2">#ACB5C4</color>
+    <!--占位文本色-->
+    <color name="sobot_common_gray3">#DDE0E6</color>
+    <!--左侧气泡背景色-->
+    <color name="sobot_common_gray4">#F2F5F7</color>
+    <!--线条分割线颜色-->
+    <color name="sobot_common_gray5">#EDEEF0</color>
+
+    <!--一级背景色-->
+    <color name="sobot_common_gray6">#FFFFFF</color>
+    <!--一级背景色占次级黑背景（弹窗底色，聊天底部操作栏，cell-->
+    <color name="sobot_common_gray7">#FFF2F5F7</color>
+    <!--三级级背景色 气泡中套其他内容的底色（多轮会话，商品消-->
+    <color name="sobot_common_gray8">#FFF2F5F7</color>
+
+    <!--文字颜色 灰色变白色-->
+    <color name="sobot_common_wenzi_white">@color/sobot_common_gray1</color>
+    <!--文字颜色 绿色变灰色-->
+    <color name="sobot_common_wenzi_green">@color/sobot_color</color>
+    <!--文字颜色 绿色变白色-->
+    <color name="sobot_common_wenzi_green_white">@color/sobot_color</color>
+    <!--颜色 黄色变透明-->
+    <color name="sobot_common_wenzi_yellow_transparent">#F8C46E</color>
+    <!--颜色 透明变灰色-->
+    <color name="sobot_common_wenzi_transparent_gray">#00000000</color>
+    <!--文字颜色 黑色变白色-->
+    <color name="sobot_common_wenzi_black">#000000</color>
+    <!--普通和暗示模式下 都是白色-->
+    <color name="sobot_common_white">#FFFFFF</color>
+    <!--留言状态 按钮 浅灰色变深灰色-->
+    <color name="sobot_common_post_msg_gray">#E4EAF2</color>
+    <!-- 气泡中套其他内容的底色 浅灰色变深灰色-->
+    <color name="sobot_common_msg_bg_gray">#F2F5F7</color>
+    <!-- 气泡中套其他内容的底色 白色变浅灰色-->
+    <color name="sobot_common_msg_bg_white">#FFFFFF</color>
+    <!-- 深灰色变浅灰色-->
+    <color name="sobot_common_text_gray">#ACB5C4</color>
+
+    <!--透明-->
+    <color name="sobot_transparent">#00000000</color>
+    <color name="sobot_common_black">@color/sobot_common_gray1</color>
+    <color name="sobot_common_gray">@color/sobot_common_gray2</color>
+
+
+    <!-- 主题色 默认绿色 -->
+    <color name="sobot_color">#046626</color>
+
+    <!-- 头部开始 -->
+    <!-- 头部背景 -->
+    <color name="sobot_color_title_bar_bg">@color/sobot_white</color>
+    <!-- 状态栏的颜色设置 -->
+    <color name="sobot_status_bar_color">@color/sobot_color_title_bar_bg</color>
+    <!-- 头部中间昵称颜色 -->
+    <color name="sobot_color_title_bar_title">@color/sobot_common_gray1</color>
+    <!-- 头部两侧菜单字体颜色 -->
+    <color name="sobot_color_title_bar_menu_text">@color/sobot_common_gray1</color>
+
+
+    <!-- 中间 聊天列表 -->
+    <!-- 聊天背景 -->
+    <color name="sobot_color_chat_bg">@color/sobot_white</color>
+    <!--文本消息气泡  黑色字 -->
+    <color name="sobot_left_msg_text_color">@color/sobot_common_gray1</color>
+    <!--文本消息气泡 右侧 白色字 -->
+    <color name="sobot_right_msg_text_color">@color/sobot_white</color>
+    <!-- 超链接颜色 左边 -->
+    <color name="sobot_color_link">@color/sobot_common_blue</color>
+    <!-- 超链接颜色 右边 -->
+    <color name="sobot_color_rlink">@color/sobot_common_yellow</color>
+    <!-- 消息之间间隔 时间 颜色 -->
+    <color name="sobot_color_remind_time_color">@color/sobot_common_gray2</color>
+    <!-- 聊天界面提醒背景颜色-->
+    <color name="sobot_listview_remind">@color/sobot_common_bg</color>
+    <!-- 聊天界面提醒的字体颜色-->
+    <color name="sobot_listview_remind_text_color">@color/sobot_common_gray2</color>
+    <!-- 消息提醒中的超链接颜色 -->
+    <color name="sobot_color_link_remind">@color/sobot_common_green</color>
+    <!-- 文件消息气泡颜色 -->
+    <color name="sobot_chat_file_bgColor">@color/sobot_color</color>
+    <!-- 消息气泡左侧背景默认颜色 -->
+    <color name="sobot_chat_left_bgColor">@color/sobot_common_gray4</color>
+    <!-- 消息气泡右侧背景默认颜色 -->
+    <color name="sobot_chat_right_bgColor">@color/sobot_color</color>
+
+    <!-- 底部 -->
+    <!-- 点击加号后 面板背景 -->
+    <color name="sobot_color_bottom_bg">@color/sobot_white</color>
+    <!-- 消息输入框 文字 颜色 -->
+    <color name="sobot_color_bottom_msg_input_color">@color/sobot_common_gray1</color>
+    <!-- 点击加号后 面板背景 按钮字体颜色 -->
+    <color name="sobot_color_bottom_btn_wz_color">@color/sobot_common_gray1</color>
+
+    <!-- 留言相关 -->
+    <!--留言 导航栏切换 文字下边 横线 颜色  -->
+    <color name="sobot_postMsg_nav_indicator_color">@color/sobot_color</color>
+    <!--留言 导航栏切换 选中 字体 颜色  -->
+    <color name="sobot_postMsg_nav_sel_tx_color">@color/sobot_common_gray1</color>
+    <!--留言 导航栏切换  未选中字体 颜色  -->
+    <color name="sobot_postMsg_nav_tx_color">@color/sobot_common_gray2</color>
+    <!--留言引导语 超链接颜色  -->
+    <color name="sobot_postMsg_url_color">@color/sobot_common_blue</color>
+    <!--留言 上传图片 弹窗 选项背景色  -->
+    <color name="sobot_color_setting_item_pressed">@color/sobot_common_white</color>
+
+
+    <!-- 聊天界面按钮的背景颜色 -->
+    <color name="sobot_btn_bg">@color/sobot_color</color>
+    <color name="sobot_btn_bg_pressed">@color/sobot_color</color>
+    <color name="sobot_btn_bg_disable">#EFF3FA</color>
+    <color name="sobot_text_btn_color">#ffffff</color>
+    <color name="sobot_text_btn_color_pressed">#80ffffff</color>
+
+    <!-- 通告布局背景颜色-->
+    <color name="sobot_announcement_bgcolor">#FFFDF4D1</color>
+    <!-- 通告标题字体颜色-->
+    <color name="sobot_announcement_title_color">@color/sobot_common_tuhuanse</color>
+    <color name="sobot_announcement_title_color_2">@color/sobot_common_hese</color>
+
+    <!-- 删除历史记录的字体颜色 -->
+    <color name="sobot_text_delete_hismsg_color">@color/sobot_common_red</color>
+
+    <!--自定义标签背景颜色-->
+    <color name="sobot_lable_bg_color">@color/sobot_common_gray6</color>
+    <!--自定义标签边框颜色-->
+    <color name="sobot_lable_stroke_color">@color/sobot_color</color>
+    <!--自定义标签默认填充颜色-->
+    <color name="sobot_lable_nomal_bg_color">@color/sobot_color</color>
+    <!--自定义标签选中填充颜色-->
+    <color name="sobot_lable_press_bg_color">@color/sobot_color</color>
+    <!--自定义标签字体颜色-->
+    <color name="sobot_lable_text_color">@color/sobot_common_gray1</color>
+
+
+    <!--商品信息title颜色-->
+    <color name="sobot_goods_title_text_color">@color/sobot_common_gray1</color>
+    <!--商品信息描述颜色-->
+    <color name="sobot_goods_des_text_color">@color/sobot_common_gray2</color>
+    <!--商品价格颜色-->
+    <color name="sobot_goods_price_text_color">@color/sobot_color</color>
+    <!--订单卡片title颜色-->
+    <color name="sobot_order_label_text_color">@color/sobot_common_gray1</color>
+    <!--订单卡片商品描述颜色-->
+    <color name="sobot_order_des_text_color">@color/sobot_common_gray2</color>
+
+    <!--留言记录详情时间线线条颜色-->
+    <color name="sobot_ticket_deal_line_grey">@color/sobot_common_gray5</color>
+    <!--留言 选择业务 字体颜色-->
+    <color name="sobot_post_msg_template_text_color">@color/sobot_color</color>
+
+
+    <!-- 评价 -->
+    <color name="sobot_chat_evaluate_question_select_textColor">@color/sobot_color</color>
+    <color name="sobot_evaluate_btn_press">@color/sobot_color</color>
+    <color name="sobot_evaluate_btn_nor">@color/sobot_color</color>
+
+    <!--五星评价控件下边 对应描述的颜色-->
+    <color name="sobot_color_evaluate_ratingBar_des_tv">@color/sobot_common_hese</color>
+
+    <!--多轮会话 标签 字体颜色-->
+    <color name="sobot_template2_lable_text_color">@color/sobot_color</color>
+    <color name="sobot_template4_more_text_color">@color/sobot_common_blue</color>
+
+
+    <!--线条 分割线颜色-->
+    <color name="sobot_line_1dp">@color/sobot_common_gray5</color>
+
+    <!-- XListView的背景颜色 -->
+    <color name="sobot_lv_message_bg">@color/sobot_white</color>
+    <!--历史记录里 引导问题中的问题的颜色-->
+    <color name="sobot_color_suggestion_history">@color/sobot_common_gray1</color>
+    <!-- 文件消息 发送和下载 button背景 -->
+    <color name="sobot_btn_normal_color">@color/sobot_color</color>
+
+    <!--文件进度条前景色-->
+    <color name="sobot_sectorProgressView_fgColor">#4D000000</color>
+
+    <!--自动补全背景色-->
+    <color name="sobot_auto_complete_press">#EFF3FA</color>
+    <color name="sobot_auto_complete">@color/sobot_white</color>
+
+
+    <!--    sisyphe修改-->
+    <color name="base_yellow_color">#F9BE53</color>
+
+    <!--主题找书颜色-->
+    <color name="theme_anim_color_blue">#5D95B0</color>
+    <color name="theme_anim_color_gray">#787878</color>
+    <color name="theme_anim_color_green">#70A268</color>
+    <color name="theme_anim_color_red">#E0786D</color>
+    <color name="theme_anim_color_yellow">#DFB548</color>
+    <color name="theme_anim_color_canary">#A38359</color>
+
+    <!--主题找书生活与休闲颜色集合-->
+    <color name="theme_anim_color_literature_and_imagination_0">#CC9A5A</color>
+    <color name="theme_anim_color_literature_and_imagination_1">#673F00</color>
+    <color name="theme_anim_color_literature_and_imagination_2">#90441E</color>
+
+    <color name="theme_anim_color_literature_and_imagination_outLayer_0">#E7CF42</color>
+    <color name="theme_anim_color_literature_and_imagination_outLayer_1">#B88D29</color>
+    <color name="theme_anim_color_literature_and_imagination_outLayer_2">#DCAB47</color>
+
+    <!--主题找书探索与思考颜色集合-->
+    <color name="theme_anim_color_exploration_and_thinking_0">#000000</color>
+    <color name="theme_anim_color_exploration_and_thinking_1">#68728E</color>
+    <color name="theme_anim_color_exploration_and_thinking_2">#595959</color>
+
+    <color name="theme_anim_color_exploration_and_thinking_outLayer_0">#474747</color>
+    <color name="theme_anim_color_exploration_and_thinking_outLayer_1">#8189A0</color>
+    <color name="theme_anim_color_exploration_and_thinking_outLayer_2">#757575</color>
+
+    <!--主题找书职业与发展颜色集合-->
+    <color name="theme_anim_color_career_and_development_0">#1A5B7A</color>
+    <color name="theme_anim_color_career_and_development_1">#314853</color>
+    <color name="theme_anim_color_career_and_development_2">#0077B1</color>
+
+    <color name="theme_anim_color_career_and_development_outLayer_0">#1A5B7A</color>
+    <color name="theme_anim_color_career_and_development_outLayer_1">#1A5B7A</color>
+    <color name="theme_anim_color_career_and_development_outLayer_2">#1A5B7A</color>
+
+    <!--主题找书恋爱与家庭颜色集合-->
+    <color name="theme_anim_color_life_and_leisure_0">#DEBF03</color>
+    <color name="theme_anim_color_life_and_leisure_1">#6B5105</color>
+    <color name="theme_anim_color_life_and_leisure_2">#CD8C0A</color>
+
+    <color name="theme_anim_color_life_and_leisure_outLayer_0">#E7CF42</color>
+    <color name="theme_anim_color_life_and_leisure_outLayer_1">#B88D29</color>
+    <color name="theme_anim_color_life_and_leisure_outLayer_2">#DCAB47</color>
+
+    <!--主题找书文学与想象颜色集合-->
+    <color name="theme_anim_color_love_and_family_0">#9B2619</color>
+    <color name="theme_anim_color_love_and_family_1">#D2835E</color>
+    <color name="theme_anim_color_love_and_family_2">#D88E86</color>
+
+    <color name="theme_anim_color_love_and_family_outLayer_0">#9B2619</color>
+    <color name="theme_anim_color_love_and_family_outLayer_1">#9B2619</color>
+    <color name="theme_anim_color_love_and_family_outLayer_2">#9B2619</color>
+
+    <!--主题找书陪伴与养育颜色集合-->
+    <color name="theme_anim_color_companionship_and_nurturing_0">#2F931F</color>
+    <color name="theme_anim_color_companionship_and_nurturing_1">#0C683A</color>
+    <color name="theme_anim_color_companionship_and_nurturing_2">#657C50</color>
+    <!--主题找书陪伴与养育颜色集合-->
+    <color name="theme_anim_color_companionship_and_nurturing_outLayer_0">#5EAB52</color>
+    <color name="theme_anim_color_companionship_and_nurturing_outLayer_1">#438A66</color>
+    <color name="theme_anim_color_companionship_and_nurturing_outLayer_2">#769F54</color>
+</resources>

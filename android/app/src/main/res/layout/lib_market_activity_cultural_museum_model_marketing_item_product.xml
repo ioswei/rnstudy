@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_market_fragment_main_pick_product"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.sisyphe.framework.view.SisypheBookShadowCover
+        android:id="@id/lib_market_activity_cultural_museum_model_marketing_item_product_cover"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cover_shadow_width="100dp"
+        app:cover_shadow_height="100dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!--底部书籍信息-->
+    <com.sisyphe.framework.view.SisypheBookContentSmall
+        android:id="@id/lib_market_activity_cultural_museum_model_marketing_item_content_small"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="4dp"
+        app:content_left_margin = "5dp"
+        app:content_right_margin = "5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_activity_cultural_museum_model_marketing_item_product_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_market_activity_cultural_museum_model_marketing_item_product_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_cultural_museum_model_marketing_item_product_cover"
+        tools:visibility="visible"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

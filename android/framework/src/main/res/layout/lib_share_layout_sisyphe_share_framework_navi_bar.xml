@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/lib_framework_transparent">
+
+    <!-- 分享底部分享按鈕区域 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_framework_share_button_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_share_shape_white_bottom_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <TextView
+            android:id="@+id/lib_framework_share_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="分享"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_share_title">
+
+            <LinearLayout
+                android:id="@id/lib_framework_share_navi_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!--生成海报-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_framework_share_navi_poster"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="21dp"
+                    android:layout_marginRight="7dp"
+                    android:paddingBottom="12dp"
+                    android:visibility="gone"
+                    app:layout_constraintHorizontal_chainStyle="spread"
+                    tools:visibility="visible">
+
+                    <ImageView
+                        android:id="@id/lib_framework_share_navi_poster_bg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_shape_share_ic_green_bg"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/lib_framework_share_ic_poster_center"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_navi_poster_bg"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_navi_poster_bg"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_share_navi_poster_bg"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_share_navi_poster_bg" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="生成海报"
+                        android:textColor="#666666"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_share_navi_poster_bg" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!--微信-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_framework_share_navi_wx"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="14dp"
+                    android:layout_marginRight="14dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageView
+                        android:id="@id/lib_framework_share_navi_wx_bg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_shape_share_ic_gray_bg"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/lib_framework_share_ic_wx_center"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_navi_wx_bg"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_navi_wx_bg"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_share_navi_wx_bg"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_share_navi_wx_bg" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="微信好友"
+                        android:textColor="#666666"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_share_navi_wx_bg" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <!--朋友圈-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_framework_share_navi_fr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="14dp"
+                    android:layout_marginRight="14dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageView
+                        android:id="@id/lib_framework_share_navi_fr_bg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_shape_share_ic_gray_bg"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/lib_framework_share_ic_fr_center"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_navi_fr_bg"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_navi_fr_bg"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_share_navi_fr_bg"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_share_navi_fr_bg" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="朋友圈"
+                        android:textColor="#666666"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_share_navi_fr_bg" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <!--微博-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_framework_share_navi_wb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="14dp"
+                    android:layout_marginRight="14dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageView
+                        android:id="@id/lib_framework_share_navi_wb_bg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_shape_share_ic_gray_bg"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/lib_framework_share_ic_wb_center"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_navi_wb_bg"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_navi_wb_bg"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_share_navi_wb_bg"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_share_navi_wb_bg" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="微博"
+                        android:textColor="#666666"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_share_navi_wb_bg" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <!--保存到相册-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_framework_share_navi_download"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="14dp"
+                    android:layout_marginRight="20dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageView
+                        android:id="@id/lib_framework_share_navi_download_bg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_shape_share_ic_gray_bg"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/lib_framework_share_ic_dw_center"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_navi_download_bg"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_navi_download_bg"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_share_navi_download_bg"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_share_navi_download_bg" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="保存到相册"
+                        android:textColor="#666666"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_share_navi_download_bg" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!--                <TextView-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginLeft="21dp"-->
+                <!--                    android:layout_marginRight="7dp"-->
+                <!--                    android:layout_marginBottom="@dimen/lib_framework_dimen_share_btn_navi_bar_bottom"-->
+                <!--                    android:drawableTop="@mipmap/lib_framework_share_ic_poster"-->
+                <!--                    android:drawablePadding="12dp"-->
+                <!--                    android:gravity="center_horizontal"-->
+                <!--                    android:maxLines="1"-->
+                <!--                    android:text="生成海报"-->
+                <!--                    android:textColor="#FF999999"-->
+                <!--                    android:textSize="12dp"-->
+                <!--                    android:visibility="gone"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintHorizontal_chainStyle="spread"-->
+                <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+                <!--                    app:layout_constraintRight_toLeftOf="@id/lib_framework_share_navi_wx"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent"-->
+                <!--                    tools:visibility="visible" />-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@id/lib_framework_share_navi_wx"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginLeft="21dp"-->
+                <!--                    android:layout_marginRight="14dp"-->
+                <!--                    android:layout_marginBottom="@dimen/lib_framework_dimen_share_btn_navi_bar_bottom"-->
+                <!--                    android:drawableTop="@mipmap/lib_framework_share_ic_wx"-->
+                <!--                    android:drawablePadding="12dp"-->
+                <!--                    android:gravity="center_horizontal"-->
+                <!--                    android:maxLines="1"-->
+                <!--                    android:text="微信好友"-->
+                <!--                    android:textColor="#FF999999"-->
+                <!--                    android:textSize="12dp"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintLeft_toRightOf="@id/lib_framework_share_navi_poster"-->
+                <!--                    app:layout_constraintRight_toLeftOf="@id/lib_framework_share_navi_fr"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@id/lib_framework_share_navi_fr"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginLeft="14dp"-->
+                <!--                    android:layout_marginRight="14dp"-->
+                <!--                    android:layout_marginBottom="@dimen/lib_framework_dimen_share_btn_navi_bar_bottom"-->
+                <!--                    android:drawableTop="@mipmap/lib_framework_share_ic_fr"-->
+                <!--                    android:drawablePadding="12dp"-->
+                <!--                    android:gravity="center_horizontal"-->
+                <!--                    android:maxLines="1"-->
+                <!--                    android:text="朋友圈"-->
+                <!--                    android:textColor="#FF999999"-->
+                <!--                    android:textSize="12dp"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintLeft_toRightOf="@id/lib_framework_share_navi_wx"-->
+                <!--                    app:layout_constraintRight_toLeftOf="@id/lib_framework_share_navi_wb"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@id/lib_framework_share_navi_wb"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginLeft="14dp"-->
+                <!--                    android:layout_marginRight="14dp"-->
+                <!--                    android:layout_marginBottom="@dimen/lib_framework_dimen_share_btn_navi_bar_bottom"-->
+                <!--                    android:drawableTop="@mipmap/lib_framework_share_ic_wb"-->
+                <!--                    android:drawablePadding="12dp"-->
+                <!--                    android:gravity="center_horizontal"-->
+                <!--                    android:maxLines="1"-->
+                <!--                    android:text="微博"-->
+                <!--                    android:textColor="#FF999999"-->
+                <!--                    android:textSize="12dp"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintLeft_toRightOf="@id/lib_framework_share_navi_fr"-->
+                <!--                    app:layout_constraintRight_toLeftOf="@id/lib_framework_share_navi_poster"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@id/lib_framework_share_navi_inside"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginLeft="14dp"-->
+                <!--                    android:layout_marginRight="14dp"-->
+                <!--                    android:layout_marginBottom="@dimen/lib_framework_dimen_share_btn_navi_bar_bottom"-->
+                <!--                    android:drawableTop="@mipmap/lib_framework_share_ic_inside"-->
+                <!--                    android:drawablePadding="12dp"-->
+                <!--                    android:gravity="center_horizontal"-->
+                <!--                    android:maxLines="1"-->
+                <!--                    android:text="站内好友"-->
+                <!--                    android:textColor="#FF999999"-->
+                <!--                    android:textSize="12dp"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+                <!--                    app:layout_constraintLeft_toRightOf="@id/lib_framework_share_navi_wb"-->
+                <!--                    app:layout_constraintRight_toLeftOf="@id/lib_framework_share_navi_download"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent"-->
+                <!--                    tools:visibility="visible" />-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@id/lib_framework_share_navi_download"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginLeft="14dp"-->
+                <!--                    android:layout_marginRight="20dp"-->
+                <!--                    android:layout_marginBottom="@dimen/lib_framework_dimen_share_btn_navi_bar_bottom"-->
+                <!--                    android:drawableTop="@mipmap/lib_framework_share_ic_dw"-->
+                <!--                    android:drawablePadding="12dp"-->
+                <!--                    android:gravity="center_horizontal"-->
+                <!--                    android:maxLines="1"-->
+                <!--                    android:text="保存到相册"-->
+                <!--                    android:textColor="#FF999999"-->
+                <!--                    android:textSize="12dp"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintLeft_toRightOf="@id/lib_framework_share_navi_wb"-->
+                <!--                    app:layout_constraintRight_toRightOf="parent"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

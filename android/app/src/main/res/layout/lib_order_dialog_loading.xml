@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_order_detail_dialog_shape"
+        android:layout_width="188dp"
+        android:layout_height="110dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:background="@color/lib_framework_white"
+        app:super_radius="@dimen/lib_framework_dimen_12" />
+
+    <ImageView
+        android:id="@+id/image_view"
+        android:layout_width="@dimen/lib_framework_dimen_32"
+        android:layout_height="@dimen/lib_framework_dimen_32"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_dialog_shape"
+        app:layout_constraintRight_toRightOf="@id/lib_order_detail_dialog_shape"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_dialog_shape"
+        app:layout_constraintBottom_toTopOf="@id/text_view"
+        app:layout_constraintVertical_chainStyle="packed"
+        android:src="@drawable/lib_order_detail_ic_loading_progress" />
+
+    <TextView
+        android:id="@+id/text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="23dp"
+        android:layout_marginRight="23dp"
+        app:layout_constraintTop_toBottomOf="@id/image_view"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_dialog_shape"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_dialog_shape"
+        app:layout_constraintRight_toRightOf="@id/lib_order_detail_dialog_shape"
+        android:gravity="center"
+        android:layout_marginTop="13dp"
+        android:text=""
+        android:textSize="@dimen/lib_framework_font_12"
+        android:textColor="@color/lib_framework_black" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

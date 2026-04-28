@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+    <!--价格区间-->
+    <TextView
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="价格区间"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price">
+
+        <EditText
+            android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_start"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_marginRight="18dp"
+            android:background="@drawable/lib_market_shape_gray_bg_radius_16"
+            android:gravity="center"
+            android:maxLines="1"
+            android:maxLength="8"
+            android:hint="最低价"
+            android:textColor="#7A7A7A"
+            android:textSize="11dp"
+            android:inputType="number"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_end"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_start_div"
+            android:layout_width="16dp"
+            android:layout_height="1dp"
+            android:background="#999999"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_start"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_start"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_end"
+            app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_start" />
+
+        <EditText
+            android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_end"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_marginLeft="18dp"
+            android:background="@drawable/lib_market_shape_gray_bg_radius_16"
+            android:gravity="center"
+            android:maxLines="1"
+            android:maxLength="8"
+            android:hint="最高价"
+            android:textColor="#7A7A7A"
+            android:textSize="11dp"
+            android:inputType="number"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_start"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--筛选-->
+    <TextView
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_filter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="21dp"
+        android:text="筛选"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_price_layout" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_filter_flow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_filter" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

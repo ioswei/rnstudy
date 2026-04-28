@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View
+        android:id="@id/lib_read_activity_calendar_achievement_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:elevation="0.1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_height="88dp" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_read_activity_calendar_achievement_nav_back"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:elevation="0.1dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_read_ic_nav_back"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@android:color/white"
+        tools:layout_marginTop="44dp" />
+
+    <TextView
+        android:id="@id/lib_read_activity_calendar_achievement_title"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:elevation="0.1dp"
+        android:gravity="center"
+        android:text="签到福利"
+        android:textColor="@android:color/transparent"
+        android:textSize="18dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_calendar_achievement_nav_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_activity_calendar_achievement_nav_back" />
+
+    <TextView
+        android:id="@id/lib_read_activity_calendar_achievement_rule_button"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:elevation="0.1dp"
+        android:gravity="center"
+        android:text="规则"
+        android:textColor="@android:color/white"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_calendar_achievement_nav_back"
+        app:layout_constraintDimensionRatio="w,1:1"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_activity_calendar_achievement_nav_back" />
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_read_activity_calendar_achievement_refresh_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#FFF7F7F7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/lib_read_activity_calendar_achievement_scroll_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingBottom="16dp">
+
+                <ImageView
+                    android:id="@id/lib_read_activity_calendar_app_bar"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:scaleType="fitXY"
+                    app:layout_constraintDimensionRatio="h,375:303"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:background="#E91E63" />
+
+                <com.sisyphe.read.activities.view.CalendarContinuousCheckInView
+                    android:id="@id/lib_read_activity_calendar_continuous_check_in"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-36dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_read_activity_calendar_app_bar"
+                    tools:background="@android:color/holo_orange_light"
+                    tools:layout_height="128dp"
+                    tools:layout_marginLeft="12dp"
+                    tools:layout_marginRight="12dp" />
+
+                <com.sisyphe.read.activities.view.CalendarAccumulatedCheckInView
+                    android:id="@id/lib_read_activity_calendar_accumulated_check_in"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginRight="12dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_read_activity_calendar_continuous_check_in"
+                    tools:background="@android:color/holo_green_light"
+                    tools:layout_height="128dp" />
+
+                <androidx.compose.ui.platform.ComposeView
+                    android:id="@id/lib_read_activity_calendar_achievement"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginRight="12dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_read_activity_calendar_accumulated_check_in"
+                    tools:background="@android:color/holo_blue_light"
+                    tools:layout_height="256dp" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

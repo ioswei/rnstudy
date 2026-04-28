@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_index_theme_book_indicator_tab_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:textColor="#000000"
+        android:gravity="bottom"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:text="Test"
+        android:textSize="14dp" />
+</FrameLayout>

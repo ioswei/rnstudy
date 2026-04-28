@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tv_title"
+    android:layout_width="wrap_content"
+    android:layout_height="32dp"
+    android:layout_weight="1"
+    android:background="@drawable/lib_mirror_select_indicator"
+    android:button="@null"
+    android:checked="false"
+    android:gravity="center"
+    android:minHeight="@dimen/lib_framework_dimen_30"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:text="全部"
+    android:textColor="#A5000000"
+    android:textSize="14dp" />

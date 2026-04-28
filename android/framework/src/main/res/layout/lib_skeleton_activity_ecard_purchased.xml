@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#fafafa"
+    android:paddingLeft="@dimen/lib_framework_dimen_16"
+    android:paddingRight="@dimen/lib_framework_dimen_16"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:ignore="ResourceName">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_skeleton_1"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_30"
+            app:st_backgroundColor="@color/lib_framework_white"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_topLeftRadius="@dimen/lib_framework_dimen_8"
+            app:st_topRightRadius="@dimen/lib_framework_dimen_8" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="217dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_skeleton_card_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_1" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="140dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_1"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_1"
+            app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_1" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="74dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_1"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_1"
+            app:layout_constraintRight_toRightOf="@id/lib_skeleton_1" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_skeleton_2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_30"
+            app:st_backgroundColor="@color/lib_framework_white"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_topLeftRadius="@dimen/lib_framework_dimen_8"
+            app:st_topRightRadius="@dimen/lib_framework_dimen_8" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="217dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_skeleton_card_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_2" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="140dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_2"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_2"
+            app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_2" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="74dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_2"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_2"
+            app:layout_constraintRight_toRightOf="@id/lib_skeleton_2" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_skeleton_3"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_30"
+            app:st_backgroundColor="@color/lib_framework_white"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_topLeftRadius="@dimen/lib_framework_dimen_8"
+            app:st_topRightRadius="@dimen/lib_framework_dimen_8" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="217dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_skeleton_card_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_3" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="140dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_3"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_3"
+            app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_3" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="74dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_3"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_3"
+            app:layout_constraintRight_toRightOf="@id/lib_skeleton_3" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_skeleton_4"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_30"
+            app:st_backgroundColor="@color/lib_framework_white"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_topLeftRadius="@dimen/lib_framework_dimen_8"
+            app:st_topRightRadius="@dimen/lib_framework_dimen_8" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="217dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_skeleton_card_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_4" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="140dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_4"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_4"
+            app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_4" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:layout_width="74dp"
+            android:layout_height="12dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            app:st_radius="@dimen/lib_framework_dimen_2"
+            app:st_backgroundColor="#F2F2F2"
+            app:layout_constraintTop_toTopOf="@id/lib_skeleton_4"
+            app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_4"
+            app:layout_constraintRight_toRightOf="@id/lib_skeleton_4" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

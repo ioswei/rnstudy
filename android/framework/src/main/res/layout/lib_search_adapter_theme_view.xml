@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    tools:ignore="ResourceName">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_search_adapter_topic_book_view"
+        android:layout_width="wrap_content"
+        android:layout_height="114dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:background="#F4F4F4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_radius="4dp"
+        app:super_ratio="1.266" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:layout_marginRight="@dimen/lib_framework_dimen_8"
+        android:orientation="vertical"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_topic_book_view"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_topic_book_view"
+        app:layout_constraintTop_toTopOf="@id/lib_search_adapter_topic_book_view">
+
+        <TextView
+            android:id="@+id/lib_search_adapter_topic_book_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="探索探索探索探索探索"
+            android:textColor="@color/lib_framework_black"
+            android:textSize="@dimen/lib_framework_font_12" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_search_adapter_topic_book_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_3"
+            android:drawablePadding="@dimen/lib_framework_dimen_1"
+            android:drawableTint="#7A7A7A"
+            app:st_rightDrawable="@drawable/lib_fargment_ic_more_gray"
+            app:st_rightDrawableWidth="@dimen/lib_framework_dimen_10"
+            app:st_rightDrawableHeight="@dimen/lib_framework_dimen_10"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:text="共12本"
+            android:textColor="@color/lib_framework_black"
+            android:textSize="10dp" />
+
+    </LinearLayout>
+
+    <com.sisyphe.framework.view.BookStackView
+        android:id="@+id/lib_search_adapter_topic_book"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/lib_framework_dimen_8"
+        app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_topic_book_view"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_topic_book_view"
+        tools:layout_height="90dp"
+        tools:layout_width="64dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

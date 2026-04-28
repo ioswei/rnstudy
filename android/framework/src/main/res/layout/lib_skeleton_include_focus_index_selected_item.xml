@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lib_skeleton_include_focus_index_selected_item_article"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/lib_framework_font_16"
+    android:paddingBottom="@dimen/lib_framework_font_16"
+    android:background="@drawable/lib_skeleton_shape_white_radius_4">
+
+    <View
+        android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_title"
+        android:layout_width="199dp"
+        android:layout_height="28dp"
+        android:layout_marginLeft="16dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_content"
+        android:layout_width="match_parent"
+        android:layout_height="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="16dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_focus_index_selected_item_article_title" />
+
+    <View
+        android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_content_two"
+        android:layout_width="187dp"
+        android:layout_height="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="4dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_focus_index_selected_item_article_content" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_goods"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#FFEEEEEE"
+        android:paddingTop="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_font_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_focus_index_selected_item_article_content_two">
+
+        <include
+            android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_goods_one"
+            layout="@layout/lib_skeleton_include_focus_index_selected_goods"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <include
+            android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_goods_two"
+            layout="@layout/lib_skeleton_include_focus_index_selected_goods"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toRightOf="@id/lib_skeleton_include_focus_index_selected_item_article_goods_one"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <include
+            android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_goods_three"
+            layout="@layout/lib_skeleton_include_focus_index_selected_goods"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toRightOf="@id/lib_skeleton_include_focus_index_selected_item_article_goods_two"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <include
+            android:id="@+id/lib_skeleton_include_focus_index_selected_item_article_goods_four"
+            layout="@layout/lib_skeleton_include_focus_index_selected_goods"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toRightOf="@id/lib_skeleton_include_focus_index_selected_item_article_goods_three"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="92dp"
+        android:layout_height="22dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_11"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_focus_index_selected_item_article_goods" />
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="14dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_focus_index_selected_item_article_goods" />
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="14dp"
+        android:layout_marginRight="80dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_focus_index_selected_item_article_goods" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

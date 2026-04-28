@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:paddingBottom="24dp">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_user_adapter_medal_logo_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="1"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="1">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_user_adapter_medal_logo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:src="@mipmap/lib_framework_square_placeholder" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+
+    <TextView
+        android:id="@id/lib_user_adapter_medal_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#000000"
+        android:gravity="center"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_medal_logo_container"
+        tools:text="图书推荐官" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

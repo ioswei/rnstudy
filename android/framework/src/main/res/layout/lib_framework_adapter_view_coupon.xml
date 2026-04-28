@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_framework_adapter_view_coupon_cover"
+        android:layout_width="38dp"
+        android:layout_height="58dp"
+        android:src="@mipmap/lib_framework_pld_book_corner"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@id/lib_framework_adapter_view_coupon_checkbox"
+        style="@style/lib_framework_checkbox"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_marginLeft="2dp"
+        android:layout_marginTop="2dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_adapter_view_coupon_cover" />
+
+    <View
+        android:id="@id/lib_framework_adapter_view_coupon_checkbox_click"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_adapter_view_coupon_cover" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_framework_adapter_view_coupon_price"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:gravity="bottom"
+        android:layout_marginTop="6dp"
+        android:maxLines="1"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="9dp"
+        android:visibility="visible"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:typeFace="BOLD"
+        tools:text="￥0.00" />
+
+    <TextView
+        android:id="@id/lib_framework_adapter_view_coupon_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="10dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_adapter_view_coupon_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_adapter_view_coupon_price"
+        tools:text="x3" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

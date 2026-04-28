@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F7F7">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_culture_activity_culture_apply_confirm_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:translationZ="1dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_marginTop="44dp">
+
+        <ImageView
+            android:id="@id/lib_culture_activity_culture_apply_confirm_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="0dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_framework_ic_back_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@android:color/white" />
+
+        <TextView
+            android:id="@id/lib_culture_activity_culture_apply_confirm_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:title="预填信息" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_culture_activity_culture_apply_confirm_body"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toTopOf="@id/lib_culture_activity_culture_apply_confirm_sure_button_component"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.sisyphe.culture.activity.view.CultureInfoApplyViewForCompose
+                android:id="@id/lib_culture_activity_culture_apply_confirm_header"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="@android:color/holo_red_dark"
+                tools:layout_height="200dp"
+                tools:layout_marginTop="170dp" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_confirm_header">
+
+                <!--                &lt;!&ndash; 报名人管理组件 &ndash;&gt;-->
+                <!--                <com.sisyphe.culture.activity.view.CultureApplyConfirmApplicantManagerViewForCompose-->
+                <!--                    android:id="@id/lib_culture_activity_culture_apply_confirm_applicant_component"-->
+                <!--                    android:layout_width="0dp"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginTop="24dp"-->
+                <!--                    app:layout_constraintEnd_toEndOf="parent"-->
+                <!--                    app:layout_constraintStart_toStartOf="parent"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent"-->
+                <!--                    tools:background="@android:color/holo_orange_light"-->
+                <!--                    tools:layout_height="294dp" />-->
+
+                <TextView
+                    android:id="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="问题征集"
+                    android:textColor="#E6000000"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible" />
+
+                <com.lihang.ShadowLayout
+                    android:id="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer_list_component"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@android:color/white"
+                    android:padding="12dp"
+                    android:visibility="gone"
+                    app:clickable="false"
+                    app:hl_cornerRadius="4dp"
+                    app:hl_shadowHidden="true"
+                    app:layout_constraintEnd_toEndOf="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer"
+                    app:layout_constraintStart_toStartOf="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer"
+                    app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer"
+                    tools:visibility="visible">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                </com.lihang.ShadowLayout>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="12dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_confirm_ask_and_answer_list_component" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <FrameLayout
+        android:id="@id/lib_culture_activity_culture_apply_confirm_sure_button_component"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:background="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_culture_activity_culture_apply_confirm_body"
+        app:layout_constraintRight_toRightOf="@id/lib_culture_activity_culture_apply_confirm_body">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@id/lib_culture_activity_culture_apply_confirm_sure_button"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            android:backgroundTint="@color/lib_framework_theme_color"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:textColor="@android:color/white"
+            android:textSize="16dp"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            app:cornerRadius="4dp"
+            tools:text="提交" />
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <!--5种样式：1、无图，2、2小图均分，3、3小图均分，4、4张以上的图横向列表方式，5、商品列表样式-->
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:visibility="gone"
+        app:heightWeight="212"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="343"
+        tools:visibility="visible">
+
+        <com.lihang.ShadowLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:clickable="false"
+            app:hl_cornerRadius="8dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@id/lib_market_activity_cultural_museum_model_marketing_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="8dp" />
+        </com.lihang.ShadowLayout>
+
+        <!--4个一下，三等分处理-->
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover_low_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            app:heightWeight="101"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:widthWeight="343"
+            tools:visibility="visible">
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:visibility="gone"
+                app:clickable="false"
+                app:hl_cornerRadius="6dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_market_activity_cultural_museum_model_marketing_cover2"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover_image1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    tools:background="@color/lib_framework_red" />
+            </com.lihang.ShadowLayout>
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="11dp"
+                android:visibility="gone"
+                app:clickable="false"
+                app:hl_cornerRadius="6dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_market_activity_cultural_museum_model_marketing_cover1"
+                app:layout_constraintRight_toLeftOf="@id/lib_market_activity_cultural_museum_model_marketing_cover3"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover_image2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    tools:background="@color/lib_framework_purple" />
+            </com.lihang.ShadowLayout>
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="11dp"
+                android:visibility="gone"
+                app:clickable="false"
+                app:hl_cornerRadius="6dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_market_activity_cultural_museum_model_marketing_cover2"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="gone">
+
+                <ImageView
+                    android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover_image3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    tools:background="@color/lib_framework_blue" />
+            </com.lihang.ShadowLayout>
+        </com.sisyphe.framework.view.MyRectangle>
+        <!--4个及以上，列表处理-->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_market_activity_cultural_museum_model_marketing_cover_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:visibility="gone"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:itemCount="5"
+            tools:listitem="@layout/lib_market_activity_cultural_museum_model_marketing_item_recommend"
+            tools:visibility="gone" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+    <!--商品，列表处理-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_cultural_museum_model_marketing_product_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        tools:visibility="gone">
+
+        <TextView
+            android:id="@id/lib_market_activity_cultural_museum_model_marketing_product_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:paddingLeft="16dp"
+            android:text="满减专区"
+            android:textStyle="bold"
+            android:textSize="16dp"
+            android:textColor="#000000"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_activity_cultural_museum_model_marketing_product_all"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="16dp"
+            android:paddingRight="16dp"
+            android:text="全部"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_cultural_museum_model_marketing_product_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_activity_cultural_museum_model_marketing_product_title" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="16dp"
+            android:src="@drawable/lib_market_view_more_arrow_gray"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_cultural_museum_model_marketing_product_all"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_activity_cultural_museum_model_marketing_product_all" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_market_activity_cultural_museum_model_marketing_product_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:clipToPadding="false"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_activity_cultural_museum_model_marketing_product_title" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

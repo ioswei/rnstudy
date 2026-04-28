@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/lib_framework_ic_book_shadow_alone" android:state_selected="false" />
+    <item android:drawable="@drawable/lib_framework_ic_book_shadow_more" android:state_selected="true" />
+</selector>

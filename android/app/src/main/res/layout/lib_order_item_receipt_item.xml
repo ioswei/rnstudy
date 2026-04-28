@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_include_receipt_item_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_include_receipt_head_layout"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:layout_marginTop="8dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/lib_order_include_receipt_order_code_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#666666"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="订单号：DD232432" />
+
+            <TextView
+                android:id="@id/lib_order_include_receipt_order_time_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#666666"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="2020-10-20 15:30" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:background="#F0F0F0"
+            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_head_layout" />
+
+        <!--    大于1本的布局-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_include_receipt_all_book_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_20"
+            android:paddingLeft="@dimen/lib_framework_dimen_7"
+            android:paddingRight="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_head_layout">
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/lib_order_include_receipt_item_first_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="4dp"
+                app:book_radius="4dp"
+                app:book_width="80dp" />
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/lib_order_include_receipt_item_second_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:layout_marginLeft="-8dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_include_receipt_item_first_img"
+                app:layout_constraintTop_toTopOf="@id/lib_order_include_receipt_item_first_img"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="4dp"
+                app:book_radius="4dp"
+                app:book_width="80dp" />
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/lib_order_include_receipt_item_third_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:layout_marginLeft="-8dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_include_receipt_item_second_img"
+                app:layout_constraintTop_toTopOf="@id/lib_order_include_receipt_item_first_img"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="4dp"
+                app:book_radius="4dp"
+                app:book_width="80dp" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_include_receipt_title_tv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_3"
+                android:layout_marginRight="5dp"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="2"
+                android:text="14dpddddddddddddd"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_include_receipt_item_first_img"
+                app:layout_constraintRight_toLeftOf="@id/lib_order_include_receipt_status_tv"
+                app:layout_constraintTop_toTopOf="parent"
+                app:typeFace="BOLD" />
+
+            <TextView
+                android:id="@id/lib_order_include_receipt_shopping_attribute_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_4"
+                android:background="@drawable/lib_order_shape_gray_radius_4_two"
+                android:gravity="center"
+                android:lines="1"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:textColor="#7A7A7A"
+                android:textSize="12dp"
+                android:visibility="gone"
+                tools:visibility="visible"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_include_receipt_title_tv"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_title_tv"
+                tools:text="属性" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_include_receipt_author_tv"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_4"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:lines="1"
+                android:text="[英]柯律格（Craig Clunas）"
+                android:textColor="#7A7A7A"
+                android:textSize="@dimen/lib_framework_dimen_12"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_include_receipt_title_tv"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_title_tv"
+                app:typeFace="REGULAR" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_include_receipt_press_tv"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_4"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:lines="1"
+                android:text="中国出版社"
+                android:textColor="#7A7A7A"
+                android:textSize="@dimen/lib_framework_dimen_12"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_include_receipt_title_tv"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_author_tv"
+                app:typeFace="REGULAR" />
+
+            <TextView
+                android:id="@id/lib_order_include_receipt_status_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:layout_marginTop="3dp"
+                android:textSize="@dimen/lib_framework_dimen_12"
+                android:gravity="center_vertical"
+                android:text="已开票"
+                android:textStyle="bold"
+                android:textColor="#7A7A7A"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_order_include_receipt_goods_num_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="18dp"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+                android:gravity="center_vertical|right"
+                android:lines="1"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_include_receipt_item_first_img"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:text="x1" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_include_receipt_total_price_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:layout_alignParentRight="true"
+                android:layout_marginBottom="4dp"
+                android:gravity="right|center_vertical"
+                android:lines="1"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_order_include_receipt_goods_num_tv"
+                app:layout_constraintRight_toRightOf="parent"
+                app:typeFace="BOLD"
+                tools:text="¥ 0.01" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_include_receipt_bottom_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_all_book_layout">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:background="#F0F0F0"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_order_include_receipt_change_btn"
+                android:layout_width="72dp"
+                android:layout_height="28dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+                android:background="@drawable/lib_order_shape_gray_radius_4_three"
+                android:gravity="center"
+                android:textColor="#000000"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="修改发票" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_order_include_receipt_gray_line"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="#FAFAFA"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_include_receipt_item_layout" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

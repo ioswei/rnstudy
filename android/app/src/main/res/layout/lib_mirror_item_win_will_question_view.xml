@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lib_mirror_question_card_view"
+    android:layout_width="267dp"
+    android:layout_height="410dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_share_ic_question_card_bg"
+        app:riv_corner_radius="@dimen/lib_framework_font_12" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_share_ic_question_card_top"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="@dimen/lib_framework_font_12" />
+
+    <ImageView
+        android:id="@+id/numberTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        android:src="@mipmap/lib_share_ic_question_card_order"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.mirror.view.NumberImageView
+        android:id="@+id/lib_mirror_item_win_will_question_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_42"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+        app:layout_constraintBottom_toBottomOf="@id/numberTag"
+        app:layout_constraintStart_toStartOf="@id/numberTag"
+        app:number_size="@dimen/lib_framework_dimen_10" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.4219">
+
+        <Space
+            android:id="@+id/lib_mirror_item_win_will_space"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_30"
+            app:layout_constraintBottom_toTopOf="@id/lib_mirror_item_win_will_question_name" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/lib_share_ic_question_card_index"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_item_win_will_space" />
+
+        <com.sisyphe.framework.view.AdaptionSizeTextView
+            android:id="@+id/lib_mirror_item_win_will_question_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="12"
+            android:textColor="@color/lib_framework_black"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:gravity="left"
+            tools:text="如果人类消失,地球会怎么样?"
+            android:lineSpacingExtra="2dp" />
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@+id/lib_mirror_item_win_will_image_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+            android:layout_marginRight="@dimen/lib_framework_dimen_24"
+            app:layout_constraintBottom_toTopOf="@id/lib_mirror_item_win_will_question_name"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+            app:widthWeight="252"
+            app:heightWeight="140">
+
+            <ImageView
+                android:id="@+id/lib_mirror_item_win_will_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </com.sisyphe.framework.view.MyRectangle>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/lib_mirror_item_win_will_question_comment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_20"
+        android:drawableLeft="@drawable/lib_mirror_ic_win_will_question_card_comment_small"
+        android:drawablePadding="@dimen/lib_framework_dimen_4"
+        android:padding="@dimen/lib_framework_dimen_16"
+        android:text="xx"
+        android:textColor="#76736E"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

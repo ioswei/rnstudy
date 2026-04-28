@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingLeft="@dimen/lib_framework_dimen_12"
+    android:paddingRight="@dimen/lib_framework_dimen_12"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:background="@color/lib_framework_white"
+    android:layout_marginLeft="16dp"
+    android:layout_marginRight="16dp"
+    tools:ignore="ResourceName">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_search_adapter_best_author_cover"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#666666"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_radius="26dp" />
+
+    <TextView
+        android:id="@+id/lib_search_adapter_best_author_cut_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="阿"
+        android:textSize="20dp"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_search_adapter_best_author_cover"
+        app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_best_author_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_best_author_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_best_author_cover" />
+
+    <TextView
+        android:id="@+id/lib_search_adapter_best_author_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_12"
+        android:layout_marginRight="@dimen/lib_framework_dimen_12"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="阿来"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toTopOf="@id/lib_search_adapter_best_author_des"
+        app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_best_author_cover"
+        app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_best_author_more"
+        app:layout_constraintTop_toTopOf="@id/lib_search_adapter_best_author_cover" />
+
+    <TextView
+        android:id="@+id/lib_search_adapter_best_author_des"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="作者，主要作品《尘埃落定》《空山》"
+        android:textColor="#7A7A7A"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_best_author_title"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_best_author_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_best_author_title" />
+
+    <ImageView
+        android:id="@+id/lib_search_adapter_best_author_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/lib_fargment_ic_more_gray"
+        android:tint="#999999"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="UseAppTint" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

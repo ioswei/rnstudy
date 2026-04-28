@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/lib_skeleton_shape_gray_gradient"
+    android:paddingTop="70dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_skeleton_include_user_activity_card_details_pld1"
+        android:layout_width="match_parent"
+        android:layout_height="217dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="16dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_skeleton_card_pld"
+        app:riv_corner_radius="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_details_desc1"
+        android:layout_width="63dp"
+        android:layout_height="18dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="28dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_pld1" />
+
+    <com.lihang.ShadowLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:hl_cornerRadius="0dp"
+        app:hl_layoutBackground="@android:color/transparent"
+        app:hl_shadowColor="#FFF2F2F2"
+        app:hl_shadowHiddenTop="true"
+        app:hl_shadowLimit="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_desc1">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item1_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item1_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item1_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item1_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item1_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item1_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item1_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item1_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item1_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item1">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item2_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item2_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item2_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item2_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item2_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item2_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item2_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item2_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item2_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item2">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item3_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item3_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item3_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item3_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item3_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item3_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item3_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item3_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item3_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item3">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item4_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item4_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item4_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item4_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item4_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item4_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item4_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item4_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item4_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item4">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item5_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item5_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item5_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item5_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item5_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item5_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item5_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item5_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item5_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item5">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item6_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item6_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item6_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item6_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item6_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item6_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item6_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item6_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item6_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_skeleton_include_user_activity_card_details_item7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item5">
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item7_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="17dp"
+                    android:background="@drawable/lib_skeleton_shape_white_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_skeleton_include_user_activity_card_details_item7_desc1"
+                    android:layout_width="142dp"
+                    android:layout_height="17dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item7_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item7_bg" />
+
+                <View
+                    android:layout_width="127dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_details_item7_desc1"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item7_desc1" />
+
+
+                <View
+                    android:layout_width="30dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_details_item7_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_details_item7_bg" />
+
+                <View
+                    android:layout_width="105dp"
+                    android:layout_height="17dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="12dp"
+                    android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_details_item7_desc1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.lihang.ShadowLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

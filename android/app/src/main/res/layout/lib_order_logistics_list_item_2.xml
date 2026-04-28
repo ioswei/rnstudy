@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <RelativeLayout
+        android:id="@+id/rv_001"
+        android:layout_width="25dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp">
+
+        <TextView
+            android:layout_width="25dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/lib_order_shape_dash_line2" />
+
+        <ImageView
+            android:id="@+id/iv_logistics_000"
+            android:layout_width="25dp"
+            android:layout_height="9dp"
+            android:layout_marginTop="8dp"
+            android:src="@drawable/lib_order_ic_wuliu_point" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:orientation="vertical"
+        android:paddingBottom="14dp">
+
+        <TextView
+            android:id="@+id/tv_02"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="踪请关注订单详情中各个包裹。如有疑问请咨询客服。"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@+id/tv_03"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="2020年07月20日 14:48:59"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp" />
+    </LinearLayout>
+
+
+</LinearLayout>

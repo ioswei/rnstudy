@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="16dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginRight="16dp"
+    android:background="@drawable/lib_order_ic_invoice_list_item_bg"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:text="电子普通发票"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="12dp"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="已开票" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="90dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_title_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_title_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="发票抬头"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_type" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_title_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_title_title"
+        tools:text="重庆装逼科技网络有限公司" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_title_type_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="抬头类型"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_title_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_title_type"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_title_type_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_title_type_title"
+        tools:text="个人" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_number_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="纳税人识别号"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_title_type_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_number"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_number_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_number_title"
+        tools:text="75438578343774380" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_content_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="发票内容"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_number_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:text="商品明细"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_content_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_content_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_money_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="发票金额"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_content_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_money"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_money_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_money_title"
+        tools:text="¥128.52" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_email_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="电子邮箱"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_money_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_email"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_email_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_email_title"
+        tools:text="1257845146@163.cn" />
+
+    <!--开户银行,企业-->
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_bank_deposit_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="开户银行"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_email_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_bank_deposit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_bank_deposit_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_bank_deposit_title"
+        tools:text="-" />
+
+    <!--银行账户,企业-->
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_bank_account_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="银行账户"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_bank_deposit_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_bank_account"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_bank_account_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_bank_account_title"
+        tools:text="-" />
+
+    <!--企业地址,企业-->
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_enterprise_address_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="企业地址"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_address"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_address"/>
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_enterprise_address"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="12dp"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_phone_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_bank_account"
+        tools:text="-" />
+
+    <!--企业电话,企业-->
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_enterprise_phone_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="企业电话"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_invoice_list_invoice_type"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_address" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_invoice_enterprise_phone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_phone_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_invoice_list_invoice_barrier"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_phone_title"
+        tools:text="-" />
+
+    <!--按钮与内容间的分割线-->
+    <View
+        android:id="@id/lib_order_adapter_invoice_list_space"
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:layout_marginTop="12dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_invoice_enterprise_phone_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_invoice_list_check_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_order_ic_check_invoice_bg"
+        android:paddingLeft="8dp"
+        android:paddingTop="4dp"
+        android:paddingRight="8dp"
+        android:paddingBottom="4dp"
+        android:text="查看发票"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        android:visibility="visible"
+        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_space" />
+
+<!--    <TextView-->
+<!--        android:id="@id/lib_order_adapter_invoice_list_cancel_button"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:background="@drawable/lib_order_ic_check_invoice_bg"-->
+<!--        android:paddingLeft="8dp"-->
+<!--        android:paddingTop="4dp"-->
+<!--        android:paddingRight="8dp"-->
+<!--        android:paddingBottom="4dp"-->
+<!--        android:text="取消开票"-->
+<!--        android:textColor="#046626"-->
+<!--        android:textSize="14dp"-->
+<!--        android:visibility="gone"-->
+<!--        app:layout_constraintRight_toRightOf="@id/lib_order_adapter_invoice_list_invoice_status"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_invoice_list_space" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

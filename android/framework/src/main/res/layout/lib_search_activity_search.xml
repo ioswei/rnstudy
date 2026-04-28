@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <com.sisyphe.framework.view.SearchTitleXView
+        android:id="@id/lib_search_activity_search_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="8dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_activity_search_title"
+        app:layout_constraintRight_toRightOf="@id/lib_search_activity_search_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_title">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- 搜索历史区 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_search_activity_search_history_area"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/lib_framework_dimen_16"
+                android:layout_marginEnd="@dimen/lib_framework_dimen_8"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_search_activity_search_history_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0dp"
+                    android:gravity="center"
+                    android:text="搜索历史"
+                    android:textColor="@android:color/black"
+                    android:textSize="16dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_search_activity_search_history_clear_button"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_search_activity_search_history_clear_button"
+                    app:typeFace="BOLD" />
+
+                <ImageView
+                    android:id="@id/lib_search_activity_search_history_clear_button"
+                    android:layout_width="@dimen/lib_framework_dimen_36"
+                    android:layout_height="@dimen/lib_framework_dimen_36"
+                    android:padding="8dp"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/lib_search_ic_delete_icon_grey"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.view.NewTagFlowLayout
+                    android:id="@id/lib_search_activity_search_history_recycler_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_history_clear_button"
+                    app:max_select="-1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 推荐主题区 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_search_activity_search_topic_area"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_history_area">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_search_activity_search_topic_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0dp"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_16"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    android:gravity="center"
+                    android:text="推荐主题"
+                    android:textColor="@android:color/black"
+                    android:textSize="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_search_activity_search_topic_recycler_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:overScrollMode="never"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_16"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_topic_title" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 热门搜索区 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_search_activity_search_hot_area"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_topic_area">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_search_activity_search_hot_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_8"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    android:padding="8dp"
+                    android:gravity="center"
+                    android:text="热门推荐"
+                    android:textColor="@android:color/black"
+                    android:textSize="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@id/lib_search_activity_search_hot_more_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0dp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_search_activity_search_hot_title"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    android:drawablePadding="4dp"
+                    android:gravity="center"
+                    android:text="查看更多"
+                    android:textColor="#D7A462"
+                    android:textSize="12dp"
+                    app:st_rightDrawable="@drawable/lib_framework_ic_go_yellow_two"
+                    app:st_rightDrawableWidth="@dimen/lib_framework_dimen_12"
+                    app:st_rightDrawableHeight="@dimen/lib_framework_dimen_12" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_search_activity_search_hot_recycler_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:overScrollMode="never"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_7"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_7"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_hot_more_button" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 猜你喜欢区 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_search_activity_search_recommend_area"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_hot_area">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_search_activity_search_recommend_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                    android:padding="@dimen/lib_framework_dimen_8"
+                    android:gravity="center"
+                    android:text="猜你喜欢"
+                    android:textColor="@android:color/black"
+                    android:textSize="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <TextView
+                    android:id="@id/lib_search_activity_search_recommend_change_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0dp"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_16"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    android:drawableRight="@drawable/lib_search_ic_search_refresh"
+                    android:drawablePadding="@dimen/lib_framework_dimen_4"
+                    android:gravity="center"
+                    android:text="不感兴趣，换一批"
+                    android:textColor="#D7A462"
+                    android:textSize="12dp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_search_activity_search_recommend_title"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_search_activity_search_recommend_title" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_search_activity_search_guess_recycler_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_7"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_7"
+                    android:overScrollMode="never"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_recommend_change_button" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <FrameLayout
+        android:id="@id/lib_search_activity_search_result"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/lib_framework_background"
+        android:overScrollMode="never"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_activity_search_title"
+        app:layout_constraintRight_toRightOf="@id/lib_search_activity_search_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_title"
+        tools:visibility="gone" />
+
+    <!-- 联想词区 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_search_activity_search_associated_area"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_activity_search_title">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_search_activity_search_associated_recycler_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_margin="16dp"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

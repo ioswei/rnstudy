@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:descendantFocusability="afterDescendants">
+
+    <!--Banner背景-->
+    <View
+        android:id="@id/lib_market_banner_bg"
+        android:layout_width="match_parent"
+        android:layout_height="373dp"
+        android:background="@android:color/darker_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--Banner蒙层-->
+    <View
+        android:id="@id/lib_market_banner_bg_mantle"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="86dp"
+        android:background="@drawable/lib_market_banner_bg_mantle"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_banner_bg"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_banner_bg" />
+
+
+    <!--模块背景-->
+    <View
+        android:id="@id/lib_market_search_model_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 內容部分 -->
+    <net.lucode.hackware.magicindicator.MagicIndicator
+        android:id="@id/lib_market_content_tab_model"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:paddingLeft="16dp"
+        android:paddingRight="9dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_content_tab_model_more"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_search_model" />
+
+    <!--    <androidx.viewpager.widget.ViewPager-->
+    <com.sisyphe.market.widget.CustomViewPager
+        android:id="@id/lib_market_content_view_pager_model"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_content_tab_model" />
+
+    <com.sisyphe.framework.view.IconFontView
+        android:id="@id/lib_market_content_tab_model_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="12dp"
+        android:gravity="center"
+        android:padding="3dp"
+        android:text="@string/lib_framework_icon_market_category_more"
+        android:textColor="@android:color/white"
+        android:textSize="22dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_content_tab_model"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_content_tab_model" />
+
+    <View
+        android:layout_width="4dp"
+        android:layout_height="0dp"
+        android:layout_marginRight="9dp"
+        android:background="@drawable/lib_market_shadow_gray_line"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_content_tab_model"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_content_tab_model_more"
+        app:layout_constraintTop_toTopOf="@id/lib_market_content_tab_model" />
+
+    <View
+        android:id="@id/lib_market_fragment_main_skeleton_top"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#FFAAAAAA"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_search_model"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_search_model" />
+
+    <View
+        android:id="@id/lib_market_fragment_main_skeleton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_main_skeleton_top" />
+
+    <!-- 搜索框及分类导航条 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_search_model"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="3dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@id/lib_market_view_focus_index_top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--搜索框-->
+        <View
+            android:id="@id/lib_market_search_box"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/lib_market_shape_corner_dark_white_translucent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_search_model_car_num"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_view_focus_index_top_bar" />
+        <!--搜索文案图标-->
+        <TextView
+            android:id="@id/lib_market_serach_model_font"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_marginLeft="28dp"
+            android:drawableLeft="@drawable/lib_market_ic_search_white"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical"
+            android:text="搜索"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_search_box"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_search_box" />
+        <!--购物车-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_search_model_car_num"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_marginRight="@dimen/lib_framework_font_16"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_search_box"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_search_box">
+
+            <com.sisyphe.framework.view.IconFontView
+                android:id="@id/lib_market_search_model_car"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text=""
+                android:textColor="#FFFFFF"
+                android:textSize="28dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.sisyphe.framework.view.BadgeTextView
+                android:id="@id/lib_market_car_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/lib_framework_font_16"
+                android:gravity="center"
+                android:textColor="@android:color/white"
+                android:textSize="@dimen/lib_framework_dimen_12"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="99+"
+                tools:visibility="visible" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@+id/lib_market_fail_model"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        tools:visibility="gone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

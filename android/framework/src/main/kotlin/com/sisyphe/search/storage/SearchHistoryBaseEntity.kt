@@ -1,0 +1,3 @@
+package com.sisyphe.search.storage
+
+interface SearchHistoryBaseEntity

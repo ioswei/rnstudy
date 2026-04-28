@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/lib_market_bg_thirteen"
+    android:orientation="vertical"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp">
+
+    <RelativeLayout
+        android:id="@+id/share_content_view"
+        android:layout_width="match_parent"
+        android:layout_height="596dp"
+        android:layout_above="@+id/share_button_layout"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/lib_market_shape_corner_white"
+        android:paddingStart="25dp"
+        android:paddingTop="60dp"
+        android:paddingEnd="25dp"
+        android:paddingBottom="30dp">
+
+        <RelativeLayout
+            android:id="@+id/rl_book_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/text_info_layout">
+
+            <ImageView
+                android:id="@+id/iv_round_bg"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_market_bg_round" />
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/pic_bg_book_dialog"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                android:adjustViewBounds="true"
+                android:minWidth="123dp"
+                android:minHeight="184dp"
+                android:scaleType="centerCrop"
+                app:riv_corner_radius="4dp" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/text_info_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/qr_layout"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <!--宽度需要设置match_parent，否则部分机型可能导致截图无法截取到该文字-->
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@+id/tv_display_name_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="43dp"
+                android:gravity="center"
+                android:textColor="#BF000000"
+                android:textSize="20dp"
+                app:typeFace="BOLD"
+                tools:text="" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@+id/tv_author_name_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:textColor="#BF000000"
+                android:textSize="12dp"
+                app:typeFace="REGULAR"
+                tools:text="" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@+id/tv_des_dialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="3"
+                android:textColor="#A6000000"
+                android:textSize="14sp"
+                app:typeFace="REGULAR"
+                tools:text="" />
+
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/qr_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginTop="47dp">
+
+            <ImageView
+                android:layout_width="78dp"
+                android:layout_height="43dp"
+                android:layout_gravity="bottom"
+                android:src="@mipmap/lib_framework_ic_share_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:drawableTop="@drawable/lib_market_qr_placeholder"
+                android:gravity="center"
+                android:text="西西弗APP"
+                android:textColor="#A6000000"
+                android:textSize="8sp" />
+
+        </FrameLayout>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/share_button_layout"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="5dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_share_wx"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:src="@drawable/lib_market_ic_share_wechat" />
+
+            <ImageView
+                android:id="@+id/iv_share_wx_friend"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:src="@drawable/lib_market_ic_share_friend" />
+
+            <ImageView
+                android:id="@+id/iv_share_wei_bo"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:src="@drawable/lib_market_ic_share_weibo" />
+
+            <ImageView
+                android:id="@+id/iv_share_download"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:src="@drawable/lib_market_ic_share_download" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="21dp"
+            android:layout_marginBottom="40dp"
+            android:src="@drawable/lib_market_ic_share_close" />
+    </LinearLayout>
+
+
+</RelativeLayout>

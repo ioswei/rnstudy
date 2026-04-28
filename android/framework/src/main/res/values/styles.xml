@@ -1,0 +1,1215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="lib_framework_no_title_full_screen" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <!--        <item name="android:windowFullscreen">true</item>-->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <style name="lib_framework_LoadingProgress" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustResize|stateHidden</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <!-- 重磅卡片视频加载进度样式 -->
+    <style name="lib_framework_HeavyVideoLoading" parent="@style/Widget.AppCompat.ProgressBar">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustResize|stateHidden</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="colorPrimary">@android:color/white</item>
+        <item name="colorAccent">@android:color/white</item>
+    </style>
+
+    <!--    <declare-styleable name="lib_framework_LCardView">-->
+    <!--        <attr name="lib_framework_leftShadowWidth" format="dimension" />-->
+    <!--        <attr name="lib_framework_topShadowHeight" format="dimension" />-->
+    <!--        <attr name="lib_framework_rightShadowWidth" format="dimension" />-->
+    <!--        <attr name="lib_framework_bottomShadowHeight" format="dimension" />-->
+    <!--        <attr name="lib_framework_shadowSize" format="dimension" />-->
+    <!--        <attr name="lib_framework_shadowColor" format="color" />-->
+    <!--        <attr name="lib_framework_shadowStartAlpha" format="integer" />-->
+    <!--        <attr name="lib_framework_shadowFluidShape" format="enum">-->
+    <!--            <enum name="adsorption" value="0" />-->
+    <!--            <enum name="linear" value="1" />-->
+    <!--        </attr>-->
+    <!--        <attr name="lib_framework_cardBackgroundColor" format="color" />-->
+    <!--        <attr name="lib_framework_cornerRadius" format="dimension" />-->
+    <!--        <attr name="lib_framework_leftTopCornerRadius" format="dimension" />-->
+    <!--        <attr name="lib_framework_rightTopCornerRadius" format="dimension" />-->
+    <!--        <attr name="lib_framework_leftBottomCornerRadius" format="dimension" />-->
+    <!--        <attr name="lib_framework_rightBottomCornerRadius" format="dimension" />-->
+    <!--        <attr name="lib_framework_elevation" format="dimension" />-->
+    <!--        <attr name="lib_framework_elevationAffectShadowColor" format="boolean" />-->
+    <!--        <attr name="lib_framework_elevationAffectShadowSize" format="boolean" />-->
+    <!--        <attr name="lib_framework_xOffset" format="dimension" />-->
+    <!--        <attr name="lib_framework_yOffset" format="dimension" />-->
+    <!--        <attr name="lib_framework_leftOffset" format="dimension" />-->
+    <!--        <attr name="lib_framework_rightOffset" format="dimension" />-->
+    <!--        <attr name="lib_framework_topOffset" format="dimension" />-->
+    <!--        <attr name="lib_framework_bottomOffset" format="dimension" />-->
+    <!--    </declare-styleable>-->
+
+    <!--dialog样式-->
+    <style name="lib_framework_theme_dialog_bottom" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+
+    <style name="lib_framework_bottom_sheet_dialog_anim_style" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@color/lib_framework_transparent</item>
+        <item name="android:windowBackground">@color/lib_framework_transparent</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowAnimationStyle">@style/lib_framework_dialog_animation</item>
+    </style>
+
+    <style name="lib_framework_dialog_animation" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/lib_framework_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/lib_framework_dialog_exit</item>
+    </style>
+
+    <!--  公共button样式  -->
+    <style name="lib_framework_common_button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">@dimen/lib_framework_dimen_20</item>
+        <item name="android:layout_marginTop">@dimen/lib_framework_dimen_40</item>
+        <item name="android:layout_marginRight">@dimen/lib_framework_dimen_20</item>
+        <item name="android:layout_marginBottom">@dimen/lib_framework_dimen_40</item>
+        <item name="android:background">@drawable/lib_framework_selector_button_bg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">@dimen/lib_framework_font_12</item>
+        <item name="android:paddingBottom">@dimen/lib_framework_font_12</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">@dimen/lib_framework_font_14</item>
+    </style>
+
+    <!--  公共button样式  -->
+    <style name="lib_framework_common_button_one" parent="lib_framework_common_button">
+        <item name="android:background">@drawable/lib_framework_selector_button_one_bg</item>
+        <item name="android:textColor">@color/lib_framework_theme_color</item>
+    </style>
+
+    <!--  公共button样式  -->
+    <style name="lib_framework_common_button_two" parent="lib_framework_common_button">
+        <item name="android:background">@drawable/lib_framework_selector_button_two_bg</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <!--    <style name="lib_framework_custom_dialog_new" parent="Theme.MaterialComponents.Light.BottomSheetDialog">-->
+    <style name="lib_framework_custom_dialog_new" parent="Theme.AppCompat.DayNight.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+
+    <style name="lib_framework_custom_dialog_new_two" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+
+    <style name="lib_framework_theme_dialog" parent="Base.Theme.AppCompat.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">false</item><!--半透明-->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>  <!-- 无标题 -->
+        <item name="android:backgroundDimEnabled">true</item><!-- 背景内容模糊 -->
+        <item name="android:windowFrame">@null</item><!--边框-->
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <!--dialog样式-->
+    <style name="lib_framework_theme_dialog_activity" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <!--是否悬浮在activity上-->
+        <item name="android:windowIsFloating">true</item>
+        <!--透明是否-->
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <!--设置没有窗口标题、dialog标题等各种标题-->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:title">@null</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:dialogTitle">@null</item>
+        <!--点击 dialog Activity 周围是否关闭弹窗 true 关闭（默认为true） false 为不关闭-->
+        <item name="android:windowCloseOnTouchOutside">false</item>
+    </style>
+
+    <!-- Activity页面转场动画，退出时-从上到下动画 -->
+    <style name="lib_framework_activity_close_animation" parent="@android:style/Animation.Activity">
+        <!-- 定义activity的进出场动画 -->
+        <item name="android:activityCloseEnterAnimation">@anim/lib_framework_common_close_in_up_down</item>
+        <item name="android:activityCloseExitAnimation">@anim/lib_framework_common_close_out_up_down</item>
+    </style>
+
+    <!-- Activity页面转场动画，全局通用统一动画 -->
+    <style name="lib_framework_theme_activity_animation" parent="@android:style/Animation.Activity">
+        <!-- 定义activity的进出场动画 -->
+        <item name="android:activityOpenEnterAnimation">@anim/lib_framework_common_open_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/lib_framework_common_open_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/lib_framework_common_close_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/lib_framework_common_close_out</item>
+    </style>
+
+    <!-- Activity（搜索页面）转场动画（淡入淡出），全局通用统一动画 -->
+    <style name="lib_framework_theme_search_activity_animation" parent="@android:style/Animation.Activity">
+        <!-- 定义activity的进出场动画 -->
+        <item name="android:activityOpenEnterAnimation">@anim/lib_framework_common_search_enter
+        </item>
+        <item name="android:activityOpenExitAnimation">@anim/lib_framework_common_search_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/lib_framework_common_search_enter
+        </item>
+        <item name="android:activityCloseExitAnimation">@anim/lib_framework_common_search_exit
+        </item>
+    </style>
+
+    <!-- Dialog弹窗动画，全局通用统一动画（底部向上推出） -->
+    <style name="lib_framework_theme_dialog_up_animation" parent="android:Animation">
+        <!--//进入时的动画-->
+        <item name="android:windowEnterAnimation">@anim/lib_framework_dialog_enter</item>
+        <!--//退出时的动画-->
+        <item name="android:windowExitAnimation">@anim/lib_framework_dialog_exit</item>
+    </style>
+
+    <!-- Dialog弹窗动画，去掉动画 -->
+    <style name="lib_framework_theme_dialog_not_animation" parent="android:Animation">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="lib_framework_theme_activity_scale_animation" parent="@style/Theme.AppCompat.NoActionBar">
+        <!--//进入时的动画-->
+        <item name="android:windowEnterAnimation">@anim/lib_framework_scale_enter_anim</item>
+        <!--//退出时的动画-->
+        <item name="android:windowExitAnimation">@anim/lib_framework_scale_exit_anim</item>
+    </style>
+
+    <!-- Dialog弹窗动画，全局通用统一动画（从小到大缩放） -->
+    <style name="lib_framework_theme_dialog_scale_animation" parent="android:Animation">
+        <!--//进入时的动画-->
+        <item name="android:windowEnterAnimation">@anim/lib_framework_scale_enter_anim</item>
+        <!--//退出时的动画-->
+        <item name="android:windowExitAnimation">@anim/lib_framework_scale_exit_anim</item>
+    </style>
+    <!-- Popupwindow弹窗动画，全局通用统一动画（右侧向左推出） -->
+    <style name="lib_framework_theme_popup_left_animation" parent="@android:style/Animation.Activity">
+        <!-- 指定显示时的动画xml -->
+        <item name="android:windowEnterAnimation">
+            @anim/lib_framework_common_popup_translate_horizontal_enter
+        </item>
+        <!-- 指定消失时的动画xml -->
+        <item name="android:windowExitAnimation">
+            @anim/lib_framework_common_popup_translate_horizontal_exit
+        </item>
+    </style>
+    <!-- Popupwindow弹窗动画，全局通用统一动画（上侧向下推出） -->
+    <style name="lib_framework_theme_popup_top_animation" parent="@android:style/Animation.Activity">
+        <!-- 指定显示时的动画xml -->
+        <item name="android:windowEnterAnimation">
+            @anim/lib_framework_common_popup_translate_vertical_enter
+        </item>
+        <!-- 指定消失时的动画xml -->
+        <item name="android:windowExitAnimation">
+            @anim/lib_framework_common_popup_translate_vertical_exit
+        </item>
+    </style>
+    <!-- Popupwindow弹窗动画，全局通用统一动画（定点缩放） -->
+    <style name="lib_framework_theme_popup_scale_animation" parent="@android:style/Animation.Activity">
+        <!-- 指定显示时的动画xml -->
+        <item name="android:windowEnterAnimation">@anim/lib_framework_common_popup_scale_enter
+        </item>
+        <!-- 指定消失时的动画xml -->
+        <item name="android:windowExitAnimation">@anim/lib_framework_common_popup_scale_exit</item>
+    </style>
+
+    <!--dialog样式 弹窗动画，全局通用统一动画（右侧向左推出）-->
+    <style name="lib_framework_theme_dialog_right_left" parent="@android:style/Theme.Dialog">
+        <!--是否有边框-->
+        <item name="android:windowFrame">@null</item>
+        <!--是否悬浮-->
+        <item name="android:windowIsFloating">true</item>
+        <!--是否透明-->
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!--是否允许对话框变暗-->
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_popup_left_animation
+        </item>
+    </style>
+
+    <!--dialog样式 弹窗动画，全局通用统一动画（右侧向左推出）-->
+    <style name="lib_framework_theme_dialog_right_left_light" parent="@android:style/Theme.Dialog">
+        <!--是否有边框-->
+        <item name="android:windowFrame">@null</item>
+        <!--是否悬浮-->
+        <item name="android:windowIsFloating">true</item>
+        <!--是否透明-->
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!--是否允许对话框变暗-->
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_popup_left_animation
+        </item>
+    </style>
+
+    <style name="lib_framework_my_tab_layout_style" parent="Base.Widget.Design.TabLayout">
+        <item name="tabBackground">@android:color/white</item>
+        <item name="tabIndicatorColor">@color/lib_framework_indicator_color</item>
+        <item name="tabIndicatorHeight">2dp</item>
+        <item name="tabSelectedTextColor">@android:color/black</item>
+        <item name="tabRippleColor">@color/lib_framework_transparent</item>
+        <item name="tabTextAppearance">@style/lib_framework_my_tab_layout_text_style</item>
+        <item name="tabTextColor">#666666</item>
+    </style>
+
+    <style name="lib_framework_my_tab_layout_text_style">
+        <item name="android:textSize">@dimen/lib_framework_font_16</item>
+    </style>
+
+    <style name="lib_framework_dialog_anim" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/lib_framework_view_bottom_in</item>
+        <item name="android:windowExitAnimation">@anim/lib_framework_view_bottom_out</item>
+    </style>
+
+    <style name="lib_framework_Base_AlertDialog" parent="Base.Theme.AppCompat.Light.Dialog" />
+
+    <style name="lib_framework_checkbox" parent="@android:style/Widget.CompoundButton.CheckBox">
+        <item name="android:button">@drawable/lib_framework_ic_check_selector</item>
+    </style>
+
+    <declare-styleable name="SuperTextView" tools:ignore="ResourceName">
+        <attr name="st_backgroundColor" format="color" />
+        <attr name="st_backgroundPressedColor" format="color" />
+        <attr name="st_backgroundDisabledColor" format="color" />
+        <attr name="st_backgroundSelectedColor" format="color" />
+        <attr name="st_backgroundCheckedColor" format="color" />
+
+        <attr name="st_strokeColor" format="color" />
+        <attr name="st_strokePressedColor" format="color" />
+        <attr name="st_strokeDisabledColor" format="color" />
+        <attr name="st_strokeSelectedColor" format="color" />
+        <attr name="st_strokeCheckedColor" format="color" />
+
+        <attr name="st_strokeWidth" format="dimension" />
+        <attr name="st_strokeDashWidth" format="dimension" />
+        <attr name="st_strokeDashGap" format="dimension" />
+        <attr name="st_radiusHalfHeightEnable" format="boolean" />
+        <attr name="st_widthHeightEqualEnable" format="boolean" />
+        <attr name="st_radius" format="dimension" />
+        <attr name="st_topLeftRadius" format="dimension" />
+        <attr name="st_topRightRadius" format="dimension" />
+        <attr name="st_bottomLeftRadius" format="dimension" />
+        <attr name="st_bottomRightRadius" format="dimension" />
+        <attr name="st_rippleColor" format="color" />
+        <attr name="st_rippleEnable" format="boolean" />
+        <attr name="st_selected" format="boolean" />
+        <attr name="st_enterFadeDuration" format="dimension" />
+        <attr name="st_exitFadeDuration" format="dimension" />
+
+        <attr name="st_textColor" format="color" />
+        <attr name="st_textPressedColor" format="color" />
+        <attr name="st_textDisabledColor" format="color" />
+        <attr name="st_textSelectedColor" format="color" />
+        <attr name="st_textCheckedColor" format="color" />
+
+        <attr name="st_leftDrawableColorRadius" format="dimension" />
+        <attr name="st_leftDrawableColorCircleEnable" format="boolean" />
+        <attr name="st_leftDrawableWidth" format="dimension" />
+        <attr name="st_leftDrawableHeight" format="dimension" />
+        <attr name="st_leftDrawable" format="reference|color" />
+        <attr name="st_leftPressedDrawable" format="reference|color" />
+        <attr name="st_leftDisabledDrawable" format="reference|color" />
+        <attr name="st_leftSelectedDrawable" format="reference|color" />
+        <attr name="st_leftCheckedDrawable" format="reference|color" />
+
+        <attr name="st_topDrawableColorRadius" format="dimension" />
+        <attr name="st_topDrawableColorCircleEnable" format="boolean" />
+        <attr name="st_topDrawableWidth" format="dimension" />
+        <attr name="st_topDrawableHeight" format="dimension" />
+        <attr name="st_topDrawable" format="reference|color" />
+        <attr name="st_topPressedDrawable" format="reference|color" />
+        <attr name="st_topDisabledDrawable" format="reference|color" />
+        <attr name="st_topSelectedDrawable" format="reference|color" />
+        <attr name="st_topCheckedDrawable" format="reference|color" />
+
+        <attr name="st_rightDrawableColorRadius" format="dimension" />
+        <attr name="st_rightDrawableColorCircleEnable" format="boolean" />
+        <attr name="st_rightDrawableWidth" format="dimension" />
+        <attr name="st_rightDrawableHeight" format="dimension" />
+        <attr name="st_rightDrawable" format="reference|color" />
+        <attr name="st_rightPressedDrawable" format="reference|color" />
+        <attr name="st_rightDisabledDrawable" format="reference|color" />
+        <attr name="st_rightSelectedDrawable" format="reference|color" />
+        <attr name="st_rightCheckedDrawable" format="reference|color" />
+
+        <attr name="st_bottomDrawableColorRadius" format="dimension" />
+        <attr name="st_bottomDrawableColorCircleEnable" format="boolean" />
+        <attr name="st_bottomDrawableWidth" format="dimension" />
+        <attr name="st_bottomDrawableHeight" format="dimension" />
+        <attr name="st_bottomDrawable" format="reference|color" />
+        <attr name="st_bottomPressedDrawable" format="reference|color" />
+        <attr name="st_bottomDisabledDrawable" format="reference|color" />
+        <attr name="st_bottomSelectedDrawable" format="reference|color" />
+        <attr name="st_bottomCheckedDrawable" format="reference|color" />
+
+        <attr name="st_buttonDrawableColorRadius" format="dimension" />
+        <attr name="st_buttonDrawableColorCircleEnable" format="boolean" />
+        <attr name="st_buttonDrawableWidth" format="dimension" />
+        <attr name="st_buttonDrawableHeight" format="dimension" />
+        <attr name="st_buttonDrawable" format="reference|color" />
+        <attr name="st_buttonPressedDrawable" format="reference|color" />
+        <attr name="st_buttonDisabledDrawable" format="reference|color" />
+        <attr name="st_buttonSelectedDrawable" format="reference|color" />
+        <attr name="st_buttonCheckedDrawable" format="reference|color" />
+
+        <attr name="st_thumbDrawableWidth" format="dimension" />
+        <attr name="st_thumbDrawableHeight" format="dimension" />
+        <attr name="st_thumbDrawable" format="reference|color" />
+        <attr name="st_thumbPressedDrawable" format="reference|color" />
+        <attr name="st_thumbDisabledDrawable" format="reference|color" />
+        <attr name="st_thumbSelectedDrawable" format="reference|color" />
+        <attr name="st_thumbCheckedDrawable" format="reference|color" />
+        <attr name="st_thumbStrokeColor" format="color" />
+        <attr name="st_thumbStrokePressedColor" format="color" />
+        <attr name="st_thumbStrokeDisabledColor" format="color" />
+        <attr name="st_thumbStrokeSelectedColor" format="color" />
+        <attr name="st_thumbStrokeCheckedColor" format="color" />
+        <attr name="st_thumbStrokeWidth" format="dimension" />
+        <attr name="st_thumbRadius" format="dimension" />
+
+        <attr name="st_trackDrawableWidth" format="dimension" />
+        <attr name="st_trackDrawableHeight" format="dimension" />
+        <attr name="st_trackDrawable" format="reference|color" />
+        <attr name="st_trackPressedDrawable" format="reference|color" />
+        <attr name="st_trackDisabledDrawable" format="reference|color" />
+        <attr name="st_trackSelectedDrawable" format="reference|color" />
+        <attr name="st_trackCheckedDrawable" format="reference|color" />
+        <attr name="st_trackStrokeColor" format="color" />
+        <attr name="st_trackStrokePressedColor" format="color" />
+        <attr name="st_trackStrokeDisabledColor" format="color" />
+        <attr name="st_trackStrokeSelectedColor" format="color" />
+        <attr name="st_trackStrokeCheckedColor" format="color" />
+        <attr name="st_trackStrokeWidth" format="dimension" />
+        <attr name="st_trackRadius" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="SuperImageView" tools:ignore="ResourceName">
+        <!--比例 宽度/ 高度-->
+        <attr name="super_ratio" format="float" />
+        <!--圆角-->
+        <attr name="super_radius" format="dimension" />
+        <attr name="super_top_radius" format="dimension" />
+        <!--外框宽度(没有就不显示外框)-->
+        <attr name="super_stroke_width" format="dimension" />
+        <!--外框颜色-->
+        <attr name="super_stroke_color" format="color" />
+        <!--外框距离内容间距-->
+        <attr name="super_stroke_padding" format="dimension" />
+
+        <!--内框宽度(没有就不显示内框)-->
+        <attr name="super_inner_stroke_width" format="dimension" />
+        <!--内框颜色-->
+        <attr name="super_inner_stroke_color" format="color" />
+        <!--点击回弹动画是否可用-->
+        <attr name="super_scale_anim" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="SisypheBookCover" tools:ignore="ResourceName">
+        <!--宽度-->
+        <attr name="book_width" format="dimension" />
+        <!--圆角-->
+        <attr name="book_radius" format="dimension" />
+        <!--比例 宽度/ 高度-->
+        <attr name="book_ratio" format="float" />
+
+        <attr name="book_pld" format="reference|color" />
+    </declare-styleable>
+
+    <declare-styleable name="SisypheBookShadowCover" tools:ignore="ResourceName">
+        <!--宽度:当宽度和高度都传值，默认实际以宽度作为比例参考，但只传宽度时则以宽度作为比例参考-->
+        <attr name="cover_shadow_width" format="dimension" />
+        <!--高度:当宽度和高度都传值，默认实际以宽度作为比例参考，但只传高度时则以高度作为比例参考-->
+        <attr name="cover_shadow_height" format="dimension" />
+        <!--圆角-->
+        <attr name="cover_shadow_radius" format="dimension" />
+        <!--阴影颜色值-->
+        <attr name="cover_shadow_color" format="color" />
+        <!--阴影颜色值-->
+        <attr name="cover_shadow_limit" format="dimension" />
+        <!--阴影颜色值-->
+        <attr name="cover_shadow_offset_x" format="dimension" />
+        <!--阴影颜色值-->
+        <attr name="cover_shadow_offset_y" format="dimension" />
+
+
+        <!--是否展示上方阴影-->
+        <attr name="cover_show_top_shadow" format="boolean" />
+
+        <attr name="cover_show_left_shadow" format="boolean" />
+
+        <!--是否偏移-->
+        <attr name="cover_show_is_offset" format="boolean" />
+
+        <!--阴影模式-->
+        <attr name="cover_shadow_model" format="enum">
+            <enum name="NORMAL" value="0" />
+            <enum name="HEAVY" value="1" />
+            <enum name="LIGHT" value="2" />
+            <enum name="CHILD" value="3" />
+        </attr>
+    </declare-styleable>
+
+    <!--列表通用商品内容参数(小)-->
+    <declare-styleable name="SisypheBookContentSmall" tools:ignore="ResourceName">
+        <!--标题最大行数-->
+        <attr name="content_title_max_lines" format="integer" />
+        <!--标题与售价间的距离-->
+        <attr name="content_title_price_space" format="dimension" />
+        <!--左距离-->
+        <attr name="content_left_margin" format="dimension" />
+        <!--右距离-->
+        <attr name="content_right_margin" format="dimension" />
+        <!--标题字体大小-->
+        <attr name="content_title_size" format="dimension" />
+        <!--是否显示加购按钮-->
+        <attr name="content_add_cart_show" format="boolean" />
+        <!--是否显示预售-->
+        <attr name="content_presale_show" format="boolean" />
+        <!--是否处理文创价格区间-->
+        <attr name="content_cultural_price_interval" format="boolean" />
+    </declare-styleable>
+
+
+    <!--列表通用商品内容参数（大）-->
+    <declare-styleable name="SisypheBookContentLarge" tools:ignore="ResourceName">
+        <!--标题最大行数-->
+        <attr name="product_content_title_max_lines" format="integer" />
+        <!--标题字体大小-->
+        <attr name="product_content_title_size" format="dimension" />
+        <!--是否显示少儿（儿童）样式-->
+        <attr name="product_content_child_show" format="boolean" />
+        <!--是否显示搜索样式-->
+        <attr name="product_content_search_show" format="boolean" />
+        <!--是否显示加购按钮-->
+        <attr name="product_content_add_cart_show" format="boolean" />
+        <!--是否显示预售-->
+        <attr name="product_content_presale_show" format="boolean" />
+        <!--是否显示已失效-->
+        <attr name="product_content_expired_show" format="boolean" />
+        <!--是否处理文创价格区间-->
+        <attr name="product_content_cultural_price_interval" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="MaxHeightRecyclerView" tools:ignore="ResourceName">
+        <attr name="maxHeight" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="RoundCornerConstraintLayout" tools:ignore="ResourceName">
+        <attr name="corners" format="dimension" />
+        <attr name="topNormal" format="boolean" />
+        <attr name="bottomNormal" format="boolean" />
+    </declare-styleable>
+
+    <!--界面跳转动画-->
+    <style name="lib_framework_custom_dialog" parent="android:style/Theme.Dialog">
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:windowEnterTransition">@android:transition/move</item>
+        <item name="android:windowExitTransition">@android:transition/fade</item>
+        <item name="android:windowSharedElementEnterTransition">@transition/change_bounds</item>
+        <item name="android:windowSharedElementExitTransition">@transition/change_bounds</item>
+    </style>
+
+    <declare-styleable name="RecyclerIndicator" tools:ignore="ResourceName">
+        <attr name="Indicator_Background_Color" format="dimension" />
+        <attr name="Indicator_Color" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="StickyScrollView" tools:ignore="ResourceName">
+        <attr name="stuckShadowHeight" format="dimension" />
+        <attr name="stuckShadowDrawable" format="reference" />
+    </declare-styleable>
+
+    <style name="lib_framework_transparentTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <style name="lib_login_AppTheme.Light.NoActionBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="lib_login_Dialog.Full_Screen" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="colorPrimary">@color/lib_login_colorPrimary</item>
+        <item name="colorPrimaryDark">@color/lib_login_colorPrimaryDark</item>
+        <item name="colorAccent">@color/lib_login_colorAccent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <style name="lib_login_AppTheme.WhiteTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        //设置为false，意味着布局不会延伸到状态栏
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <!-- Android 6.0以上 状态栏字色和图标为浅黑色-->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="lib_login_Dialog_Center_Screen" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustResize|stateHidden</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <!-- 评论模块页面转场动画,替换lib_comments_appTheme -->
+    <style name="lib_comments_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_comments_AppTheme" parent="@style/Theme.AppCompat.Light.NoActionBar" />
+
+    <style name="lib_comments_TextView_shadow">
+        <item name="android:shadowColor">#1F000000</item>
+        <item name="android:shadowRadius">3</item>
+        <item name="android:shadowDx">5</item>
+        <item name="android:shadowDy">5</item>
+    </style>
+
+    <style name="lib_comments_MyEditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@null</item>
+    </style>
+
+    <!-- 消息IM模块页面转场动画,替换lib_im_AppTheme -->
+    <style name="lib_im_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_im_AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/lib_im_theme</item>
+        <item name="colorPrimaryDark">@color/lib_im_theme</item>
+        <item name="colorAccent">@color/lib_im_theme</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <!-- 消息模块页面转场动画，替换lib_message_AppTheme -->
+    <style name="lib_message_activityTheme" parent="@style/lib_message_AppTheme">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_message_AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/lib_message_theme</item>
+        <item name="colorPrimaryDark">@color/lib_message_theme</item>
+        <item name="colorAccent">@color/lib_message_theme</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="lib_framework_scan_activityTheme" parent="@style/lib_im_AppTheme">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_message_custom_dialog" parent="@android:style/Theme.Dialog">
+        <!-- 边框 -->
+        <item name="android:windowFrame">@null</item>
+        <!-- 是否浮现在activity之上 -->
+        <item name="android:windowIsFloating">true</item>
+        <!-- 半透明 -->
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- 无标题 -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <!-- 背景透明 -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!-- 模糊 -->
+        <item name="android:backgroundDimEnabled">true</item>
+        <!-- 遮罩层 -->
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+    <style name="lib_framework.Theme.Dialog.NoActionBar.Light" parent="Base.Theme.AppCompat.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <style name="lib_search_AppTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_search_SearchAppTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_search_activity_animation</item>
+    </style>
+
+    <!--弹窗动画-->
+    <style name="lib_share_animation" parent="android:Animation">
+        <!--//进入时的动画-->
+        <item name="android:windowEnterAnimation">@anim/lib_framework_dialog_enter</item>
+        <!--//退出时的动画-->
+        <item name="android:windowExitAnimation">@anim/lib_framework_dialog_exit</item>
+    </style>
+
+    <!--我的勋章动画,dialog动画-->
+    <style name="lib_medal_animation" parent="android:Animation">
+        <!--//进入时的动画-->
+        <item name="android:windowEnterAnimation">@anim/lib_framework_dialog_medal_enter</item>
+    </style>
+
+
+    <style name="lib_share_dialog" parent="Base.Theme.AppCompat.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">false</item><!--半透明-->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>  <!-- 无标题 -->
+        <item name="android:backgroundDimEnabled">true</item><!-- 背景内容模糊 -->
+        <item name="android:windowFrame">@null</item><!--边框-->
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <style name="lib_share_custom_dialog" parent="@android:style/Theme.Dialog">
+        <!-- 边框 -->
+        <item name="android:windowFrame">@null</item>
+        <!-- 是否浮现在activity之上 -->
+        <item name="android:windowIsFloating">true</item>
+        <!-- 半透明 -->
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- 无标题 -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <!-- 背景透明 -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!-- 模糊 -->
+        <item name="android:backgroundDimEnabled">true</item>
+        <!-- 遮罩层 -->
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+
+    <style name="lib_share_custom_dialog_new" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+    <declare-styleable name="NumberImageView" tools:ignore="ResourceName">
+        <!--数字-不建议用xml格式设置该值-->
+        <attr name="number_value" format="integer" />
+        <!--数字大小-单个字宽度(单位dp)-->
+        <attr name="number_size" format="dimension" />
+        <!--数字颜色-->
+        <attr name="number_color" format="color" />
+    </declare-styleable>
+
+    <style name="sobot_roomRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/sobot_rating_yellow</item>
+        <item name="android:numStars">5</item>
+    </style>
+
+    <style name="sobot_small_roomRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/sobot_small_rating_yellow</item>
+        <item name="android:numStars">5</item>
+    </style>
+
+    <style name="sobot_Dialog" parent="android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <style name="sobot_dialog_skill" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/AnimBottom</item>
+    </style>
+
+    <style name="AnimBottom" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/sobot_popupwindow_in</item>
+        <item name="android:windowExitAnimation">@anim/sobot_popupwindow_out</item>
+    </style>
+
+    <style name="sobot_dialog_dcrc" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowSoftInputMode">stateUnspecified|adjustPan</item>
+    </style>
+
+
+    <style name="sobot_center_remind_note">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:background">@drawable/sobot_toast_selector</item>
+        <item name="android:textColor">@color/sobot_listview_remind_text_color</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_marginLeft">20dp</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginRight">20dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+
+    </style>
+
+    <style name="sobot_center_remind_time">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/sobot_listview_remind_text_color</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_marginLeft">20dp</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginRight">20dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:layout_marginBottom">20dp</item>
+    </style>
+
+    <style name="sobot_chatting_panel_upload">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawablePadding">5dp</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:textColor">@color/sobot_color_bottom_btn_wz_color</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:visibility">visible</item>
+    </style>
+
+    <style name="sobot_chatting_nickname">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:layout_alignParentTop">true</item>
+        <item name="android:layout_marginLeft">10dp</item>
+        <item name="android:layout_marginStart">10dp</item>
+        <item name="android:layout_marginTop">3dp</item>
+        <item name="android:layout_marginRight">10dp</item>
+        <item name="android:layout_marginEnd">10dp</item>
+        <item name="android:textColor">#AAAAAA</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:maxEms">13</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="sobot_chatting_imghead">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:scaleType">fitXY</item>
+        <item name="android:background">@null</item>
+        <item name="android:layout_alignParentTop">true</item>
+        <item name="android:contentDescription">@null</item>
+        <item name="android:visibility">visible</item>
+    </style>
+
+    <style name="sobot_clearHistoryDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAnimationStyle">@style/AnimBottom</item>
+    </style>
+
+    <style name="sobot_FullScreenDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAnimationStyle">@style/AnimBottom</item>
+    </style>
+
+    <style name="sobot_noAnimDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="AppThemeDialogIsTranslucent" parent="@android:style/Theme.Dialog">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFrame">@null</item>
+        <!--边框-->
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <!--是否启用标题栏-->
+        <item name="android:background">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowAnimationStyle">@style/AnimBottom</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="sobot_back_DialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="sobot_progress_circle">
+        <item name="android:indeterminateDrawable">@drawable/sobot_progressbar_circle_loading</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+
+    <!--邀请评价解决和未解决背景-->
+    <style name="sobot_rb_evaluate_style">
+        <item name="android:textColor">@drawable/sobot_btn_text_color_selector</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:background">@drawable/sobot_evaluate_yes_no_bg_2</item>
+        <item name="android:button">@null</item>
+        <item name="android:drawablePadding">10dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingRight">20dp</item>
+    </style>
+
+
+    <style name="sobot_dialog_Progress" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+
+    <style name="sobot_custom_dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <!-- Dialog的windowFrame框为无 -->
+        <item name="android:windowIsFloating">true</item>
+        <!-- 是否漂现在activity上 -->
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- 是否半透明 -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@null</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <!-- 去除黑色边框的关键设置项 -->
+        <item name="android:backgroundDimEnabled">true</item>
+        <!-- 屏幕背景是否变暗 -->
+        <item name="android:backgroundDimAmount">0.3</item>
+    </style>
+
+
+    <style name="sobot_pickerview_dialogAnim" mce_bogus="1" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/sobot_pickerview_dialog_scale_in</item>
+        <item name="android:windowExitAnimation">@anim/sobot_pickerview_dialog_scale_out</item>
+    </style>
+
+    <style name="sobot_tv_extend">
+        <item name="android:drawablePadding">2dp</item>
+        <item name="android:drawableRight">@drawable/sobot_icon_arrow_selector</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/sobot_bg_more_normal</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:text">@string/sobot_more</item>
+        <item name="android:textColor">#0daeaf</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="sobot_grid_view">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_marginLeft">0dp</item>
+        <item name="android:layout_marginStart">0dp</item>
+        <item name="android:layout_marginRight">0dp</item>
+        <item name="android:layout_marginEnd">0dp</item>
+        <item name="android:background">@color/sobot_common_gray6</item>
+        <item name="android:cacheColorHint">@android:color/transparent</item>
+        <item name="android:fadingEdge">none</item>
+        <item name="android:horizontalSpacing">10dp</item>
+        <item name="android:verticalSpacing">10dp</item>
+        <item name="android:numColumns">2</item>
+        <item name="android:overScrollMode">never</item>
+        <item name="android:scrollbarThumbVertical">@drawable/sobot_skill_group_scroll_img</item>
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:stretchMode">columnWidth</item>
+        <item name="android:listSelector">@android:color/transparent</item>
+    </style>
+
+
+    <!--聊天消息左侧气泡背景-->
+    <style name="sobot_msg_left_content_ll_bg_style">
+        <item name="android:layout_marginRight">60dp</item>
+        <item name="android:layout_marginEnd">60dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:background">@drawable/sobot_chat_msg_bg_left</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:minHeight">42dp</item>
+    </style>
+    <!--聊天消息左侧气泡背景_模版1-->
+    <style name="sobot_msg_left_content_ll_bg_style_temp_1">
+        <item name="android:layout_marginRight">60dp</item>
+        <item name="android:layout_marginEnd">60dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:background">@drawable/sobot_chat_msg_bg_left_temp_1</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">13dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:minHeight">42dp</item>
+    </style>
+
+    <!--聊天消息右侧气泡背景-->
+    <style name="sobot_msg_right_content_ll_bg_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/sobot_chat_msg_bg_right</item>
+        <item name="android:layout_marginRight">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:minHeight">42dp</item>
+    </style>
+
+
+    <!--聊天消息气泡上下间距-->
+    <style name="sobot_msg_top_bottom_style">
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+
+    <!--右侧发送消息  左侧空白区域  背景样式-->
+    <style name="sobot_msg_left_empty_bg_style">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">20dp</item>
+        <item name="android:paddingRight">10dp</item>
+    </style>
+
+
+    <!--左侧发送消息  右侧空白区域  背景样式-->
+    <style name="sobot_msg_right_empty_bg_style">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:paddingLeft">10dp</item>
+    </style>
+
+    <!--发送消息 菊花 样式-->
+    <style name="sobot_msg_send_loading_style">
+        <item name="android:layout_width">18dp</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:layout_gravity">center_vertical|right</item>
+    </style>
+
+    <!--发送消息 发送结果 样式-->
+    <style name="sobot_msg_send_status_style">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_gravity">center_vertical|right</item>
+        <item name="android:background">@drawable/sobot_re_send_selector</item>
+    </style>
+
+
+    <!--聊天消息左侧气泡无内间距背景-->
+    <style name="sobot_msg_left_content_ll_bg_no_padding_style">
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:layout_marginRight">60dp</item>
+        <item name="android:layout_marginEnd">60dp</item>
+    </style>
+
+    <!--聊天消息左侧气泡无 右 间距背景-->
+    <style name="sobot_msg_template_left_content_ll_bg_no_right_style">
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:layout_marginTop">18dp</item>
+        <item name="android:background">@drawable/sobot_chat_msg_template_bg_left</item>
+        <item name="android:layout_marginRight">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:minHeight">42dp</item>
+    </style>
+
+    <!--多轮会话聊天消息左侧气泡无 右 间距背景-->
+    <style name="sobot_msg_left_content_ll_bg_no_right_style" parent="sobot_msg_left_content_ll_bg_style">
+        <item name="android:layout_marginRight">0dp</item>
+        <item name="android:layout_marginEnd">0dp</item>
+    </style>
+
+    <!--聊天消息右侧气泡背景-->
+    <style name="sobot_msg_right_content_ll_bg_no_padding_style">
+        <item name="android:layout_marginLeft">60dp</item>
+        <item name="android:layout_marginStart">60dp</item>
+        <item name="android:layout_marginRight">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+    </style>
+
+    <!--语音消息右侧气泡背景  左侧无间距-->
+    <style name="sobot_msg_audio_right_content_ll_bg_style" parent="sobot_msg_right_content_ll_bg_style">
+        <item name="android:layout_marginLeft">0dp</item>
+        <item name="android:layout_marginStart">0dp</item>
+    </style>
+
+    <!--文件消息右侧气泡背景 空心边框-->
+    <style name="sobot_msg_file_right_content_ll_bg_style">
+        <item name="android:background">@drawable/sobot_chat_msg_hollow_bg_right</item>
+        <item name="android:layout_marginRight">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingBottom">15dp</item>
+    </style>
+
+    <!--位置消息右侧气泡背景 空心边框-->
+    <style name="sobot_msg_location_right_content_ll_bg_style">
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:background">@drawable/sobot_chat_msg_hollow_bg_right</item>
+        <item name="android:layout_marginRight">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginStart">30dp</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingBottom">1dp</item>
+    </style>
+
+    <!--文件消息左侧气泡背景 空心边框-->
+    <style name="sobot_msg_file_left_content_ll_bg_style">
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:background">@drawable/sobot_chat_msg_hollow_bg_left</item>
+        <item name="android:layout_marginRight">60dp</item>
+        <item name="android:layout_marginEnd">60dp</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+    <!-- PagerSlidingTab -->
+    <declare-styleable name="PagerSlidingTab">
+        <attr name="indicatorColor" format="color" />
+        <attr name="underlineColor" format="color" />
+        <attr name="sobotdividerColor" format="color" />
+        <attr name="tabTextColor" format="color" />
+        <attr name="curTabTextColor" format="color" />
+        <attr name="indicatorHeight" format="dimension" />
+        <attr name="underlineHeight" format="dimension" />
+        <attr name="pst_dividerPadding" format="dimension" />
+        <attr name="tabPaddingLeftRight" format="dimension" />
+        <attr name="scrollOffset" format="dimension" />
+        <attr name="tabBackground" format="reference" />
+        <attr name="shouldExpand" format="boolean" />
+        <attr name="pst_textAllCaps" format="boolean" />
+    </declare-styleable>
+
+    <!--    修改sdk标记汇总-->
+    <style name="custom_dialog" parent="@android:style/Theme.Dialog">
+        <!-- 边框 -->
+        <item name="android:windowFrame">@null</item>
+        <!-- 是否浮现在activity之上 -->
+        <item name="android:windowIsFloating">true</item>
+        <!-- 半透明 -->
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- 无标题 -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <!-- 背景透明 -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!-- 模糊 -->
+        <item name="android:backgroundDimEnabled">true</item>
+        <!-- 遮罩层 -->
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+</resources>

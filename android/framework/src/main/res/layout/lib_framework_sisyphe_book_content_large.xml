@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_sisyphe_book_content_large_product_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:layout_height="150dp">
+    <!--商品特色标签、标题-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_sisyphe_book_content_large_product_title_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <!--图书标题-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="@dimen/lib_framework_dimen_10"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="spread_inside"
+            app:typeFace="BOLD"
+            tools:ignore="SpUsage"
+            tools:text="我是这本书的名字我有一点我是这我是这本书的名字我有一点我是这我是这本书的名字我有一点我是这" />
+
+        <!--作者-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_author"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColor="#7A7A7A"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_sisyphe_book_content_large_product_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_sisyphe_book_content_large_product_name"
+            app:typeFace="REGULAR"
+            tools:ignore="SpUsage"
+            tools:text="[英]柯律格（Craig Clunas）[英]柯律格（Craig Clunas）[英]柯律格（Craig Clunas）[英]柯律格（Craig Clunas）" />
+        <!--出版社-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_publisher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#7A7A7A"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_sisyphe_book_content_large_product_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_sisyphe_book_content_large_product_author"
+            app:typeFace="REGULAR"
+            tools:text="中国出版社中国出版社中国出版社中国出版社中国出版社中国出版社" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_framework_sisyphe_book_content_large_product_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:textColor="#7A7A7A"
+        android:textSize="12sp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_sisyphe_book_content_large_product_price"
+        app:layout_constraintStart_toStartOf="@id/lib_framework_sisyphe_book_content_large_product_title_container"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_sisyphe_book_content_large_product_title_container"
+        tools:text="共111件" />
+
+    <!--价格-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_sisyphe_book_content_large_product_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:background="@color/lib_framework_transparent"
+        android:paddingRight="2dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_sisyphe_book_content_large_product_tag_container"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        tools:visibility="visible">
+
+        <!--售价价格-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_money_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:text="￥"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_sisyphe_book_content_large_product_money_number"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_money_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="14sp"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_sisyphe_book_content_large_product_money_symbol"
+            app:layout_constraintRight_toLeftOf="@id/lib_framework_sisyphe_book_content_large_product_pricing"
+            app:typeFace="BOLD"
+            tools:text="2323232323232323.00" />
+
+        <!--划线价-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_pricing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#CCCCCC"
+            android:textSize="12sp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_sisyphe_book_content_large_product_money_number"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_sisyphe_book_content_large_product_money_number"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:text="￥ 0.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--标签容器-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_sisyphe_book_content_large_product_tag_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@+id/lib_framework_sisyphe_book_content_large_product_collect_from"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_sisyphe_book_content_large_product_state"
+        tools:visibility="visible">
+        <!--预售标签-->
+        <TextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_presale"
+            android:layout_width="22dp"
+            android:layout_height="14dp"
+            android:layout_marginRight="8dp"
+            android:background="@drawable/lib_framework_shape_red_light_button_bg"
+            android:gravity="center"
+            android:text="预售"
+            android:textColor="#D81616"
+            android:textSize="9dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:visibility="visible" />
+        <!--营销标签-->
+        <com.sisyphe.framework.view.FlowLayout
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_flow_layout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="2dp"
+            android:paddingTop="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_sisyphe_book_content_large_product_presale"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@color/lib_framework_purple"
+            tools:layout_height="13dp"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--失效、未开售、加购等按钮-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_sisyphe_book_content_large_product_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_sisyphe_book_content_large_product_tag_container"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:visibility="visible">
+
+        <!--开售状态：暂未开售、预售未开始、即将开售等按钮-->
+        <com.sisyphe.framework.view.GoodsListVerticalItemPreSaleView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_ys_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="gone" />
+
+        <TextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_to_exchange"
+            android:layout_width="56dp"
+            android:layout_height="24dp"
+            android:background="@drawable/lib_framework_shape_green_radius_20_2"
+            android:gravity="center"
+            android:text="去兑换"
+            android:textColor="@color/lib_framework_theme_color"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+
+        <!--失效按钮-->
+        <TextView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_invalid_tag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+            android:background="@drawable/lib_share_shape_gray_radius_2"
+            android:gravity="center"
+            android:paddingLeft="@dimen/lib_framework_dimen_12"
+            android:paddingTop="@dimen/lib_framework_dimen_6"
+            android:paddingRight="@dimen/lib_framework_dimen_12"
+            android:paddingBottom="@dimen/lib_framework_dimen_6"
+            android:text="已失效"
+            android:textColor="#C1C1C1"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_framework_sisyphe_book_content_large_product_ys_text"
+            tools:visibility="gone" />
+        <!--加购按钮-->
+        <com.sisyphe.framework.view.ShoppingCartImageView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_cart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:shopping_cart_color="GREEN"
+            app:shopping_cart_size="MEDIUM" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <TextView
+        android:id="@+id/lib_framework_sisyphe_book_content_large_product_collect_from"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:ellipsize="end"
+        android:maxWidth="150dp"
+        android:layout_marginLeft="4dp"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:textColor="#99000000"
+        android:textSize="10sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="从「{问闻书店}」收藏"
+        tools:visibility="visible" />
+
+    <!--查看更多-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_sisyphe_book_content_large_product_more_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="查看更多"
+            android:textColor="#D7A462"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_sisyphe_book_content_large_product_more_arrow"
+            app:layout_constraintRight_toLeftOf="@id/lib_framework_sisyphe_book_content_large_product_more_arrow"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_sisyphe_book_content_large_product_more_arrow" />
+
+        <ImageView
+            android:id="@id/lib_framework_sisyphe_book_content_large_product_more_arrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_framework_orange_right_arrow"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

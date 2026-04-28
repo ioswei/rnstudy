@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="16dp"
+    android:paddingTop="16dp"
+    android:paddingRight="16dp">
+
+    <TextView
+        android:id="@id/lib_culture_adapter_culture_list_head_area"
+        android:layout_width="wrap_content"
+        android:layout_height="28dp"
+        android:background="@drawable/lib_framework_selector_line_white_black"
+        android:drawableRight="@drawable/lib_culture_selector_down_arrow"
+        android:drawablePadding="9dp"
+        android:gravity="center"
+        android:minWidth="80dp"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:text="全国"
+        android:textColor="@color/lib_framework_selector_white_black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_culture_adapter_culture_list_head_calendar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/lib_culture_selector_ic_calendar"
+        app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_culture_list_head_area"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_culture_list_head_area" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

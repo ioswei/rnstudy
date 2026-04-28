@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <bitmap
+            android:gravity="fill"
+            android:src="@mipmap/lib_mirror_ic_win_will_top_bg" />
+    </item>
+
+    <item>
+        <bitmap
+            android:gravity="bottom|end"
+            android:src="@mipmap/lib_mirror_win_will_ic_top_building" />
+    </item>
+</layer-list>

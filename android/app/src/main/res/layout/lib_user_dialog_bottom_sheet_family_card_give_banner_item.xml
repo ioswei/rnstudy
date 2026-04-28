@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_cover_shadow"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clickable="true"
+        app:hl_cornerRadius="8dp"
+        app:hl_shadowColor="#33707070"
+        app:hl_shadowHiddenTop="true"
+        app:hl_shadowLimit="7dp"
+        app:hl_shadowOffsetX="0dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintDimensionRatio="311:197"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.sisyphe.framework.widget.RoundImageView
+                android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_cover"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_framework_card_pld"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="8dp" />
+
+            <!--当前余额-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/lib_framework_dimen_28"
+                android:layout_marginLeft="11dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/lib_user_shape_white_card_packages_item_gray_radius"
+                android:paddingLeft="8dp"
+                android:paddingRight="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="1dp"
+                    android:text="当前余额："
+                    android:textColor="#FFFFFF"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_value"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:text="0.00"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_title"
+                    app:typeFace="BOLD" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_unit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:paddingBottom="1dp"
+                    android:text="元"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_balance_value" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--卡号和类型-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:layout_marginLeft="12dp"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:background="@drawable/lib_user_card_bg"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent">
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:text="**** **** **** **** 0000"
+                    android:textColor="@android:color/white"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    tools:text="**** **** **** **** 7837" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_card_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                    android:layout_marginBottom="@dimen/lib_framework_dimen_1"
+                    android:paddingLeft="6dp"
+                    android:text="电子卡"
+                    android:textColor="@color/lib_framework_white"
+                    android:textSize="@dimen/lib_framework_dimen_10"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_number"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_number"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_banner_item_number"
+                    tools:visibility="visible" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

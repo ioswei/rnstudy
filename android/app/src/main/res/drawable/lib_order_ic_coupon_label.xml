@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+  <path
+      android:pathData="M0,-0.001h16v16h-16z"
+      android:strokeAlpha="0"
+      android:strokeWidth="1"
+      android:fillColor="#FFFFFF"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:fillAlpha="0"/>
+  <path
+      android:pathData="M8,15.999C3.582,15.999 0,12.418 0,7.999C0,3.581 3.582,-0.001 8,-0.001C12.418,-0.001 16,3.581 16,7.999C16,12.418 12.418,15.999 8,15.999ZM10.915,9.288L11.119,9.288L11.119,8.855L12.667,8.364L12.077,6.493L11.882,6.554C11.732,6.603 11.567,6.567 11.45,6.46C11.333,6.353 11.283,6.192 11.317,6.038C11.351,5.883 11.465,5.759 11.616,5.711L11.811,5.649L11.222,3.777L3.798,6.13L4.174,7.325L3.333,7.325L3.333,9.289L3.537,9.289C3.698,9.284 3.849,9.368 3.931,9.506C4.012,9.645 4.012,9.818 3.931,9.957C3.849,10.095 3.698,10.179 3.537,10.174L3.333,10.174L3.333,12.138L11.119,12.138L11.119,10.174L10.915,10.174C10.676,10.166 10.487,9.97 10.487,9.732C10.487,9.492 10.676,9.296 10.915,9.289L10.915,9.288L10.915,9.288ZM4.31,6.396L10.956,4.291L11.307,5.406C10.974,5.611 10.823,6.016 10.94,6.389C11.057,6.762 11.414,7.007 11.804,6.982L12.155,8.098L11.119,8.425L11.119,7.325L4.602,7.325L4.31,6.396L4.31,6.396Z"
+      android:strokeWidth="1"
+      android:fillColor="#D7A462"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"/>
+  <path
+      android:pathData="M8,-0.001L75.5,-0.001L75.5,15.999L8,15.999C13.026,14.596 15.692,12.071 16,8.425C16.308,4.78 13.641,1.971 8,-0.001Z"
+      android:strokeAlpha="0.3979957"
+      android:strokeWidth="1"
+      android:fillType="evenOdd"
+      android:strokeColor="#00000000"
+      android:fillAlpha="0.3979957">
+    <aapt:attr name="android:fillColor">
+      <gradient 
+          android:startX="-14.841"
+          android:startY="7.999"
+          android:endX="63.035"
+          android:endY="7.999"
+          android:type="linear">
+        <item android:offset="0" android:color="#FFD7A462"/>
+        <item android:offset="1" android:color="#00FFE3B0"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+</vector>

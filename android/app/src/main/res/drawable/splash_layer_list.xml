@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/lib_framework_theme_color" />
+            <size
+                android:width="375dp"
+                android:height="667dp" />
+        </shape>
+    </item>
+
+    <item
+        android:width="140dp"
+        android:height="57dp"
+        android:gravity="center_horizontal"
+        android:top="166dp">
+        <bitmap
+            android:gravity="fill_horizontal|fill_vertical"
+            android:src="@drawable/ic_splash_logo" />
+    </item>
+</layer-list>

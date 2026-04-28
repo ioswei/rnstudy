@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_close_button"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginRight="2dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_read_ic_continuous_check_in_close_button"
+        android:translationZ=".1dp"
+        android:visibility="invisible"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <com.lihang.ShadowLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginTop="-18dp"
+        android:layout_marginRight="4dp"
+        app:hl_cornerRadius="8dp"
+        app:hl_shadowColor="#FFFFFF"
+        app:hl_shadowLimit="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_close_button"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_close_button">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_read_ic_dragon_word_achievement_wall_corner_shape"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                android:layout_marginTop="12dp"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="连续签到1天" />
+
+            <TextView
+                android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingLeft="14dp"
+                android:paddingTop="6dp"
+                android:paddingRight="14dp"
+                android:paddingBottom="6dp"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="@drawable/lib_read_ic_calendar_dragon_word_check_in_status_shape_in_progress"
+                tools:text="进行中" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_schedule"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:overScrollMode="never"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_progress" />
+
+            <ImageView
+                android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_tips_icon"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:layout_marginRight="4dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                tools:src="@drawable/lib_read_layout_calendar_dragon_word_continuous_check_in_tips_failed_icon" />
+
+            <TextView
+                android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="10sp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_schedule"
+                app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_schedule"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_in_schedule"
+                tools:text="连续签到任务成功，敬请期待后续活动"
+                tools:textColor="#E79522"
+                tools:visibility="visible" />
+
+            <ProgressBar
+                android:id="@id/lib_read_layout_calendar_dragon_word_continuous_check_progress_bar"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginLeft="4dp"
+                android:indeterminateTint="#E79522"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintLeft_toRightOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_dragon_word_continuous_check_tips"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

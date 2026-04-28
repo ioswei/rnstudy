@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_layout_mirror_store_bill_brand_win_will_background_view"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_win_will_logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="center"
+        android:src="@mipmap/lib_framework_layout_mirror_store_bill_brand_win_will_logo_icon"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias=".5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias=".4" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_win_will_address_icon"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_marginTop="2dp"
+        android:src="@drawable/lib_framework_layout_mirror_store_bill_brand_ic_address_two"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_layout_mirror_store_bill_brand_win_will_address"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_mirror_store_bill_brand_win_will_address" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_win_will_address"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:textColor="#B3FFFFFF"
+        android:maxWidth="204dp"
+        android:layout_marginTop="12dp"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_mirror_store_bill_brand_win_will_address_icon"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_mirror_store_bill_brand_win_will_logo"
+        tools:text="辛庄镇深特广场1号楼，永旺梦乐城158-2、247-2号商铺，158-3号商铺" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

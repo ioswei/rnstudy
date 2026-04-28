@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:drawable="@drawable/lib_user_shape_gray_line_radius_4" android:state_enabled="true" />
+    <item android:drawable="@drawable/lib_user_shape_gray_line_radius_4_two" android:state_enabled="false" />
+
+</selector>

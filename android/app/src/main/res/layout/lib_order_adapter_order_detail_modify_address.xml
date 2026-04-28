@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="MissingDefaultResource">
+
+    <ImageView
+        android:id="@id/lib_order_adapter_order_detail_modify_address_check"
+        android:layout_width="34dp"
+        android:layout_height="0dp"
+        android:paddingStart="12dp"
+        android:paddingTop="15dp"
+        android:paddingEnd="8dp"
+        android:scaleType="fitStart"
+        android:src="@drawable/lib_framework_selector_ic_check_14"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_order_detail_modify_address_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/lib_order_adapter_order_detail_modify_address_edit"
+        app:layout_constraintStart_toEndOf="@id/lib_order_adapter_order_detail_modify_address_check"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="正先生   150****8890" />
+
+    <ImageView
+        android:id="@id/lib_order_adapter_order_detail_modify_address_edit"
+        android:layout_width="28dp"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:src="@drawable/lib_order_ic_edit"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_order_detail_modify_address_name"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_order_detail_modify_address_name" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_order_detail_modify_address_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:lineHeight="22dp"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_order_adapter_order_detail_modify_address_check"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_order_detail_modify_address_name"
+        tools:text="                浙江省杭州市拱墅区祥福街道德胜新13-01幢3单元31幢3单元808室" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_order_detail_modify_address_default"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_order_shape_green_line_2"
+        android:gravity="center"
+        android:text="默认"
+        android:textColor="@color/lib_framework_theme_color"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="@id/lib_order_adapter_order_detail_modify_address_content"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_order_detail_modify_address_content"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_order_adapter_order_detail_modify_address_divide"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="12dp"
+        android:background="#F0F0F0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_order_detail_modify_address_content" />
+
+    <View
+        android:id="@id/lib_order_adapter_order_detail_modify_address_mask"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#00FFFFFF"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:paddingBottom="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_line">
+
+        <View
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_category_title_div"
+            android:layout_width="4dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="3dp"
+            android:background="#046626"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_category_title"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_category_book_list_item_category_title" />
+
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_category_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="12dp"
+            android:text="分类好书"
+            android:textColor="#000000"
+            android:textSize="18dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_index_adapter_item_category_book_list_item_category_title_div"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD"
+            tools:visibility="visible" />
+
+
+        <TextView
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_title"
+            android:layout_width="76dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginLeft="16dp"
+            android:background="@drawable/lib_market_shape_green_sub_title_bg"
+            android:gravity="center"
+            android:text="Child Category"
+            android:textColor="#046626"
+            android:textSize="13dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_category_book_list_item_category_title_div"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_category_title" />
+
+
+        <TextView
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_all_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="3dp"
+            android:gravity="center_vertical"
+            android:text="全部"
+            android:textColor="#999999"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_title"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_index_adapter_item_category_book_list_item_all_arrow"
+            app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_category_book_list_item_title" />
+
+        <ImageView
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_all_arrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:layout_marginRight="16dp"
+            android:src="@drawable/lib_market_floor_gray_arrow_right"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_all_content"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_category_book_list_item_all_content" />
+
+        <View
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_all"
+            android:layout_width="45dp"
+            android:layout_height="0dp"
+            android:layout_marginRight="16dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_child_rectangle_shadow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="10dp"
+            android:paddingTop="4dp"
+            android:paddingRight="10dp"
+            android:paddingBottom="12dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_title"
+            tools:visibility="visible">
+
+            <com.lihang.ShadowLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:hl_cornerRadius="4dp"
+                app:hl_shadowColor="#A8C9C9C9"
+                app:hl_shadowLimit="6dp"
+                app:hl_shadowOffsetX="0dp"
+                app:hl_shadowOffsetY="4dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.sisyphe.framework.view.MyRectangle
+                    android:id="@id/lib_market_index_adapter_item_category_book_list_item_child_rectangle"
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:visibility="gone"
+                    app:heightWeight="80"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:widthWeight="343"
+                    tools:visibility="visible">
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@id/lib_market_index_adapter_item_category_book_list_item_child"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/lib_market_index_item_child_ad"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_title"
+                        app:riv_corner_radius="4dp" />
+                </com.sisyphe.framework.view.MyRectangle>
+            </com.lihang.ShadowLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_market_index_adapter_item_category_book_list_item_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:paddingLeft="14dp"
+            android:paddingRight="8dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_category_book_list_item_child_rectangle_shadow" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_market_index_adapter_item_category_book_list_item_line"
+        android:layout_width="0dp"
+        android:layout_height="4dp"
+        android:background="#F9F9F9"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

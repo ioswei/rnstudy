@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_top_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-6dp"
+        android:background="@drawable/lib_read_ic_dragon_continuous_check_in_unchecked_bg_shape"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_easter_egg">
+
+        <TextView
+            android:id="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:textSize="10sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@mipmap/lib_read_ic_dragon_continuous_check_in_normal_unchecked_shape"
+            tools:text="+1" />
+
+        <TextView
+            android:id="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#6A4B0B"
+            android:textSize="9sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_icon"
+            tools:text="第1天" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_easter_egg"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:background="@drawable/lib_read_ic_dragon_continuous_check_in_special_easter_egg_shape"
+        android:gravity="center"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:text="神秘大礼"
+        android:textColor="@android:color/white"
+        android:textSize="8sp"
+        android:visibility="invisible"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#999999"
+        android:textSize="9sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_continuous_check_in_normal_top_view"
+        tools:text="12.31" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

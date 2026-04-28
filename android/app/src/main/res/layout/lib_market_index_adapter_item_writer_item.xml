@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="140dp"
+    android:layout_height="wrap_content"
+    android:paddingRight="8dp">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_writer_item_image_view_layout"
+        android:layout_width="132dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="33dp"
+        android:background="@drawable/lib_market_index_item_writer_gray"
+        app:heightWeight="108"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="132" />
+
+    <View
+        android:layout_width="75dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/lib_market_shape_avatar_shadow"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_writer_item_avatar"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_writer_item_avatar"
+        app:layout_constraintTop_toTopOf="@+id/lib_market_index_adapter_item_writer_item_avatar" />
+
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_index_adapter_item_writer_item_avatar"
+        android:layout_width="67dp"
+        android:layout_height="67dp"
+        android:layout_marginLeft="8dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_pld_banner_square"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="90dp" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_index_adapter_item_author_name_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        android:drawablePadding="8dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textSize="16dp"
+        android:textColor="#000000"
+        android:drawableRight="@drawable/lib_market_ic_arrow_right_gray"
+        app:typeFace="BOLD"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_writer_item_avatar"
+        tools:text="刘慈欣刘" />
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_author_desc_text_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        android:drawablePadding="4dp"
+        android:textSize="12dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textColor="#000000"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_author_name_text_view"
+        tools:text="中国科幻领军人物" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

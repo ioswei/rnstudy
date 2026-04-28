@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/lib_market_rl_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_main_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible">
+
+            <androidx.core.widget.NestedScrollView
+                android:id="@id/lib_market_activity_product_detail_with_gifts_nested_scroll_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:overScrollMode="never"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FAFAFA"
+                    android:descendantFocusability="blocksDescendants">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_market_activity_gifts_detail_head"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:background="@android:color/holo_red_light"
+                        tools:layout_height="375dp">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_market_activity_gifts_detail_image_container"
+                            android:layout_width="match_parent"
+                            android:layout_height="387dp"
+                            android:visibility="gone"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:background="@android:color/holo_red_light"
+                            tools:visibility="visible">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/lib_market_product_avatar_bg"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <com.sisyphe.framework.view.SisypheBookCover
+                                android:id="@id/lib_market_activity_gifts_detail_image"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="10dp"
+                                app:book_width="160dp"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="10dp"
+                                app:endColor="@android:color/transparent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:startColor="#1A000000" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <com.sisyphe.framework.view.MyRectangle
+                            android:id="@id/lib_market_activity_product_detail_with_gifts_banner_container"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            app:heightWeight="1"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:widthWeight="1"
+                            tools:background="@android:color/holo_red_light">
+
+                            <com.sisyphe.market.view.banner.ProductBannerView
+                                android:id="@id/lib_market_activity_product_detail_with_gifts_banner"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                        </com.sisyphe.framework.view.MyRectangle>
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_market_activity_product_detail_with_gifts_content_container"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_gifts_detail_head">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_market_activity_product_detail_with_gifts_product_info"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:background="@android:color/white"
+                            android:paddingLeft="16dp"
+                            android:paddingTop="12dp"
+                            android:paddingRight="16dp"
+                            android:paddingBottom="12dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_market_activity_product_detail_with_gifts_title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:textColor="#000000"
+                                android:textSize="16dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:typeFace="BOLD"
+                                tools:text="惜福系列珍藏时礼阅历" />
+
+                            <TextView
+                                android:id="@id/lib_market_activity_product_detail_with_gifts_description"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:maxLines="3"
+                                android:textColor="#80000000"
+                                android:textSize="12dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_market_activity_product_detail_with_gifts_title"
+                                tools:text="这是一个能够像书本一样开合，展开便是具设计感的灯，能在这漆黑的夜里照亮着你！" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <TextView
+                            android:id="@id/lib_market_activity_product_detail_with_gifts_product_detail_title"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:background="@android:color/white"
+                            android:paddingLeft="16dp"
+                            android:paddingTop="12dp"
+                            android:paddingRight="16dp"
+                            android:paddingBottom="12dp"
+                            android:text="商品详情"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/lib_framework_font_16"
+                            android:textStyle="bold"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_market_activity_product_detail_with_gifts_product_info" />
+
+                        <com.sisyphe.framework.view.hybrid.SisypheWebView
+                            android:id="@id/lib_market_activity_product_detail_with_gifts_web_view"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:descendantFocusability="blocksDescendants"
+                            android:overScrollMode="never"
+                            android:scrollbars="none"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_market_activity_product_detail_with_gifts_product_detail_title" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:background="@color/lib_framework_background"
+                            android:gravity="center"
+                            android:paddingTop="20dp"
+                            android:paddingBottom="20dp"
+                            android:text="- 到底了 -"
+                            android:textColor="#B2B2B2"
+                            android:textSize="12dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_market_activity_product_detail_with_gifts_web_view" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.core.widget.NestedScrollView>
+
+            <!-- 顶部导航布局悬浮状态 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_market_activity_product_detail_with_gifts_action_bar_hover"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:background="@android:color/white"
+                android:paddingLeft="6dp"
+                android:paddingTop="30dp"
+                android:paddingRight="6dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="gone">
+
+                <ImageView
+                    android:id="@id/lib_market_activity_product_detail_with_gifts_nav_back"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:layout_marginBottom="4dp"
+                    android:gravity="center"
+                    android:scaleType="center"
+                    android:src="@drawable/lib_framework_ic_back_dark"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <net.lucode.hackware.magicindicator.MagicIndicator
+                    android:id="@id/lib_market_activity_product_detail_with_gifts_tab_layout"
+                    android:layout_width="136dp"
+                    android:layout_height="44dp"
+                    android:layout_marginLeft="26dp"
+                    android:layout_marginRight="26dp"
+                    android:paddingBottom="4dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_product_detail_with_gifts_nav_back"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_market_activity_product_detail_with_gifts_nav_back"
+                    app:tabIndicatorColor="#DFA450"
+                    app:tabIndicatorHeight="2dp"
+                    app:tabSelectedTextColor="@android:color/black"
+                    app:tabTextColor="#7A7A7A" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:id="@id/lib_market_activity_product_detail_with_gifts_skeleton"
+                android:layout_width="match_parent"
+                android:layout_height="450dp"
+                android:background="@color/lib_framework_background"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="invisible" />
+
+            <View
+                android:id="@id/lib_market_activity_product_detail_with_gifts_skeleton_two"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:background="@color/lib_framework_background"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_market_activity_product_detail_with_gifts_skeleton"
+                tools:visibility="invisible" />
+
+            <!-- 顶部导航布局 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_market_activity_product_detail_with_gifts_action_bar"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:paddingLeft="6dp"
+                android:paddingTop="30dp"
+                android:paddingRight="6dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:id="@id/lib_market_activity_product_detail_with_gifts_nav_back_hover"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:layout_marginBottom="@dimen/dp_4"
+                    android:background="@drawable/lib_market_ic_circle_shape"
+                    android:gravity="center"
+                    android:scaleType="center"
+                    android:src="@drawable/lib_framework_ic_back_white"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--网络失败或者空白页-->
+        <com.sisyphe.framework.view.FailedView
+            android:id="@+id/lib_market_activity_product_detail_with_book_faile"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="88dp"
+            android:background="@android:color/white"
+            tools:visibility="gone" />
+
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

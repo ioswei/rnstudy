@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:layout_width="8dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="2.5dp"
+        android:layout_marginRight="-7dp"
+        android:layout_marginBottom="2.5dp"
+        android:background="@drawable/lib_framework_ic_book_shadow"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_focus_index_article_hot_book_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_read_adapter_focus_index_article_hot_book_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_read_adapter_focus_index_article_hot_book_cover" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@id/lib_read_adapter_focus_index_article_hot_book_cover"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:background="@color/lib_framework_white"
+        android:scaleType="fitCenter"
+        android:src="@mipmap/lib_framework_product_default"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_radius="2dp"
+        app:super_ratio="1.5126"/>
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_adapter_focus_index_article_hot_book_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:text="热门"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_adapter_focus_index_article_hot_book_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_adapter_focus_index_article_hot_book_cover"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_adapter_focus_index_article_hot_book_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:background="@drawable/lib_read_shape_gray_line"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingLeft="8dp"
+        android:paddingTop="4dp"
+        android:paddingRight="8dp"
+        android:paddingBottom="4dp"
+        android:textColor="#000000"
+        android:textSize="10dp"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_adapter_focus_index_article_hot_book_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_focus_index_article_hot_book_title"
+        tools:text="趣谈·文艺" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

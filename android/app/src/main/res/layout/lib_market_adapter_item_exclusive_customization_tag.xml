@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="5dp"
+    android:paddingBottom="5dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/lib_market_selector_exclusive_customization_tag_bg">
+
+    <TextView
+        android:id="@id/lib_market_adapter_exclusive_tag_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/lib_market_color_exclusive_customization_tag_font"
+        android:textSize="14dp"
+        tools:text="dhsidisidsidshdis"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

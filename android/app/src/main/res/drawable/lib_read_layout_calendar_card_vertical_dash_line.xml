@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="-60dp"
+        android:right="-60dp">
+        <rotate
+            android:drawable="@drawable/lib_read_layout_calendar_card_vertical_dash_line_shape"
+            android:fromDegrees="90"
+            android:visible="true" />
+    </item>
+</layer-list>

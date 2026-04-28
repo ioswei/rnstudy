@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_state_info_describe_cl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#CE974F"
+        android:paddingStart="50dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="50dp"
+        android:paddingBottom="12dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_describe_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="待付尾款，请在2023年10月2日 11:00:00前支付尾款并提货" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_describe_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:textColor="#FFFFFF"
+            android:textSize="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_describe_title"
+            tools:text="原因：我不想要了" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_cl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="16dp"
+        android:paddingBottom="4dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_describe_cl"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="36dp"
+            android:src="@drawable/lib_order_ic_state_one_select"
+            app:layout_constraintEnd_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1.5dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/lib_order_shape_dash_line3"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintEnd_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one" />
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/lib_order_ic_state_two_unselect"
+            app:layout_constraintEnd_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1.5dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/lib_order_shape_dash_line3"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintEnd_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one" />
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/lib_order_ic_state_three_unselect"
+            app:layout_constraintEnd_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_four"
+            app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1.5dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/lib_order_shape_dash_line3"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintEnd_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_four"
+            app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one" />
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_four"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="36dp"
+            android:src="@drawable/lib_order_ic_state_four_unselect"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_one_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="已下单"
+            android:textColor="#046626"
+            android:textSize="12dp"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_one" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_two_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="待付尾款"
+            android:textColor="#046626"
+            android:textSize="12dp"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_two" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_three_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="待提货"
+            android:textColor="#046626"
+            android:textSize="12dp"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_three" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_progress_four_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="已完成"
+            android:textColor="#046626"
+            android:textSize="12dp"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_progress_four"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_progress_four"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_four" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_state_info_cancel_order"
+        android:layout_width="wrap_content"
+        android:layout_height="23dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/lib_framework_shape_gray_line_radius_2_two"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:gravity="center"
+        android:text="取消预订"
+        android:textColor="#7A7A7A"
+        android:textSize="11dp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_progress_cl"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_state_info_code_cl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_cancel_order"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_code_qr"
+            android:layout_width="124dp"
+            android:layout_height="124dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_code_state"
+            android:layout_width="124dp"
+            android:layout_height="124dp"
+            android:background="#F5EDF2EF"
+            android:padding="28dp"
+            android:src="@mipmap/lib_order_ic_state_picked_up"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_code_qr"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_code_qr"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_state_info_code_qr" />
+
+        <ImageView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_code_bar"
+            android:layout_width="124dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerInside"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_code_qr"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_code_qr"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_code_qr" />
+
+        <View
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_code_state_two"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#F5EDF2EF"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_code_bar"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_layout_offline_order_detail_state_info_code_bar"
+            app:layout_constraintStart_toStartOf="@id/lib_order_layout_offline_order_detail_state_info_code_bar"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_state_info_code_bar" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_code"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginTop="2dp"
+            android:gravity="center"
+            android:textColor="#7A7A7A"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_code_bar"
+            tools:text="37K0J76B01TF0K0JC4S\n提货码" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_state_info_code_describe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:gravity="center"
+            android:lineHeight="16dp"
+            android:paddingStart="52dp"
+            android:paddingEnd="52dp"
+            android:text="*请凭此提货码前往指定门店支付尾款并提货， 提货码为订单取货凭证，请妥善保管"
+            android:textColor="#333333"
+            android:textSize="11dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_code" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_order_layout_offline_order_detail_state_info_divide"
+        android:layout_width="10dp"
+        android:layout_height="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info_code_cl" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

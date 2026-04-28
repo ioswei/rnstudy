@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_search_adapter_comprehensive_goods_list_head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingTop="@dimen/lib_framework_dimen_10"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_10"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="最佳匹配"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_search_adapter_comprehensive_goods_list_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingLeft="@dimen/lib_framework_dimen_4"
+        android:paddingTop="@dimen/lib_framework_dimen_4"
+        android:paddingRight="@dimen/lib_framework_dimen_4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_goods_list_head">
+
+        <com.sisyphe.framework.view.GoodsListVerticalItemView
+            android:id="@id/lib_search_adapter_comprehensive_goods_list_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_search_adapter_comprehensive_goods_list_foot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingTop="@dimen/lib_framework_dimen_3"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_font_16"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_goods_list_content"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_goods_list_foot_content_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="right"
+            android:text="查看更多“"
+            android:textColor="#DFA450"
+            android:textSize="12dp"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_goods_list_foot_content"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_goods_list_foot_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="right"
+            android:maxLines="1"
+            android:textColor="#DFA450"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_goods_list_foot_content_left"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_goods_list_foot_content_right"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="最佳匹配" />
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_goods_list_foot_content_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/lib_framework_dimen_4"
+            android:gravity="right"
+            android:text="”相关商品"
+            android:textColor="#DFA450"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_goods_list_foot_content"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_goods_list_foot_icon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_search_adapter_comprehensive_goods_list_foot_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_framework_ic_go_yellow_two"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_search_adapter_comprehensive_article_list_divide"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_8"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_goods_list_foot"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

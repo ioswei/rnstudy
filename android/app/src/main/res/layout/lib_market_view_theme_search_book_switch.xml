@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="92dp"
+    android:layout_height="24dp"
+    android:background="@drawable/lib_market_theme_search_book_switch_bg">
+
+
+    <TextView
+        android:id="@id/lib_market_view_theme_search_book_switch_theme_tv_bg"
+        android:layout_width="44dp"
+        android:layout_height="0dp"
+        android:layout_margin="2dp"
+        android:background="@drawable/lib_market_theme_search_book_switch_choose_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:id="@id/lib_market_view_theme_search_book_switch_theme_img_bg"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginBottom="3dp"
+        android:contentDescription="@string/app_name"
+        android:src="@mipmap/lib_market_view_theme_search_book_switch_theme_select_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:id="@id/lib_market_view_theme_search_book_switch_market_img_bg"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="13dp"
+        android:layout_marginBottom="3dp"
+        android:contentDescription="@string/app_name"
+        android:src="@mipmap/lib_market_view_theme_search_book_switch_market_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_market_view_theme_search_book_switch_theme_img_bg"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

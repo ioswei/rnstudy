@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/lib_skeleton_activity_personal_integral_top"
+        android:layout_width="match_parent"
+        android:layout_height="411dp"
+        android:background="#FFFAFAFA"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#FFFAFAFA"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_top" />
+
+    <View
+        android:layout_width="83dp"
+        android:layout_height="18dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_top"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_marginLeft="16dp" />
+
+    <include
+        android:id="@+id/lib_skeleton_activity_personal_integral_top_item_one"
+        layout="@layout/lib_skeleton_include_personal_integral"
+        android:layout_width="match_parent"
+        android:layout_marginTop="31dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_top" />
+
+    <include
+        android:id="@+id/lib_skeleton_activity_personal_integral_top_item_two"
+        layout="@layout/lib_skeleton_include_personal_integral"
+        android:layout_width="match_parent"
+        android:layout_marginTop="12dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_top_item_one" />
+
+    <include
+        android:id="@+id/lib_skeleton_activity_personal_integral_top_item_three"
+        layout="@layout/lib_skeleton_include_personal_integral"
+        android:layout_width="match_parent"
+        android:layout_marginTop="12dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_top_item_two" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

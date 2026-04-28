@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.SwipeItemLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#F7F7F7"
+    android:paddingBottom="12dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_message_notice_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginRight="12dp"
+            android:background="@drawable/lib_framework_shape_white_corner8"
+            android:paddingLeft="16dp"
+            android:paddingTop="16dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="@dimen/lib_framework_dimen_12"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <TextView
+                android:id="@id/lib_message_red_circle_tv"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginRight="2dp"
+                android:background="@drawable/lib_message_shape_red_circle_bg"
+                android:visibility="gone"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_message_notice_time_tv"
+                tools:visibility="visible" />
+
+
+            <TextView
+                android:id="@id/lib_message_notice_time_tv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="#4D000000"
+                android:textSize="10dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="2020-07-24" />
+
+            <ImageView
+                android:id="@id/lib_message_item_notice_layout_cover_image"
+                android:layout_width="0dp"
+                android:layout_height="128dp"
+                android:layout_marginTop="12dp"
+                android:scaleType="fitXY"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_message_notice_time_tv"
+                tools:background="@android:color/holo_purple" />
+
+            <TextView
+                android:id="@id/lib_message_item_notice_layout_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@android:color/black"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_message_item_notice_layout_cover_image"
+                tools:text="2022年仅剩一个月，用什么迎接新年？" />
+
+            <TextView
+                android:id="@id/lib_message_notice_content_tv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="end"
+                android:maxLines="3"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_message_item_notice_layout_title"
+                tools:text="愿「惜福阅历2022」能陪伴你，在忙碌的间隙抽身片刻，去聆听偶尔一次的虫鸣，洞见瞬息一刻的花开。" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_message_more_layout"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_message_notice_content_tv"
+                tools:visibility="visible">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="#F0F0F0"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_message_more_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:drawablePadding="5dp"
+                    android:gravity="center"
+                    android:text="查看详情"
+                    android:textColor="#66000000"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_im_message_item_notice_layout_chevron_right"
+                    app:layout_constraintBottom_toBottomOf="@+id/lib_message_more_btn"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/lib_message_more_btn" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <FrameLayout
+        android:layout_width="70dp"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@id/lib_message_item_notice_layout_delete_button"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/lib_framework_shape_delete_bg"
+            android:text="删除"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/lib_framework_font_16" />
+
+    </FrameLayout>
+
+</com.sisyphe.framework.widget.SwipeItemLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <include layout="@layout/include_smart_general_recycler_view" />
+
+    <include layout="@layout/include_empty_layout" />
+
+    <include
+        android:id="@+id/layout_net_failed"
+        layout="@layout/include_lib_framework_net_failed"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+</RelativeLayout>
+

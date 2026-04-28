@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.card.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="@dimen/lib_framework_dimen_4"
+    app:cardBackgroundColor="@android:color/white"
+    app:cardElevation="3.5dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="false"
+    app:contentPadding="0dp"
+    app:startColor="#1AC9C9C9"
+    app:endColor="#0Cf7f7f7">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@id/lib_market_exclusive_customization_banner_item_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_new_book_pld"
+        app:super_radius="4dp" />
+</com.sisyphe.framework.widget.card.CardView>

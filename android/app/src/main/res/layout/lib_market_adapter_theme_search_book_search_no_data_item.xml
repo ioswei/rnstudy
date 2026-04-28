@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="4dp"
+    tools:ignore="MissingDefaultResource">
+
+    <ImageView
+        android:id="@id/lib_market_adapter_theme_search_book_search_no_data_item_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:contentDescription="@string/app_name"
+        android:src="@mipmap/lib_framework_v2_no_data"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_market_adapter_theme_search_book_search_no_data_item_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="没有找到与人类相关的话题"
+        android:textColor="#666666"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_theme_search_book_search_no_data_item_bg" />
+
+    <ImageView
+        android:id="@id/lib_market_adapter_theme_search_book_search_no_data_item_line"
+        android:layout_width="wrap_content"
+        android:layout_height="16dp"
+        android:layout_marginTop="50dp"
+        android:scaleType="fitXY"
+        android:contentDescription="@string/app_name"
+        android:src="@mipmap/lib_market_adapter_theme_search_book_search_no_data_item_line"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_theme_search_book_search_no_data_item_title" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

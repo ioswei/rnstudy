@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/lib_framework_shape_white_corner8"
+    tools:ignore="MissingDefaultResource">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_user_fragment_dialog_logout_account_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:text="注销后以下信息将被删除"
+        android:textColor="#333333"
+        android:textSize="16dp"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        app:typeFace="BOLD"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_user_fragment_dialog_logout_account_content_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        android:layout_marginBottom="4dp"
+        android:overScrollMode="never"
+        tools:listitem="@layout/lib_user_adapter_logout_account_dialog_item"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_logout_account_title"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_fragment_dialog_logout_account_checkbox"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+    <CheckBox
+        android:id="@id/lib_user_fragment_dialog_logout_account_checkbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:button="@drawable/lib_user_logout_account_assets_checkbox_selector"
+        android:text="  本人同意西西弗APP删除以上信息"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        android:gravity="center_vertical"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_fragment_dialog_logout_account_confirm" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="#F0F0F0"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_logout_account_checkbox" />
+
+    <TextView
+        android:id="@id/lib_user_fragment_dialog_logout_account_confirm"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:text="确认"
+        android:textSize="14dp"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginBottom="24dp"
+        android:enabled="false"
+        android:background="@drawable/lib_user_shape_green_button"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!--    <TextView-->
+    <!--        android:id="@id/lib_user_fragment_dialog_logout_account_confirm"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="44dp"-->
+    <!--        android:text="确认"-->
+    <!--        android:textSize="14dp"-->
+    <!--        android:gravity="center"-->
+    <!--        android:textColor="#1B8649"-->
+    <!--        android:layout_marginLeft="24dp"-->
+    <!--        android:layout_marginRight="24dp"-->
+    <!--        android:enabled="false"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

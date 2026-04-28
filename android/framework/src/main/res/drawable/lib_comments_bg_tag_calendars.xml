@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:layout_width="32dp" android:layout_height="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFEFFBF3" />
+            <stroke android:width="@dimen/lib_framework_dividing_line_height" android:color="#FF4F8B63" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+</selector>

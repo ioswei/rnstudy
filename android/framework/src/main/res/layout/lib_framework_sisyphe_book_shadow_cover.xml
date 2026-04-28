@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_sisyphe_book_shadow_cover_root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_framework_sisyphe_book_shadow_cover_shadow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:clickable="false"
+        app:hl_cornerRadius="2dp"
+        app:hl_shadowColor="#66808080"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="4dp"
+        app:hl_shadowOffsetY="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_framework_sisyphe_book_shadow_cover_rectangle"
+            android:layout_width="96dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_framework_shape_white_corners_2"
+            app:heightWeight="144"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="96">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_framework_sisyphe_book_shadow_cover_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="2dp"
+                app:riv_mutate_background="true"
+                tools:background="#CC808080"
+                tools:src="@mipmap/lib_framework_pld_book_corner" />
+
+            <!--预售：已过时，在1.14.0-1.15.0版本已提到营销标签位置-->
+            <TextView
+                android:id="@id/lib_framework_sisyphe_book_shadow_cover_mark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                android:background="@drawable/lib_framework_shape_red_corners_2"
+                android:paddingLeft="8dp"
+                android:paddingTop="2dp"
+                android:paddingRight="8dp"
+                android:paddingBottom="2dp"
+                android:text="预售"
+                android:textColor="#FFFFFF"
+                android:textSize="10dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!--人气和新品标签，在1.14.0-1.15.0版本加入-->
+            <TextView
+                android:id="@id/lib_framework_sisyphe_book_shadow_cover_mark_tag"
+                android:layout_width="wrap_content"
+                android:layout_height="12dp"
+                android:layout_marginLeft="0.3dp"
+                android:layout_marginTop="8dp"
+                android:background="#D81616"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:text="新品"
+                android:textColor="#FFFFFF"
+                android:textSize="8dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_framework_sisyphe_book_shadow_cover_ad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:st_backgroundColor="#66000000"
+                app:st_backgroundPressedColor="#66000000"
+                app:st_textColor="#FFFFFF" />
+
+        </com.sisyphe.framework.view.MyRectangle>
+
+    </com.lihang.ShadowLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

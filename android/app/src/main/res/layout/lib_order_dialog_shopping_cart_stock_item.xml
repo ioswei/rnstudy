@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_order_fragment_shopping_cart_item_child"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="?android:selectableItemBackground"
+    android:longClickable="true"
+    android:paddingLeft="@dimen/lib_framework_dimen_16"
+    android:paddingTop="6dp"
+    android:paddingRight="@dimen/lib_framework_dimen_16"
+    android:paddingBottom="6dp"
+    android:tag="item_child">
+
+    <!--正常商品-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_order_dialog_shopping_cart_stock_item_cover_image"
+            android:layout_width="40dp"
+            android:layout_height="61dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_framework_new_book_pld"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_border_color="#ffc0c0c0"
+            app:riv_border_width="0.2px"
+            app:riv_corner_radius="2dp" />
+
+        <TextView
+            android:id="@id/lib_order_dialog_shopping_cart_stock_item_advance_sale"
+            android:layout_width="22dp"
+            android:layout_height="11dp"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/lib_order_shape_red_bg"
+            android:gravity="center"
+            android:text="预售"
+            android:textColor="@android:color/white"
+            android:textSize="7dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="@id/lib_order_dialog_shopping_cart_stock_item_cover_image"
+            app:layout_constraintTop_toTopOf="@id/lib_order_dialog_shopping_cart_stock_item_cover_image"
+            tools:visibility="visible" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_dialog_shopping_cart_stock_item_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#000000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_dialog_shopping_cart_stock_item_category"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_dialog_shopping_cart_stock_item_cover_image"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:typeFace="BOLD"
+            tools:text="我是这本书的名字我有一点我是这 本书的名" />
+
+        <TextView
+            android:id="@id/lib_order_dialog_shopping_cart_stock_item_category"
+            android:layout_width="wrap_content"
+            android:layout_height="22dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/lib_order_shopping_cart_shape_gray_sku"
+            android:drawablePadding="4dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:textColor="#7A7A7A"
+            android:textSize="@dimen/lib_framework_dimen_10"
+            android:visibility="gone"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintLeft_toLeftOf="@id/lib_order_dialog_shopping_cart_stock_item_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_shopping_cart_stock_item_title"
+            tools:text="黄色 陶瓷 黄色 陶瓷"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

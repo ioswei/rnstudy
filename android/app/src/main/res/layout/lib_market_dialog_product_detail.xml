@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_dialog_product_detail_main_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_market_ic_bottom_sheet_background_top_corner"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_height="700dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_dialog_product_detail_product_info_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- 商品 Sku 属性控件 -->
+            <com.sisyphe.market.activity.view.SpecsChoiceGoodsInfoView
+                android:id="@id/lib_market_dialog_product_detail_product_info"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- 组合商品属性控件 -->
+            <com.sisyphe.market.activity.view.SpecsChoiceComboGoodsInfoView
+                android:id="@id/lib_market_dialog_product_detail_combo_product_info"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/lib_market_dialog_product_detail_scroll_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_margin="16dp"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toTopOf="@id/lib_market_dialog_product_detail_tips"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_product_detail_product_info_view">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="38dp">
+
+                <!-- 规格选择控件 -->
+                <com.sisyphe.market.view.ProductSpecsSelectView
+                    android:id="@id/lib_market_dialog_product_detail_properties_select_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:overScrollMode="never"
+                    android:visibility="visible"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0"
+                    app:layout_constraintVertical_chainStyle="packed"
+                    tools:itemCount="1"
+                    tools:layout_height="@dimen/dp_40"
+                    tools:listitem="@layout/lib_market_adapter_purchase_with_stationery_sku_properties" />
+
+                <!-- 组合商品控件 -->
+                <com.sisyphe.market.activity.view.ComboProductWidget
+                    android:id="@id/lib_market_dialog_product_detail_combo_product_widget"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_product_detail_properties_select_view"
+                    tools:layout_height="40dp" />
+
+                <TextView
+                    android:id="@id/lib_market_dialog_product_detail_step_view_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="购买数量"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_market_dialog_product_detail_step_container"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_market_dialog_product_detail_step_container" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_market_dialog_product_detail_step_container"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_product_detail_combo_product_widget">
+
+                    <!-- 商品数量选择控件 -->
+                    <com.sisyphe.framework.view.CounterView
+                        android:id="@id/lib_market_dialog_product_detail_step_view"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <!-- 组合数量选择控件 -->
+                    <com.sisyphe.framework.view.CounterView
+                        android:id="@id/lib_market_dialog_product_detail_combo_step_view"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <FrameLayout
+                    android:id="@id/lib_market_dialog_product_detail_limit_purchase_container"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_product_detail_step_container">
+
+                    <!-- 限购提示控件 -->
+                    <com.sisyphe.market.activity.view.SpecsChoiceLimitBuyHintView
+                        android:id="@id/lib_market_dialog_product_detail_limit_purchase_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:id="@id/lib_market_dialog_product_detail_limit_purchase_view_masker"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/white"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </FrameLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_market_dialog_product_detail_activity_select_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_product_detail_limit_purchase_container">
+
+                    <!-- 活动选择控件 -->
+                    <com.sisyphe.market.view.PurchaseWithStationeryPreferentialView
+                        android:id="@id/lib_market_dialog_product_detail_activity_select_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:visibility="visible" />
+
+                    <!-- 当选中组合商品时，使用蒙层将活动盖住 -->
+                    <View
+                        android:id="@id/lib_market_dialog_product_detail_activity_select_view_masker"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:background="@android:color/white"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_market_dialog_product_detail_activity_select_view"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_product_detail_activity_select_view"
+                        app:layout_constraintRight_toRightOf="@id/lib_market_dialog_product_detail_activity_select_view"
+                        app:layout_constraintTop_toTopOf="@id/lib_market_dialog_product_detail_activity_select_view" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+        <TextView
+            android:id="@id/lib_market_dialog_product_detail_tips"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="温馨提示：预售商品暂不支持加入购物车"
+            android:textColor="#CCCCCC"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_market_dialog_product_detail_sure_button_view"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_product_detail_sure_button_view"
+            app:layout_constraintRight_toRightOf="@id/lib_market_dialog_product_detail_sure_button_view"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_market_dialog_product_detail_tips_two"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_marginBottom="8dp"
+            android:background="#FEF4F4"
+            android:gravity="center"
+            android:text="APP暂不支持购买该商品，请前往西西弗书店官方商城小程序查看"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="11dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_market_dialog_product_detail_sure_button_view"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_dialog_product_detail_sure_button_view"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginBottom="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_product_detail_scroll_view"
+            app:layout_constraintRight_toRightOf="@id/lib_market_dialog_product_detail_scroll_view"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="1">
+
+            <!-- 普通商品底部按钮 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_market_dialog_product_detail_buttons"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!-- 加入购物车按钮 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@id/lib_market_dialog_product_detail_add_shopping_cart_button"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:gravity="center"
+                    android:insetLeft="0dp"
+                    android:insetTop="0dp"
+                    android:insetRight="0dp"
+                    android:insetBottom="0dp"
+                    android:stateListAnimator="@null"
+                    android:textColor="@android:color/white"
+                    android:textSize="14dp"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    android:visibility="visible"
+                    app:backgroundTint="@color/lib_framework_tag_button_orange"
+                    app:cornerRadius="4dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="加入购物车" />
+
+                <!-- 确定按钮 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@id/lib_market_dialog_product_detail_sure_button"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:gravity="center"
+                    android:insetLeft="0dp"
+                    android:insetTop="0dp"
+                    android:insetRight="0dp"
+                    android:insetBottom="0dp"
+                    android:stateListAnimator="@null"
+                    android:textColor="@android:color/white"
+                    android:textSize="14dp"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    android:visibility="visible"
+                    app:backgroundTint="@color/lib_framework_theme_color"
+                    app:cornerRadius="4dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.0"
+                    tools:text="确定" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 组合商品底部按钮 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_market_dialog_product_detail_combo_buttons"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@id/lib_market_dialog_product_detail_combo_add_shopping_cart_button"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:gravity="center"
+                    android:insetLeft="0dp"
+                    android:insetTop="0dp"
+                    android:insetRight="0dp"
+                    android:insetBottom="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="加入购物车"
+                    android:textColor="@android:color/white"
+                    android:textSize="14dp"
+                    android:theme="@style/Theme.MaterialComponents.Light"
+                    android:visibility="gone"
+                    app:backgroundTint="@color/lib_framework_tag_button_orange"
+                    app:cornerRadius="4dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/lib_market_dialog_product_detail_combo_divide"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@id/lib_market_dialog_product_detail_combo_divide"
+                    android:layout_width="10dp"
+                    android:layout_height="1dp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toStartOf="@id/lib_market_dialog_product_detail_combo_sure_button"
+                    app:layout_constraintStart_toEndOf="@id/lib_market_dialog_product_detail_combo_add_shopping_cart_button"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@id/lib_market_dialog_product_detail_combo_sure_button"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:gravity="center"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:textColor="@android:color/white"
+                    android:textSize="14dp"
+                    android:theme="@style/Theme.MaterialComponents"
+                    app:backgroundTint="@color/lib_framework_theme_color"
+                    app:cornerRadius="4dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/lib_market_dialog_product_detail_combo_divide"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="加入购物车" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.sisyphe.framework.view.MoreFavorableHintView
+            android:id="@id/lib_market_dialog_product_detail_more_favorable"
+            android:layout_width="260dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_market_dialog_product_detail_sure_button_view"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

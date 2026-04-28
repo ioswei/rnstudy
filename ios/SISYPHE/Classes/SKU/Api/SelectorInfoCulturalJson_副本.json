@@ -1,0 +1,106 @@
+{
+    "result": {},
+    "commandName": "",
+    "code": "000",
+    "data": {
+        "salePropertyList": [
+            {
+                "propertyName": "销售属性③",
+                "propertyValues": [
+                    {
+                        "defaultChecked": true,
+                        "showText": "中杯"
+                    },
+                    {
+                        "defaultChecked": false,
+                        "showText": "大杯"
+                    }
+                ]
+            },
+            {
+                "propertyName": "销售属性①",
+                "propertyValues": [
+                    {
+                        "defaultChecked": true,
+                        "showText": "黄色"
+                    },
+                    {
+                        "defaultChecked": false,
+                        "showText": "蓝色"
+                    }
+                ]
+            }
+        ],
+        "comboInfoList": [
+            {
+                "imgUrl": "https://oss-common.test.sisyphe.tech/product_center/upload/fe7d49c476ff30f77919e1277febf4c0.jpg",
+                "salePropertyStatus": "NORMAL",
+                "comboAmount": 0,
+                "comboName": "双峰：商品组合",
+                "comboPrice": 7,
+                "comboType": "FIXED_COMBO",
+                "comboGroupList": [
+                    {
+                        "comboGroupDetails": [
+                            {
+                                "spuCode": "BK0000000006A5CA3",
+                                "skuCode": "BK0000000006A5CA3001"
+                            }
+                        ],
+                        "comboGroupName": "商品4",
+                        "comboGroupCode": "TCN00000035750001",
+                        "optionalNum": 1
+                    },
+                    {
+                        "comboGroupDetails": [
+                            {
+                                "spuCode": "BK0000000006A5C4C",
+                                "skuCode": "BK0000000006A5C4C001"
+                            }
+                        ],
+                        "comboGroupName": "商品3",
+                        "comboGroupCode": "TCN00000035750000",
+                        "optionalNum": 1
+                    },
+                ],
+                "discountAmount": -44,
+                "comboPurpose": "",
+                "comboCode": "TCN0000003575"
+            },
+        ],
+        "skuInfoList": [
+            {
+                "imgUrl": "https://oss-common.test.sisyphe.tech/product_center/upload/6134984d30a0db1952dd40e1489041a6.jpg",
+                "salePropertyStatus": "NORMAL",
+                "saleProperty": "中杯-黄色",
+                "salePrice": 5,
+                "authorName": "",
+                "spuType": 3,
+                "spuCode": "",
+                "standardPrice": 5,
+                "pressName": "",
+                "skuCode": "BA0000000006A5C7D002",
+                "spuName": "yyi文创多规格测试",
+                "comboCodeList": []
+            },
+            {
+                "imgUrl": "https://oss-common.test.sisyphe.tech/product_center/upload/7c22a5aa86852e935be622596f3d9c54.jpg",
+                "salePropertyStatus": "TIMED_SALE",
+                "saleProperty": "大杯-蓝色",
+                "salePrice": 6,
+                "authorName": "",
+                "spuType": 3,
+                "spuCode": "",
+                "standardPrice": 6,
+                "pressName": "",
+                "skuCode": "BA0000000006A5C7D003",
+                "spuName": "yyi文创多规格测试",
+                "comboCodeList": ["TCN0000003575"]
+            },
+        ]
+    },
+    "authToken": "",
+    "id": "",
+    "message": "",
+    "timestamp": ""
+}

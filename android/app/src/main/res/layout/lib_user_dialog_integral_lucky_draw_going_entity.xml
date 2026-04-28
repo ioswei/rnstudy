@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_user_integral_action_lucky_dialog_bg_top_green"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ScrollView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center"
+            android:layout_width="0dp"
+            android:layout_height="320dp"
+            android:layout_marginTop="-6dp"
+            android:paddingTop="4dp"
+            android:background="@drawable/lib_user_integral_action_lucky_dialog_bg_center_green"
+            android:elevation="1dp"
+            android:scrollbars="none"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp"
+                android:layout_marginLeft="1.5dp"
+                android:layout_marginRight="1.5dp">
+
+                <TextView
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="21dp"
+                    tools:text="《看见》亲签书一本"
+                    android:textColor="#046626"
+                    android:textSize="16dp"
+                    android:textStyle="bold"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--            <com.sisyphe.framework.view.MyRectangle-->
+                <!--                android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_cover"-->
+                <!--                android:layout_width="0dp"-->
+                <!--                android:layout_height="216dp"-->
+                <!--                android:layout_marginTop="10dp"-->
+                <!--                android:layout_marginLeft="42dp"-->
+                <!--                android:layout_marginRight="42dp"-->
+                <!--                app:widthWeight="1"-->
+                <!--                app:heightWeight="1"-->
+                <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+                <!--                app:layout_constraintRight_toRightOf="parent"-->
+                <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_title">-->
+                <!--                <ImageView-->
+                <!--                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_cover_image"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:src="@mipmap/lib_framework_new_book_pld"-->
+                <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+                <!--                    app:layout_constraintRight_toRightOf="parent"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"/>-->
+
+                <!--            </com.sisyphe.framework.view.MyRectangle>-->
+                <com.sisyphe.framework.view.MyRectangle
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_cover"
+                    android:layout_width="0dp"
+                    android:layout_height="216dp"
+                    android:layout_marginLeft="42dp"
+                    android:layout_marginRight="42dp"
+                    app:widthWeight="1"
+                    app:heightWeight="1"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_title">
+
+                    <ImageView
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_cover_image"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_user_integral_action_lucky_jackpot_pld"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+
+                </com.sisyphe.framework.view.MyRectangle>
+
+                <ImageView
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc_image"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_user_integral_action_lucky_recollections_bg"
+                    android:visibility="gone"
+                    tools:visibility="visible"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc"
+                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_cover" />
+
+                <!--            android:layout_marginTop="17dp"-->
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginRight="16dp"
+                    tools:text="甘寸及时贵似油,今朝欢乐便无愁。"
+                    android:gravity="center"
+                    android:textColor="#532F00"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    app:typeFace="BOLD"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc_image"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc_image" />
+
+                <ImageView
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_div"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginRight="16dp"
+                    android:src="@drawable/lib_user_integral_action_lucky_entity_div"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_desc" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_div">
+
+                    <TextView
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="13dp"
+                        android:text="确认收货信息"
+                        android:textColor="#000000"
+                        android:textSize="14dp"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="* 提交后不可更改，奖品发货时间请见活动规则"
+                        android:textColor="#7A7A7A"
+                        android:textSize="11dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_title" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:visibility="invisible"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_desc">
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="12dp"
+                            android:text="收件人"
+                            android:textColor="#333333"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="12dp"
+                            tools:text="周某某"
+                            android:textColor="#000000"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_phone"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_phone"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="12dp"
+                            android:text="联系电话"
+                            android:textColor="#333333"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_title" />
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_phone_number"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="12dp"
+                            android:text="+86 178****1912"
+                            android:textColor="#000000"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_phone"
+                            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_title" />
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_detail"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="12dp"
+                            android:text="收货地址"
+                            android:textColor="#333333"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_phone" />
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_detail_name"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="12dp"
+                            android:layout_marginRight="16dp"
+                            android:text="重庆市市辖区渝中区瑞天路58号1-1-1超过一行的样式是这样"
+                            android:textColor="#000000"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_detail"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_consignee_phone" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <TextView
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_empty"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:text="暂无默认收货地址"
+                        android:gravity="center"
+                        android:visibility="visible"
+                        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content"
+                        app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="14dp"
+                        android:layout_marginRight="8dp"
+                        android:background="@drawable/lib_user_shape_green_frame_button"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_commit"
+                        app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_commit"
+                        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content">
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update_add"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="新增地址"
+                            android:drawableLeft="@drawable/lib_user_integral_lucky_draw_add_ico"
+                            android:drawablePadding="5dp"
+                            android:textColor="#046626"
+                            android:textSize="14dp"
+                            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update" />
+
+                        <TextView
+                            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update_change"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="修改地址"
+                            android:textColor="#046626"
+                            android:textSize="14dp"
+                            android:visibility="gone"
+                            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <Button
+                        android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_commit"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="8dp"
+                        android:layout_marginTop="14dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/lib_framework_shape_gray_button_bg"
+                        android:text="确认提交"
+                        android:textColor="#7A7A7A"
+                        android:textSize="14dp"
+                        android:enabled="false"
+                        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_update"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address_content" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_ext"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:drawableTop="@drawable/lib_user_integral_action_lucky_entity_arrow_top"
+                    android:drawablePadding="3dp"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:text="收起"
+                    android:textColor="#333333"
+                    android:textSize="12dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center_address" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+
+        <ImageView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_bottom"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-2dp"
+            android:src="@drawable/lib_user_integral_action_lucky_dialog_bg_bottom_green"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_center" />
+
+
+        <!--标题-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="恭喜中奖"
+            android:textColor="#053C25"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top"
+            app:typeFace="BOLD" />
+
+        <ImageView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top_title_div"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_user_integral_action_lucky_dialog_title_bg_green"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top_title"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top_title"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top_title"
+            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_top_title" />
+
+        <View
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_entity_transparent"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_entity_bg_bottom"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

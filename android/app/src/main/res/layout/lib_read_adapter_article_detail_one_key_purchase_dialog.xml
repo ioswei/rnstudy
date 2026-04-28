@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <View
+        android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_dash_line"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@drawable/lib_read_product_bottom_sheet_dash"
+        app:layout_constraintTop_toTopOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_item" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_item"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="2dp"
+        android:paddingRight="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="2dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_select_button"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_read_ic_selected_n"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover" />
+
+        <com.sisyphe.framework.view.SisypheBookCover
+            android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:book_radius="@dimen/lib_framework_dimen_4"
+            app:book_width="@dimen/lib_framework_dimen_80"
+            app:cardCornerRadius="4dp"
+            app:cardElevation="5dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_select_button"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_3"
+            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#D9000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover"
+            app:typeFace="BOLD"
+            tools:text="长崎：核劫余生" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_brief_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_title"
+            app:layout_constraintRight_toRightOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_title">
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_author"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#A6000000"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:typeFace="REGULAR"
+                tools:text="罗贯中" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_press"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#A6000000"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_author"
+                app:typeFace="REGULAR"
+                tools:text="上海社会科学院出版社" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_sku_properties"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/lib_read_shopping_cart_shape_gray_sku"
+                android:drawableRight="@drawable/lib_read_ic_gray_down_arrow"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="5dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="5dp"
+                android:paddingBottom="2dp"
+                android:textColor="#7A7A7A"
+                android:textSize="@dimen/lib_framework_font_12"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_press"
+                tools:text="黄色 陶瓷" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_title"
+            app:layout_constraintRight_toLeftOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_action_button_view">
+
+            <com.sisyphe.framework.view.FlowLayout
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_activity_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:layout_height="16dp" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_money_symbol"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_marginBottom="2dp"
+                android:gravity="bottom"
+                android:text="￥"
+                android:textColor="#C50000"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_money"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_money"
+                app:typeFace="BOLD" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_money"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="3dp"
+                android:ellipsize="end"
+                android:gravity="left"
+                android:maxLines="1"
+                android:textColor="#C50000"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_activity_view"
+                app:layout_constraintLeft_toRightOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_money_symbol"
+                app:layout_constraintRight_toRightOf="parent"
+                app:typeFace="BOLD"
+                tools:text="0.01" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_action_button_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_cover"
+            app:layout_constraintRight_toRightOf="parent">
+
+            <TextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_presale_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableRight="@drawable/lib_framework_ic_load_more_yellow"
+                android:drawablePadding="2dp"
+                android:textColor="#ECA843"
+                android:textSize="12dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:text="预售未开始"
+                tools:visibility="gone" />
+
+            <TextView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_shortage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_read_shape_gray_corner_2"
+                android:paddingLeft="12dp"
+                android:paddingTop="4dp"
+                android:paddingRight="12dp"
+                android:paddingBottom="4dp"
+                android:textColor="#CCCCCC"
+                android:textSize="12dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:text="已失效"
+                tools:visibility="visible" />
+
+            <com.sisyphe.framework.view.CounterView
+                android:id="@id/lib_read_adapter_article_detail_one_key_purchase_dialog_step_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:visibility="gone" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

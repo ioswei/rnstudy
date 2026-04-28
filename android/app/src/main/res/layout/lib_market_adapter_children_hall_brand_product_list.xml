@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_market_adapter_children_hall_brand_list_ic_corner_shape"
+    android:padding="12dp">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_book_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:book_radius="8dp"
+        app:book_ratio="1.1818"
+        app:book_width="88dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_children_hall_brand_product_list_book_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_children_hall_brand_product_list_book_cover"
+        app:typeFace="BOLD"
+        tools:text="北海的斑马在哪里北海北海北海北北海北海的斑马在哪里北海的斑…" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_author"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#666666"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_children_hall_brand_product_list_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_children_hall_brand_product_list_title"
+        tools:text="[日]太宰治 | 江苏凤凰文艺出版社" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_activity_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_children_hall_brand_product_list_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_children_hall_brand_product_list_author" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_money_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="#C50000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_children_hall_brand_product_list_money"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_children_hall_brand_product_list_title"
+        app:typeFace="MEDIUM" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:textColor="#C50000"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_children_hall_brand_product_list_book_cover"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_children_hall_brand_product_list_money_symbol"
+        app:typeFace="MEDIUM"
+        tools:text="23.00" />
+
+    <com.sisyphe.framework.view.ShoppingCartImageView
+        android:id="@id/lib_market_adapter_children_hall_brand_product_list_shopping_cart_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:shopping_cart_size="MEDIUM"
+        app:shopping_cart_color="GREEN"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_children_hall_brand_product_list_book_cover"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

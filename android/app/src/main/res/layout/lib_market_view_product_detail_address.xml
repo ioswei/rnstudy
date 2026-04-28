@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@id/lib_market_view_product_detail_address_divide"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="36dp"
+        android:background="#F8F8F8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_view_product_detail_address_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="配送"
+        android:layout_marginTop="10dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_view_product_detail_address_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:drawableEnd="@drawable/lib_framework_ic_go_gray"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="请选择配送区域"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_product_detail_address_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_market_view_product_detail_address_title"
+        app:layout_constraintTop_toTopOf="@id/lib_market_view_product_detail_address_title" />
+
+    <TextView
+        android:id="@id/lib_market_view_product_detail_address_describe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="11dp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/lib_market_view_product_detail_address_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_view_product_detail_address_content"
+        tools:text="桥街道瑞天路58号西西弗总西西弗总西西弗总西西弗总西西弗总西西弗总"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

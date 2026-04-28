@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintDimensionRatio="1008:312"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_mirror_win_will_theme3"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme2"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme2"
+        app:layout_constraintStart_toEndOf="@id/lib_mirror_win_will_theme2"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme3"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme2"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme2"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_win_will_theme2"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme4"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme3"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme3"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_win_will_theme3"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme5"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme4"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme4"
+        app:layout_constraintEnd_toStartOf="@id/lib_mirror_win_will_theme7"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme6"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        android:layout_marginStart="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme5"
+        app:layout_constraintStart_toEndOf="@id/lib_mirror_win_will_theme6"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_win_will_theme5"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme7"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme8"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme6"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme6"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_win_will_theme6"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme8"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme9"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme7"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme7"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_win_will_theme7"
+        android:src="@mipmap/lib_mirror_ic_win_will_theme9"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_mirror_win_will_theme10"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_theme8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="1005:312"
+        android:scaleType="centerCrop"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme1"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme1"
+        android:layout_marginStart="@dimen/lib_framework_font_13"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text2"
+        android:layout_width="@dimen/lib_framework_dimen_20"
+        android:lineSpacingMultiplier="0.9"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme2"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme2"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme3"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme3"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme4"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme4"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text5"
+        android:layout_width="@dimen/lib_framework_dimen_20"
+        android:lineSpacingMultiplier="0.9"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme5"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme5"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text6"
+        android:layout_width="@dimen/lib_framework_dimen_20"
+        android:lineSpacingMultiplier="0.9"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme6"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme6"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text7"
+        android:layout_width="@dimen/lib_framework_dimen_20"
+        android:lineSpacingMultiplier="0.9"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme7"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme7"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme8"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme8"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme9"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme9"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_mirror_win_will_theme_text10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_theme10"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_win_will_theme10"
+        android:layout_marginStart="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

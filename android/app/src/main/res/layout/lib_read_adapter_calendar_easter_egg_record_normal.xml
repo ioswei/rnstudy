@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_read_adapter_calendar_easter_egg_record_normal_icon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_purple" />
+
+    <TextView
+        android:id="@id/lib_read_adapter_calendar_easter_egg_record_normal_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="2dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_receive_time"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_icon"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_icon"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="西西弗 1 积分" />
+
+    <TextView
+        android:id="@id/lib_read_adapter_calendar_easter_egg_record_normal_receive_time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginRight="16dp"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_icon"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_title"
+        tools:text="领取时间：2023-11-01 23:12:45" />
+
+    <View
+        android:id="@id/lib_read_adapter_calendar_easter_egg_record_normal_division"
+        android:layout_width="0dp"
+        android:layout_height=".5dp"
+        android:layout_marginTop="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_receive_time"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_calendar_easter_egg_record_normal_receive_time" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

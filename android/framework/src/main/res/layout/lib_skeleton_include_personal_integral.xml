@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_activity_personal_integral_one"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_4"
+        app:heightWeight="232"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_activity_personal_integral_two"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="164">
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@+id/lib_skeleton_activity_personal_integral_cover_one"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_skeleton_shape_gray_radius_4_four"
+            app:heightWeight="1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="1" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="16dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="13dp"
+            android:layout_marginRight="38dp"
+            android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_cover_one" />
+
+        <View
+            android:layout_width="50dp"
+            android:layout_height="16dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="35dp"
+            android:layout_marginRight="38dp"
+            android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_cover_one" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_activity_personal_integral_two"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_4"
+        app:heightWeight="232"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_activity_personal_integral_one"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="164">
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@+id/lib_skeleton_activity_personal_integral_cover_two"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_skeleton_shape_gray_radius_4_four"
+            app:heightWeight="1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="1" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="16dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="13dp"
+            android:layout_marginRight="38dp"
+            android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_cover_two" />
+
+        <View
+            android:layout_width="50dp"
+            android:layout_height="16dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="35dp"
+            android:layout_marginRight="38dp"
+            android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_skeleton_activity_personal_integral_cover_two" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

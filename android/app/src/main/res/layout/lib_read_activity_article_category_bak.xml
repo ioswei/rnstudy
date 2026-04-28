@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFAFAFA" /><!--<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+    <!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+    <!--    xmlns:tools="http://schemas.android.com/tools"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="match_parent"-->
+    <!--    android:background="#FFFAFAFA">-->
+
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:id="@id/lib_read_activity_category_title_layout"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:background="@android:color/white"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent">-->
+
+    <!--        <ImageView-->
+    <!--            android:id="@id/lib_read_activity_category_title_back"-->
+    <!--            android:layout_width="44dp"-->
+    <!--            android:layout_height="44dp"-->
+    <!--            android:paddingTop="8dp"-->
+    <!--            android:paddingBottom="8dp"-->
+    <!--            android:scaleType="center"-->
+    <!--            android:src="@mipmap/lib_read_ic_black_left_arrow"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@id/lib_read_activity_category_title"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="44dp"-->
+    <!--            android:gravity="center"-->
+    <!--            android:text="选择你感兴趣的"-->
+    <!--            android:textColor="@android:color/black"-->
+    <!--            android:textSize="16dp"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent" />-->
+
+    <!--        <ImageView-->
+    <!--            android:id="@id/lib_read_activity_category_title_helper"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="44dp"-->
+    <!--            android:paddingLeft="8dp"-->
+    <!--            android:paddingTop="8dp"-->
+    <!--            android:paddingRight="20dp"-->
+    <!--            android:paddingBottom="8dp"-->
+    <!--            android:src="@drawable/lib_read_ic_helper"-->
+    <!--            android:visibility="invisible"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent" />-->
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <!--    <androidx.recyclerview.widget.RecyclerView-->
+    <!--        android:id="@id/lib_read_activity_category_parent_recycler_view"-->
+    <!--        android:layout_width="90dp"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:background="@android:color/white"-->
+    <!--        android:overScrollMode="never"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_category_title_layout"-->
+    <!--        tools:itemCount="3"-->
+    <!--        tools:listitem="@layout/lib_read_activity_article_category_parent_item" />-->
+
+    <!--    <androidx.recyclerview.widget.RecyclerView-->
+    <!--        android:id="@id/lib_read_activity_category_child_recycler_view"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:overScrollMode="never"-->
+    <!--        app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_category_parent_recycler_view"-->
+    <!--        app:layout_constraintLeft_toRightOf="@id/lib_read_activity_category_parent_recycler_view"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="@id/lib_read_activity_category_parent_recycler_view"-->
+    <!--        tools:itemCount="3"-->
+    <!--        tools:listitem="@layout/lib_read_activity_article_category_normal_item" />-->
+
+    <!--    <com.sisyphe.framework.view.FailedView-->
+    <!--        android:id="@id/lib_read_activity_category_fail"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:visibility="gone"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_category_title_layout" />-->
+
+    <!--</androidx.constraintlayout.widget.ConstraintLayout>-->

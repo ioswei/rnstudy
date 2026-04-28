@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/lib_framework_white"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="@dimen/lib_framework_dimen_3">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_order_detail_package_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        android:paddingTop="@dimen/lib_framework_dimen_10">
+
+        <TextView
+            android:id="@+id/lib_order_detail_package_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:text="包裹名"
+            android:textColor="@color/lib_framework_black"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_order_detail_package_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:text="状态值"
+            android:textColor="#DFA450"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_detail_package_name"
+            android:layout_marginTop="@dimen/lib_framework_dimen_10" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/lib_order_detail_goods"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="@dimen/lib_framework_dimen_6"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_7"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:minHeight="@dimen/lib_framework_dimen_50"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_package_header"
+        android:orientation="vertical" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_order_detail_package_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods"
+        android:paddingBottom="@dimen/lib_framework_dimen_8">
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@+id/lib_order_detail_package_button"
+            android:layout_width="@dimen/lib_framework_dimen_80"
+            android:layout_height="@dimen/lib_framework_dimen_32"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:text="操作状态"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintTop_toBottomOf="@id/line"
+            app:layout_constraintRight_toRightOf="parent"
+            app:st_radius="@dimen/lib_framework_dimen_4"
+            app:st_strokeWidth="1dp"
+            app:st_strokeColor="#BFBFBF"
+            app:st_rippleEnable="true" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_8"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_package_footer"
+        android:background="#FAFAFA" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

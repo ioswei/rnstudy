@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <FrameLayout
+        android:id="@id/lib_user_activity_device_info_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_activity_device_info_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="center_vertical|left"
+            android:scaleType="center"
+            android:src="@drawable/lib_framework_ic_back_dark" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="当前设备信息"
+            android:textColor="@android:color/black"
+            android:textSize="18dp" />
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@id/lib_user_activity_device_info_brand"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_action_bar">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="设备型号"
+            android:textColor="@android:color/black"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@id/lib_user_activity_device_info_brand_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|right"
+            android:textColor="#333333"
+            android:textIsSelectable="true"
+            android:textSize="14dp"
+            tools:text="OPPO R11" />
+
+    </FrameLayout>
+
+    <View
+        android:id="@id/lib_user_activity_device_info_brand_space"
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_brand" />
+
+    <FrameLayout
+        android:id="@id/lib_user_activity_device_info_os_name"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_brand_space">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="操作系统名称"
+            android:textColor="@android:color/black"
+            android:textSize="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|right"
+            android:text="Android"
+            android:textColor="#333333"
+            android:textIsSelectable="true"
+            android:textSize="14dp" />
+
+    </FrameLayout>
+
+    <View
+        android:id="@id/lib_user_activity_device_info_os_name_space"
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_os_name" />
+
+    <FrameLayout
+        android:id="@id/lib_user_activity_device_info_os_version"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_os_name_space">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="操作系统版本"
+            android:textColor="@android:color/black"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@id/lib_user_activity_device_info_os_version_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|right"
+            android:textColor="#333333"
+            android:textIsSelectable="true"
+            android:textSize="14dp"
+            tools:text="Android 8.0" />
+
+    </FrameLayout>
+
+    <View
+        android:id="@id/lib_user_activity_device_info_os_version_space"
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_os_version" />
+
+    <FrameLayout
+        android:id="@id/lib_user_activity_device_info_app_version"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_device_info_os_version_space">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="应用软件版本"
+            android:textColor="@android:color/black"
+            android:textSize="14dp" />
+
+        <TextView
+            android:id="@id/lib_user_activity_device_info_app_version_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|right"
+            android:textColor="#333333"
+            android:textIsSelectable="true"
+            android:textSize="14dp"
+            tools:text="1.4.6" />
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

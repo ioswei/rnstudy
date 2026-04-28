@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_comments_shape_line_gray_corners_4"
+    android:paddingBottom="8dp"
+    tools:ignore="ResourceName">
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_object_dynamic_book_list_user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_12"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_12"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#505050"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Nolenolenz 的书评：" />
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_object_dynamic_book_list_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:letterSpacing="0.02"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="2"
+        android:textColor="#A7A7A7"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_comments_item_comment_object_dynamic_book_list_user"
+        app:layout_constraintRight_toRightOf="@id/lib_comments_item_comment_object_dynamic_book_list_user"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_object_dynamic_book_list_user"
+        tools:text="风景都是一样的，风景都是一样的，因为风景中最要紧的是距离和空气，风景都是一样的，因为风景中最要紧的是距离和空气因为风景中最要紧的是距离和空气因为风景中最要紧的是距离和空气。" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_comments_item_comment_object_dynamic_book_list_cover"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="@id/lib_comments_item_comment_object_dynamic_book_list_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_object_dynamic_book_list_content"
+        app:round="2dp"
+        tools:background="@color/lib_framework_green" />
+</androidx.constraintlayout.widget.ConstraintLayout>

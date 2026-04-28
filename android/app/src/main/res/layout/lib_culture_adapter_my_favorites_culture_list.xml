@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_culture_adapter_my_favorites_culture_list_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_culture_adapter_my_favorites_culture_list_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_16"
+        android:layout_marginRight="@dimen/lib_framework_font_16"
+        android:background="@drawable/lib_culture_shape_white_radius_8_two"
+        android:paddingLeft="@dimen/dp_4"
+        android:paddingTop="@dimen/lib_framework_font_12"
+        android:paddingRight="@dimen/lib_framework_font_12"
+        android:paddingBottom="@dimen/dp_4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.lihang.ShadowLayout
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_cover_shadow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:hl_cornerRadius="0dp"
+            app:hl_layoutBackground="@android:color/transparent"
+            app:hl_shadowColor="#1a000000"
+            app:hl_shadowHiddenTop="true"
+            app:hl_shadowLimit="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                app:heightWeight="121"
+                app:widthWeight="80">
+
+                <ImageView
+                    android:id="@id/lib_culture_adapter_my_favorites_culture_list_cover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/lib_framework_pld_book_corner"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.sisyphe.framework.view.MyRectangle>
+
+        </com.lihang.ShadowLayout>
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+            android:layout_marginTop="@dimen/lib_framework_dimen_2"
+            android:ellipsize="end"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toRightOf="@id/lib_culture_adapter_my_favorites_culture_list_cover_shadow"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_my_favorites_culture_list_cover_shadow"
+            app:typeFace="BOLD"
+            tools:text="                 《尘埃落定》 - 写作是我介 入世界的一个途径" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_area"
+            android:layout_width="wrap_content"
+            android:layout_height="22dp"
+            android:background="@drawable/lib_culture_shape_line_radius_gray_100"
+            android:drawableLeft="@drawable/lib_culture_ic_address_label_gray"
+            android:drawablePadding="4dp"
+            android:gravity="center"
+            android:minWidth="60dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:textColor="#333333"
+            android:textSize="11dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            tools:text="全国" />
+
+        <View
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="2dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/lib_culture_shape_stroke_line"
+            android:layerType="software"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            app:layout_constraintRight_toRightOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_favorites_culture_list_title" />
+
+        <ImageView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_time_label"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginTop="1dp"
+            android:scaleType="fitXY"
+            android:src="@mipmap/lib_culture_ic_my_culture_time"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_my_favorites_culture_list_time" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_time"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_6"
+            android:layout_marginTop="@dimen/lib_framework_font_14"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#77333333"
+            android:textSize="@dimen/lib_framework_font_12"
+            app:layout_constraintLeft_toRightOf="@id/lib_culture_adapter_my_favorites_culture_list_time_label"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            tools:text="2021.10.26 14:30 - 16:30" />
+
+        <ImageView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_location_label"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginTop="1dp"
+            android:scaleType="fitXY"
+            android:src="@mipmap/lib_culture_ic_my_culture_location"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_favorites_culture_list_title"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_my_favorites_culture_list_location" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_location"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_6"
+            android:layout_marginTop="@dimen/lib_framework_font_3"
+            android:ellipsize="end"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:textColor="#77333333"
+            android:textSize="@dimen/lib_framework_font_12"
+            app:layout_constraintLeft_toRightOf="@id/lib_culture_adapter_my_favorites_culture_list_location_label"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_favorites_culture_list_time"
+            tools:text="天津市河西区乐园道9号万象城b1大厅地址最多两排" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_favorites_culture_list_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="gone" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <include
+        android:id="@id/lib_culture_adapter_my_favorites_culture_list_cancel_collect"
+        layout="@layout/lib_framework_personal_collection_cancel_collect"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_my_favorites_culture_list_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

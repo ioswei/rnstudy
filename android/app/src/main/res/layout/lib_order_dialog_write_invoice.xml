@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_dialog_write_invoice_bg"
+        android:layout_width="match_parent"
+        android:layout_height="539dp"
+        android:background="@drawable/lib_order_shape_dialog_common_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_dialog_write_invoice_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_16"
+            android:paddingBottom="@dimen/lib_framework_dimen_4"
+            android:text="开票详情"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/lib_framework_dimen_16"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_0"
+            android:overScrollMode="never"
+            android:scrollbars="none"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_dialog_write_invoice_bottom"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_title">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/lib_framework_dimen_16"
+                    android:paddingRight="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_type_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:text="发票类型"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="26dp"
+                        android:layout_marginLeft="100dp"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:id="@id/lib_order_dialog_write_invoice_type_normal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="26dp"
+                            android:layout_marginRight="8dp"
+                            android:background="@drawable/lib_order_selector_gray_green"
+                            android:gravity="center"
+                            android:paddingLeft="12dp"
+                            android:paddingRight="12dp"
+                            android:text="电子普通发票"
+                            android:textColor="@color/lib_order_selector_gray_green"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:id="@id/lib_order_dialog_write_invoice_type_specialized"
+                            android:layout_width="wrap_content"
+                            android:layout_height="26dp"
+                            android:background="@drawable/lib_order_selector_gray_green"
+                            android:gravity="center"
+                            android:paddingLeft="12dp"
+                            android:paddingRight="12dp"
+                            android:text="电子专用发票"
+                            android:textColor="@color/lib_order_selector_gray_green"
+                            android:textSize="14dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toRightOf="@id/lib_order_dialog_write_invoice_type_normal"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="#F0F0F0"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_head_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/lib_framework_dimen_16"
+                    android:paddingRight="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_type">
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_head_type_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:text="@string/lib_order_dialog_write_invoice_head_type_label_str"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="26dp"
+                        android:layout_marginLeft="100dp"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:id="@id/lib_order_dialog_write_invoice_head_type_personal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="26dp"
+                            android:layout_marginRight="8dp"
+                            android:background="@drawable/lib_order_selector_gray_green"
+                            android:gravity="center"
+                            android:paddingLeft="12dp"
+                            android:paddingRight="12dp"
+                            android:text="@string/lib_order_text_personal_invoice"
+                            android:textColor="@color/lib_order_selector_gray_green"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:id="@id/lib_order_dialog_write_invoice_head_type_company"
+                            android:layout_width="wrap_content"
+                            android:layout_height="26dp"
+                            android:background="@drawable/lib_order_selector_gray_green"
+                            android:gravity="center"
+                            android:paddingLeft="12dp"
+                            android:paddingRight="12dp"
+                            android:text="@string/lib_order_text_company_invoice"
+                            android:textColor="@color/lib_order_selector_gray_green"
+                            android:textSize="14dp" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="#F0F0F0"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/lib_framework_dimen_16"
+                    android:paddingRight="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_head_type">
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_content_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:text="@string/lib_order_dialog_write_invoice_content_label_str"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_content_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="100dp"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:text="商品明细"
+                        android:textColor="#333333"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="#F0F0F0"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_head"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/lib_framework_dimen_16"
+                    android:paddingRight="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_content">
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_head_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:text="@string/lib_order_dialog_write_invoice_head_label_str"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <EditText
+                        android:id="@id/lib_order_dialog_write_invoice_head_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="100dp"
+                        android:background="@android:color/transparent"
+                        android:hint="请输入抬头名称"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:singleLine="true"
+                        android:textColor="#333333"
+                        android:textColorHint="#C1C1C1"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toLeftOf="@id/lib_order_dialog_write_invoice_head_content_clear"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:ignore="HardcodedText,SpUsage" />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@id/lib_order_dialog_write_invoice_head_content_clear"
+                        android:layout_width="24dp"
+                        android:layout_height="0dp"
+                        android:paddingStart="12dp"
+                        android:src="@mipmap/lib_framework_ic_title_clear"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:ignore="RtlSymmetry"
+                        tools:visibility="visible" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="#F0F0F0"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_group_two"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_head"
+                    tools:ignore="UnknownId"
+                    tools:visibility="visible">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_order_dialog_write_invoice_identifier"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="@dimen/lib_framework_dimen_16"
+                        android:paddingRight="@dimen/lib_framework_dimen_16"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:id="@id/lib_order_dialog_write_invoice_identifier_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="@dimen/lib_framework_dimen_20"
+                            android:paddingBottom="@dimen/lib_framework_dimen_20"
+                            android:text="@string/lib_order_dialog_write_invoice_identifier_label_str"
+                            android:textColor="@android:color/black"
+                            android:textSize="@dimen/lib_framework_font_14"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <EditText
+                            android:id="@id/lib_order_dialog_write_invoice_identifier_content"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="100dp"
+                            android:background="@android:color/transparent"
+                            android:digits="1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+                            android:hint="请输入纳税人识别号"
+                            android:paddingTop="@dimen/lib_framework_dimen_20"
+                            android:paddingBottom="@dimen/lib_framework_dimen_20"
+                            android:singleLine="true"
+                            android:textColor="#333333"
+                            android:textColorHint="#C1C1C1"
+                            android:textSize="@dimen/lib_framework_font_14"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toLeftOf="@id/lib_order_dialog_write_invoice_identifier_question"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageView
+                            android:id="@id/lib_order_dialog_write_invoice_identifier_question"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:padding="@dimen/lib_framework_dimen_12"
+                            android:src="@mipmap/lib_order_ic_invoice_id_question"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="0.5dp"
+                            android:background="#F0F0F0"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_order_dialog_write_invoice_group_one"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_identifier"
+                        tools:visibility="visible">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_order_dialog_write_invoice_bank"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingLeft="@dimen/lib_framework_dimen_16"
+                            android:paddingRight="@dimen/lib_framework_dimen_16"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <TextView
+                                android:id="@id/lib_order_dialog_write_invoice_bank_label"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:text="开户银行"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <EditText
+                                android:id="@id/lib_order_dialog_write_invoice_bank_content"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="100dp"
+                                android:background="@android:color/transparent"
+                                android:hint="请输入开户银行名称"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:singleLine="true"
+                                android:textColor="#333333"
+                                android:textColorHint="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="#F0F0F0"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_order_dialog_write_invoice_account"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingLeft="@dimen/lib_framework_dimen_16"
+                            android:paddingRight="@dimen/lib_framework_dimen_16"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_bank">
+
+                            <TextView
+                                android:id="@id/lib_order_dialog_write_invoice_account_label"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:text="银行账户"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <EditText
+                                android:id="@id/lib_order_dialog_write_invoice_account_content"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="100dp"
+                                android:background="@android:color/transparent"
+                                android:hint="请输入开户银行账户"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:singleLine="true"
+                                android:textColor="#333333"
+                                android:textColorHint="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="#F0F0F0"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_order_dialog_write_invoice_address"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingLeft="@dimen/lib_framework_dimen_16"
+                            android:paddingRight="@dimen/lib_framework_dimen_16"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_account">
+
+                            <TextView
+                                android:id="@id/lib_order_dialog_write_invoice_address_label"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:text="企业地址"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <EditText
+                                android:id="@id/lib_order_dialog_write_invoice_address_content"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="100dp"
+                                android:background="@android:color/transparent"
+                                android:hint="请输入营业执照上注册地址"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:singleLine="true"
+                                android:textColor="#333333"
+                                android:textColorHint="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="#F0F0F0"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_order_dialog_write_invoice_phone"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingLeft="@dimen/lib_framework_dimen_16"
+                            android:paddingRight="@dimen/lib_framework_dimen_16"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_address">
+
+                            <TextView
+                                android:id="@id/lib_order_dialog_write_invoice_phone_label"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:text="企业电话"
+                                android:textColor="@android:color/black"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <EditText
+                                android:id="@id/lib_order_dialog_write_invoice_phone_content"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="100dp"
+                                android:background="@android:color/transparent"
+                                android:hint="请输入税务登记的电话号码"
+                                android:paddingTop="@dimen/lib_framework_dimen_20"
+                                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                                android:singleLine="true"
+                                android:textColor="#333333"
+                                android:textColorHint="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_font_14"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0.5dp"
+                                android:background="#F0F0F0"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_fold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableRight="@drawable/lib_framework_selector_fold_yellow"
+                        android:drawablePadding="@dimen/lib_framework_dimen_4"
+                        android:paddingTop="@dimen/lib_framework_dimen_16"
+                        android:paddingBottom="@dimen/lib_framework_dimen_4"
+                        android:text="收起选填项"
+                        android:textColor="#D7A462"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_group_one" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/lib_framework_dimen_16"
+                    android:paddingRight="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_group_two">
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_email_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:text="@string/lib_order_dialog_write_invoice_email_label_str"
+                        android:textColor="@android:color/black"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <EditText
+                        android:id="@id/lib_order_dialog_write_invoice_email_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="100dp"
+                        android:background="@android:color/transparent"
+                        android:hint="用来接收电子发票邮件"
+                        android:paddingTop="@dimen/lib_framework_dimen_20"
+                        android:paddingBottom="@dimen/lib_framework_dimen_20"
+                        android:singleLine="true"
+                        android:textColor="#333333"
+                        android:textColorHint="#C1C1C1"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:background="#F0F0F0"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_dialog_write_invoice_explain"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/lib_framework_dimen_16"
+                    android:paddingRight="@dimen/lib_framework_dimen_16"
+                    android:paddingBottom="@dimen/lib_framework_dimen_30"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_email">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/lib_framework_font_12"
+                        android:text="发票须知："
+                        android:textColor="#333333"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_order_shape_radius_4"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_write_invoice_explain_zero" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_explain_zero"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="37dp"
+                        android:text="开票信息请务必准确填写，如因本人信息填写有误导致的无效开票，不予重新开具"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_order_shape_radius_4"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_write_invoice_explain_one" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_explain_one"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="8dp"
+                        android:text="依照税局最新开票法规，发票开具均为明细"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_explain_zero" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_order_shape_radius_4"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_write_invoice_explain_two" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_explain_two"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="8dp"
+                        android:text="发票金额为消费者实付款金额，优惠金额部分不在开票范围内"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_explain_one" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_order_shape_radius_4"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_write_invoice_explain_three" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_explain_three"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="8dp"
+                        android:text="发票金额为0将不开具发票"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_explain_two" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_order_shape_radius_4"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_write_invoice_explain_four" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_explain_four"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="8dp"
+                        android:text="产生商品售后，将自动冲红该发票，若需重开发票，可再次提交申请"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_explain_three" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_order_shape_radius_4"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_write_invoice_explain_five" />
+
+                    <TextView
+                        android:id="@id/lib_order_dialog_write_invoice_explain_five"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="8dp"
+                        android:text="电子发票将会在订单下所有包裹确认收货后开具"
+                        android:textColor="#7A7A7A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_explain_four" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <com.lihang.ShadowLayout
+                    android:id="@id/lib_order_dialog_write_invoice_head_association_shadow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginTop="-10dp"
+                    android:layout_marginEnd="12dp"
+                    android:visibility="gone"
+                    app:clickable="false"
+                    app:hl_cornerRadius="4dp"
+                    app:hl_shadowColor="#4D000000"
+                    app:hl_shadowLimit="4dp"
+                    app:hl_shadowOffsetY="1dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_head"
+                    tools:visibility="gone">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_order_dialog_write_invoice_head_association"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingBottom="12dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_write_invoice_head" />
+
+                </com.lihang.ShadowLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_dialog_write_invoice_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/lib_framework_font_12"
+            android:paddingBottom="@dimen/lib_framework_font_12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent">
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_order_dialog_write_invoice_cancel"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_alignParentBottom="true"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+                android:layout_marginRight="@dimen/lib_framework_dimen_16"
+                android:layout_weight="1"
+                android:background="@color/lib_framework_transparent"
+                android:gravity="center"
+                android:text="不需要了"
+                android:textColor="#046626"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_order_dialog_write_invoice_register"
+                app:layout_constraintTop_toTopOf="parent"
+                app:st_radius="@dimen/lib_framework_dimen_4"
+                app:st_strokeColor="#046626"
+                app:st_strokeWidth="0.5dp"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@id/lib_order_dialog_write_invoice_register"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_alignParentBottom="true"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+                android:layout_marginRight="@dimen/lib_framework_dimen_16"
+                android:layout_weight="1"
+                android:background="@drawable/lib_framework_selector_gray_green_radius_4"
+                android:gravity="center"
+                android:text="确定"
+                android:textColor="#E6ffffff"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_dialog_write_invoice_cancel"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

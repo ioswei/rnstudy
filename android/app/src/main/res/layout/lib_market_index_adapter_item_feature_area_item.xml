@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_market_index_adapter_item_feature_area_item_image_view_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-6dp"
+        android:layout_marginRight="-6dp"
+        app:hl_shadowOffsetX="0dp"
+        app:hl_shadowOffsetY="2dp"
+        app:hl_shadowColor="#80CACACA"
+        app:hl_shadowLimit="10dp"
+        app:hl_cornerRadius="4dp"
+        app:clickable="false"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:layout_width="262dp"
+            android:layout_height="wrap_content"
+            app:heightWeight="194"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="262">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_market_index_adapter_item_feature_area_item_image_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/lib_framework_pld_banner_square"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="4dp" />
+
+        </com.sisyphe.framework.view.MyRectangle>
+    </com.lihang.ShadowLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_index_adapter_item_feature_area_item_title_layout"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_feature_area_item_image_view_layout"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_feature_area_item_image_view_layout"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_feature_area_item_image_view_layout">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_market_index_item_feature_area_mantle"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_market_index_adapter_item_feature_area_item_title"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:padding="8dp"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD"
+            tools:text="颜值内涵满分，这本《刀锋》越早读越好" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_feature_area_item_detail_button"
+        android:layout_width="wrap_content"
+        android:layout_height="22dp"
+        android:layout_marginRight="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/lib_market_item_translucent_black_radius"
+        android:drawableRight="@drawable/lib_market_ic_arrow_right_white"
+        android:drawablePadding="6dp"
+        android:gravity="center_vertical"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:text="查看详情"
+        android:textColor="#FFFFFF"
+        android:textSize="10dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_index_adapter_item_feature_area_item_title_layout"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

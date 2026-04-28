@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:widthWeight="1"
+        app:heightWeight="1"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="@dimen/lib_framework_font_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_framework_adapter_pic_grid_view_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_border_color="#FFDADADA"
+            app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+            app:riv_corner_radius="4dp" />
+
+        <ImageView
+            android:id="@id/lib_framework_adapter_pic_grid_view_hint"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:gravity="center"
+            android:src="@mipmap/lib_framework_ic_add_upload"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_adapter_pic_grid_view_image"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_adapter_pic_grid_view_image"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_adapter_pic_grid_view_image"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_adapter_pic_grid_view_image" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <ImageView
+        android:id="@id/lib_framework_adapter_pic_grid_view_cancel_button"
+        android:layout_width="@dimen/lib_framework_dimen_24"
+        android:layout_height="@dimen/lib_framework_dimen_24"
+        android:scaleType="center"
+        android:src="@drawable/lib_framework_ic_cancel"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

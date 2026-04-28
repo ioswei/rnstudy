@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.SwipeItemLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="ResourceName">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_message_comment_item_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/lib_framework_dimen_16">
+
+        <com.sisyphe.framework.view.UserHeadView
+            android:id="@+id/lib_message_comment_head_img"
+            android:layout_width="@dimen/lib_framework_dimen_36"
+            android:layout_height="@dimen/lib_framework_dimen_36"
+            android:scaleType="centerCrop"
+            android:src="@drawable/lib_framework_man"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="@dimen/lib_framework_dimen_18" />
+
+        <TextView
+            android:id="@id/lib_message_comment_red_circle_tv"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/lib_message_shape_red_circle_bg"
+            android:visibility="gone"
+            app:layout_constraintRight_toRightOf="@id/lib_message_comment_head_img"
+            app:layout_constraintTop_toTopOf="@id/lib_message_comment_head_img" />
+
+        <TextView
+            android:id="@+id/lib_message_comment_user_name_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_12"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintLeft_toRightOf="@+id/lib_message_comment_head_img"
+            app:layout_constraintRight_toLeftOf="@+id/lib_message_comment_user_icon"
+            app:layout_constraintTop_toTopOf="@+id/lib_message_comment_head_img"
+            tools:text="张笑天是小甜甜" />
+
+        <com.sisyphe.framework.view.UserIdentityView
+            android:id="@+id/lib_message_comment_user_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="@dimen/lib_framework_font_12"
+            android:visibility="gone"
+            tools:background="@android:color/holo_green_dark"
+            app:layout_constraintBottom_toBottomOf="@id/lib_message_comment_user_name_tv"
+            app:layout_constraintLeft_toRightOf="@id/lib_message_comment_user_name_tv"
+            app:layout_constraintRight_toLeftOf="@+id/lib_message_comment_adapter_cancel_label"
+            app:layout_constraintTop_toTopOf="@id/lib_message_comment_user_name_tv"
+            tools:visibility="visible" />
+
+        <include
+            android:id="@id/lib_message_comment_adapter_cancel_label"
+            layout="@layout/lib_framework_include_user_cancel_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_message_comment_user_name_tv"
+            app:layout_constraintLeft_toRightOf="@id/lib_message_comment_user_icon"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_message_comment_user_name_tv"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/lib_message_comment_time_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="#BBBBBB"
+            android:textSize="@dimen/lib_framework_dimen_10"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_message_comment_user_name_tv"
+            app:layout_constraintTop_toBottomOf="@+id/lib_message_comment_user_name_tv"
+            tools:text="2019-5-14" />
+
+        <TextView
+            android:id="@id/lib_message_comment_answer_status_tv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:ellipsize="end"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="5"
+            android:text="回复我：说的棒。我觉得这篇文章写的蛮好的，简直就是写出了我的心声，喜欢。"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_message_comment_time_tv"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_message_comment_time_tv" />
+
+        <TextView
+            android:id="@+id/lib_message_comment_content_tv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/lib_message_shape_gray_2dp_bg"
+            android:ellipsize="end"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="5"
+            android:padding="12dp"
+            android:textColor="#888888"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_message_comment_user_name_tv"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_message_comment_answer_status_tv"
+            tools:text="我的评论：我觉得这篇文章写的蛮好的，简直就是写出了我的心声，喜欢。" />
+
+        <com.sisyphe.im.widget.MessageExtractCommentView
+            android:id="@id/lib_message_comment_extract"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_message_comment_user_name_tv"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_message_comment_answer_status_tv"
+            tools:text="我的评论：我觉得这篇文章写的蛮好的，简直就是写出了我的心声，喜欢。" />
+
+        <com.sisyphe.framework.view.CommentVideoView
+            android:id="@id/lib_message_comment_video"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_message_comment_user_name_tv"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_message_comment_extract" />
+
+        <com.sisyphe.framework.view.CommentDynamicReadView
+            android:id="@id/lib_message_comment_dynamic_read"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_message_comment_user_name_tv"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_message_comment_video" />
+
+        <com.sisyphe.framework.view.CommentDynamicBookListView
+            android:id="@id/lib_message_comment_dynamic_book_list"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_message_comment_user_name_tv"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_message_comment_dynamic_read" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <include
+        android:id="@id/lib_message_item_comment_layout_del_btn"
+        layout="@layout/lib_message_include_delete_layout" />
+
+
+</com.sisyphe.framework.widget.SwipeItemLayout>

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_search_adapter_comprehensive_follow_list_head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingTop="@dimen/lib_framework_dimen_10"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_10"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="最佳匹配"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_search_adapter_comprehensive_follow_list_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_follow_list_head">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:background="@android:color/white"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintRight_toRightOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintTop_toTopOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:riv_mutate_background="true"
+            app:riv_oval="true" />
+
+        <com.sisyphe.framework.view.UserHeadView
+            android:id="@id/lib_search_adapter_comprehensive_follow_head"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            android:layout_marginTop="21dp"
+            android:layout_marginBottom="21dp"
+            android:background="@android:color/white"
+            android:scaleType="centerCrop"
+            android:src="@drawable/lib_framework_man"
+            app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_comprehensive_follow_line"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_mutate_background="true"
+            app:riv_oval="true" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_search_adapter_comprehensive_follow_state"
+            android:layout_width="@dimen/lib_framework_dimen_80"
+            android:layout_height="@dimen/lib_framework_dimen_28"
+            android:layout_marginRight="@dimen/lib_framework_font_16"
+            android:background="@drawable/lib_search_selector_personal_homepage_follow_state_line_bg"
+            app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_search_adapter_comprehensive_follow_head">
+
+            <TextView
+                android:id="@id/lib_search_adapter_comprehensive_follow_state_content"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:drawableLeft="@drawable/lib_search_ic_personal_homepage_fallow_line_all"
+                android:drawablePadding="@dimen/lib_framework_dimen_4"
+                android:gravity="center"
+                android:textColor="@color/lib_search_selector_personal_homepage_follow_line_state"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="互相关注" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_follow_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_12"
+            android:layout_marginRight="@dimen/lib_framework_font_12"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#1D1D12"
+            android:textSize="@dimen/lib_framework_font_16"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintBottom_toTopOf="@id/lib_search_adapter_comprehensive_follow_describe"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_follow_icon"
+            app:layout_constraintTop_toTopOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            tools:text="EthanlokEthanlokEthanlokEthanlokEthanlok" />
+
+        <com.sisyphe.framework.view.UserIdentityView
+            android:id="@id/lib_search_adapter_comprehensive_follow_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginLeft="-8dp"
+            android:layout_marginRight="@dimen/lib_framework_font_12"
+            android:visibility="gone"
+            tools:background="@android:color/holo_green_dark"
+            app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_comprehensive_follow_name"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_follow_name"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_follow_state"
+            app:layout_constraintTop_toTopOf="@id/lib_search_adapter_comprehensive_follow_name"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_follow_describe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_12"
+            android:layout_marginTop="@dimen/lib_framework_dimen_6"
+            android:layout_marginRight="@dimen/lib_framework_font_12"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#666666"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_follow_head"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_follow_state"
+            app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_follow_name"
+            tools:text="放你的真心在我的手心。" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@id/lib_search_adapter_comprehensive_follow_line"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="1" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/lib_framework_dividing_line_height"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            android:layout_marginRight="@dimen/lib_framework_font_16"
+            android:background="#DDDDDD"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_comprehensive_follow_line"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_search_adapter_comprehensive_follow_list_foot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingTop="@dimen/lib_framework_font_16"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_font_16"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_follow_list_content"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_follow_list_foot_content_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="right"
+            android:text="查看更多“"
+            android:textColor="#DFA450"
+            android:textSize="12dp"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_follow_list_foot_content"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_follow_list_foot_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="right"
+            android:maxLines="1"
+            android:textColor="#DFA450"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_follow_list_foot_content_left"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_follow_list_foot_content_right"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="最佳匹配" />
+
+        <TextView
+            android:id="@id/lib_search_adapter_comprehensive_follow_list_foot_content_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/lib_framework_dimen_6"
+            android:gravity="right"
+            android:text="”相关用户"
+            android:textColor="#DFA450"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_comprehensive_follow_list_foot_content"
+            app:layout_constraintRight_toLeftOf="@id/lib_search_adapter_comprehensive_follow_list_foot_icon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_search_adapter_comprehensive_follow_list_foot_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_framework_ic_go_yellow_two"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_search_adapter_comprehensive_follow_list_divide"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_8"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_comprehensive_follow_list_foot"
+        tools:visibility="visible" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

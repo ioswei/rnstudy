@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:background="@color/lib_framework_red">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_framework_view_operate_share_num"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:textColor="#C4C4C4"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_collect_cl"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_leftDrawable="@drawable/lib_framework_ic_square_comment"
+        tools:background="@android:color/holo_green_dark"
+        tools:text="999+" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_view_operate_collect_cl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_comment_cl"
+        app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_share_num"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_green_dark">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@id/lib_framework_view_operate_collect"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_collect_num"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:lottie_fileName="json/comment_collect_new_two.json"
+            app:lottie_imageAssetsFolder="json/images/"
+            app:lottie_loop="false" />
+
+        <TextView
+            android:id="@id/lib_framework_view_operate_collect_num"
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:paddingStart="4dp"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_operate_collect"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_collect"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_view_operate_collect"
+            tools:text="888" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_view_operate_comment_cl"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:layout_marginEnd="16dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_thump_up_cl"
+        app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_collect_cl"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_leftDrawable="@drawable/lib_framework_ic_square_comment_new"
+        tools:background="@android:color/holo_green_dark">
+
+        <ImageView
+            android:id="@id/lib_framework_view_operate_comment_icon"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/lib_framework_ic_square_comment_new"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_comment_num"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@id/lib_framework_view_operate_comment_num"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:gravity="center"
+            android:paddingStart="4dp"
+            android:textColor="#C4C4C4"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_comment_icon"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="999+" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_view_operate_thump_up_cl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_more"
+        app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_comment_cl"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_green_dark">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@id/lib_framework_view_operate_thump_up"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            app:layout_constraintEnd_toStartOf="@id/lib_framework_view_operate_thump_up_num"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:lottie_fileName="json/comment_thumb_up_new_two.json"
+            app:lottie_loop="false" />
+
+        <TextView
+            android:id="@id/lib_framework_view_operate_thump_up_num"
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:gravity="center_vertical"
+            android:paddingStart="4dp"
+            android:textColor="#C20000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_operate_thump_up"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_thump_up"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_view_operate_thump_up"
+            tools:text="888" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_framework_view_operate_more"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:layout_alignParentRight="true"
+        android:paddingStart="12dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/lib_comments_ic_more"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_framework_view_operate_thump_up_cl"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_green_dark" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

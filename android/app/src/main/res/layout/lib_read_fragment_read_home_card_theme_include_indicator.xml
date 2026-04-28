@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/layout_line_move_parent"
+    android:layout_width="match_parent"
+    android:layout_height="8dp"
+    android:background="@drawable/lib_read_bg_third">
+
+    <View
+        android:id="@id/layout_line_move_indicator_line_view"
+        android:layout_width="22dp"
+        android:layout_height="4dp"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:background="@drawable/lib_read_bg_four" />
+
+</RelativeLayout>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@null"
+    android:paddingLeft="16dp"
+    android:paddingTop="12dp"
+    android:paddingRight="16dp"
+    tools:background="@color/lib_framework_white">
+    <!--手机号及状态-->
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="赠送给："
+        android:textColor="#333333"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_title_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_family_card_record_item_title"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_title"
+        tools:text="191****6131" />
+
+
+    <!--状态：已领取、待领取、过期未领取-->
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_title_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_title"
+        tools:text="已领取" />
+
+    <!--限额-->
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_limit_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="每日限额：￥"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_family_card_record_item_title" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_limit_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_limit_name"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_family_card_record_item_limit_name"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_limit_name"
+        tools:text="200" />
+    <!--领取时间/领取有效期/过期时间-->
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_time_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="领取时间："
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_family_card_record_item_title" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_time_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        tools:text="2023/12/01 22：12：34" />
+
+    <!--按鈕:查看详情、取消赠送、再次分享、重新赠送-->
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_btn1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="4dp"
+        android:background="@drawable/lib_user_shape_stroke_gray_button"
+        android:paddingLeft="12dp"
+        android:paddingTop="5dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="5dp"
+        android:textColor="#2D2D2D"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_adapter_family_card_record_item_btn2"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        tools:text="取消赠送"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_btn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_user_shape_stroke_gray_button"
+        android:paddingLeft="12dp"
+        android:paddingTop="5dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="5dp"
+        android:textColor="#2D2D2D"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        tools:text="再次分享"
+        tools:visibility="visible" />
+
+
+    <TextView
+        android:id="@id/lib_user_adapter_family_card_record_item_off"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="12dp"
+        android:paddingTop="5dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="5dp"
+        android:textColor="#2D2D2D"
+        android:textSize="12dp"
+        android:visibility="gone"
+        android:text="已注销"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_family_card_record_item_time_name"
+        tools:visibility="gone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="#F0F0F0"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_family_card_record_item_time_name" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

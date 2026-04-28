@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:paddingLeft="@dimen/lib_framework_dimen_8"
+    android:paddingTop="@dimen/lib_framework_dimen_10"
+    android:paddingRight="@dimen/lib_framework_dimen_8"
+    android:paddingBottom="@dimen/lib_framework_dimen_2"
+    tools:context=".activity.LicenseActivity">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_user_license_shape_bg"
+        android:padding="@dimen/lib_user_dimen_1"
+        app:heightWeight="119"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="173">
+
+        <ImageView
+            android:id="@+id/lib_user_iv_license"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

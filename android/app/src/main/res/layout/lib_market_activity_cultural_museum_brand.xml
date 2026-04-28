@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@color/lib_framework_red">
+
+        <!--背景-->
+        <com.sisyphe.framework.view.MyRectangle
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:heightWeight="200"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="375">
+
+            <ImageView
+                android:id="@id/lib_market_activity_cultural_museum_brand_head_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="-3dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_market_activity_cultural_museum_brand_head_bg" />
+        </com.sisyphe.framework.view.MyRectangle>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_market_activity_cultural_museum_brand_statusbar_titlebar_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_cultural_museum_brand_title_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--固定-标题栏模块-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_cultural_museum_brand_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--返回-->
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_market_activity_cultural_museum_brand_title_bar_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="16dp"
+            android:paddingTop="10dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="10dp"
+            android:src="@drawable/lib_market_common_svg_white_left_arrow"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_activity_cultural_museum_brand_title_bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="西西弗文创榜TOP 100" />
+
+        <!--分享-->
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_market_activity_cultural_museum_brand_title_bar_share"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:paddingTop="10dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="10dp"
+            android:src="@drawable/lib_market_common_svg_white_share"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--复杂滚动控件（支持吸顶和列表跟随），此处吸顶上部直接滚出，底部列表跟随吸顶滚动-->
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_cultural_museum_brand_title_bar">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@id/lib_market_activity_cultural_museum_brand_app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            app:elevation="0dp">
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <!--滑出内容，布局存放位置-->
+                <!--                <com.sisyphe.framework.view.MyRectangle-->
+                <!--                    android:id="@id/lib_market_activity_cultural_museum_brand_pld_rectangle"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    app:heightWeight="162"-->
+                <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent"-->
+                <!--                    app:widthWeight="375">-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_market_activity_cultural_museum_brand_pld_rectangle"
+                    android:layout_width="match_parent"
+                    android:layout_height="112dp"
+                    tools:background="#92413D">
+
+                    <ImageView
+                        android:id="@id/lib_market_activity_cultural_museum_brand_left_flower"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="40dp"
+                        android:src="@drawable/lib_market_activity_cultural_museum_brand_ico_left_flower"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_cultural_museum_brand_title"
+                        app:layout_constraintLeft_toLeftOf="parent" />
+
+                    <ImageView
+                        android:id="@id/lib_market_activity_cultural_museum_brand_right_flower"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="40dp"
+                        android:src="@drawable/lib_market_activity_cultural_museum_brand_ico_right_flower"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_cultural_museum_brand_title"
+                        app:layout_constraintRight_toRightOf="parent" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_market_activity_cultural_museum_brand_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:gravity="center"
+                        android:letterSpacing=".12"
+                        android:textColor="#FFFAAE"
+                        android:textSize="18dp"
+                        app:layout_constraintBottom_toTopOf="@id/lib_market_activity_cultural_museum_brand_statistical_desc"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD"
+                        tools:text="西西弗文创榜\nTOP100" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_market_activity_cultural_museum_brand_statistical_desc"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:gravity="center"
+                        android:letterSpacing="0.2"
+                        android:text="根据西西弗全渠道销量统计"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_cultural_museum_brand_title"
+                        app:typeFace="BOLD" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <!--                </com.sisyphe.framework.view.MyRectangle>-->
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+
+            <!--吸顶内容，布局存放位置-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_market_activity_cultural_museum_brand_filter_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFAFAFA"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@id/lib_market_activity_cultural_museum_brand_filter_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="6dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:text="时间筛选"
+                    android:textColor="#7A7A7A"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_market_activity_cultural_museum_brand_filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginRight="5dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    tools:text="近24小时"
+                    android:textColor="#D7A462"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toLeftOf="@id/lib_market_activity_cultural_museum_brand_filter_indicator"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.toolkit.RotateAnimationImageView
+                    android:id="@id/lib_market_activity_cultural_museum_brand_filter_indicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="16dp"
+                    android:src="@drawable/lib_market_activity_brand_detail_filter_indicator_ic_triangle_vector"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_cultural_museum_brand_filter"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_market_activity_cultural_museum_brand_filter"
+                    app:tint="#D7A462" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <!--列表内容，布局存放位置-->
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout
+            android:id="@id/lib_market_activity_cultural_museum_brand_refresh_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#FFFAFAFA"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_market_activity_cultural_museum_brand_recycler_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:clipToPadding="false"
+                    android:nestedScrollingEnabled="true"
+                    android:overScrollMode="never"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:background="@android:color/holo_orange_light" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_market_activity_cultural_museum_brand_empty_container"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@android:color/white"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

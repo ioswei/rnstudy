@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/lib_order_fragment_shopping_cart_item_child"
+    android:tag="item_child"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:foreground="?android:selectableItemBackground"
+    android:longClickable="true">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_order_dialog_shopping_cart_stock_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/lib_framework_dimen_16"
+        android:padding="@dimen/lib_framework_dimen_8"
+        android:text="以下商品加购数超过库存数量，请重新选择："
+        android:textColor="#D6333A"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_radius="@dimen/lib_framework_dimen_2"
+        app:st_backgroundColor="#FFEFEF"
+        app:st_strokeWidth="0.5dp"
+        app:st_strokeColor="#D6333A" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

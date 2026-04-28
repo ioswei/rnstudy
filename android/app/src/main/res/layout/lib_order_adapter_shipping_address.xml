@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="MissingDefaultResource">
+
+    <ImageView
+        android:id="@id/lib_order_adapter_shipping_address_check"
+        android:layout_width="48dp"
+        android:layout_height="0dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="12dp"
+        android:src="@drawable/lib_framework_selector_ic_check"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_order_adapter_shipping_address_go"
+        android:layout_width="42dp"
+        android:layout_height="0dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="16dp"
+        android:src="@drawable/lib_framework_ic_go_gray_8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_shipping_address_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/lib_order_adapter_shipping_address_go"
+        app:layout_constraintStart_toEndOf="@id/lib_order_adapter_shipping_address_check"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="冉先生   150****8890" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_shipping_address_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:lineHeight="22dp"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toStartOf="@id/lib_order_adapter_shipping_address_go"
+        app:layout_constraintStart_toEndOf="@id/lib_order_adapter_shipping_address_check"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_shipping_address_name"
+        tools:text="                浙江省杭州市拱墅区祥福街道德胜新13-01幢3单元31幢3单元808室" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_shipping_address_default"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_default_green"
+        android:gravity="center"
+        android:textColor="@color/lib_framework_theme_color"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="@id/lib_order_adapter_shipping_address_content"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_shipping_address_content"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_order_adapter_shipping_address_divide"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_shipping_address_content" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

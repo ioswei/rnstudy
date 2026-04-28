@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="13dp"
+    android:height="13dp"
+    android:viewportWidth="13"
+    android:viewportHeight="13">
+  <path
+      android:pathData="M5,1C3.067,1 1.5,2.567 1.5,4.5V12C1.5,12.276 1.276,12.5 1,12.5C0.724,12.5 0.5,12.276 0.5,12V4.5C0.5,2.015 2.515,0 5,0H12.5C12.776,0 13,0.224 13,0.5C13,0.776 12.776,1 12.5,1H5Z"
+      android:fillType="evenOdd">
+    <aapt:attr name="android:fillColor">
+      <gradient 
+          android:startX="13"
+          android:startY="0.5"
+          android:endX="1"
+          android:endY="12.5"
+          android:type="linear">
+        <item android:offset="0" android:color="#00046626"/>
+        <item android:offset="0.498" android:color="#FF046626"/>
+        <item android:offset="1" android:color="#00046626"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+</vector>

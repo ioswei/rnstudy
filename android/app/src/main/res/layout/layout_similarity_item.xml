@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:paddingBottom="16dp">
+
+    <com.lihang.ShadowLayout
+        android:id="@id/activity_similarity_item_shadow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:clickable="false"
+        app:hl_shadowColor="#66000000"
+        app:hl_shadowHiddenLeft="true"
+        app:hl_shadowHiddenTop="true"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:heightWeight="150"
+            app:widthWeight="100">
+
+            <ImageView
+                android:id="@id/activity_similarity_item_cover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:src="@mipmap/lib_framework_ic_book_right_angle_default"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </com.sisyphe.framework.view.MyRectangle>
+
+    </com.lihang.ShadowLayout>
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/activity_similarity_item_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="以下是为你找到的相似图书"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/activity_similarity_item_shadow"
+        app:layout_constraintRight_toRightOf="@id/activity_similarity_item_shadow"
+        app:layout_constraintTop_toBottomOf="@id/activity_similarity_item_shadow"
+        app:typeFace="BOLD" />
+
+    <TextView
+        android:id="@id/activity_similarity_item_diff"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="同一作者 "
+        android:textColor="#C50000"
+        android:textSize="10dp"
+        app:layout_constraintLeft_toLeftOf="@id/activity_similarity_item_shadow"
+        app:layout_constraintRight_toRightOf="@id/activity_similarity_item_shadow"
+        app:layout_constraintTop_toBottomOf="@id/activity_similarity_item_title" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="33dp"
+    android:paddingRight="33dp"
+    tools:background="@color/lib_framework_white">
+
+    <!--温馨提示-->
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_notify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/lib_framework_shape_orange_stroke_corners_4"
+        android:gravity="left"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp"
+        android:lineSpacingExtra="2dp"
+        android:text=" 温馨提示：赠卡成功后，对方的亲情卡将与你的这张卡余额共享，对方使用卡消费时将扣除这张卡的余额。"
+        android:textColor="#D98D23"
+        android:textSize="11dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--手机号-->
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="请输入TA的手机号"
+        android:textColor="#000000"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_notify" />
+
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_code"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:paddingRight="5dp"
+        android:text="+86"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number" />
+
+    <EditText
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number"
+        android:layout_width="0dp"
+        android:layout_height="26dp"
+        android:layout_marginTop="12dp"
+        android:background="#00000000"
+        android:inputType="phone"
+        android:maxLength="11"
+        android:paddingLeft="5dp"
+        android:hint="请输入手机号"
+        android:textColor="#333333"
+        android:textSize="12dp"
+        android:textColorHint="#B3999999"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_code"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_title" />
+
+    <View
+        android:layout_width="0.5dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:background="#1A333333"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_code"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_code"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_code" />
+    <!--编辑框底线-->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#1A000000"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_code"
+        app:layout_constraintRight_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number" />
+
+    <!--清除按钮-->
+    <ImageView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_clear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:src="@mipmap/lib_user_round_gray_close"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number"
+        tools:visibility="visible" />
+
+    <!--限额-标题-->
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="34dp"
+        android:text="设置每日消费限额"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_phone_number" />
+
+    <!--限额-开关-->
+    <CheckBox
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_check"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_user_check_selector"
+        android:button="@android:color/transparent"
+        android:checked="false"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_title" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        tools:visibility="visible"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_title">
+
+    <!--限额-RMB符号-->
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="￥"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_value"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_value" />
+
+    <!--限额-编辑框-->
+    <EditText
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_value"
+        android:layout_width="0dp"
+        android:layout_height="26dp"
+        android:background="#00000000"
+        android:hint="请输入1~5000的整数"
+        android:inputType="number"
+        android:maxLength="5"
+        android:paddingLeft="3dp"
+        android:textColorHint="#B3999999"
+        android:textSize="12dp"
+        android:enabled="false"
+        android:textColor="#333333"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_symbol"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <!--编辑框底线-->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#1A333333"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_symbol"
+        app:layout_constraintRight_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_value"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_value" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <!--限额提示-->
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="* 赠送成功后，你可以随时在「我的卡包」修改亲情卡限额"
+        android:textColor="#999999"
+        android:textSize="11dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_write_money_limit_container" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

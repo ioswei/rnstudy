@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:background="#e1e1e1">
+
+    <!--用于高斯模糊背景容器，不可见-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_share_layout_blue_lock_partner_extract_gaussian_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="2:5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+<!--        <ImageView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:layout_marginStart="2dp"-->
+<!--            android:layout_marginEnd="2dp"-->
+<!--            android:contentDescription="@string/app_name"-->
+<!--            android:src="@mipmap/lib_share_ic_blue_cooperate_bg"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="#4DFFFFFF"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_share_layout_blue_lock_partner_extract_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="2:5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+<!--        <ImageView-->
+<!--            android:id="@id/lib_share_layout_blue_lock_partner_extract_bg"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="0dp"-->
+<!--            android:contentDescription="@string/app_name"-->
+<!--            android:src="@mipmap/lib_share_ic_blue_cooperate_bg"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+        <!--        <ImageView-->
+        <!--            android:id="@id/lib_share_layout_blue_lock_partner_extract_head_blue_text_bg_gaussian"-->
+        <!--            android:layout_width="0dp"-->
+        <!--            android:layout_height="0dp"-->
+        <!--            android:layout_marginStart="17dp"-->
+        <!--            app:layout_constraintDimensionRatio="354:201"-->
+        <!--            android:layout_marginEnd="17dp"-->
+        <!--            android:layout_marginTop="47dp"-->
+        <!--            android:src="@mipmap/lib_share_ic_blue_cooperate_head_bg"-->
+        <!--            app:layout_constraintEnd_toEndOf="parent"-->
+        <!--            app:layout_constraintStart_toStartOf="parent"-->
+        <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+
+<!--        <ImageView-->
+<!--            android:id="@id/lib_share_layout_blue_lock_partner_extract_head_blue_text_bg"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="0dp"-->
+<!--            android:layout_marginStart="17dp"-->
+<!--            android:layout_marginTop="45dp"-->
+<!--            android:layout_marginEnd="17dp"-->
+<!--            android:src="@mipmap/lib_share_ic_blue_cooperate_head_bg"-->
+<!--            app:layout_constraintDimensionRatio="354:201"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+
+<!--        &lt;!&ndash;中间的五角星背景&ndash;&gt;-->
+<!--        <ImageView-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="0dp"-->
+<!--            android:contentDescription="@string/app_name"-->
+<!--            android:src="@mipmap/lib_share_ic_blue_cooperate_small_bg"-->
+<!--            android:visibility="gone"-->
+<!--            app:layout_constraintBottom_toTopOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_area"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_head_blue_text_bg" />-->
+
+        <!--2个角色-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_share_layout_blue_lock_partner_extract_head"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:layout_marginBottom="20dp"
+            app:layout_constraintBottom_toTopOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_area"
+            app:layout_constraintDimensionRatio="290:211"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+
+            <ImageView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_image_left"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="@string/app_name"
+                android:scaleType="fitXY"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/lib_share_layout_blue_lock_partner_extract_image_right"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="#90e1e1e1" />
+
+
+            <ImageView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_image_right"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="@string/app_name"
+                android:scaleType="fitXY"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_image_left"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="#9000e100" />
+
+            <TextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_title_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="-2dp"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_image_left"
+                app:layout_constraintStart_toStartOf="@+id/lib_share_layout_blue_lock_partner_extract_image_left"
+                tools:Text="凪诚士郎" />
+
+
+            <TextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_title_right"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="-2dp"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_image_right"
+                app:layout_constraintStart_toStartOf="@+id/lib_share_layout_blue_lock_partner_extract_image_right"
+                tools:Text="御影玲王" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!--投票助力文案区域-->
+        <LinearLayout
+            android:id="@id/lib_share_layout_blue_lock_partner_extract_vote_area"
+            android:layout_width="0dp"
+            android:layout_height="107dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.63">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_vote_head_constraint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!--头像-->
+                <ImageView
+                    android:id="@id/lib_share_layout_blue_lock_partner_extract_vote_head"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:contentDescription="@string/app_name"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--用户名-->
+                <TextView
+                    android:id="@id/lib_share_layout_blue_lock_partner_extract_vote_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:text="小西撒打算大西"
+                    android:textColor="#CCFFFFFF"
+                    android:textSize="14sp"
+                    app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_head"
+                    app:layout_constraintStart_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_head"
+                    app:layout_constraintTop_toTopOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_head" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <!--为他投票-->
+                <TextView
+                    android:id="@id/lib_share_layout_blue_lock_partner_extract_for_him_vote"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="我为他们投过"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <com.sisyphe.framework.widget.BarlowFontTextView
+                    android:id="@id/lib_share_layout_blue_lock_partner_extract_for_him_vote_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:textColor="#FFEAFF00"
+                    android:textSize="24sp"
+                    app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_for_him_vote"
+                    app:layout_constraintStart_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_for_him_vote"
+                    app:typeFont="BOLD_ITALIC"
+                    tools:text="20" />
+
+
+                <TextView
+                    android:id="@id/lib_share_layout_blue_lock_partner_extract_for_him_vote_num_right"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:text="票！"
+                    android:textColor="#FFFFFF"
+                    app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_for_him_vote"
+                    app:layout_constraintStart_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_for_him_vote_num"
+                    app:layout_constraintTop_toTopOf="@+id/lib_share_layout_blue_lock_partner_extract_for_him_vote" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <!--打气-->
+            <TextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_for_him_encourage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="来为这组搭档投票助力吧!"
+                android:textColor="#FFFFFF"
+                android:textFontWeight="600"
+                android:textSize="20sp"
+                app:layout_constraintStart_toStartOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_head"
+                app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_for_him_vote" />
+
+
+        </LinearLayout>
+
+
+        <!--排名情况-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="21dp"
+            android:layout_marginEnd="30dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_area"
+            tools:background="#90e1e1e1">
+
+
+            <!--当前排名-->
+            <TextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_rank_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="当前人气"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_rank"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/lib_share_layout_blue_lock_partner_extract_rank" />
+
+
+            <com.sisyphe.framework.widget.BarlowFontTextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_rank"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginBottom="1dp"
+                android:textColor="#FF5785DE"
+                android:textSize="21sp"
+                app:layout_constraintStart_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_rank_title"
+                app:layout_constraintTop_toTopOf="parent"
+                app:typeFont="BOLD_ITALIC"
+                tools:text="NO.20" />
+
+
+            <!--当前票数-->
+            <TextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_vote_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="当前票数"
+                android:textColor="#FFFFFF"
+                app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_num"
+                app:layout_constraintStart_toStartOf="@+id/lib_share_layout_blue_lock_partner_extract_rank_title"
+                app:layout_constraintTop_toTopOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_num" />
+
+
+            <com.sisyphe.framework.widget.BarlowFontTextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_vote_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:textColor="#FF5785DE"
+                android:layout_marginTop="2dp"
+                android:textSize="21sp"
+                app:layout_constraintStart_toEndOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_title"
+                app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_rank"
+                app:typeFont="BOLD_ITALIC"
+                tools:text="19,987,638" />
+
+
+            <LinearLayout
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_rank_parent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_vote_title">
+
+                <include
+                    android:id="@id/lib_share_layout_blue_lock_partner_extract_rank_1"
+                    layout="@layout/lib_share_item_blue_cooperate_rank" />
+
+                <include
+                    android:id="@+id/lib_share_layout_blue_lock_partner_extract_rank_2"
+                    layout="@layout/lib_share_item_blue_cooperate_rank" />
+
+                <include
+                    android:id="@+id/lib_share_layout_blue_lock_partner_extract_rank_3"
+                    layout="@layout/lib_share_item_blue_cooperate_rank" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@id/lib_share_layout_blue_lock_partner_extract_bottom_title"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="-14dp"
+                android:gravity="center"
+                android:text="长按识别二维码为搭档投票助力"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_blue_lock_partner_extract_rank_parent" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <com.sisyphe.share.view.ShareBottomViewNew
+        android:id="@id/lib_share_poster_bottom_view"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:background="#FFFFFF"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_blue_lock_partner_extract_container" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.sisyphe.framework.widget.CollapsibleTextView
+        android:id="@id/lib_mirror_layout_campaign_store_view_introduction_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:lineSpacingMultiplier="1.2"
+        android:maxLines="3"
+        android:textColor="@android:color/black"
+        android:textSize="14sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="中国内地男歌手、原创音乐人。90年代中国摇滚领军人物，与窦唯、何勇并称为“魔岩三杰”。1993年发行首张个人专辑《一颗不肯媚俗的心中国内地男歌手、原创音乐人。90年代中国摇滚领军人物，与窦唯、何勇并称为“魔岩三杰”。1993年发行首张个人专辑《一颗不肯媚俗的" />
+
+    <TextView
+        android:id="@id/lib_mirror_layout_campaign_store_view_spread"
+        android:layout_width="44dp"
+        android:layout_height="wrap_content"
+        android:gravity="bottom|right"
+        android:textColor="#E79522"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_campaign_store_view_introduction_content"
+        tools:text="展开" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

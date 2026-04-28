@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="MissingDefaultResource">
+
+    <com.sisyphe.framework.widget.card.CardView
+        android:id="@id/lib_framework_book_list_card_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="-1dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="-1dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="@dimen/lib_framework_dimen_4"
+        app:cardElevation="6dp"
+        app:cardPreventCornerOverlap="false"
+        app:cardUseCompatPadding="false"
+        app:contentPadding="0dp"
+        app:endColor="#0Cf7f7f7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:startColor="#66C9C9C9" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_book_list_card_view_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="8dp"
+        android:padding="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@drawable/lib_framework_book_list_card_bg_white">
+
+        <ImageView
+            android:id="@id/lib_framework_book_list_card_view_cover_shadow"
+            android:layout_width="9dp"
+            android:layout_height="117dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="-3dp"
+            android:scaleType="fitXY"
+            android:src="@mipmap/lib_framework_book_list_card_shadow"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_book_list_card_view_cover"
+            app:layout_constraintStart_toEndOf="@id/lib_framework_book_list_card_view_cover"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_book_list_card_view_cover" />
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@id/lib_framework_book_list_card_view_cover"
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:background="@color/lib_framework_white"
+            android:scaleType="fitCenter"
+            android:src="@mipmap/lib_framework_pld_book_corner"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:super_stroke_color="#ffc0c0c0"
+            app:super_stroke_width="0.2dp" />
+
+        <TextView
+            android:id="@id/lib_framework_book_list_card_view_num"
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/lib_framework_book_list_card_book_bottom_bg"
+            android:gravity="center"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:text="...本"
+            android:textColor="#ccffffff"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_book_list_card_view_cover"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@id/lib_framework_book_list_card_view_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#D9000000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_book_list_card_view_cover"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_book_list_card_view_cover"
+            tools:text="标题标题标题标题标题标题标题标题标题标题标题题标题" />
+
+        <com.sisyphe.framework.widget.JustifyTextView
+            android:id="@id/lib_framework_book_list_card_view_describe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:ellipsize="end"
+            android:lineSpacingExtra="4dp"
+            android:lines="2"
+            android:maxLines="2"
+            android:textColor="#997A7A7A"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_book_list_card_view_title"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_book_list_card_view_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_book_list_card_view_title"
+            tools:text="副标题副标题副标,题副标题副标题副?标？题副标题副标题副标题副标题副题副标题副标题副标题副标题副" />
+
+
+        <com.sisyphe.framework.widget.InteractionSmallView
+            android:id="@id/lib_framework_book_list_card_view_interaction_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_book_list_card_view_cover"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_book_list_card_view_title"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

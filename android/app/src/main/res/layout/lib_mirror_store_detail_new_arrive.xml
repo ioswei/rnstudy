@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="@layout/lib_mirror_fragment_store_detail">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_mirror_fragment_store_detail_new_arrive_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:drawablePadding="20dp"
+        android:gravity="center"
+        android:text="新书上架"
+        android:textColor="@android:color/black"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_mirror_fragment_store_detail_new_arrive_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="最近到店上架的各类新书"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_new_arrive_title" />
+
+
+    <TextView
+        android:id="@id/lib_mirror_fragment_store_detail_new_arrive_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:drawableRight="@mipmap/lib_mirror_ic_store_right_arrow_small"
+        android:drawablePadding="4dp"
+        android:includeFontPadding="false"
+        android:text="查看更多"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_new_arrive_description" />
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_mirror_fragment_store_detail_new_arrive_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        app:heightWeight="460"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_new_arrive_more"
+        app:widthWeight="375">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_mirror_fragment_store_detail_new_arrive"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:bannerBottomMargin="15dp"
+            app:clipChildrenLeftMargin="25dp"
+            app:clipChildrenRightMargin="25dp"
+            app:isAutoPlay="false"
+            app:isClipChildrenMode="true"
+            app:isClipChildrenModeLessThree="true"
+            app:isHandLoop="true"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_new_arrive_description"
+            app:pointLeftRightPadding="5dp"
+            app:pointNormal="@drawable/lib_mirror_shape_store_detail_new_arrive_indicator_default"
+            app:pointSelect="@drawable/lib_mirror_shape_store_detail_new_arrive_indicator_select" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+
+</merge>

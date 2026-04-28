@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginRight="7dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@id/lib_market_adapter_search_history_list_background_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F0E6ED"
+            app:layout_constraintTop_toTopOf="parent"
+            app:super_radius="@dimen/lib_framework_dimen_8"
+            app:super_ratio="1" />
+
+
+        <TextView
+            android:id="@id/lib_market_adapter_search_history_list_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="@android:color/black"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="中世纪的中世纪的" />
+
+
+        <TextView
+            android:id="@id/lib_market_adapter_search_history_list_sub_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="1dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="@android:color/black"
+            android:textSize="11sp"
+            app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_search_history_list_background_view"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_search_history_list_title"
+            tools:text="中世纪的中世纪的" />
+
+        <TextView
+            android:id="@id/lib_market_adapter_search_history_list_book_count"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/lib_market_shape_corner_book_count_bg"
+            android:gravity="center"
+            android:maxLines="1"
+            android:minWidth="54dp"
+            android:singleLine="true"
+            android:textColor="@android:color/black"
+            android:textSize="11sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:text="共12本" />
+
+
+        <com.sisyphe.framework.view.BookStackView
+            android:id="@id/lib_market_adapter_search_history_list_book_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="12dp"
+            android:layout_marginBottom="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:layout_height="94dp"
+            tools:layout_width="86dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <ImageView
+        android:id="@id/lib_market_adapter_search_history_list_rank_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/lib_market_adapter_topic_ranking_list_rank_tag_one" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_search_history_list_rank_tag_number"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="4.5dp"
+        android:layout_marginBottom="5.5dp"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="13dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_search_history_list_rank_tag"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_search_history_list_rank_tag"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_search_history_list_rank_tag"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_search_history_list_rank_tag"
+        tools:text="1" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

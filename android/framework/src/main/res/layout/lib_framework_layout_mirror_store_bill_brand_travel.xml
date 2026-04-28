@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_travel_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/lib_framework_layout_mirror_store_bill_brand_travel_icon"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_travel_logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="32dp"
+        android:src="@mipmap/lib_framework_layout_mirror_store_bill_brand_travel_logo"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_travel_store_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#000000"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_mirror_store_bill_brand_travel_logo"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_mirror_store_bill_brand_travel_logo"
+        tools:text="上海世茂广场店" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_travel_address_icon"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_marginTop="2dp"
+        android:src="@drawable/lib_framework_layout_mirror_store_bill_brand_ic_address_three"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_mirror_store_bill_brand_travel_store_name"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_mirror_store_bill_brand_travel_store_address" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_travel_store_address"
+        android:layout_width="182dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="160dp"
+        android:textColor="#333333"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_mirror_store_bill_brand_travel_address_icon"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_mirror_store_bill_brand_travel_store_name"
+        tools:text="辛庄镇深特广场1号楼，永旺梦乐城158-2、247-2号商铺，158-3号商铺" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

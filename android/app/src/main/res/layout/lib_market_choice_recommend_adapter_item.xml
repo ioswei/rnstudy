@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_choice_recommend_adapter_item_layout"
+        android:layout_width="168dp"
+        android:layout_height="wrap_content"
+        app:heightWeight="199"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="168">
+
+        <ImageView
+            android:id="@id/lib_market_choice_recommend_adapter_item_bg_image_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/lib_market_index_item_choice_recommend_yellow"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="19dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="26dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_choice_recommend_adapter_item_layout"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_choice_recommend_adapter_item_layout"
+        app:layout_constraintRight_toRightOf="@id/lib_market_choice_recommend_adapter_item_layout"
+        app:layout_constraintTop_toTopOf="@id/lib_market_choice_recommend_adapter_item_layout">
+
+        <TextView
+            android:id="@id/lib_market_choice_recommend_adapter_item_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:drawableRight="@drawable/lib_market_svg_arrow_right_gray_size_18"
+            tools:text="标题"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            android:maxLines="1"
+            android:drawablePadding="5dp"
+            android:ellipsize="end"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_choice_recommend_adapter_item_sub_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            tools:text="西西弗专业编辑严选"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_choice_recommend_adapter_item_title" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:src="@drawable/lib_market_index_item_choice_recommend_over_shadow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_market_choice_recommend_adapter_item_image_other"
+            android:layout_width="123dp"
+            android:layout_height="wrap_content"
+            app:heightWeight="105"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:widthWeight="123"
+            android:visibility="visible">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_market_choice_recommend_adapter_item_other_image_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_market_font_sisyphe_pld"
+                app:riv_corner_radius_top_left="4dp"
+                app:riv_corner_radius_top_right="4dp"
+                app:layout_constraintRight_toRightOf="parent" />
+        </com.sisyphe.framework.view.MyRectangle>
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_market_choice_recommend_adapter_item_image_book"
+            android:layout_width="70dp"
+            android:layout_height="wrap_content"
+            app:heightWeight="105"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:widthWeight="70">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_market_choice_recommend_adapter_item_book_image_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/lib_framework_new_book_pld"
+                app:riv_corner_radius_top_left="4dp"
+                app:riv_corner_radius_top_right="4dp" />
+        </com.sisyphe.framework.view.MyRectangle>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

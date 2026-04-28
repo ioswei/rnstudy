@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_20"
+        android:layout_marginTop="@dimen/dimen_20"
+        android:layout_marginRight="@dimen/dimen_15">
+
+        <RelativeLayout
+            android:id="@+id/rl_province"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal">
+
+
+            <TextView
+                android:id="@+id/tv_province"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_select_province"
+                android:textColor="@color/color_000000_85"
+                android:textSize="@dimen/size_14" />
+
+            <View
+                android:id="@+id/view_province"
+                android:layout_width="12dp"
+                android:layout_height="3dp"
+                android:layout_below="@+id/tv_province"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/shape_bottom_red_indicator" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_city"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="@dimen/dimen_15"
+            android:layout_toRightOf="@+id/rl_province"
+            android:visibility="gone">
+
+
+            <TextView
+                android:id="@+id/tv_city"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="杭州市"
+                android:textColor="@color/color_000000_85"
+                android:textSize="@dimen/size_14" />
+
+            <View
+                android:id="@+id/view_city"
+                android:layout_width="12dp"
+                android:layout_height="3dp"
+                android:layout_below="@+id/tv_city"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/shape_bottom_red_indicator" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_area"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="@dimen/dimen_15"
+            android:layout_toRightOf="@+id/rl_city"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_area"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="西湖区"
+                android:textColor="@color/color_000000_85"
+                android:textSize="@dimen/size_14" />
+
+            <View
+                android:id="@+id/view_area"
+                android:layout_width="12dp"
+                android:layout_height="3dp"
+                android:layout_below="@+id/tv_area"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/shape_bottom_red_indicator" />
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_20"
+        android:layout_marginTop="@dimen/dimen_20"
+        android:layout_marginRight="@dimen/dimen_15" />
+</LinearLayout>

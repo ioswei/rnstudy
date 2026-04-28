@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_integral_lucky_draw_jackpot_item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_integral_lucky_draw_jackpot_item_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_2"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_shadow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="4.5dp"
+                app:hl_cornerRadius="4dp"
+                app:hl_shadowColor="#40000000"
+                app:hl_shadowHiddenTop="true"
+                app:hl_shadowLimit="4dp"
+                app:clickable="false"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.sisyphe.framework.view.MyRectangle
+                        android:id="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_user_integral_action_lucky_jackpot_bg"
+                        app:heightWeight="1"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:widthWeight="1">
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover_image"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/lib_user_integral_action_lucky_jackpot_pld"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:riv_corner_radius="4dp" />
+
+                    </com.sisyphe.framework.view.MyRectangle>
+
+                    <TextView
+                        android:id="@id/lib_user_integral_lucky_draw_jackpot_item_1_level"
+                        android:layout_width="47dp"
+                        android:layout_height="20dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:textColor="#C50000"
+                        android:textSize="10dp"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover"
+                        app:layout_constraintTop_toTopOf="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover"
+                        tools:background="@drawable/lib_user_ic_integral_award_one_bg"
+                        tools:text="一等奖" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_user_shape_prize_translucent"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover"
+                        app:layout_constraintRight_toRightOf="@id/lib_user_integral_lucky_draw_jackpot_item_1_cover">
+
+                        <TextView
+                            android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_value_desc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="22dp"
+                            android:gravity="center_vertical"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:text="共100台" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:src="@drawable/lib_user_integral_action_act_jackpot_arrow_more_white"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_value_desc"
+                            app:layout_constraintLeft_toRightOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_value_desc"
+                            app:layout_constraintTop_toTopOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_value_desc" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.lihang.ShadowLayout>
+
+            <TextView
+                android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="end"
+                android:gravity="center_horizontal"
+                android:maxLines="2"
+                android:minHeight="30dp"
+                android:text="iPhone"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_shadow"
+                app:layout_constraintRight_toRightOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_shadow"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_1_shadow" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_integral_lucky_draw_jackpot_item_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_integral_lucky_draw_jackpot_item_1"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_3"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_shadow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="4.5dp"
+                app:hl_cornerRadius="4dp"
+                app:hl_shadowColor="#40000000"
+                app:hl_shadowHiddenTop="true"
+                app:hl_shadowLimit="4dp"
+                app:clickable="false"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.sisyphe.framework.view.MyRectangle
+                        android:id="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_user_integral_action_lucky_jackpot_bg"
+                        app:heightWeight="1"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:widthWeight="1">
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover_image"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/lib_user_integral_action_lucky_jackpot_pld"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:riv_corner_radius="4dp" />
+
+                    </com.sisyphe.framework.view.MyRectangle>
+
+
+
+                    <TextView
+                        android:id="@id/lib_user_integral_lucky_draw_jackpot_item_2_level"
+                        android:layout_width="47dp"
+                        android:layout_height="20dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:textColor="#C50000"
+                        android:textSize="10dp"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover"
+                        app:layout_constraintTop_toTopOf="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover"
+                        tools:background="@drawable/lib_user_ic_integral_award_one_bg"
+                        tools:text="一等奖" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_user_shape_prize_translucent"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover"
+                        app:layout_constraintRight_toRightOf="@id/lib_user_integral_lucky_draw_jackpot_item_2_cover">
+
+                        <TextView
+                            android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_value_desc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="22dp"
+                            android:gravity="center_vertical"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:text="共100台" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:src="@drawable/lib_user_integral_action_act_jackpot_arrow_more_white"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_value_desc"
+                            app:layout_constraintLeft_toRightOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_value_desc"
+                            app:layout_constraintTop_toTopOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_value_desc" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.lihang.ShadowLayout>
+
+            <TextView
+                android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="end"
+                android:gravity="center_horizontal"
+                android:maxLines="2"
+                android:minHeight="30dp"
+                android:text="iPhone 13 pro max"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_shadow"
+                app:layout_constraintRight_toRightOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_shadow"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_2_shadow" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_integral_lucky_draw_jackpot_item_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_integral_lucky_draw_jackpot_item_2"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_shadow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="4.5dp"
+                app:hl_cornerRadius="4dp"
+                app:hl_shadowColor="#40000000"
+                app:hl_shadowHiddenTop="true"
+                app:hl_shadowLimit="4dp"
+                app:clickable="false"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.sisyphe.framework.view.MyRectangle
+                        android:id="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_user_integral_action_lucky_jackpot_bg"
+                        android:visibility="visible"
+                        app:heightWeight="1"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:widthWeight="1">
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover_image"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/lib_user_integral_action_lucky_jackpot_pld"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:riv_corner_radius="4dp" />
+
+                    </com.sisyphe.framework.view.MyRectangle>
+
+                    <TextView
+                        android:id="@id/lib_user_integral_lucky_draw_jackpot_item_3_level"
+                        android:layout_width="47dp"
+                        android:layout_height="20dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:textColor="#C50000"
+                        android:textSize="10dp"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover"
+                        app:layout_constraintTop_toTopOf="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover"
+                        tools:background="@drawable/lib_user_ic_integral_award_one_bg"
+                        tools:text="一等奖" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_user_shape_prize_translucent"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover"
+                        app:layout_constraintRight_toRightOf="@id/lib_user_integral_lucky_draw_jackpot_item_3_cover">
+
+                        <TextView
+                            android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_value_desc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="22dp"
+                            android:gravity="center_vertical"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:text="共100台" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:src="@drawable/lib_user_integral_action_act_jackpot_arrow_more_white"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_value_desc"
+                            app:layout_constraintLeft_toRightOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_value_desc"
+                            app:layout_constraintTop_toTopOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_value_desc" />
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.lihang.ShadowLayout>
+
+            <TextView
+                android:id="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:ellipsize="end"
+                android:gravity="center_horizontal"
+                android:maxLines="2"
+                android:minHeight="30dp"
+                android:text="iPhone 13 pro max"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_shadow"
+                app:layout_constraintRight_toRightOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_shadow"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_integral_lucky_draw_jackpot_item_3_shadow" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

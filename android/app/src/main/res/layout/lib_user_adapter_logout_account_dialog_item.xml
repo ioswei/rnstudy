@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/lib_framework_dimen_16"
+        android:paddingRight="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_8"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_logout_account_dialog_item_title_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_adapter_logout_account_dialog_item_desc"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <View
+                android:id="@id/lib_user_adapter_logout_account_dialog_item_title_ico"
+                android:layout_width="3dp"
+                android:layout_height="16dp"
+                android:background="#046626"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_user_adapter_logout_account_dialog_item_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_logout_account_dialog_item_title_ico"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_logout_account_dialog_item_title_ico"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_logout_account_dialog_item_title_ico"
+                app:typeFace="BOLD"
+                tools:text="资产类" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <View
+            android:id="@id/lib_user_adapter_logout_account_dialog_item_desc_ico"
+            android:layout_width="4dp"
+            android:layout_height="4dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/lib_user_shape_oval_orange"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_adapter_logout_account_dialog_item_title_layout"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_logout_account_dialog_item_desc" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_dialog_item_desc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_logout_account_dialog_item_desc_ico"
+            tools:text="该账号在西西弗的账号信息、身份信息、会员权益（线上+线下，该项将直接影响您的线下门店权益）" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

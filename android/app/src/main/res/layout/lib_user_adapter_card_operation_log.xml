@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="65dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:background="@color/lib_framework_white">
+
+    <View
+        android:id="@+id/lib_user_view_line"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:alpha="0.4"
+        android:background="#CCCCCC"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_15"
+        android:layout_marginRight="@dimen/lib_framework_dimen_15" />
+
+    <TextView
+        android:id="@+id/lib_user_activity_card_operation_log_left_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        tools:text="激活激活激活"
+        android:textSize="@dimen/lib_framework_font_14"
+        android:textColor="@color/lib_framework_black"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_activity_card_operation_log_right_name" />
+
+    <TextView
+        android:id="@+id/lib_user_activity_card_operation_log_right_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        tools:text="2021.11.20 12:31:24"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:paddingRight="@dimen/lib_framework_dimen_12"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_activity_card_operation_log_left_name"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

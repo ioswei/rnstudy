@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+
+    <com.sisyphe.share.view.bus.PosterHeaderView
+        android:id="@id/lib_share_layout_article_poster_top_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_share_layout_article_poster_content_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="370dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_article_poster_top_view">
+
+        <ImageView
+            android:id="@id/lib_share_layout_article_poster_background_image_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#80000000"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_layout_article_poster_background_image_view"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_layout_article_poster_background_image_view"
+            app:layout_constraintRight_toRightOf="@id/lib_share_layout_article_poster_background_image_view"
+            app:layout_constraintTop_toTopOf="@id/lib_share_layout_article_poster_background_image_view" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_share_layout_article_poster_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:textColor="@android:color/white"
+            android:textSize="22dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_share_layout_article_poster_description"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_layout_article_poster_description"
+            app:layout_constraintRight_toRightOf="@id/lib_share_layout_article_poster_description"
+            app:typeFace="BOLD"
+            tools:text="张若昀新剧" />
+
+        <TextView
+            android:id="@id/lib_share_layout_article_poster_description"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:alpha=".75"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@android:color/white"
+            android:textSize="13dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_share_layout_article_poster_category"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_layout_article_poster_category"
+            app:layout_constraintRight_toRightOf="@id/lib_share_layout_article_poster_category"
+            tools:text="这里，我们能看到朴实的百姓诉求这里，" />
+
+        <TextView
+            android:id="@id/lib_share_layout_article_poster_category"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:alpha=".75"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@android:color/white"
+            android:textSize="13dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_share_layout_article_poster_covers_container"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_layout_article_poster_covers_container"
+            app:layout_constraintRight_toRightOf="@id/lib_share_layout_article_poster_covers_container"
+            tools:text="领域经典-文学-亚非拉美" />
+
+        <com.sisyphe.share.view.bus.SerratedHorizontalView
+            android:id="@id/lib_share_layout_article_poster_covers_container"
+            android:layout_width="0dp"
+            android:layout_height="105dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginRight="24dp"
+            android:layout_marginBottom="40dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:background="#80FFFFFF" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.share.view.bus.PosterFooterView
+        android:id="@id/lib_share_layout_article_poster_bottom_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_article_poster_content_view" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

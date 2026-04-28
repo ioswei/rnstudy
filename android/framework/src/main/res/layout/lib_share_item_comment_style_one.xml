@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingTop="@dimen/lib_framework_dimen_10"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_10"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_share_item_comment_style_one_head"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/lib_framework_man"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_border_color="#FFE4E4E4"
+            app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+            app:riv_corner_radius="180dp" />
+
+        <TextView
+            android:id="@id/lib_share_item_comment_style_one_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_12"
+            android:paddingTop="@dimen/lib_framework_dimen_2"
+            android:paddingBottom="@dimen/lib_framework_dimen_2"
+            android:textSize="11dp"
+            android:textColor="#333333"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toRightOf="@id/lib_share_item_comment_style_one_head"
+            app:layout_constraintRight_toLeftOf="@+id/lib_comments_label"
+            app:layout_constraintTop_toTopOf="@id/lib_share_item_comment_style_one_head"
+            tools:text="我的名字叫顺溜" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/lib_comments_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="2dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_item_comment_style_one_name"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/lib_comments_label_editor_praise"
+                android:layout_width="wrap_content"
+                android:layout_height="15dp"
+                android:src="@mipmap/lib_framework_ic_comment_editor_praise"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/lib_comments_label_top"
+                tools:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/lib_comments_label_top"
+                android:layout_width="wrap_content"
+                android:layout_height="12dp"
+                android:src="@mipmap/lib_framework_ic_comment_top"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.sobot.chat.widget.EllipsizeTextView
+            android:id="@id/lib_share_item_comment_style_one_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lineHeight="22dp"
+            android:maxLines="5"
+            android:paddingTop="8dp"
+            android:textColor="#333333"
+            android:textSize="11dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_item_comment_style_one_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_item_comment_style_one_name"
+            tools:text="这里山路十八弯这里水路九连环这里山路十八弯，这里水路九连环。" />
+
+        <androidx.constraintlayout.widget.Group
+            android:id="@id/lib_share_item_comment_style_one_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            app:constraint_referenced_ids="lib_share_item_comment_style_one_time,
+            lib_share_item_comment_style_one_fabulous,
+            lib_share_item_comment_style_one_fabulous_num"
+            tools:ignore="UnknownId"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_share_item_comment_style_one_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+            android:gravity="left|center_vertical"
+            android:textColor="#999999"
+            android:textSize="10dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_item_comment_style_one_name"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_item_comment_style_one_content"
+            tools:text="2天前" />
+
+        <TextView
+            android:id="@+id/lib_share_item_comment_style_one_address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+            android:gravity="left|center_vertical"
+            android:textColor="#999999"
+            android:textSize="10dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_share_item_comment_style_one_time"
+            app:layout_constraintTop_toTopOf="@id/lib_share_item_comment_style_one_time"
+            tools:text="来自重庆" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@id/lib_share_item_comment_style_one_fabulous"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_item_comment_style_one_time"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_share_item_comment_style_one_time"
+            app:lottie_fileName="json/thumbs.json"
+            app:lottie_loop="false" />
+
+        <TextView
+            android:id="@id/lib_share_item_comment_style_one_fabulous_num"
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:layout_marginBottom="-2dp"
+            android:layout_marginRight="2dp"
+            android:gravity="center_vertical"
+            android:textColor="#C20000"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_item_comment_style_one_fabulous"
+            app:layout_constraintRight_toLeftOf="@id/lib_share_item_comment_style_one_fabulous"
+            tools:text="888" />
+
+        <TextView
+            android:id="@id/lib_share_item_comment_style_one_reply_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_font_12"
+            android:ellipsize="end"
+            android:gravity="left|center_vertical"
+            android:lineHeight="20dp"
+            android:maxLines="1"
+            android:paddingTop="@dimen/lib_framework_dimen_4"
+            android:textColor="#999999"
+            android:textSize="11dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_item_comment_style_one_time"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_item_comment_style_one_time"
+            tools:text="共123条回复"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

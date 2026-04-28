@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 门店控件 -->
+    <com.sisyphe.indoormap.view.IndoorStoreBarView
+        android:id="@id/lib_indoor_layout_indoor_pin_bottom_store_bar_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:elevation=".001dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:show_theme="collapsed" />
+
+    <TextView
+        android:id="@id/lib_indoor_layout_indoor_pin_bottom_search_bar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_indoor_layout_indoor_search_ic_input_view_collapsed_shape"
+        android:drawableLeft="@drawable/lib_indoor_layout_indoor_search_icon_collapsed"
+        android:drawablePadding="8dp"
+        android:elevation="4dp"
+        android:gravity="center_vertical"
+        android:hint="你想在这家店内找哪本书？"
+        android:maxLines="1"
+        android:paddingLeft="16dp"
+        android:singleLine="true"
+        android:textColor="#7A7A7A"
+        android:textColorHint="#7A7A7A"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_indoor_layout_indoor_pin_bottom_store_bar_view" />
+
+    <!-- 热词列表 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_indoor_layout_indoor_pin_bottom_hot_words_recycler_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:background="@android:color/white"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingLeft="16dp"
+        android:paddingTop="56dp"
+        android:paddingRight="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_indoor_layout_indoor_pin_bottom_search_bar"
+        tools:background="@android:color/holo_red_dark" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

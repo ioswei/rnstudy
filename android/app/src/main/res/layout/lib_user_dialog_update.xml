@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/lib_user_fragment_dialog_update_close_button"
+        android:layout_width="@dimen/lib_framework_dimen_26"
+        android:layout_height="44dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/lib_user_ic_dialog_update_close"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_update_close_button"
+        app:st_backgroundColor="@color/lib_framework_white"
+        app:st_radius="@dimen/lib_framework_dimen_12" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_user_dialog_update_top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@drawable/lib_user_ic_dialog_update_top"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_update_close_button"
+        app:super_ratio="0.5" />
+
+    <TextView
+        android:id="@+id/lib_user_fragment_dialog_update_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:text="发现新版本"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_20"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_update_top" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_user_fragment_dialog_update_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:paddingLeft="@dimen/lib_framework_dimen_8"
+        android:paddingTop="@dimen/lib_framework_dimen_2"
+        android:paddingRight="@dimen/lib_framework_dimen_8"
+        android:paddingBottom="@dimen/lib_framework_dimen_2"
+        android:textColor="#004F23"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_fragment_dialog_update_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_fragment_dialog_update_title"
+        app:layout_constraintTop_toTopOf="@id/lib_user_fragment_dialog_update_title"
+        app:st_backgroundColor="#F2F7F4"
+        app:st_radiusHalfHeightEnable="true"
+        app:st_strokeColor="#046626"
+        app:st_strokeWidth="0.5dp"
+        tools:text="1.0.1" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:paddingTop="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_16"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_fragment_dialog_update_container"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_fragment_dialog_update_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_update_version">
+
+        <TextView
+            android:id="@id/lib_user_fragment_dialog_update_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="8dp"
+            android:textColor="#333333"
+            android:textSize="14dp"
+            tools:text="1、优化微信绑定和解绑功能，新增通过新浪微博一键登录；\n2、新增惜福阅历打卡功能；" />
+
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_fragment_dialog_update_container"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <TextView
+            android:id="@id/lib_user_fragment_dialog_update_sure_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_user_shape_orange"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text="立即升级"
+            android:textColor="@android:color/white"
+            android:textSize="14dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_fragment_dialog_update_install_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_user_shape_orange"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text="安装"
+            android:textColor="@android:color/white"
+            android:textSize="14dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ProgressBar
+            android:id="@id/lib_user_fragment_dialog_update_progress_bar"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:indeterminate="true"
+            android:indeterminateTint="#046626"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

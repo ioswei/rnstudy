@@ -1,0 +1,126 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="63dp"
+    android:height="96dp"
+    android:viewportWidth="63"
+    android:viewportHeight="96">
+    <path
+        android:pathData="M4.5,0L58.4381,0C60.9233,0 62.9381,2.0147 62.9381,4.5L62.9381,90.7875C62.9381,93.2728 60.9233,95.2875 58.4381,95.2875L4.5,95.2875C2.0147,95.2875 -0,93.2728 -0,90.7875L-0,4.5C-0,2.0147 2.0147,0 4.5,0Z"
+        android:strokeWidth="1"
+        android:fillColor="#F6F6F6"
+        android:fillType="evenOdd"
+        android:strokeColor="#00000000" />
+    <path
+        android:pathData="M31.6919,27L12.899,27C12.4045,27 12,27.4031 12,27.8961L12,40.81C12,41.3029 12.4045,41.7063 12.899,41.7063L19.9626,41.7063L25.115,44.9968C25.5531,45.2766 26.1351,45.1483 26.4148,44.7102C26.5115,44.5589 26.5628,44.3832 26.5628,44.2036L26.5628,41.7063L26.5628,41.7063L31.6919,41.7063C32.1862,41.7063 32.5907,41.3029 32.5907,40.81L32.5907,27.8961C32.5907,27.4031 32.1862,27 31.6919,27Z"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M27.2215,34.5201C27.2215,34.782 27.0086,34.9944 26.7458,34.9944C26.4832,34.9944 26.2703,34.782 26.2703,34.5201C26.2703,34.2583 26.4832,34.0459 26.7458,34.0459C27.0086,34.0459 27.2215,34.2583 27.2215,34.5201"
+        android:strokeAlpha="0.32"
+        android:strokeWidth="1"
+        android:fillColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:strokeColor="#00000000"
+        android:fillAlpha="0.32" />
+    <path
+        android:pathData="M22.7709,34.5201C22.7709,34.782 22.558,34.9944 22.2954,34.9944C22.0328,34.9944 21.8197,34.782 21.8197,34.5201C21.8197,34.2583 22.0328,34.0459 22.2954,34.0459C22.558,34.0459 22.7709,34.2583 22.7709,34.5201"
+        android:strokeAlpha="0.32"
+        android:strokeWidth="1"
+        android:fillColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:strokeColor="#00000000"
+        android:fillAlpha="0.32" />
+    <path
+        android:pathData="M18.3204,34.5201C18.3204,34.782 18.1075,34.9944 17.8449,34.9944C17.5823,34.9944 17.3692,34.782 17.3692,34.5201C17.3692,34.2583 17.5823,34.0459 17.8449,34.0459C18.1075,34.0459 18.3204,34.2583 18.3204,34.5201"
+        android:strokeAlpha="0.32"
+        android:strokeWidth="1"
+        android:fillColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:strokeColor="#00000000"
+        android:fillAlpha="0.32" />
+    <path
+        android:pathData="M34.5807,47.4466L29.6512,56.463"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M28.8469,58.007L27.3589,60.7286"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M49.6112,46.2658C39.5008,41.7926 35.4062,45.5612 35.4062,45.5612C33.3451,42.7159 28.294,43.7121 28.294,43.7121"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.564705882"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M38.4615,66.6658L49.6113,46.2658"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M23.6645,46.093L15.7016,60.4738C15.7016,60.4738 23.8463,59.4504 25.4843,64.0936C25.4843,64.0936 27.9268,60.8847 38.4615,66.6658"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M23.4234,64.1421l-9.8149,-2.8003l5.0978,-8.9985"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M50.3571,47.3524l1.6429,0.3351l0,-0.0121l-11.6711,21.3246l-13.0399,-3.7814"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M19.6466,50.6831L20.9215,48.4329"
+        android:strokeAlpha="0.32"
+        android:strokeLineJoin="round"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#9F9FA0"
+        android:fillType="evenOdd"
+        android:fillAlpha="0.32"
+        android:strokeLineCap="round" />
+</vector>

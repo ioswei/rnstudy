@@ -1,0 +1,222 @@
+[versions]
+agp = "8.6.1"
+appcompat = "1.7.0"
+dkplayer = "3.3.7"
+media3 = "1.4.1"
+material = "1.12.0"
+compose-materia = "1.7.5"
+compose-materia3 = "1.3.1"
+compose-foundation = "1.7.5"
+google-accompanist = "0.36.0"
+cardview = "1.0.0"
+kotlin = "2.0.21"
+ksp = "2.0.21-1.0.26"
+coroutines = "1.9.0"
+core-ktx = "1.13.1"
+totoro = "0.2.0"
+activity-ktx = "1.9.3"
+fragment-ktx = "1.8.5"
+serialization = "1.7.3"
+lifecycle-ktx = "2.8.7"
+constraintlayout = "2.2.0"
+room = "2.6.1"
+arouter = "1.0.3"
+arouter-compiler = "1.0.3"
+activity-compose = "1.9.3"
+constraintlayoutCompose = "1.1.0"
+compose = "1.7.5"
+hilt = "2.52"
+multidex = "2.0.1"
+eventbus = "3.3.1"
+coordinatorlayout = "1.2.0"
+okhttp = "4.12.0"
+retrofit = "2.11.0"
+retrofit-serialization = "1.0.0"
+sensors-gradle-plugin = "4.0.1"
+sensors = "6.8.2"
+alipay = "15.8.17"
+aliyun = "2.9.19"
+getui = "3.3.5.0"
+getui-oneid = "1.0.0.0"
+getui-core = "3.2.13.0"
+# 华为推送厂商包
+getui-huawei = "3.1.2"
+# 荣耀推送厂商包
+getui-honor = "3.6.0"
+honor-mcs = "7.0.61.303"
+# 小米推送厂商包
+getui-xiaomi = "3.3.3"
+# 魅族推送厂商包
+getui-meizu = "3.2.4"
+# vivo推送厂商包
+getui-vivo = "3.1.3"
+# oppo推送厂商包
+getui-oppo = "3.4.0"
+# 其他推送厂商包（坚果、索尼、海信）
+getui-other = "3.0.3"
+# 华为hms
+huawei-hms = "6.11.0.300"
+coil = "3.0.0"
+lottie = "5.2.0"
+#lottie = "6.5.2"
+palette = "1.0.0"
+#guava = "33.3.1-android"
+gaea = "0.2.1-SNAPSHOT"
+gaeaCompiler = "0.2.1-SNAPSHOT"
+
+#gaea = "0.1.0"
+#gaeaCompiler = "0.1.0"
+
+sisypheDoraemon = "0.2.0-SNAPSHOT"
+
+refreshVertical = "2.1.1"
+horizontalRefreshLayout = "v0.1.2"
+
+ucksiege = "v3.11.2"
+
+lego = "0.7.0-20250328.065257-5"
+
+troy = "0.0.1"
+poseidon = "0.0.1"
+activity = "1.9.3"
+junit = "4.14-SNAPSHOT"
+webView = "0.1.0"
+jsRegister = "0.2.0-SNAPSHOT"
+jsCompiler = "0.2.0-SNAPSHOT"
+bugly = "4.1.9.3"
+buglyPro = "4.4.2.4"
+amapXdmap = "9.8.3"
+amapSearch = "9.7.1"
+geetestOneLogin = "2.9.5"
+geetestSensebot = "4.4.2.1"
+composeMarkdown = "0.5.4"
+processPhoenix = "3.0.0"
+
+[libraries]
+dkplayer-java = { module = "xyz.doikki.android.dkplayer:dkplayer-java", version.ref = "dkplayer" }
+dkplayer-ui = { module = "xyz.doikki.android.dkplayer:dkplayer-ui", version.ref = "dkplayer" }
+dkplayer-ijk = { module = "xyz.doikki.android.dkplayer:player-ijk", version.ref = "dkplayer" }
+dkplayer-cache = { module = "xyz.doikki.android.dkplayer:videocache", version.ref = "dkplayer" }
+
+media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "media3" }
+media3-exoplayer-dash = { module = "androidx.media3:media3-exoplayer-dash", version.ref = "media3" }
+media3-ui = { module = "androidx.media3:media3-ui", version.ref = "media3" }
+media3-common = { module = "androidx.media3:media3-common", version.ref = "media3" }
+media3-session = { module = "androidx.media3:media3-session", version.ref = "media3" }
+
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
+kotlin-stdlib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib", version.ref = "kotlin" }
+kotlin-reflect = { group = "org.jetbrains.kotlin", name = "kotlin-reflect", version.ref = "kotlin" }
+coroutines-jdk8 = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-jdk8", version.ref = "coroutines" }
+coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "core-ktx" }
+totoro = { group = "com.totoro", name = "totoro", version.ref = "totoro" }
+totoro-compiler = { group = "com.totoro", name = "compiler", version.ref = "totoro" }
+activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activity-ktx" }
+fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragment-ktx" }
+serialization = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "serialization" }
+viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycle-ktx" }
+livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycle-ktx" }
+lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle-ktx" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+arouter = { group = "com.github.jadepeakpoet.ARouter", name = "arouter-api", version.ref = "arouter" }
+arouter-compiler = { group = "com.github.jadepeakpoet.ARouter", name = "arouter-compiler", version.ref = "arouter-compiler" }
+activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity-compose" }
+constraintlayout-compose = { group = "androidx.constraintlayout", name = "constraintlayout-compose", version.ref = "constraintlayoutCompose" }
+compose-ui = { group = "androidx.compose.ui", name = "ui", version.ref = "compose" }
+ui-android = { group = "androidx.compose.ui", name = "ui-android", version.ref = "compose" }
+compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics-android", version.ref = "compose" }
+compose-material = { group = "androidx.compose.material", name = "material", version.ref = "compose-materia" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "compose-materia3" }
+compose-foundation = { group = "androidx.compose.foundation", name = "foundation", version.ref = "compose-foundation" }
+google-accompanist = { group = "com.google.accompanist", name = "accompanist-systemuicontroller", version.ref = "google-accompanist" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling", version.ref = "compose" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview", version.ref = "compose" }
+hilt = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hilt-compiler = { group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "hilt" }
+multidex = { group = "androidx.multidex", name = "multidex", version.ref = "multidex" }
+eventbus = { group = "org.greenrobot", name = "eventbus", version.ref = "eventbus" }
+coordinatorlayout = { group = "androidx.coordinatorlayout", name = "coordinatorlayout", version.ref = "coordinatorlayout" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+okhttp-logging = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-serialization = { group = "com.jakewharton.retrofit", name = "retrofit2-kotlinx-serialization-converter", version.ref = "retrofit-serialization" }
+compose-runtime = { group = "androidx.compose.runtime", name = "runtime", version.ref = "compose" }
+compose-runtime-livedata = { group = "androidx.compose.runtime", name = "runtime-livedata", version.ref = "compose" }
+sensors = { group = "com.sensorsdata.analytics.android", name = "SensorsAnalyticsSDK", version.ref = "sensors" }
+process-phoenix = { group = "com.jakewharton", name = "process-phoenix", version.ref = "processPhoenix" }
+
+alipay = { group = "com.alipay.sdk", name = "alipaysdk-android", version.ref = "alipay" }
+aliyun = { group = "com.aliyun.dpa", name = "oss-android-sdk", version.ref = "aliyun" }
+getui = { group = "com.getui", name = "gtsdk", version.ref = "getui" }
+getui-oneid = { group = "com.getui", name = "oneid", version.ref = "getui-oneid" }
+getui-core = { group = "com.getui", name = "gtc", version.ref = "getui-core" }
+getui-huawei = { group = "com.getui.opt", name = "hwp", version.ref = "getui-huawei" }
+getui-honor = { group = "com.getui.opt", name = "honor", version.ref = "getui-honor" }
+honor-mcs = { group = "com.hihonor.mcs", name = "push", version.ref = "honor-mcs" }
+getui-xiaomi = { group = "com.getui.opt", name = "xmp", version.ref = "getui-xiaomi" }
+getui-meizu = { group = "com.getui.opt", name = "mzp", version.ref = "getui-meizu" }
+getui-vivo = { group = "com.assist-v3", name = "vivo", version.ref = "getui-vivo" }
+getui-oppo = { group = "com.assist-v3", name = "oppo", version.ref = "getui-oppo" }
+getui-other = { group = "com.getui.opt", name = "ups", version.ref = "getui-other" }
+huawei-hms = { group = "com.huawei.hms", name = "push", version.ref = "huawei-hms" }
+coil-compose = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil" }
+coil-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coil" }
+coil-gif = { group = "io.coil-kt.coil3", name = "coil-gif", version.ref = "coil" }
+lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottie" }
+lottie-compose = { group = "com.airbnb.android", name = "lottie-compose", version.ref = "lottie" }
+palette = { group = "androidx.palette", name = "palette-ktx", version.ref = "palette" }
+#guava = { group = "com.google.guava", name = "guava", version.ref = "guava" }
+
+gaea = { group = "com.gaea", name = "gaea", version.ref = "gaea" }
+gaea-compiler = { group = "com.gaea", name = "compiler", version.ref = "gaeaCompiler" }
+
+sisyphe-doraemon = { group = "com.pocket", name = "doraemon", version.ref = "sisypheDoraemon" }
+
+refresh-vertical = { group = "io.github.scwang90", name = "refresh-layout-kernel", version.ref = "refreshVertical" }
+horizontal-refresh-layout = { group = "xiao.free.horizontalrefreshlayout", name = "lib", version.ref = "horizontalRefreshLayout" }
+
+ucksiege-pictureselector = { group = "io.github.lucksiege", name = "pictureselector", version.ref = "ucksiege" }
+ucksiege-compress = { group = "io.github.lucksiege", name = "compress", version.ref = "ucksiege" }
+ucksiege-ucrop = { group = "io.github.lucksiege", name = "ucrop", version.ref = "ucksiege" }
+ucksiege-camerax = { group = "io.github.lucksiege", name = "camerax", version.ref = "ucksiege" }
+
+lego = { group = "com.lego", name = "lego", version.ref = "lego" }
+
+troy = { group = "com.troy", name = "troy", version.ref = "troy" }
+poseidon = { group = "com.poseidon", name = "poseidon", version.ref = "poseidon" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+web-view = { group = "com.sisyphe", name = "webview", version.ref = "webView" }
+js-register = { group = "com.js.register", name = "js-register", version.ref = "jsRegister" }
+js-compiler = { group = "com.js.register", name = "compiler", version.ref = "jsCompiler" }
+
+bugly = { group = "com.tencent.bugly", name = "crashreport", version.ref = "bugly" }
+bugly-pro = { group = "com.tencent.bugly", name = "bugly-pro", version.ref = "buglyPro" }
+
+amap-xdmap = { group = "com.amap.api", name = "3dmap", version.ref = "amapXdmap" }
+amap-search = { group = "com.amap.api", name = "search", version.ref = "amapSearch" }
+
+geetest-oneLogin = { group = "com.geetest.android", name = "onelogin", version.ref = "geetestOneLogin" }
+geetest-sensebot = { group = "com.geetest.sensebot", name = "sensebot", version.ref = "geetestSensebot" }
+
+compose-markdown = { group = "com.github.jeziellago", name = "compose-markdown", version.ref = "composeMarkdown" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+sensors-gradle-plugin = { id = "com.sensorsdata.analytics.android", version.ref = "sensors-gradle-plugin" }
+jetbrainsKotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+room = { id = "androidx.room", version.ref = "room" }

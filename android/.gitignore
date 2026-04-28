@@ -1,0 +1,14 @@
+.gradle
+.idea
+.kotlin
+gradlew
+gradlew.bat
+/local.properties
+*.iml
+build
+/captures
+arouter
+/.cxx
+/package-lock.json
+node_modules
+package-lock.json

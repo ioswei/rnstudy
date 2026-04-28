@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:id="@id/lib_share_layout_activity_poster_image"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="h,1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="#e1e1e1" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_share_layout_block_buster_poster_user_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_activity_poster_image">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_share_layout_block_buster_poster_head"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@mipmap/gt3logogray" />
+
+        <TextView
+            android:id="@id/lib_share_layout_block_buster_poster_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textColor="#000000"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/lib_share_layout_block_buster_poster_head"
+            app:layout_constraintTop_toTopOf="@+id/lib_share_layout_block_buster_poster_head"
+            tools:text="小西驴" />
+
+        <TextView
+            android:id="@id/lib_share_layout_block_buster_poster_sub_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="推荐了一件好物"
+            android:textColor="#999999"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_block_buster_poster_head"
+            app:layout_constraintStart_toStartOf="@+id/lib_share_layout_block_buster_poster_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_block_buster_poster_title" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_share_layout_block_buster_poster_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="16dp"
+        android:maxLines="2"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_block_buster_poster_user_info"
+        tools:text="看见敦煌" />
+
+    <View
+        android:id="@id/lib_share_layout_poster_footer_type_null_space"
+        android:layout_width="match_parent"
+        android:layout_height="16dp"
+        android:layout_marginTop="20dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_block_buster_poster_content" />
+
+    <View
+        android:id="@id/lib_share_layout_poster_footer_type_bottom_line"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="18dp"
+        android:background="#E6E6E6"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_poster_footer_type_null_space" />
+
+    <com.sisyphe.share.view.bus.PosterBlockbusterFooterView
+        android:id="@id/lib_share_layout_activity_poster_bottom_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_poster_footer_type_bottom_line" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_view_share_book_extract_comment_root"
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_share_theme_no_book_poster_bg"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="@dimen/lib_framework_dimen_0"
+            android:scaleType="centerCrop"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toTopOf="@id/lib_share_theme_no_book_poster_bg_bottom"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_share_theme_no_book_poster_bg_bottom"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="@dimen/lib_framework_dimen_0"
+            android:background="@android:color/white"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_qr"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_share_book_extract_comment_qr"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_view_share_book_extract_comment_qr"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_qr"
+            tools:visibility="visible" />
+
+        <!-- 背景封面 -->
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/lib_framework_share_cover_image"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_view_share_book_extract_comment_qr"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:riv_corner_radius_top_left="8dp"
+            app:riv_corner_radius_top_right="8dp" />
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_framework_view_share_book_extract_comment_top_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginBottom="-20dp"
+            android:adjustViewBounds="true"
+            android:background="#757575"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_book_bar"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_user_bar"
+            app:riv_corner_radius_top_left="8dp"
+            app:riv_corner_radius_top_right="8dp"
+            app:riv_mutate_background="true" />
+
+        <View
+            android:id="@id/lib_framework_view_share_book_extract_comment_bottom_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#424242"
+            android:paddingBottom="16dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_view_share_book_extract_comment_qr"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_book_bar" />
+
+        <!-- 内容部分 -->
+        <!--头像、昵称、分享文案及时间-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_framework_view_share_book_extract_comment_user_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.view.UserHeadView
+                android:id="@id/lib_framework_view_share_book_extract_comment_user_bar_avatar"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="15dp"
+                android:src="@drawable/lib_framework_man"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#FFFFFF"
+                android:textSize="14dp"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@id/lib_framework_view_share_book_extract_comment_user_bar_icon"
+                app:layout_constraintHorizontal_bias="0"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintStart_toEndOf="@id/lib_framework_view_share_book_extract_comment_user_bar_avatar"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_user_bar_avatar"
+                tools:text="Nolenolenz Nolenolenz " />
+
+            <com.sisyphe.framework.view.UserIdentityView
+                android:id="@id/lib_framework_view_share_book_extract_comment_user_bar_icon"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="@dimen/lib_framework_font_12"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                app:layout_constraintLeft_toRightOf="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                app:layout_constraintRight_toLeftOf="@id/lib_framework_view_share_book_extract_comment_user_bar_title"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                tools:background="@android:color/holo_green_dark"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_user_bar_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="发布了书评"
+                android:textColor="#FFFFFF"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/lib_framework_view_share_book_extract_comment_user_bar_icon"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_user_bar_avatar" />
+
+            <TextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_user_bar_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:textColor="#99FFFFFF"
+                android:textSize="10dp"
+                app:layout_constraintStart_toStartOf="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_user_bar_name"
+                tools:text="2022-11-12" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:id="@id/lib_framework_view_share_book_extract_comment_user_bar_div"
+            android:layout_width="0dp"
+            android:layout_height="1.3dp"
+            android:background="@drawable/lib_share_shape_white_dotted_line"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_user_bar" />
+
+        <!--书籍信息-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_framework_view_share_book_extract_comment_book_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="1dp"
+            android:paddingEnd="5dp"
+            android:paddingBottom="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_user_bar_div">
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_framework_view_share_book_extract_comment_book_rectangle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:hl_cornerRadius="2dp"
+                app:hl_shadowColor="#33000000"
+                app:hl_shadowLimit="14dp"
+                app:hl_shadowOffsetX="0dp"
+                app:hl_shadowOffsetY="5dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.sisyphe.framework.view.MyRectangle
+                    android:layout_width="118dp"
+                    android:layout_height="175dp"
+                    app:heightWeight="175"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:widthWeight="118">
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/lib_framework_shape_white_radius_4"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_book_cover"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_share_book_extract_comment_book_cover"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_view_share_book_extract_comment_book_cover"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_book_cover" />
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@id/lib_framework_view_share_book_extract_comment_book_cover"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:scaleType="fitCenter"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:riv_corner_radius="2dp"
+                        tools:src="@mipmap/lib_framework_new_book_pld" />
+
+                </com.sisyphe.framework.view.MyRectangle>
+            </com.lihang.ShadowLayout>
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_book_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-6dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="3dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textColor="#FFFFFF"
+                android:textSize="19dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_framework_view_share_book_extract_comment_book_author"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/lib_framework_view_share_book_extract_comment_book_rectangle"
+                app:typeFace="BOLD"
+                tools:text="罗马传" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_book_author"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-6dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="16dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#FFFFFF"
+                android:textSize="11dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_framework_view_share_book_extract_comment_book_press"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/lib_framework_view_share_book_extract_comment_book_rectangle"
+                tools:text="[英]柯律格 ,[中]柯律格克" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_book_press"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-6dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="18dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#FFFFFF"
+                android:textSize="11dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_book_rectangle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/lib_framework_view_share_book_extract_comment_book_rectangle"
+                tools:text="天津人民出版社" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--书摘部分-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_framework_view_share_book_extract_comment_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="156dp"
+            android:paddingStart="16dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_book_bar">
+
+            <TextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_container_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.02"
+                android:lineSpacingExtra="2dp"
+                android:textColor="#FFFFFF"
+                android:textSize="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="无人问津的角落" />
+
+            <TextView
+                android:id="@id/lib_framework_view_share_book_extract_comment_container_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:letterSpacing="0.02"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#FFFFFF"
+                android:textSize="12dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_container_title"
+                tools:ignore="UnknownId"
+                tools:text="抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过抑郁的最大限制。抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过。\n抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过抑郁的最大限制。抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过。\n抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过抑郁的最大限制。抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过。" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--内容边框-->
+        <View
+            android:id="@id/lib_framework_view_share_book_extract_comment_digest_stroke"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_framework_share_shape_stroke_default"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_book_extract_comment_container"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_book_extract_comment_user_bar" />
+
+        <!-- 底标二维码 -->
+        <com.sisyphe.share.view.ShareBottomView
+            android:id="@id/lib_framework_view_share_book_extract_comment_qr"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:background="@drawable/lib_framework_shape_bottom_white_corner8"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_cover_image"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_share_cover_image"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_book_extract_comment_container" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp">
+
+    <TextView
+        android:id="@id/lib_order_adapter_flex_discount_detail_view_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#333333"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_marginRight="6dp"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_flex_discount_detail_view_price_symbol"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="满20减2" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_flex_discount_detail_view_price_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:gravity="bottom"
+        android:text="-¥"
+        android:textColor="#7A7A7A"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_flex_discount_detail_view_price"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_flex_discount_detail_view_price"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_flex_discount_detail_view_price" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_flex_discount_detail_view_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_flex_discount_detail_view_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_flex_discount_detail_view_title"
+        tools:text="2.00" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+    <!--运营广告位-->
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_activity_product_detail_with_book_operate_ad_rectangle"
+        android:layout_width="match_parent"
+        android:layout_height="122dp"
+        app:heightWeight="122"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:widthWeight="343">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_activity_product_detail_with_book_operate_ad_conver"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/lib_framework_banner_pld_rectangle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="4dp"/>
+    </com.sisyphe.framework.view.MyRectangle>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

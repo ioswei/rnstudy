@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="16dp"
+    android:layout_marginRight="16dp"
+    android:background="@drawable/lib_im_shape_shop_layout_bg"
+    android:paddingLeft="16dp"
+    android:paddingTop="16dp"
+    android:paddingBottom="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_im_shop_item_address_tv_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_im_shop_item_line"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_im_shop_item_address_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="8dp"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:lines="1"
+            android:maxLines="1"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="重庆三峡广场店" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_im_shop_item_phone_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:drawableLeft="@drawable/lib_im_ic_phone"
+        android:drawablePadding="4dp"
+        android:text="联系电话：023-245567456"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_shop_item_address_tv_view" />
+
+    <ImageView
+        android:id="@id/lib_im_shop_item_address_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="2dp"
+        android:src="@drawable/lib_im_ic_location"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_im_shop_item_address_detail" />
+
+    <TextView
+        android:id="@id/lib_im_shop_item_address_detail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginRight="8dp"
+        android:ellipsize="end"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_im_shop_item_address_icon"
+        app:layout_constraintRight_toLeftOf="@id/lib_im_shop_item_line"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_shop_item_phone_number"
+        tools:text="地址：重庆市沙坪坝区小新街29号三峡广场新世纪百货（煌华新纪元）负1层 023-65466822" />
+
+    <View
+        android:id="@id/lib_im_shop_item_line"
+        android:layout_width="1px"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="4dp"
+        android:background="#E6E6E6"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_im_shop_item_nav_img"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_im_shop_item_nav_img"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_20"
+        android:src="@drawable/lib_im_nav_icon"
+        app:layout_constraintBottom_toTopOf="@id/lib_im_shop_item_nav_str"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@id/lib_im_adapter_shop_list_item_distance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="@id/lib_im_shop_item_nav_img"
+        app:layout_constraintRight_toRightOf="@id/lib_im_shop_item_nav_img"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_shop_item_nav_img"
+        tools:text="4.37km"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_im_shop_item_nav_str"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:text="距离最近"
+        android:textColor="@color/lib_framework_theme_color"
+        android:textSize="@dimen/lib_framework_dimen_9"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_im_shop_item_nav_img"
+        app:layout_constraintRight_toRightOf="@id/lib_im_shop_item_nav_img"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_adapter_shop_list_item_distance"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

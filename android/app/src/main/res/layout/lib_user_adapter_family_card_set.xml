@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp">
+
+    <com.google.android.flexbox.FlexboxLayout
+        android:id="@id/lib_user_adapter_family_card_set_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:dividerDrawable="@drawable/lib_user_shape_flexbox_divider_8"
+        app:flexDirection="row"
+        app:flexWrap="wrap"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:showDivider="middle"
+        app:showDividerHorizontal="middle">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_modify_password"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_ic_modify_password"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="修改密码"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_limit"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_ic_modify_password"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="修改每日消费限额"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_logoff"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_svg_logoff"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="注销"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_records"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_ic_records"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="操作记录查询"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_forget_password"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_ic_forget_password"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="忘记密码"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_loss"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:id="@id/lib_user_adapter_family_card_set_loss_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_ic_loss"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="挂失"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_family_card_set_unbind"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_framework_shape_radius_white_4"
+            tools:layout_flexBasisPercent="48%">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/lib_user_ic_unbind"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="解除绑定"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </com.google.android.flexbox.FlexboxLayout>
+
+<!--    <TextView-->
+<!--        android:id="@id/lib_user_adapter_family_card_set_fold"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:drawableRight="@drawable/lib_framework_selector_fold_gray"-->
+<!--        android:drawablePadding="6dp"-->
+<!--        android:gravity="center"-->
+<!--        android:text="更多功能"-->
+<!--        android:textColor="#333333"-->
+<!--        android:textSize="12dp"-->
+<!--        android:visibility="gone"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_family_card_set_container" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

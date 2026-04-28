@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingRight="1dp">
+
+    <com.lihang.ShadowLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:clickable="false"
+        app:hl_centerColor="#33C9C9C9"
+        app:hl_cornerRadius="2.32dp"
+        app:hl_endColor="#33C9C9C9"
+        app:hl_shadowHiddenLeft="true"
+        app:hl_shadowHiddenTop="true"
+        app:hl_shadowLimit="16dp"
+        app:hl_startColor="#33C9C9C9"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_framework_shape_radius_white_2"
+            android:paddingBottom="@dimen/lib_framework_font_14">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:heightWeight="245"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="163">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_culture_adapter_focus_index_culture_cover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/lib_framework_ic_default_bg"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_corner_radius_top_left="2dp"
+                    app:riv_corner_radius_top_right="2dp" />
+            </com.sisyphe.framework.view.MyRectangle>
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_culture_adapter_focus_index_culture_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_10"
+                android:layout_marginRight="12dp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@android:color/black"
+                android:textSize="@dimen/lib_framework_dimen_16"
+                app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:layout_constraintRight_toRightOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:typeFace="BOLD"
+                tools:text="洛神赋 - 叶露盈西西弗书店读者见面会杭州站洛神赋 - 叶露盈西西弗书店读者见面会杭州站" />
+
+            <ImageView
+                android:id="@id/lib_culture_adapter_focus_index_culture_time_label"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginLeft="12dp"
+                android:scaleType="fitXY"
+                android:src="@mipmap/lib_culture_ic_time"
+                app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_focus_index_culture_time" />
+
+            <TextView
+                android:id="@id/lib_culture_adapter_focus_index_culture_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="3dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:layout_marginRight="11dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#FF333333"
+                android:textSize="@dimen/lib_framework_font_11"
+                app:layout_constraintLeft_toRightOf="@id/lib_culture_adapter_focus_index_culture_time_label"
+                app:layout_constraintRight_toRightOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_focus_index_culture_title"
+                tools:text="2021.10.26 14:30 - 16:30" />
+
+            <ImageView
+                android:id="@id/lib_culture_adapter_focus_index_culture_address_label"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginLeft="12dp"
+                android:scaleType="fitXY"
+                android:src="@mipmap/lib_culture_ic_address"
+                app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_focus_index_culture_address" />
+
+            <TextView
+                android:id="@id/lib_culture_adapter_focus_index_culture_address"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="3dp"
+                android:layout_marginTop="@dimen/lib_framework_dimen_4"
+                android:layout_marginRight="11dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#FF333333"
+                android:textSize="@dimen/lib_framework_font_11"
+                app:layout_constraintLeft_toRightOf="@id/lib_culture_adapter_focus_index_culture_address_label"
+                app:layout_constraintRight_toRightOf="@id/lib_culture_adapter_focus_index_culture_cover_cl"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_focus_index_culture_time"
+                tools:text="杭州市下城区延安路353号嘉里中心3楼" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.lihang.ShadowLayout>
+
+
+    <View
+        android:layout_width="5dp"
+        android:layout_height="26dp"
+        android:background="@drawable/lib_culture_ic_triangular_rectangle"
+        app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_focus_index_culture_area"
+        app:layout_constraintRight_toRightOf="@id/lib_culture_adapter_focus_index_culture_area" />
+
+    <TextView
+        android:id="@id/lib_culture_adapter_focus_index_culture_area"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginRight="11dp"
+        android:background="@drawable/lib_culture_shape_radius_green_100"
+        android:drawableLeft="@drawable/lib_culture_ic_address_label_white"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:minWidth="47dp"
+        android:paddingLeft="11dp"
+        android:paddingRight="8dp"
+        android:textColor="@android:color/white"
+        android:textSize="12dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="重庆" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

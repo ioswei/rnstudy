@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:animateLayoutChanges="true"
+    android:background="#FAFAFA">
+
+    <!-- ActionBar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/activity_integral_order_confirm_action_bar"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/activity_integral_order_confirm_nav_back"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerInside"
+            android:src="@mipmap/lib_framework_ic_black_left_arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/activity_integral_order_confirm_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="积分订单确认"
+            android:textColor="@android:color/black"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Tips -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_confirm_order_tips"
+        android:layout_width="0dp"
+        android:layout_height="28dp"
+        android:background="#1ADFA450"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_action_bar"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@id/lib_order_activity_confirm_order_tips_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginLeft="12dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_order_ic_tips"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_confirm_order_tips_content"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="16dp"
+            android:clickable="true"
+            android:ellipsize="marquee"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:gravity="center_vertical"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:maxLines="1"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textColor="#E91331"
+            android:textSize="13dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_activity_confirm_order_tips_icon"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="由于疫情影响，收货地址为高风险地区，无法正常下单，请更新后重试。" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_order_activity_confirm_order_scroll_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toTopOf="@id/activity_integral_order_confirm_bottom_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_confirm_order_tips">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/activity_integral_order_confirm_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FAFAFA"
+            android:paddingBottom="8dp">
+
+            <View
+                android:id="@+id/activity_integral_order_confirm_container_space"
+                android:layout_width="wrap_content"
+                android:layout_height="8dp"
+                android:background="#FAFAFA"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <!-- 收货信息模块 -->
+            <com.sisyphe.order.view.IntegralOrderConfirmAddressViewForCompose
+                android:id="@id/activity_integral_order_confirm_address_module"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/activity_integral_order_confirm_container_space"
+                tools:background="@android:color/holo_orange_dark"
+                tools:layout_height="120dp" />
+
+            <!-- 支付渠道模块 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_confirm_pay_type"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/white"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_address_module"
+                tools:visibility="visible">
+
+                <TextView
+                    android:id="@id/lib_order_activity_confirm_pay_wx"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/lib_order_ic_wx"
+                    android:drawableEnd="@drawable/lib_framework_selector_ic_check"
+                    android:drawablePadding="12dp"
+                    android:gravity="center_vertical"
+                    android:paddingStart="20dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="12dp"
+                    android:text="微信支付"
+                    android:textColor="#E6333333"
+                    android:textSize="14dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_confirm_pay_zfb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/lib_order_ic_alipay"
+                    android:drawableEnd="@drawable/lib_framework_selector_ic_check"
+                    android:drawablePadding="12dp"
+                    android:gravity="center_vertical"
+                    android:paddingStart="20dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="12dp"
+                    android:text="支付宝支付"
+                    android:textColor="#E6333333"
+                    android:textSize="14dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_activity_confirm_pay_wx" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 积分商品模块 -->
+            <com.sisyphe.order.view.IntegralOrderConfirmProductViewForCompose
+                android:id="@id/activity_integral_order_confirm_product_module"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_confirm_pay_type"
+                tools:background="@android:color/holo_green_dark"
+                tools:layout_height="120dp" />
+
+            <!--订单价格明细模块-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/lib_order_price_bar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/white"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_product_module">
+
+                <!--发票-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_integral_order_confirm_invoice_module"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_invoice_module_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="发票"
+                        android:textColor="#E6000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_invoice_module_detail"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical|end"
+                        android:maxLines="1"
+                        android:text="不需要"
+                        android:textColor="#E6000000"
+                        android:textColorHint="#66000000"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/activity_integral_order_confirm_invoice_module_arrow"
+                        app:layout_constraintStart_toEndOf="@id/activity_integral_order_confirm_invoice_module_title"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:id="@id/activity_integral_order_confirm_invoice_module_arrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:src="@drawable/lib_order_ic_right_arrow"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- 备注 -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_integral_order_confirm_remark_module"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_invoice_module">
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_remark_module_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="备注"
+                        android:textColor="#E6000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_remark_module_detail"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical|end"
+                        android:hint="无备注"
+                        android:maxLines="1"
+                        android:textColor="#E6000000"
+                        android:textColorHint="#66000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/activity_integral_order_confirm_remark_module_arrow"
+                        app:layout_constraintStart_toEndOf="@id/activity_integral_order_confirm_remark_module_title"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:id="@id/activity_integral_order_confirm_remark_module_arrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:src="@drawable/lib_order_ic_right_arrow"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- 消耗积分 -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_integral_order_confirm_integral_module"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_remark_module">
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_integral_module_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="消耗积分"
+                        android:textColor="#E6000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_integral_module_detail"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical|end"
+                        android:maxLines="1"
+                        android:textColor="#66000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/activity_integral_order_confirm_integral_module_title"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="0.00积分" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- 运费 -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_integral_order_confirm_express_price_module"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_integral_module">
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_express_price_module_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="运费"
+                        android:textColor="#E6000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/activity_integral_order_confirm_express_price_module_symbol"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="¥"
+                        android:textColor="#CC000000"
+                        android:textSize="12dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/activity_integral_order_confirm_express_price_module_detail"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/activity_integral_order_confirm_express_price_module_detail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="0.00"
+                        android:textColor="#CC000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- 应付金额 -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_integral_order_confirm_total_price_module"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_integral_order_confirm_express_price_module">
+
+                    <TextView
+                        android:id="@id/activity_integral_order_confirm_total_price_module_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="应付金额"
+                        android:textColor="#E6000000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/activity_integral_order_confirm_total_price_module_symbol"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="¥"
+                        android:textColor="#C50000"
+                        android:textSize="12dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/activity_integral_order_confirm_total_price_module_detail"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/activity_integral_order_confirm_total_price_module_detail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="0.00"
+                        android:textColor="#C50000"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:drawableLeft="@drawable/lib_framework_ic_gray_warning"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="温馨提示：商品由全国仓库统一分配后发货"
+                android:textColor="#CCCCCC"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_price_bar" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!--BottomBar-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/activity_integral_order_confirm_bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/activity_integral_order_confirm_bottom_bar_pay_button"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/activity_integral_order_confirm_bottom_bar_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#66000000"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="共x件" />
+
+            <TextView
+                android:id="@id/lib_order_activity_confirm_order_price_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="2dp"
+                android:text="合计："
+                android:textColor="#E6000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/activity_integral_order_confirm_bottom_bar_count"
+                app:layout_constraintStart_toEndOf="@id/activity_integral_order_confirm_bottom_bar_count"
+                app:layout_constraintTop_toTopOf="@id/activity_integral_order_confirm_bottom_bar_count" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_confirm_order_price_discount_cl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="@+id/activity_integral_order_confirm_bottom_bar_count"
+                app:layout_constraintStart_toEndOf="@id/lib_order_activity_confirm_order_price_title"
+                app:layout_constraintTop_toTopOf="@id/activity_integral_order_confirm_bottom_bar_count">
+
+                <TextView
+                    android:id="@id/lib_order_activity_confirm_order_price_discount_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0积分"
+                    android:textColor="#C50000"
+                    android:textSize="14dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_integral_order_confirm_express_price_total"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/lib_order_activity_confirm_order_price_discount_label"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:id="@id/activity_integral_order_confirm_plus_icon"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/plus"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#66000000" />
+
+                    <TextView
+                        android:id="@id/lib_order_activity_confirm_order_price_discount_price_symbol"
+                        android:layout_width="wrap_content"
+                        android:layout_height="0dp"
+                        android:layout_marginStart="2dp"
+                        android:layout_marginTop="1dp"
+                        android:gravity="center"
+                        android:text="¥"
+                        android:textColor="#C50000"
+                        android:textSize="12dp"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_confirm_order_price_discount_price"
+                        app:layout_constraintStart_toEndOf="@id/activity_integral_order_confirm_plus_icon"
+                        app:layout_constraintTop_toTopOf="@id/lib_order_activity_confirm_order_price_discount_price" />
+
+                    <TextView
+                        android:id="@id/lib_order_activity_confirm_order_price_discount_price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="2dp"
+                        android:text="0.00"
+                        android:textColor="#C50000"
+                        android:textSize="14dp"
+                        app:layout_constraintStart_toEndOf="@id/lib_order_activity_confirm_order_price_discount_price_symbol"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <Button
+            android:id="@id/activity_integral_order_confirm_bottom_bar_pay_button"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:background="@drawable/lib_order_shape_green_button_bg"
+            android:text="付款"
+            android:textColor="@android:color/white"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

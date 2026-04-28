@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_f1f1f1">#FFF1F1F1</color>
+    <color name="color_000000_85">#D9000000</color>
+    <color name="color_000000_75">#BF000000</color>
+    <color name="color_000000_65">#A6000000</color>
+    <color name="color_000000_45">#73000000</color>
+    <color name="color_000000_30">#4D000000</color>
+    <color name="color_000000_25">#40000000</color>
+    <color name="color_000000_8">#14000000</color>
+    <color name="color_000000_6">#0F000000</color>
+    <color name="color_000000_4">#0A000000</color>
+    <color name="color_00511D">#00511D</color>
+    <color name="color_D9D9D9">#D9D9D9</color>
+    <color name="color_ff_25">#40ffffff</color>
+    <color name="color_ff_90">#E6ffffff</color>
+    <color name="color_FAFAFA">#FAFAFA</color>
+
+    <color name="color_000000">#000000</color>
+    <color name="color_999999">#999999</color>
+    <color name="color_f5f5f5">#FFF5F5F5</color>
+    <color name="color_000000_60">#99000000</color>
+    <color name="color_E91331">#E91331</color>
+    <color name="color_D7D7D7">#D7D7D7</color>
+
+    <color name="color_47a8f8">#47a8f8</color>
+
+    <color name="text_primary">#D9000000</color>
+    <color name="text_guide">#40000000</color>
+    <color name="text_primary_white">#E6FFFFFF</color>
+    <color name="text_primary_3">#73000000</color>
+    <color name="theme">#00511D</color>
+    <color name="text_red_1">#FFE91331</color>
+    <color name="text_primary_5">#0F000000</color>
+    <color name="line_color">#14000000</color>
+    <color name="text_assist_1">#A6000000</color>
+    <color name="text_red_2">#FFE91331</color>
+    <color name="text_primary_2_white">#BFFFFFFF</color>
+    <color name="text_primary_6">#BF000000</color>
+    <color name="text_primary_4">#E6000000</color>
+    <color name="lib_culture_theme_color">#004F23</color>
+
+    <color name="lib_market_card_font_title_black_color">#333333</color>
+    <color name="lib_market_card_font_title_white_color">#FFFFFF</color>
+    <color name="lib_market_card_font_desc_white_color">#EEEEEE</color>
+    <color name="lib_market_card_font_desc_gray_color">#666666</color>
+    <color name="lib_market_card_font_tag_gray_color">#D8D8D8</color>
+    <color name="lib_market_ic_color_BF252B">#BF252B</color>
+    <color name="lib_market_ic_color_check">#E5EFE9</color>
+
+    <color name="lib_order_color_759196">#759196</color>
+    <color name="lib_order_color_9E1E23">#FFE91331</color>
+    <color name="lib_order_color_7A7A7A">#7A7A7A</color>
+    <color name="lib_order_color_00511D">#00511D</color>
+    <color name="lib_order_color_000000_75">#BF000000</color>
+    <color name="lib_order_color_000000_00">#00000000</color>
+    <color name="lib_order_text_primary_3">#73000000</color>
+    <color name="lib_order_text_primary_4">#E6000000</color>
+    <color name="lib_order_text_red_1">#FFE91331</color>
+    <color name="lib_order_text_primary_white">#E6FFFFFF</color>
+    <color name="lib_order_text_primary_5">#0F000000</color>
+    <color name="lib_order_color_bg_red">#E91331</color>
+    <color name="lib_order_color_bg_green">#477447</color>
+    <color name="lib_order_color_bg_base_gray">#FAFAFA</color>
+
+    <color name="lib_read_card_font_title_black_color">#333333</color>
+    <color name="lib_read_card_font_title_white_color">#FFFFFF</color>
+    <color name="lib_read_card_font_desc_white_color">#EEEEEE</color>
+    <color name="lib_read_card_font_desc_gray_color">#666666</color>
+    <color name="lib_read_card_font_tag_gray_color">#D8D8D8</color>
+    <color name="lib_read_color_0000">#000000</color>
+    <color name="lib_read_color_fafafa">#FAFAFA</color>
+    <color name="lib_read_color_c89839">#C89839</color>
+    <color name="lib_read_color_434A52">#434A52</color>
+    <color name="lib_read_color_ff_90">#E6ffffff</color>
+    <color name="lib_read_color_cc_ff">#ccffffff</color>
+    <color name="lib_read_text_red_1">#FFE91331</color>
+    <color name="lib_read_text_primary_7">#D9FFFFFF</color>
+    <color name="lib_read_text_assist_1">#A6000000</color>
+    <color name="lib_read_text_primary">#D9000000</color>
+    <color name="lib_read_line_color">#14000000</color>
+    <color name="lib_read_color999999">#999999</color>
+    <color name="lib_read_color7f000000">#7f000000</color>
+    <color name="lib_read_text_guide">#40000000</color>
+    <color name="lib_read_theme">#00511D</color>
+    <color name="lib_read_text_primary_6">#BF000000</color>
+    <color name="lib_read_text_primary_2">#8C000000</color>
+    <color name="lib_read_text_primary_4">#E6000000</color>
+    <color name="lib_read_text_red_2">#FFE91331</color>
+    <color name="lib_read_color_A3000000">#A3000000</color>
+    <color name="lib_read_color_A3FFFFFF">#A3FFFFFF</color>
+    <color name="lib_read_color_80000000">#80000000</color>
+    <color name="lib_read_color_80FFFFFF">#80FFFFFF</color>
+    <color name="lib_read_color_9E1E23">#FFE91331</color>
+    <color name="lib_read_color_000000_45">#73000000</color>
+
+    <color name="lib_user_text_primary_3">#7A7A7A</color>
+    <color name="lib_user_text_primary_4">#E6000000</color>
+    <color name="lib_user_text_red_1">#FFE91331</color>
+    <color name="lib_user_text_red_E91331">#E91331</color>
+    <color name="lib_user_text_black">#000000</color>
+    <color name="lib_user_text_white">#FFFFFF</color>
+    <color name="lib_user_white">#FFFFFF</color>
+    <color name="lib_user_text_transparent">#00000000</color>
+    <color name="lib_user_green_bg">#FF477447</color>
+    <color name="lib_user_empty_layout_red_bg">#FFE91331</color>
+    <color name="lib_user_transparent">#00000000</color>
+    <color name="lib_user_FFEBF4F0">#EBF4F0</color>
+
+    <color name="lib_mirror_store_red">#C50000</color>
+    <color name="lib_mirror_store_green">#046626</color>
+    <color name="lib_mirror_store_black">#000000</color>
+    <color name="lib_mirror_store_custom">#EA6900</color>
+    <color name="lib_mirror_store_topic">#0C83D5</color>
+    <color name="lib_mirror_store_fast">#CC00511D</color>
+</resources>

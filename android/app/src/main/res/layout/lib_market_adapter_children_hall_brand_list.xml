@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_market_adapter_children_hall_brand_list_ic_corner_shape"
+    android:padding="12dp">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD"
+        tools:text="本周热门TOP100" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="4dp"
+        android:text="全部"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_children_hall_brand_list_title"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_adapter_children_hall_brand_list_all_indicator"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_children_hall_brand_list_title" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_all_indicator"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:src="@drawable/lib_framework_super_right_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_children_hall_brand_list_all"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_children_hall_brand_list_all"
+        app:tint="#999999" />
+
+    <com.sisyphe.framework.view.BookStackView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_book_cover"
+        android:layout_width="71dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_children_hall_brand_list_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_children_hall_brand_list_title"
+        tools:background="@android:color/holo_red_dark" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_book_one"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#333333"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_adapter_children_hall_brand_list_book_two"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_children_hall_brand_list_book_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_children_hall_brand_list_all_indicator"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_children_hall_brand_list_book_cover"
+        app:layout_constraintVertical_chainStyle="spread"
+        tools:text="1.了不起的中国手艺：术作的奥秘之D的的…" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_book_two"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#333333"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_adapter_children_hall_brand_list_book_three"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_children_hall_brand_list_book_one"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_children_hall_brand_list_book_one"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_children_hall_brand_list_book_one"
+        tools:text="2.沈石溪生命史诗三部曲：海豚之歌" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_children_hall_brand_list_book_three"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#333333"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_children_hall_brand_list_book_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_children_hall_brand_list_book_two"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_children_hall_brand_list_book_two"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_children_hall_brand_list_book_two"
+        tools:text="3.恐龙世界大百科" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

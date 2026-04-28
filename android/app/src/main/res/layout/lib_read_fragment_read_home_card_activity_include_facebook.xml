@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+
+    <!--<fresco:com.facebook.drawee.view.SimpleDraweeView xmlns:android="http://schemas.android.com/apk/res/android"-->
+    <!--    xmlns:fresco="http://schemas.android.com/apk/res-auto"-->
+    <!--    xmlns:tools="http://schemas.android.com/tools"-->
+    <!--    android:id="@+id/sdv_view"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="match_parent"-->
+    <!--    android:transitionName="@string/lib_framework_transition_image"-->
+    <!--    fresco:placeholderImage="#A6000000"-->
+    <!--    fresco:roundedCornerRadius="4dp"-->
+    <!--    tools:ignore="MissingClass" />-->

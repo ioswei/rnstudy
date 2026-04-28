@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lib_framework_white"
+    android:fitsSystemWindows="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_order_activity_title_bar_back"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:src="@drawable/lib_order_ic_nav_back_dark"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_title_bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="购物车"
+            android:textColor="#E6000000"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_title_bar_manager"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:gravity="center"
+            android:text="管理"
+            android:textColor="#CC000000"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_fragment_shopping_cart_address_cl"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_title_bar">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_order_fragment_shopping_cart_location"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="16dp"
+            android:src="@drawable/lib_order_shopping_cart_ic_location"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_fragment_shopping_cart_address"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="16dp"
+            android:drawableRight="@drawable/lib_framework_ic_go_gray_12"
+            android:drawablePadding="4dp"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColor="#66000000"
+            android:textSize="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/lib_order_fragment_shopping_cart_location"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="配送至：请点击选择地址请点击选择地址请点击选择地址请点击选择地址请点击选择地址请点击选择地址" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--购物车商品列表+推荐商品列表-->
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@+id/lib_order_fragment_shopping_cart_smart_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#F7F7F7"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_activity_notify_bar"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_fragment_shopping_cart_address_cl"
+        app:layout_constraintVertical_bias="0.0">
+
+        <!--购物车商品列表-->
+        <com.sisyphe.order.activity.view.CustomConstraintLayout
+            android:id="@id/lib_order_activity_shopping_cart_products"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.order.activity.shopping.communal.view.RecyclerViewWithContextMenu
+                android:id="@id/lib_order_activity_shopping_cart_recycler_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:paddingBottom="16dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </com.sisyphe.order.activity.view.CustomConstraintLayout>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    <TextView
+        android:id="@id/lib_order_activity_notify_bar"
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:background="#FEF4F4"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_activity_settlement_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        tools:text="商品满 99 元包邮"
+        tools:visibility="visible" />
+
+    <!-- 优惠金额底部弹出层 -->
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@id/fragment_shopping_cart_bottom_sheet_compose_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_activity_settlement_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_settlement_bar"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_activity_settlement_bar_select_all"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/lib_order_shopping_cart_ic_check_selector_two"
+            android:drawablePadding="8dp"
+            android:enabled="true"
+            android:gravity="center"
+            android:paddingLeft="12dp"
+            android:text="全选"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--结算栏-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_activity_settlement_bar_money_total_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_activity_settlement_bar_money_total_settlement"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!--合计-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_settlement_bar_money_total_money_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@id/lib_order_activity_settlement_bar_money_total_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:gravity="bottom"
+                    android:text="合计"
+                    android:textColor="#E6000000"
+                    android:textSize="12dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/lib_order_activity_settlement_bar_money_total_symbol"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_activity_settlement_bar_money_total_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="bottom"
+                    android:text="¥ "
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/lib_order_activity_settlement_bar_money_total"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_activity_settlement_bar_money_total"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:text="0.00"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="16dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_activity_settlement_bar_money_total_symbol"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD"
+                    tools:text="23000.00" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--优惠-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_settlement_bar_discount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="@id/lib_order_settlement_bar_money_total_money_bar"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_settlement_bar_money_total_money_bar"
+                tools:visibility="visible">
+
+                <TextView
+                    android:id="@id/lib_order_activity_settlement_bar_money_total_discount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="2dp"
+                    android:gravity="center_vertical"
+                    android:text="优惠金额：¥"
+                    android:textColor="#C50000"
+                    android:textSize="10dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/lib_order_activity_settlement_bar_money_total_discount_money"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_settlement_bar_money_total_discount_money"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:text="0.00"
+                    android:textColor="#C50000"
+                    android:textSize="10dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_settlement_bar_money_total_discount"
+                    app:layout_constraintEnd_toStartOf="@id/lib_order_shopping_cart_indicator"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_settlement_bar_money_total_discount"
+                    tools:text="800.00" />
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/lib_order_shopping_cart_indicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_order_ic_top_orange_arrow"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_settlement_bar_money_total_discount_money"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_settlement_bar_money_total_discount_money"
+                    app:tint="#C50000" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@id/lib_order_activity_settlement_bar_money_total_settlement"
+            android:layout_width="88dp"
+            android:layout_height="44dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_order_shopping_cart_shape_corner_green"
+            android:gravity="center"
+            android:text="去结算"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_order_activity_settlement_bar_manager_del"
+            android:layout_width="88dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_order_shopping_cart_shape_corner_stroke_gray"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="删除"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_un_select_notify_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginBottom="45dp"
+        android:background="@drawable/lib_order_notify_bubble_bg_orange"
+        android:clickable="true"
+        android:minWidth="244dp"
+        android:minHeight="34dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_settlement_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        tools:visibility="gone">
+
+        <TextView
+            android:id="@id/lib_order_activity_un_select_notify_bar_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="12dp"
+            android:layout_marginBottom="6dp"
+            android:ellipsize="end"
+            android:lineSpacingExtra="3dp"
+            android:maxLines="1"
+            android:paddingLeft="@dimen/lib_framework_dimen_8"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:textColor="#D7A462"
+            android:textSize="12dp"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_activity_un_select_notify_bar_close"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="有2件商品尚未选中，请选择商品规格" />
+
+        <TextView
+            android:id="@id/lib_order_activity_un_select_notify_bar_close"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginRight="8dp"
+            android:background="@drawable/lib_order_notify_bubble_bg_close"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_un_select_notify_bar_content"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_activity_un_select_notify_bar_content" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@+id/lib_order_fragment_shopping_cart_fail"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_title_bar"
+        tools:visibility="gone" />
+
+    <View
+        android:id="@id/lib_order_shopping_cart_fragment_loading"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/lib_framework_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_title_bar"
+        tools:visibility="gone" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_order_activity_loading"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_4"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_loop="false" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!--金刚区，需求描述：1.根据后台配置数量，前台有两种样式（固定、横滑）；2.超过10个时，显示横滑提示条（10个时隐藏横提示条）-->
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_activity_cultural_museum_king_district_rectangle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="240"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_market_activity_cultural_museum_king_district_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:clipChildrenLeftMargin="16dp"
+            app:clipChildrenRightMargin="16dp"
+            app:clipChildrenTopBottomMargin="0dp"
+            app:isAutoPlay="false"
+            app:isClipChildrenMode="false"
+            app:isClipChildrenModeLessThree="false"
+            app:isHandLoop="false"
+            app:isShowIndicatorOnlyOne="false"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:pointLeftRightPadding="6dp"
+            app:pointNormal="@drawable/lib_market_shape_circle_point_gray"
+            app:pointSelect="@drawable/lib_market_shape_circle_point_green"
+            app:pointTopBottomPadding="4dp"
+            app:pointsPosition="CENTER"
+            app:pointsVisibility="true"
+            app:tipTextSize="12dp"
+            app:viewpagerMargin="9dp"
+            tools:background="@color/lib_framework_orange" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

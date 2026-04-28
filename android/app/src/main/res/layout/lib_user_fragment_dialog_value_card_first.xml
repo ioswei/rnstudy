@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:ignore="MissingDefaultResource"
+    android:background="@drawable/lib_framework_shape_white_corner8">
+
+    <TextView
+        android:id="@+id/lib_user_fragment_dialog_value_card_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_24"
+        android:text="卡包功能授权协议"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:gravity="center"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.view.hybrid.SisypheWebView
+        android:id="@id/lib_user_fragment_dialog_value_card_web"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_15"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_fragment_dialog_value_card_button_layout"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_value_card_title" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_50"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_fragment_dialog_value_card_web"
+        android:background="@drawable/lib_user_dialog_protocol_gradient" />
+
+    <LinearLayout
+        android:id="@id/lib_user_fragment_dialog_value_card_button_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:paddingTop="@dimen/lib_framework_dimen_8"
+        android:paddingBottom="@dimen/lib_framework_dimen_16"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_fragment_dialog_value_card_web">
+
+        <Button
+            android:id="@id/lib_user_fragment_dialog_value_card_cancel_button"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginRight="7dp"
+            android:layout_weight="1"
+            android:background="@drawable/lib_user_shape_gray_light"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text="不同意"
+            android:textColor="#046626"
+            android:textSize="14dp" />
+
+        <Button
+            android:id="@id/lib_user_fragment_dialog_value_card_sure_button"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_weight="1"
+            android:background="@drawable/lib_user_shape_orage_light"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text="同意"
+            android:textColor="@android:color/white"
+            android:textSize="14dp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

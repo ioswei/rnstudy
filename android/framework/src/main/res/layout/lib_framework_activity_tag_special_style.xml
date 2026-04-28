@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_framework_activity_tag_textview"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:gravity="center"
+        android:paddingLeft="@dimen/dp_4"
+        android:paddingRight="@dimen/dp_4"
+        android:maxWidth="@dimen/lib_framework_dimen_80"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:text="满200减20元满200减20元满200减20元满200减20元满200减20元"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textColor="#E91331"
+        android:textSize="@dimen/lib_framework_dimen_8"
+        app:st_backgroundColor="@color/lib_framework_transparent"
+        app:st_strokeColor="#E91331"
+        app:st_strokeWidth="0.5dp"
+        app:st_radius="2dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

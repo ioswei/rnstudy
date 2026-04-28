@@ -1,0 +1,523 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="lib_market_activityTheme.Immersive" parent="app_activityTheme">
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <style name="app_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="lib_app_activityTheme_noAnim" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="lib_app_ai_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_ai_activity_animation
+        </item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="lib_framework_theme_ai_activity_animation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/ai_fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/anim_no</item>
+        <item name="android:activityCloseEnterAnimation">@anim/anim_no</item>
+        <item name="android:activityCloseExitAnimation">@anim/ai_fade_out</item>
+    </style>
+
+    <style name="SisypheTheme.AppCompat.Splash" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_layer_list</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="SisypheTheme.AppCompat.Dialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:foreground">@android:color/transparent</item>
+    </style>
+
+    <style name="SisypheTheme.AppCompat.Dialog.Fullscreen" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="SisypheTheme.AppCompat.MainActivity" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowContentTransitions">true</item>
+    </style>
+
+    <style name="AppTheme.MainActivity" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_layer_list</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:windowEnterTransition">@android:transition/move</item>
+        <item name="android:windowExitTransition">@android:transition/move</item>
+        <item name="android:windowSharedElementEnterTransition">@transition/change_bounds</item>
+        <item name="android:windowSharedElementExitTransition">@transition/change_bounds</item>
+    </style>
+
+    <style name="custom_dialog" parent="android:style/Theme.Dialog">
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="AppTheme.Debug" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#D50000</item>
+        <item name="colorPrimary">#FF5722</item>
+        <item name="colorPrimaryDark">#FF5722</item>
+    </style>
+
+    <style name="AppTheme.Debug.SwitchEnvironment" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#D50000</item>
+        <item name="colorPrimary">#B9C51010</item>
+        <item name="colorPrimaryDark">#77D50000</item>
+    </style>
+
+    <style name="AppTheme.Debug.GpsPick" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#CDDC39</item>
+        <item name="colorPrimary">#CCCDDC39</item>
+        <item name="colorPrimaryDark">#99CDDC39</item>
+    </style>
+
+    <style name="CommonButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_marginStart">30dp</item>
+        <item name="android:layout_marginEnd">30dp</item>
+        <item name="android:layout_height">53dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+
+    <style name="Base_AlertDialog" parent="Base.Theme.AppCompat.Light.Dialog" />
+
+    <style name="themeBookListDialog" parent="Base_AlertDialog">
+        <item name="android:windowIsFloating">true</item> <!-- 是否浮现在activity之上 -->
+        <item name="android:windowIsTranslucent">false</item><!--半透明-->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>  <!-- 无标题 -->
+        <item name="android:backgroundDimEnabled">true</item><!-- 背景内容模糊 -->
+        <item name="android:windowFrame">@null</item><!--边框-->
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+    <!-- 找相似转场动画 -->
+    <style name="similarity_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_activity_close_animation
+        </item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="AppTheme.Transparent" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <style name="lib_culture_activityThemeForCompose.Dark" parent="@style/Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="colorPrimaryDark">@android:color/white</item>
+    </style>
+
+    <style name="lib_market_searchAppTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_search_activity_animation</item>
+    </style>
+
+    <style name="act_dialog" parent="Theme.AppCompat.Dialog" tools:ignore="ResourceName">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+
+    <style name="lib_market_dialog_fullscreen">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="lib_market_video_progress_bar" parent="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+
+
+    <!-- *** 分享框 ***-->
+    <style name="lib_market_dialog_anim" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/view_bottom_in</item>
+        <item name="android:windowExitAnimation">@anim/view_bottom_out</item>
+    </style>
+
+
+    <!-- Popupwindow弹窗动画，全局通用统一动画（定点缩放） -->
+    <style name="lib_market_popup_anim" parent="@android:style/Animation.Activity">
+        <!-- 指定显示时的动画xml -->
+        <item name="android:windowEnterAnimation">@anim/lib_market_common_popup_scale_enter</item>
+        <!-- 指定消失时的动画xml -->
+        <item name="android:windowExitAnimation">@anim/lib_market_common_popup_scale_exit</item>
+    </style>
+
+    <style name="lib_market_share_dialog" parent="Base.Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">false</item><!--半透明-->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>  <!-- 无标题 -->
+        <item name="android:backgroundDimEnabled">true</item><!-- 背景内容模糊 -->
+        <item name="android:windowFrame">@null</item><!--边框-->
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:background">#00000000</item>
+    </style>
+
+    <style name="lib_market_TabLayoutTextSelected">
+        <item name="android:textSize">16dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <style name="lib_market_AnimationLeftFade">
+        <item name="android:windowEnterAnimation">@anim/lib_market_popwindow_in_right_to_left</item>
+        <item name="android:windowExitAnimation">@anim/lib_market_popwindow_out_right_to_left</item>
+    </style>
+
+    <style name="lib_market_transparentTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <!-- 订单模块页面转场动画 -->
+    <style name="lib_order_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_order_SearchAppTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_search_activity_animation</item>
+    </style>
+
+    <style name="lib_order_Dialog_FS">
+           
+        <item name="android:windowBackground">@android:color/transparent</item>
+           
+        <item name="android:windowFrame">@null</item>
+           
+        <item name="android:windowNoTitle">true</item>
+           
+        <item name="android:windowIsFloating">true</item>
+           
+        <item name="android:windowIsTranslucent">true</item>
+           
+        <item name="android:windowContentOverlay">@null</item>
+           
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+           
+        <item name="android:windowFullscreen">true</item>
+           
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+
+    <style name="lib_order_Base_AlertDialog" parent="Base.Theme.AppCompat.Light.Dialog" />
+
+    <!--界面跳转动画-->
+    <style name="lib_order_custom_dialog" parent="android:style/Theme.Dialog">
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:windowEnterTransition">@android:transition/move</item>
+        <item name="android:windowExitTransition">@android:transition/fade</item>
+        <item name="android:windowSharedElementEnterTransition">@transition/change_bounds</item>
+        <item name="android:windowSharedElementExitTransition">@transition/change_bounds</item>
+    </style>
+
+    <style name="lib_order_dialog_scale_anim" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/lib_framework_scale_enter_anim</item>
+        <item name="android:windowExitAnimation">@anim/lib_framework_scale_exit_anim</item>
+    </style>
+
+    <!-- Popupwindow弹窗动画，全局通用统一动画（定点缩放） -->
+    <style name="lib_order_theme_popup_scale_animation" parent="@android:style/Animation.Activity">
+        <!-- 指定显示时的动画xml -->
+        <item name="android:windowEnterAnimation">@anim/lib_order_common_popup_scale_enter</item>
+        <!-- 指定消失时的动画xml -->
+        <item name="android:windowExitAnimation">@anim/lib_order_common_popup_scale_exit</item>
+    </style>
+
+
+    <style name="lib_order_shopping_cart_checkbox" parent="@android:style/Widget.CompoundButton.CheckBox">
+        <item name="android:button">@drawable/lib_order_shopping_cart_ic_check_selector</item>
+    </style>
+
+    <!--自定义loading弹窗样式-->
+    <style name="lib_order_CustomDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+
+    <style name="lib_read_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_read_activityTheme.Immersive" parent="lib_read_activityTheme">
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <style name="lib_read_activityTheme_Fullscreen" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <style name="lib_read_TextView_shadow">
+        <item name="android:shadowColor">#1F000000</item>
+        <item name="android:shadowRadius">3</item>
+        <item name="android:shadowDx">5</item>
+        <item name="android:shadowDy">5</item>
+    </style>
+
+    <style name="lib_read_MyEditText">
+        <item name="android:textCursorDrawable">@drawable/lib_read_my_cursor</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@null</item>
+        <item name="android:textColor">@color/lib_read_text_primary</item>
+        <item name="android:textColorHint">@color/lib_read_text_guide</item>
+    </style>
+
+    <style name="lib_read_custom_dialog" parent="android:style/Theme.Dialog">
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="lib_read_TitleExpanTextSize">
+        <item name="android:textSize">16dp</item>
+    </style>
+
+    <style name="lib_read_TitleCollTextSize">
+        <item name="android:textSize">24dp</item>
+    </style>
+
+    <style name="lib_read_AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="elevation">0dp</item><!--去掉toolbar阴影-->
+    </style>
+    <!--文章分类tablayout样式-->
+    <style name="lib_read_category_article_tablayoutStyle" parent="Base.Widget.Design.TabLayout">
+        <item name="tabBackground">@android:color/white</item>
+        <item name="tabIndicatorColor">#CF001A</item>
+        <item name="tabIndicatorHeight">2dp</item>
+        <item name="tabSelectedTextColor">#000000</item>
+        <item name="tabTextColor">#666666</item>
+        <item name="android:textSize">16dp</item>
+        <item name="tabIndicatorFullWidth">false</item>
+        <item name="tabIndicator">@drawable/lib_read_article_category_tab_layout_indicator</item>
+    </style>
+
+    <style name="lib_read_category_article_tablayout_font">
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="lib_read_calendar_easter_egg_transition_animation" parent="Animation.Design.BottomSheetDialog">
+        <item name="android:windowEnterAnimation">@anim/lib_read_calendar_easter_egg_enter</item>
+        <!--        <item name="android:windowExitAnimation">@anim/lib_read_calendar_easter_egg_exit</item>-->
+    </style>
+
+    <style name="lib_read_Theme_Dialog_NoActionBar_Dark">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- 用户模块页面转场动画 -->
+    <style name="lib_user_activityTheme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+    </style>
+
+    <style name="lib_user_activityThemeForCompose.Dark" parent="@style/Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="colorPrimaryDark">@android:color/white</item>
+    </style>
+
+    <!--  用户模块页面转场动画沉浸式  -->
+    <style name="lib_user_activityTheme.Immersive" parent="@style/lib_user_activityTheme">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <!-- 页面转场动画主题 -->
+    <style name="lib_user_transitionTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+    <style name="lib_user_normal_dialog" parent="Base.Theme.AppCompat.Light.Dialog" />
+
+    <style name="lib_user_custom_dialog" parent="android:style/Theme.Dialog">
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="lib_user_dialog_anim" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/view_bottom_in</item>
+        <item name="android:windowExitAnimation">@anim/view_bottom_out</item>
+    </style>
+
+    <style name="lib_user_dialog_anim_200" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/view_bottom_in_200</item>
+        <item name="android:windowExitAnimation">@anim/view_bottom_out_200</item>
+    </style>
+
+    <style name="lib_user_dialog_right_anim" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/lib_framework_common_open_in</item>
+        <item name="android:windowExitAnimation">@anim/lib_framework_common_close_out</item>
+    </style>
+
+    <style name="lib_user_dialog_scale_anim" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/lib_framework_scale_enter_anim</item>
+        <item name="android:windowExitAnimation">@anim/lib_framework_scale_exit_anim</item>
+    </style>
+
+
+    <!-- Popupwindow弹窗动画，全局通用统一动画（定点缩放） -->
+    <style name="lib_user_theme_popup_scale_animation" parent="@android:style/Animation.Activity">
+        <!-- 指定显示时的动画xml -->
+        <item name="android:windowEnterAnimation">@anim/lib_user_common_popup_scale_enter</item>
+        <!-- 指定消失时的动画xml -->
+        <item name="android:windowExitAnimation">@anim/lib_user_common_popup_scale_exit</item>
+    </style>
+
+    <style name="lib_user_dialog_screen_all">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+
+    <style name="lib_user_activityTheme.Dialog.NoActionBar" parent="Theme.AppCompat.Light.Dialog">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowCloseOnTouchOutside">false</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="lib_user_transparentTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+
+    <style name="lib_mirror_activityTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+
+    <style name="lib_mirror_AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="elevation">0dp</item><!--去掉toolbar阴影-->
+    </style>
+
+    <style name="lib_mirror_SearchAppTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_search_activity_animation</item>
+    </style>
+
+    <style name="lib_mirror_tab_layout_text_style">
+        <item name="android:textSize">@dimen/lib_mirror_dimen_store_tab_text_style_size</item>
+    </style>
+
+    <declare-styleable name="TextureShaderView" tools:ignore="ResourceName">
+        <!--顶部圆角-->
+        <attr name="texture_radius" format="dimension" />
+        <!--纹理背景-->
+        <attr name="texture_drawable" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="TopCornerImageView" tools:ignore="ResourceName">
+        <!--顶部圆角-->
+        <attr name="top_radius" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="NumberImageView" tools:ignore="ResourceName">
+        <!--数字-不建议用xml格式设置该值-->
+        <attr name="number_value" format="integer" />
+        <!--数字大小-单个字宽度(单位dp)-->
+        <attr name="number_size" format="dimension" />
+        <!--数字颜色-->
+        <attr name="number_color" format="color" />
+    </declare-styleable>
+
+
+    <style name="lib_mirror_customBottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/lib_mirror_customBottomSheetStyle</item>
+    </style>
+
+    <style name="lib_mirror_customBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="lib_mirror_transparentTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+
+    <!-- 订单模块页面转场动画 -->
+    <style name="lib_indoor_theme_activity_animation" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/lib_framework_theme_activity_animation</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="lib_indoor_theme_activity_animation_light" parent="lib_indoor_theme_activity_animation">
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="backgroundColor">@android:color/white</item>
+    </style>
+
+    <style name="lib_indoor_theme_activity_animation_dark" parent="lib_indoor_theme_activity_animation">
+        <item name="android:navigationBarColor">#25262D</item>
+        <item name="backgroundColor">#25262D</item>
+    </style>
+
+    <style name="dialog_lit_up_animation" parent="android:Animation">
+        <!--//进入时的动画-->
+        <item name="android:windowEnterAnimation">@anim/dialog_lit_up_enter</item>
+        <!--//退出时的动画-->
+        <item name="android:windowExitAnimation">@anim/dialog_lit_up_exit</item>
+    </style>
+</resources>

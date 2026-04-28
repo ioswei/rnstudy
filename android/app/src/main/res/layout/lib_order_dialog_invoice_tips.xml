@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_40"
+        android:layout_marginRight="@dimen/lib_framework_dimen_40"
+        android:background="@drawable/lib_framework_shape_white_corner12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_dialog_invoice_tips_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingLeft="@dimen/lib_framework_dimen_6"
+            android:paddingTop="@dimen/lib_framework_dimen_32"
+            android:paddingRight="@dimen/lib_framework_dimen_6"
+            android:paddingBottom="@dimen/lib_framework_dimen_32"
+            android:text="当前订单无法线上自主开票，若需开具发票请联系对应的门店工作人员，请谅解。"
+            android:textColor="#333333"
+            android:textSize="@dimen/lib_framework_font_16"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_dialog_invoice_tips_sure_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_12"
+            android:paddingBottom="@dimen/lib_framework_dimen_12"
+            android:text="确定"
+            android:textColor="#1B8649"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_invoice_tips_title" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toTopOf="@id/lib_order_dialog_invoice_tips_sure_button" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

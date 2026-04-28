@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="16dp"
+    android:layout_marginRight="16dp"
+    android:paddingBottom="12dp">
+
+<!--    android:layout_marginBottom="16dp"-->
+<!--    android:background="@drawable/lib_search_card_bg_second_white"-->
+
+    <ImageView
+        android:layout_width="9dp"
+        android:layout_height="96dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="-2dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/lib_framework_ic_book_shadow"
+        app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_article_list_cover"
+        app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_article_list_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_search_adapter_article_list_cover" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@id/lib_search_adapter_article_list_cover"
+        android:layout_width="66dp"
+        android:layout_height="99dp"
+        android:background="@color/lib_framework_white"
+        android:scaleType="fitCenter"
+        android:src="@mipmap/lib_framework_pld_book_corner"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_radius="4dp" />
+
+    <TextView
+        android:id="@id/lib_search_adapter_article_list_book_count"
+        android:layout_width="wrap_content"
+        android:layout_height="16dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/lib_search_card_bg_first_greg"
+        android:gravity="center"
+        android:paddingLeft="6dp"
+        android:paddingRight="6dp"
+        android:text="...本"
+        android:textColor="#ccffffff"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        tools:text="3本" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_search_adapter_article_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_20"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_search_adapter_article_list_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_search_adapter_article_list_cover"
+        app:typeFace="BOLD"
+        tools:text="测试文章-标题 标题标题标题标题标题标题标题标题标题标题标题标题标题" />
+
+    <TextView
+        android:id="@id/lib_search_adapter_article_list_description"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:lineSpacingExtra="4dp"
+        android:lines="2"
+        android:maxLines="2"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_article_list_title"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_article_list_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_article_list_title"
+        tools:text="测试文章-描 副标题副标题副标,题副标题副标题副?标？题副标题副标题副标题副标题副题副标题副标题副标题副标题副题副标题副标题副标题副标题副题副标题副标题副标题副标题副" />
+
+    <TextView
+        android:id="@id/lib_search_adapter_article_list_create_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#999999"
+        android:textSize="10dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_article_list_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_article_list_title"
+        tools:text="2019-12-12" />
+
+    <TextView
+        android:id="@+id/lib_search_adapter_article_list_hot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="100dp"
+        android:drawableLeft="@drawable/lib_search_ic_book_hot"
+        android:drawablePadding="@dimen/lib_framework_dimen_2"
+        android:gravity="center_vertical"
+        android:textColor="#999999"
+        android:textSize="10dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_search_adapter_article_list_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_article_list_title"
+        tools:text="0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 还原按钮 -->
+    <TextView
+        android:id="@id/lib_indoor_activity_indoor_map_search_reset_button"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_indoor_map_ic_reset_background"
+        android:drawableLeft="@drawable/lib_indoor_map_ic_reset"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:text="还原"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_indoor_layout_indoor_product_show_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/lib_indoor_layout_indoor_top_mask_expanded"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_reset_button">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="@android:color/black"
+            android:textSize="20dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_collapsed_button"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD"
+            tools:text="三体（全三册）" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_collapsed_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_indoor_layout_indoor_product_show_ic_collapsed"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_name" />
+
+        <TextView
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_location_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="店内位置："
+            android:textColor="#046626"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_name"
+            app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_name" />
+
+        <TextView
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_location"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#333333"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_location_title"
+            app:layout_constraintLeft_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_location_title"
+            app:layout_constraintRight_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_collapsed_button"
+            app:layout_constraintTop_toTopOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_location_title"
+            tools:text="文学-畅销.B.004" />
+
+        <View
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_cut_line"
+            android:layout_width="0dp"
+            android:layout_height=".5dp"
+            android:layout_marginTop="16dp"
+            android:background="#C4C4C4"
+            app:layout_constraintLeft_toLeftOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_location_title"
+            app:layout_constraintRight_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_location"
+            app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_location_title" />
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_product_info_nested_scroll_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="24dp"
+            android:fillViewport="true"
+            app:layout_constraintBottom_toTopOf="@id/lib_indoor_activity_indoor_map_search_behavior_product_info_fake_bar"
+            app:layout_constraintLeft_toLeftOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_cut_line"
+            app:layout_constraintRight_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_cut_line"
+            app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_cut_line">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_indoor_activity_indoor_map_search_behavior_product_info_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_indoor_activity_indoor_map_search_behavior_product_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.sisyphe.framework.view.SisypheBookCover
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_cover_image"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:book_width="72dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="12dp"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:textColor="#333333"
+                        android:textSize="15dp"
+                        app:layout_constraintLeft_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_cover_image"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_cover_image"
+                        app:typeFace="BOLD"
+                        tools:text="三体3：死神永生" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_author_and_press"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:textColor="#7A7A7A"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_title"
+                        app:layout_constraintRight_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_title"
+                        app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_title"
+                        app:typeFace="REGULAR"
+                        tools:text="刘慈欣 | 重庆出版社" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_money_symbol"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="¥"
+                        android:textColor="#C50000"
+                        android:textSize="12dp"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_money"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_book_title"
+                        app:layout_constraintTop_toTopOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_money"
+                        app:typeFace="BOLD" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view_money"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="1dp"
+                        android:textColor="#C50000"
+                        android:textSize="17dp"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_cover_image"
+                        app:layout_constraintLeft_toRightOf="@id/lib_indoor_activity_indoor_map_search_behavior_view_money_symbol"
+                        app:typeFace="BOLD"
+                        tools:text="23.00" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_indoor_activity_indoor_map_search_behavior_recommend_container"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/lib_indoor_dialog_product_detail_ic_recommend_container_shape"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="14dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="14dp"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_product_view"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_recommend_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="4dp"
+                        android:textColor="#7A7A7A"
+                        android:textSize="14dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="品管推荐：用持续精确的努力不断实现自我成长用持续精确的努力不断实现自我成长。" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_indoor_activity_indoor_map_search_behavior_brief_container"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/lib_indoor_dialog_product_detail_ic_recommend_container_shape"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="14dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="14dp"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_recommend_container"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_brief_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="4dp"
+                        android:textColor="#7A7A7A"
+                        android:textSize="14dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="内容简介：用持续精确的努力不断实现自我成长用持续精确的努力不断实现自我成长。" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_indoor_activity_indoor_map_search_behavior_more_container"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/lib_indoor_dialog_product_detail_ic_recommend_container_shape"
+                    android:paddingTop="14dp"
+                    android:paddingBottom="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_behavior_brief_container">
+
+                    <TextView
+                        android:id="@id/lib_indoor_activity_indoor_map_search_behavior_more_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableRight="@drawable/lib_indoor_ic_arrow_right_black"
+                        android:text="查看更多详情"
+                        android:textColor="@android:color/black"
+                        android:textSize="16dp"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+        <View
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_product_info_fake_bar"
+            android:layout_width="0dp"
+            android:layout_height="16dp"
+            android:background="@android:color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

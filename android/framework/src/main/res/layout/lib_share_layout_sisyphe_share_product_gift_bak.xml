@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+<!--    <com.sisyphe.framework.view.TextureShaderView-->
+<!--        android:id="@id/lib_share_product_stationery_bg"-->
+<!--        android:layout_width="@dimen/lib_framework_dimen_0"-->
+<!--        android:layout_height="@dimen/lib_framework_dimen_0"-->
+<!--        android:background="@android:color/white"-->
+<!--        android:visibility="invisible"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintRight_toRightOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        tools:visibility="visible" />-->
+
+    <!-- 背景封面 -->
+<!--    <View-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="0dp"-->
+<!--        android:background="@mipmap/lib_framework_share_shape_product_gift_bg"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintRight_toRightOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!-- 文字描述+书封列表 -->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginBottom="52dp"-->
+<!--        android:paddingLeft="20dp"-->
+<!--        android:paddingRight="20dp"-->
+<!--        app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr"-->
+<!--        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintRight_toRightOf="parent">-->
+
+<!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--            android:id="@id/lib_framework_layout_sisyphe_share_product_gift_user_view"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="42dp"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--            <ImageView-->
+<!--                android:id="@id/lib_framework_layout_sisyphe_share_product_gift_avatar"-->
+<!--                android:layout_width="32dp"-->
+<!--                android:layout_height="32dp"-->
+<!--                android:src="@drawable/lib_framework_man"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_framework_layout_sisyphe_share_product_gift_username"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginLeft="8dp"-->
+<!--                android:textColor="#046626"-->
+<!--                android:textSize="14dp"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_sisyphe_share_product_gift_avatar"-->
+<!--                app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_sisyphe_share_product_gift_avatar"-->
+<!--                app:layout_constraintTop_toTopOf="@id/lib_framework_layout_sisyphe_share_product_gift_avatar"-->
+<!--                tools:text="穿衣服的熊" />-->
+
+<!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_layout_sisyphe_share_product_gift_wishes_view"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="36dp"-->
+<!--            android:layout_marginTop="20dp"-->
+<!--            android:layout_marginRight="36dp"-->
+<!--            android:gravity="center"-->
+<!--            android:textColor="#B58444"-->
+<!--            android:textSize="14dp"-->
+<!--            android:textStyle="bold"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_sisyphe_share_product_gift_user_view"-->
+<!--            app:typeFace="BOLD"-->
+<!--            tools:text="“ 和和美美到中秋，团团圆圆好日子， 祝你中秋快乐，幸福安康！”" />-->
+
+<!--        <com.makeramen.roundedimageview.RoundedImageView-->
+<!--            android:id="@+id/lib_framework_share_ic_product_stationery_cover_image"-->
+<!--            android:layout_width="150dp"-->
+<!--            android:layout_height="226dp"-->
+<!--            android:layout_marginTop="18dp"-->
+<!--            android:adjustViewBounds="true"-->
+<!--            android:scaleType="centerCrop"-->
+<!--            android:src="@mipmap/lib_framework_ic_default_one"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_sisyphe_share_product_gift_wishes_view"-->
+<!--            app:riv_corner_radius="8dp" />-->
+
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="12dp"-->
+<!--            android:ellipsize="end"-->
+<!--            android:gravity="center"-->
+<!--            android:maxLines="1"-->
+<!--            android:singleLine="true"-->
+<!--            android:text="您的礼盒正在向您飞奔而来~"-->
+<!--            android:textColor="#333333"-->
+<!--            android:textSize="12dp"-->
+<!--            app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_ic_product_stationery_cover_image"-->
+<!--            app:layout_constraintRight_toRightOf="@id/lib_framework_share_ic_product_stationery_cover_image"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/lib_framework_share_ic_product_stationery_cover_image" />-->
+
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--    <ImageView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginRight="28dp"-->
+<!--        android:src="@drawable/lib_framework_layout_sisyphe_product_gift_feather"-->
+<!--        app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr"-->
+<!--        app:layout_constraintRight_toRightOf="parent" />-->
+
+    <!-- 底标二维码 -->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@+id/lib_framework_share_mark_qr"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintRight_toRightOf="parent">-->
+
+<!--        <ImageView-->
+<!--            android:layout_width="80dp"-->
+<!--            android:layout_height="45dp"-->
+<!--            android:layout_marginLeft="19dp"-->
+<!--            android:layout_marginBottom="17dp"-->
+<!--            android:src="@drawable/lib_framework_ic_sisyphe_logo"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--        <ImageView-->
+<!--            android:id="@+id/lib_framework_share_mark_qr_image"-->
+<!--            android:layout_width="48dp"-->
+<!--            android:layout_height="48dp"-->
+<!--            android:layout_marginRight="19dp"-->
+<!--            android:layout_marginBottom="19dp"-->
+<!--            android:src="@drawable/lib_framework_ic_qr_placeholder"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/lib_framework_share_mark_qr_name"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginRight="8dp"-->
+<!--            android:text="识别二维码\n查看好礼详情"-->
+<!--            android:textColor="#A6000000"-->
+<!--            android:textSize="9dp"-->
+<!--            app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_mark_qr_image"-->
+<!--            app:layout_constraintRight_toLeftOf="@id/lib_framework_share_mark_qr_image" />-->
+
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

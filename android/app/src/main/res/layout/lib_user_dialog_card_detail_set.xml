@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_shape_white_radius_top_12"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <TextView
+            android:id="@id/lib_user_dialog_card_detail_set_modify_password"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:paddingBottom="@dimen/lib_framework_dimen_20"
+            android:text="修改密码"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_forget_password"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_user_dialog_card_detail_set_modify_password_line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dividing_line_height"
+            android:background="#F0F0F0"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_forget_password"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_card_detail_set_forget_password"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:paddingBottom="@dimen/lib_framework_dimen_20"
+            android:text="忘记密码"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_lock"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_user_dialog_card_detail_set_forget_password_line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dividing_line_height"
+            android:background="#F0F0F0"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_lock"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_card_detail_set_lock"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:paddingBottom="@dimen/lib_framework_dimen_20"
+            android:text="解除锁定"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_loss"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_user_dialog_card_detail_set_lock_line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dividing_line_height"
+            android:background="#F0F0F0"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_loss"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_card_detail_set_loss"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:paddingBottom="@dimen/lib_framework_dimen_20"
+            android:text="挂失/解除挂失"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_unbind"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_user_dialog_card_detail_set_loss_line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dividing_line_height"
+            android:background="#F0F0F0"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_unbind"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_card_detail_set_unbind"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:paddingBottom="@dimen/lib_framework_dimen_20"
+            android:text="解除绑定"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_records"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_user_dialog_card_detail_set_unbind_line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dividing_line_height"
+            android:background="#F0F0F0"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_detail_set_records"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_card_detail_set_records"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:paddingBottom="@dimen/lib_framework_dimen_20"
+            android:text="操作记录查询"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

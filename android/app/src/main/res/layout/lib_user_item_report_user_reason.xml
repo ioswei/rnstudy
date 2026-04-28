@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:padding="@dimen/lib_framework_dimen_8"
+    tools:context=".activity.LicenseActivity">
+
+    <TextView
+        android:id="@id/lib_user_item_report_user_reason_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_user_selector_item_report_user_reason_content_bg"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingTop="@dimen/lib_framework_dimen_10"
+        android:paddingBottom="@dimen/lib_framework_dimen_10"
+        android:textColor="@color/lib_user_selector_item_report_user_reason_content"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="其他" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

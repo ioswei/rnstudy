@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:background="#FF5252">
+
+    <TextView
+        android:id="@id/lib_market_layout_count_down_normal_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#CCFFFFFF"
+        android:textSize="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_layout_count_down_special_text_container"
+        android:layout_width="wrap_content"
+        android:layout_height="18.dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="距发售"
+            android:textColor="#99FFFFFF"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            />
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text_day"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:layout_marginLeft="4dp"
+            android:background="@drawable/lib_market_layout_count_down_ic_square_corner_white"
+            android:gravity="center"
+            android:minWidth="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:textColor="#CC000000"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="102" />
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text_day_unit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:text="天"
+            android:textColor="#99FFFFFF"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text_day"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text_hour"
+            android:layout_width="20dp"
+            android:layout_height="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginLeft="4dp"
+            android:background="@drawable/lib_market_layout_count_down_ic_square_corner_white"
+            android:gravity="center"
+            android:textColor="#CC000000"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text_day_unit"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="22" />
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text_hour_unit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginLeft="4dp"
+            android:text=":"
+            android:textColor="#99FFFFFF"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text_hour"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text_minute"
+            android:layout_width="20dp"
+            android:layout_height="18dp"
+            android:layout_marginLeft="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:background="@drawable/lib_market_layout_count_down_ic_square_corner_white"
+            android:gravity="center"
+            android:textColor="#CC000000"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text_hour_unit"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="55" />
+
+        <TextView
+            android:id="@id/lib_market_layout_count_down_special_text_minute_unit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginLeft="4dp"
+            android:text=":"
+            android:textColor="#99FFFFFF"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text_minute"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/layout_count_down_special_text_second"
+            android:layout_width="20dp"
+            android:layout_height="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginLeft="4dp"
+            android:background="@drawable/lib_market_layout_count_down_ic_square_corner_white"
+            android:gravity="center"
+            android:textColor="#CC000000"
+            android:textSize="12sp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_layout_count_down_special_text_minute_unit"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="10" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

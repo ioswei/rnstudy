@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="@layout/lib_mirror_layout_store_detail_special_area_item">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_layout_store_detail_book_cover_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.lihang.ShadowLayout
+            android:id="@id/lib_mirror_layout_store_detail_book_cover_shadow_container"
+            android:layout_width="88dp"
+            android:layout_height="128dp"
+            app:hl_cornerRadius="2dp"
+            app:hl_shadowColor="#4D808080"
+            app:hl_shadowLimit="4dp"
+            app:hl_shadowOffsetX="4dp"
+            app:hl_shadowOffsetY="4dp"
+            app:clickable="false"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_mirror_layout_store_detail_book_cover"
+                android:layout_width="80dp"
+                android:layout_height="120dp"
+                android:scaleType="fitCenter"
+                android:src="@mipmap/lib_framework_pld_book_corner"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="2dp" />
+
+        </com.lihang.ShadowLayout>
+
+        <ImageView
+            android:id="@id/lib_mirror_layout_store_detail_book_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4.5dp"
+            android:layout_marginTop="12dp"
+            android:scaleType="fitStart"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_detail_book_cover_shadow_container"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_detail_book_cover_shadow_container"
+            tools:src="@mipmap/lib_mirror_ic_store_category_technology" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_mirror_layout_store_detail_book_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#E6000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_detail_book_cover_container"
+        tools:text="糖果的秘密" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_mirror_layout_store_detail_book_price_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:text="¥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_layout_store_detail_book_price"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_detail_book_price"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_mirror_layout_store_detail_book_price"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_marginTop="1dp"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_mirror_layout_store_detail_book_price_symbol"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_detail_book_title"
+        app:typeFace="BOLD"
+        tools:text="23.00" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@id/lib_mirror_layout_store_detail_book_marketing"
+        android:layout_width="0dp"
+        android:layout_height="20dp"
+        android:minHeight="14dp"
+        android:paddingTop="2dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_detail_book_title"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_layout_store_detail_book_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_detail_book_price" />
+
+</merge>

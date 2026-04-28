@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="454dp"
+        android:background="@drawable/lib_user_integral_action_act_rule_bg"
+        app:heightWeight="454"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="300">
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_record_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="我的中奖记录"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_record_recycler_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:color/transparent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_record_commit"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_record_commit"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_integral_lucky_draw_record_commit"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_record_title" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="-2dp"
+            android:background="@drawable/lib_user_integral_action_lucky_dialog_record_shadow"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_record_recycler_view"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_record_recycler_view"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_record_recycler_view" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_record_empty_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="6dp"
+            android:drawableTop="@mipmap/lib_framework_v2_no_data"
+            android:text="当前暂无中奖记录"
+            android:textColor="#7A7A7A"
+            android:drawablePadding="18dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_horizontal"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_record_commit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="17dp"
+            android:layout_marginRight="17dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/lib_framework_shape_green_button_bg_radius_4"
+            android:gravity="center"
+            android:minHeight="44dp"
+            android:text="我知道了"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

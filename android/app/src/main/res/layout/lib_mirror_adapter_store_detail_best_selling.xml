@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="-17dp"
+    app:layout_constraintRight_toRightOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_store_detail_best_selling_item_cover_container"
+        android:layout_width="82dp"
+        android:layout_height="128dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.lihang.ShadowLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:hl_cornerRadius="2dp"
+            android:layout_marginLeft="-4dp"
+            android:layout_marginRight="-2dp"
+            app:hl_shadowColor="#4D808080"
+            app:hl_shadowHiddenTop="true"
+            app:hl_shadowLimit="4dp"
+            app:hl_shadowOffsetX="4dp"
+            app:hl_shadowOffsetY="4dp"
+            app:clickable="false"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <com.sisyphe.framework.widget.SuperImageView
+                android:id="@id/lib_mirror_store_detail_best_selling_item_cover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                app:super_radius="2dp" />
+        </com.lihang.ShadowLayout>
+
+      <!--  <com.sisyphe.framework.view.SisypheBookShadowCover
+            android:id="@+id/lib_mirror_store_detail_best_selling_item_cover"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cover_shadow_color="#B3808080"
+            app:cover_shadow_limit="4dp"
+            app:cover_shadow_radius="2dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />-->
+
+        <!-- <ImageView
+             android:layout_width="0dp"
+             android:layout_height="@dimen/lib_framework_dimen_7"
+             android:scaleType="fitXY"
+             android:src="@mipmap/lib_mirror_ic_best_selling_shadow"
+             app:layout_constraintBottom_toBottomOf="parent"
+             app:layout_constraintEnd_toEndOf="@id/lib_mirror_store_detail_best_selling_item_cover"
+             app:layout_constraintStart_toStartOf="@id/lib_mirror_store_detail_best_selling_item_cover" />
+
+         <com.sisyphe.framework.widget.SuperImageView
+             android:id="@id/lib_mirror_store_detail_best_selling_item_cover"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent"
+             android:layout_marginLeft="3.5dp"
+             android:layout_marginBottom="@dimen/lib_framework_dimen_4"
+             android:background="@color/lib_framework_white"
+             android:scaleType="fitCenter"
+             app:layout_constraintLeft_toLeftOf="parent"
+             app:layout_constraintRight_toRightOf="parent"
+             app:layout_constraintTop_toTopOf="parent"
+             app:super_radius="4dp" />
+
+         <ImageView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:layout_marginLeft="3.5dp"
+             android:layout_marginBottom="@dimen/lib_framework_dimen_4"
+             android:src="@mipmap/lib_mirror_ic_store_book_spine"
+             app:layout_constraintBottom_toBottomOf="parent"
+             app:layout_constraintLeft_toLeftOf="parent"
+             app:layout_constraintTop_toTopOf="parent" />-->
+
+        <ImageView
+            android:id="@id/lib_mirror_store_detail_best_selling_item_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@mipmap/lib_mirror_ic_store_category_technology" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_mirror_store_detail_best_selling_item_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#E6000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_store_detail_best_selling_item_cover_container"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_store_detail_best_selling_item_cover_container"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_store_detail_best_selling_item_cover_container"
+        tools:text="中国装束历史" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_mirror_store_detail_best_selling_item_price_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="4dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_store_detail_best_selling_item_title"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_store_detail_best_selling_item_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_store_detail_best_selling_item_title">
+
+        <TextView
+            android:id="@id/lib_mirror_store_detail_best_selling_item_price_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¥"
+            android:textColor="#C50000"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_store_detail_best_selling_item_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#C50000"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_store_detail_best_selling_item_price_symbol"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_store_detail_best_selling_item_price_symbol"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_store_detail_best_selling_item_price_symbol"
+            app:typeFace="BOLD"
+            tools:text="23.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="4dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_store_detail_best_selling_item_title"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_store_detail_best_selling_item_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_store_detail_best_selling_item_price_container">
+
+        <com.sisyphe.framework.view.FlowLayout
+            android:id="@id/lib_mirror_store_detail_best_selling_item_product_activity"
+            android:layout_width="match_parent"
+            android:layout_height="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

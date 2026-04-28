@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!--内层背景-->
+    <ImageView
+        android:id="@id/lib_share_calendar_cover_shadow"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/lib_share_shape_shadow_calendar_green"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_scroll_view"
+        app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_scroll_view"
+        app:layout_constraintRight_toRightOf="@id/lib_share_poster_scroll_view"
+        app:layout_constraintTop_toTopOf="@id/lib_share_poster_scroll_view" />
+
+
+    <!--内容（可上下滚动部分）-->
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_share_poster_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_share_calendar_cover_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:heightWeight="565"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="264">
+
+                <LinearLayout
+                    android:id="@id/lib_share_calendar_cover_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@drawable/lib_framework_shape_white_corner8"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:layout_margin="4dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@drawable/lib_framework_shape_white_corner8"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_share_calendar_cover_view"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_calendar_cover_view"
+                    app:layout_constraintRight_toRightOf="@id/lib_share_calendar_cover_view"
+                    app:layout_constraintTop_toTopOf="@id/lib_share_calendar_cover_view" />
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_share_calendar_cover_poster"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:scaleType="fitXY"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_corner_radius="8dp"
+                    tools:background="@drawable/lib_share_shape_shadow_frame_green_calendar"
+                    tools:src="@mipmap/lib_share_ic_cover_bg_normal_official" />
+            </com.sisyphe.framework.view.MyRectangle>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_calendar_cover_layout" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

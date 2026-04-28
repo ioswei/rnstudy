@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_similarity_guide"
+    android:layout_width="216dp"
+    android:layout_height="190dp"
+    tools:background="@color/gaea_colorPrimary">
+
+    <!--lottie动画-->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_framework_similarity_guide_lottie"
+        android:layout_width="120dp"
+        android:layout_height="128dp"
+        android:layout_gravity="center"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="32dp"
+        android:scaleType="centerInside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="json/longpress_guide_gesture.json"
+        app:lottie_imageAssetsFolder="json/images/"
+        app:lottie_loop="true" />
+
+    <!--底部高斯和文案-->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:elevation="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#CCFFFFFF"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_similarity_guide_blur"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_similarity_guide_blur"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_similarity_guide_blur"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_similarity_guide_blur"
+            tools:ignore="MissingConstraints" />
+
+        <net.center.blurview.ShapeBlurView
+            android:id="@id/lib_framework_similarity_guide_blur"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:blur_corner_radius="4dp"
+            app:blur_down_sample="2"
+            app:blur_overlay_color="#E6FFFFFF"
+            app:blur_radius="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_framework_similarity_guide_text_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="8dp"
+            android:text="长按试试"
+            android:textColor="#E5000000"
+            android:textSize="16dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_similarity_guide_text_1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_framework_similarity_guide_text_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginBottom="8dp"
+            android:text="图书封面长按可快速查看相似图书！"
+            android:textColor="#99000000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

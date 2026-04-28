@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_share_layout_badge_poster_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_blue_dark">
+
+        <ImageView
+            android:id="@id/lib_share_layout_badge_poster_background"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_share_layout_badge_poster_avatar"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="44dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_share_layout_badge_poster_user_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#FFCFF2FB"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_avatar"
+            tools:text="啊哈哈哈" />
+
+        <TextView
+            android:id="@id/lib_share_layout_badge_poster_user_name_tips"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text="获得了此勋章"
+            android:textColor="#FFCFF2FB"
+            android:textSize="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_user_name" />
+
+        <ImageView
+            android:id="@id/lib_share_layout_badge_poster_logo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="80dp"
+            android:layout_marginTop="38dp"
+            android:layout_marginEnd="80dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_user_name_tips"
+            tools:background="@android:color/holo_green_dark" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_share_layout_badge_poster_badge_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#FFCFF2FB"
+            android:textSize="26dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_logo"
+            app:typeFace="BOLD"
+            tools:text="蓝色禁区" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_share_layout_badge_poster_badge_description"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#FFCFF2FB"
+            android:textSize="14dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_badge_name"
+            app:typeFace="BOLD"
+            tools:text="主题活动纪念虚拟勋章" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:src="@mipmap/lib_share_left_line"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_layout_badge_poster_badge_time"
+            app:layout_constraintEnd_toStartOf="@id/lib_share_layout_badge_poster_badge_time"
+            app:layout_constraintTop_toTopOf="@id/lib_share_layout_badge_poster_badge_time" />
+
+        <TextView
+            android:id="@id/lib_share_layout_badge_poster_badge_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#FFCFF2FB"
+            android:textSize="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_badge_description"
+            tools:text="2024.07.26获得" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:src="@mipmap/lib_share_right_line"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_layout_badge_poster_badge_time"
+            app:layout_constraintStart_toEndOf="@id/lib_share_layout_badge_poster_badge_time"
+            app:layout_constraintTop_toTopOf="@id/lib_share_layout_badge_poster_badge_time" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_badge_time" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.share.view.bus.PosterBlockbusterFooterView
+        android:id="@id/lib_share_layout_badge_poster_badge_bottom_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_badge_poster_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

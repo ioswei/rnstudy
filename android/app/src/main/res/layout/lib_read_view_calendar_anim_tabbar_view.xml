@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:background="@drawable/lib_read_calendar_anim_tabbar_bg">
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_tabbar_view_bg"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:visibility="invisible"
+        android:background="@drawable/lib_read_calendar_anim_tabbar_choose_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_tabbar_view_tv_0"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_tabbar_view_tv_0"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_tabbar_view_tv_0"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="4dp"
+        android:gravity="center"
+        android:text="标准版"
+        android:textColor="#046626"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_tabbar_view_tv_1"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_tabbar_view_tv_1"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:layout_marginEnd="4dp"
+        android:gravity="center"
+        android:text="生肖版"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_tabbar_view_tv_0"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

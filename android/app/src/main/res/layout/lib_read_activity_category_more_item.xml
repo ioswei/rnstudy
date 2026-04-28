@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lib_read_category_tag_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="12dp">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@+id/tv_category_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="9dp"
+            android:text="分类标题"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@+id/tv_category_sub_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="分类标题"
+            android:textColor="#C9A063"
+            android:textSize="12dp"
+            app:typeFace="BOLD" />
+
+    </LinearLayout>
+
+    <com.sisyphe.framework.widget.flow.SingleAvgFlowLayout
+        android:id="@+id/tag_flow_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        app:max_select="1" />
+</LinearLayout>

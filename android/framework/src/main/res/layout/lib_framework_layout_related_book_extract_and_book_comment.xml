@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_left_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="“"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FF7A7A7A"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_related_book_extract_and_book_comment_left_symbol"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="很喜欢《鲁滨逊漂流记》中的这三句话，改变了我许多…" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_right_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="”"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FFC4C4C4"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        tools:text="万圣节的新娘" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_suffix"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FFC4C4C4"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_related_book_extract_and_book_comment_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        tools:text="\t的书评" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_interval_point"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginLeft="6dp"
+        android:src="@mipmap/lib_framework_layout_related_book_extract_and_book_comment_ic_point"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_related_book_extract_and_book_comment_interaction"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_related_book_extract_and_book_comment_suffix"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_related_book_extract_and_book_comment_interaction" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_related_book_extract_and_book_comment_interaction"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="6dp"
+        android:layout_marginTop="4dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FFC4C4C4"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_related_book_extract_and_book_comment_interval_point"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_related_book_extract_and_book_comment_content"
+        tools:text="999+ 收藏  999+ 评论  999+ 点赞" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

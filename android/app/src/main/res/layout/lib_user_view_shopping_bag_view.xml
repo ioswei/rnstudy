@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <!--购物车-->
+    <ImageView
+        android:id="@id/lib_user_adapter_personal_integral_item_title_shopping_bag_icon"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_marginTop="8dp"
+        android:src="@mipmap/lib_user_adapter_personal_integral_item_title_shopping_cart_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--    <TextView-->
+    <!--        android:id="@id/lib_user_view_shopping_bag_view_count"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:paddingStart="2dp"-->
+    <!--        android:paddingEnd="2dp"-->
+    <!--        android:paddingTop="2dp"-->
+    <!--        android:paddingBottom="2dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:background="@drawable/lib_shopping_bag_count_shape"-->
+    <!--        android:gravity="center"-->
+    <!--        android:textColor="#FFFFFF"-->
+    <!--        android:layout_marginStart="20dp"-->
+    <!--        android:textSize="11sp"-->
+    <!--        app:layout_constraintStart_toStartOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        tools:text="2"/>-->
+
+
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@id/lib_user_view_shopping_bag_view_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_user_activity_personal_integral_detail_shopping_bag_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="兑换袋"
+        android:textColor="#99000000"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_user_adapter_personal_integral_item_title_shopping_bag_icon"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_adapter_personal_integral_item_title_shopping_bag_icon"
+        app:layout_constraintTop_toBottomOf="@+id/lib_user_adapter_personal_integral_item_title_shopping_bag_icon" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD"
+        tools:text="长安的荔枝" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="@android:color/black"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_name"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_marginTop="10dp"
+        android:minWidth="40dp"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price_symbol"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_name"
+        app:typeFace="BOLD"
+        tools:text="99.00" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:gravity="center"
+        android:minWidth="30dp"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_price"
+        app:typeFace="BOLD"
+        tools:text="9" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_discount_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="45dp"
+        android:layout_marginBottom="1dp"
+        android:text="- ¥"
+        android:textColor="@android:color/black"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_discount"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_num"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_discount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:minWidth="60dp"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_num"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_discount_symbol"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_num"
+        app:typeFace="BOLD"
+        tools:text="19.00" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_payable_amount_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="60dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_discount"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_discount">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_payable_amount_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="3dp"
+            android:layout_marginBottom="1dp"
+            android:text="¥"
+            android:textColor="@android:color/black"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_payable_amount"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_payable_amount"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_goods_payable_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="right"
+            android:textColor="@android:color/black"
+            android:textSize="13dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD"
+            tools:text="80.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

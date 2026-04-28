@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="10dp"
+    android:paddingTop="5dp"
+    android:paddingRight="10dp">
+
+    <com.stx.xhb.androidx.XBanner
+        android:id="@id/lib_market_home_act_two_banner"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginRight="2.5dp"
+        app:clipChildrenLeftMargin="15dp"
+        app:clipChildrenRightMargin="15dp"
+        app:isAutoPlay="true"
+        app:isHandLoop="true"
+        app:isShowIndicatorOnlyOne="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="175:175"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_home_act_two_banner_container_image_1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:pointLeftRightPadding="4dp"
+        app:pointNormal="@drawable/lib_market_ic_banner_selected_indicator_normal_point_small"
+        app:pointSelect="@drawable/lib_market_ic_banner_selected_indicator_focus_point_small"
+        app:pointTopBottomPadding="6dp"
+        app:pointsPosition="CENTER"
+        app:pointsVisibility="true"
+        app:tipTextSize="12dp"
+        app:viewpagerMargin="16dp"
+        tools:background="@color/lib_framework_purple" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_home_act_two_banner_container_image_1"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="2.5dp"
+        android:layout_marginBottom="2.5dp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_home_act_two_banner_container_image_2"
+        app:layout_constraintDimensionRatio="175:85"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_home_act_two_banner"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <com.sisyphe.framework.widget.RoundImageView
+            android:id="@id/lib_market_home_act_two_banner_image1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@color/lib_framework_yellow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_home_act_two_banner_image1_0"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="4dp"
+            tools:visibility="visible" />
+
+        <com.sisyphe.framework.widget.RoundImageView
+            android:id="@id/lib_market_home_act_two_banner_image1_0"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="5dp"
+            android:scaleType="centerCrop"
+            android:src="@color/lib_framework_yellow"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_home_act_two_banner_image1"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="4dp"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_home_act_two_banner_container_image_2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="2.5dp"
+        android:visibility="visible"
+        app:layout_constraintDimensionRatio="175:85"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_home_act_two_banner_container_image_1"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_home_act_two_banner_container_image_1"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_home_act_two_banner"
+        tools:visibility="visible">
+
+        <com.sisyphe.framework.widget.RoundImageView
+            android:id="@id/lib_market_home_act_two_banner_image2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@color/lib_framework_green"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_home_act_two_banner_image2_0"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="4dp"
+            tools:visibility="visible" />
+
+        <com.sisyphe.framework.widget.RoundImageView
+            android:id="@id/lib_market_home_act_two_banner_image2_0"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:layout_marginLeft="5dp"
+            android:src="@color/lib_framework_green"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_home_act_two_banner_image2"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="4dp"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

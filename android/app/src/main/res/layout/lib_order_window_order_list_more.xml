@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_6"
+        android:src="@drawable/lib_framework_shape_triangle_white"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_font_16"
+        android:background="@drawable/lib_order_shape_white"
+        android:paddingLeft="@dimen/lib_framework_font_14"
+        android:paddingTop="@dimen/lib_framework_dimen_8"
+        android:paddingRight="@dimen/lib_framework_font_14"
+        android:paddingBottom="@dimen/lib_framework_dimen_8"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_after_sales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/lib_order_ic_order_list_after_sales"
+            android:drawablePadding="@dimen/dp_4"
+            android:maxLines="1"
+            android:paddingTop="@dimen/lib_framework_dimen_8"
+            android:paddingBottom="@dimen/lib_framework_dimen_8"
+            android:text="退换/售后"
+            android:textColor="#666666"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <!--筛选-->
+    <TextView
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="21dp"
+        android:text="分类"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_exp"
+        android:layout_width="54dp"
+        android:layout_height="0dp"
+        android:paddingStart="10dp"
+        android:gravity="bottom"
+        android:text="展开"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_title" />
+
+    <ImageView
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"
+        android:visibility="invisible"
+        android:src="@drawable/lib_market_popwindow_category_arrow_down"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_exp"
+        app:layout_constraintRight_toRightOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_exp" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_flow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_common_filter_bar_more_popwindow_container_category_title" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

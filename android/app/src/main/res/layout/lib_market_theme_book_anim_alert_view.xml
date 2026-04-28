@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+
+    <ImageView
+        android:id="@id/lib_market_theme_book_anim_alert_view_imageview_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/app_name"
+        android:src="@mipmap/lib_market_theme_book_anim_alert_view_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_market_theme_book_anim_alert_view_TextView_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="103dp"
+        android:text="西西弗主题选书"
+        android:textColor="#333333"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_theme_book_anim_alert_view_imageview_bg" />
+
+
+    <TextView
+        android:id="@id/lib_market_theme_book_anim_alert_view_TextView_content1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:gravity="center"
+        android:lineSpacingExtra="2dp"
+        android:lineSpacingMultiplier="1.1"
+        android:paddingStart="82dp"
+        android:paddingEnd="82dp"
+        android:text="选书的过程\n也是发现自我的旅程\n六大主题，层层展开\n帮你探索丰富内心阅读需求\n发现适合你的好书"
+        android:textColor="#666666"
+        android:textSize="14sp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_theme_book_anim_alert_view_imageview_bg"
+        app:layout_constraintRight_toRightOf="@id/lib_market_theme_book_anim_alert_view_imageview_bg"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_theme_book_anim_alert_view_TextView_title" />
+
+
+    <TextView
+        android:id="@id/lib_market_theme_book_anim_alert_view_TextView_now_to_buy"
+        android:layout_width="180dp"
+        android:layout_height="38dp"
+        android:layout_marginTop="22dp"
+        android:background="@drawable/lib_market_activity_theme_book_search_anim_now_buy_shape"
+        android:gravity="center"
+        android:text="现在去选"
+        android:textColor="#046626"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_market_theme_book_anim_alert_view_TextView_content1" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/activity_similarity_screen_root_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!--高斯背景(半屏展开时，背景页面高斯模糊)-->
+    <ImageView
+        android:id="@id/activity_similarity_screen_blur_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--高斯背景遮罩(半屏展开时，背景页面高斯模糊遮罩)-->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#80000000"
+        app:layout_constraintBottom_toBottomOf="@id/activity_similarity_screen_blur_bg"
+        app:layout_constraintLeft_toLeftOf="@id/activity_similarity_screen_blur_bg"
+        app:layout_constraintRight_toRightOf="@id/activity_similarity_screen_blur_bg"
+        app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_blur_bg" />
+
+    <!--页面交互内容，该部分处理吸顶控件父容器-->
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@id/activity_similarity_screen_coordinator_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--顶部内容，该部分在全屏展开时，会通过代码动态设置elevation=5f展示到最上层-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/activity_similarity_screen_content_top_container_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!--该层容器用于控制屏外滑出，默认在屏外，控制参数：android:layout_marginTop="-104dp"-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/activity_similarity_screen_content_top_container"
+                android:layout_width="match_parent"
+                android:layout_height="104dp"
+                android:layout_marginTop="-104dp"
+                android:visibility="invisible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!--屏外滑出到全屏展开固定时，需要显示纯白色背景-->
+                <ImageView
+                    android:id="@id/activity_similarity_screen_content_top_bg"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@android:color/white"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--处理全屏展开固定时，底部的动态高斯效果-->
+                <com.sisyphe.blur.widget.DynamicBlurView
+                    android:id="@id/activity_similarity_screen_sticky_slide_top_blur"
+                    android:layout_width="match_parent"
+                    android:layout_height="104dp"
+                    app:blurOverlayColor="#4DFFFFFF"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--                <ImageView-->
+                <!--                    android:id="@id/activity_similarity_screen_content_top_layer"-->
+                <!--                    android:layout_width="0dp"-->
+                <!--                    android:layout_height="0dp"-->
+                <!--                    android:background="@android:color/white"-->
+                <!--                    android:visibility="gone"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+                <!--                    app:layout_constraintRight_toRightOf="parent"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+                <!--以下内容为页面全屏展开时固定的封面和书名以及描述-->
+                <!--书封-->
+                <ImageView
+                    android:id="@id/activity_similarity_screen_content_top_image"
+                    android:layout_width="32dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="24dp"
+                    android:layout_marginTop="52dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:src="@mipmap/lib_framework_ic_book_right_angle_default"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--书名-->
+                <TextView
+                    android:id="@id/activity_similarity_screen_content_top_title"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginRight="2dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    app:layout_constraintLeft_toRightOf="@id/activity_similarity_screen_content_top_image"
+                    app:layout_constraintRight_toLeftOf="@id/activity_similarity_screen_content_top_close"
+                    app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_content_top_image"
+                    tools:text="金阁寺" />
+
+                <!--描述-->
+                <TextView
+                    android:id="@id/activity_similarity_screen_content_top_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginTop="2dp"
+                    android:text="以下是为你找到的相似图书"
+                    android:textColor="#99000000"
+                    android:textSize="12dp"
+                    app:layout_constraintLeft_toRightOf="@id/activity_similarity_screen_content_top_image"
+                    app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_content_top_title" />
+
+                <!--关闭按钮-->
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/activity_similarity_screen_content_top_close"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="20dp"
+                    android:src="@drawable/icon_close_regular"
+                    android:visibility="invisible"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_content_top_image" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--页面交互，该部分处理吸顶具体事件的分发和响应-->
+        <com.sisyphe.framework.view.StickyScrollView
+            android:id="@id/activity_similarity_screen_sticky_slide"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:behavior_hideable="true"
+            app:behavior_peekHeight="0dp"
+            app:layout_behavior="@string/bottom_sheet_behavior"
+            tools:background="@color/lib_framework_blue">
+
+            <!--抽屉内容部分-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/activity_similarity_screen_sticky_slide_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!--抽屉吸顶时-顶部内容:当前仅占位控制,添加android:tag="sticky"可以配合StickyScrollView吸顶固定-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_similarity_screen_sticky_slide_top_container_frame"
+                    android:layout_width="match_parent"
+                    android:layout_height="104dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <!--抽屉吸顶时-顶部内容:该布局保留，仅供功能理解-->
+                    <!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+                    <!--                        android:id="@id/activity_similarity_screen_sticky_slide_top_container"-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="104dp"-->
+                    <!--                        android:background="@android:color/transparent"-->
+                    <!--                        android:visibility="gone"-->
+                    <!--                        app:layout_constraintLeft_toLeftOf="parent"-->
+                    <!--                        app:layout_constraintTop_toTopOf="parent">-->
+
+                    <!--                        <ImageView-->
+                    <!--                            android:id="@id/activity_similarity_screen_sticky_slide_top_cover_image"-->
+                    <!--                            android:layout_width="32dp"-->
+                    <!--                            android:layout_height="48dp"-->
+                    <!--                            android:layout_marginLeft="24dp"-->
+                    <!--                            android:layout_marginTop="52dp"-->
+                    <!--                            android:layout_marginBottom="8dp"-->
+                    <!--                            android:src="@mipmap/lib_framework_new_book_pld"-->
+                    <!--                            android:visibility="invisible"-->
+                    <!--                            app:layout_constraintBottom_toBottomOf="parent"-->
+                    <!--                            app:layout_constraintLeft_toLeftOf="parent"-->
+                    <!--                            app:layout_constraintTop_toTopOf="parent" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@id/activity_similarity_screen_sticky_slide_top_title"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginLeft="8dp"-->
+                    <!--                            android:layout_marginTop="2dp"-->
+                    <!--                            android:text="金阁寺"-->
+                    <!--                            android:textColor="@android:color/black"-->
+                    <!--                            android:textSize="14dp"-->
+                    <!--                            android:textStyle="bold"-->
+                    <!--                            app:layout_constraintLeft_toRightOf="@id/activity_similarity_screen_sticky_slide_top_cover_image"-->
+                    <!--                            app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_sticky_slide_top_cover_image" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@id/activity_similarity_screen_sticky_slide_top_desc"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginLeft="8dp"-->
+                    <!--                            android:layout_marginTop="2dp"-->
+                    <!--                            android:text="以下是为你找到的相似图书"-->
+                    <!--                            android:textColor="#99000000"-->
+                    <!--                            android:textSize="12dp"-->
+                    <!--                            app:layout_constraintLeft_toRightOf="@id/activity_similarity_screen_sticky_slide_top_cover_image"-->
+                    <!--                            app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_sticky_slide_top_title" />-->
+
+                    <!--                        &lt;!&ndash;抽屉吸顶时-关闭按钮&ndash;&gt;-->
+                    <!--                        <androidx.constraintlayout.utils.widget.ImageFilterView-->
+                    <!--                            android:id="@id/activity_similarity_screen_sticky_slide_top_close"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginRight="20dp"-->
+                    <!--                            android:src="@drawable/icon_close_regular"-->
+                    <!--                            app:layout_constraintRight_toRightOf="parent"-->
+                    <!--                            app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_sticky_slide_top_cover_image" />-->
+                    <!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <!--抽屉背景-顶部左右为：8dp圆角-->
+                <View
+                    android:id="@id/activity_similarity_screen_sticky_slide_container_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-12dp"
+                    android:background="@drawable/lib_share_shape_write_radius_top_8"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_sticky_slide_top_container_frame" />
+
+                <!--抽屉内容-右侧关闭按钮-->
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/activity_similarity_screen_sticky_slide_close"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginRight="20dp"
+                    android:src="@drawable/icon_close_regular"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_sticky_slide_container_bg" />
+
+                <!--抽屉内容-中间顶部书封（代码逻辑会根据滑动参数做缩放和右到左的平移控制）-->
+                <ImageView
+                    android:id="@id/activity_similarity_screen_sticky_slide_book_cover_image"
+                    android:layout_width="100dp"
+                    android:layout_height="150dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/white"
+                    android:src="@mipmap/lib_framework_ic_book_right_angle_default"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--抽屉内容-中间顶部书封下的描述文字（代码逻辑会根据滑动参数做下到上的平移控制）-->
+                <TextView
+                    android:id="@id/activity_similarity_screen_sticky_slide_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="86dp"
+                    android:text="以下是为你找到的相似图书"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    android:visibility="invisible"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_sticky_slide_container_bg" />
+
+
+                <!--加载动画-->
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@id/activity_similarity_screen_sticky_slide_content_loading"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_centerInParent="true"
+                    android:layout_marginTop="150dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_sticky_slide_container_bg"
+                    app:lottie_autoPlay="true"
+                    app:lottie_fileName="book_flipping_green.json"
+                    app:lottie_loop="true" />
+
+                <!--加载文案-->
+                <TextView
+                    android:id="@id/activity_similarity_screen_sticky_slide_content_loading_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="正在为你查找相似图书"
+                    android:textColor="#99000000"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_sticky_slide_content_loading" />
+
+                <!--抽屉内容：图书列表View、空View-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/activity_similarity_screen_sticky_slide_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_sticky_slide_title">
+
+                    <!--内容列表View-->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/activity_similarity_screen_sticky_slide_content_recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/white"
+                        android:paddingHorizontal="24dp"
+                        android:visibility="invisible"/>
+
+                    <!--空View-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/activity_similarity_screen_sticky_slide_content_empty_view"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="invisible"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <ImageView
+                            android:id="@id/activity_similarity_screen_sticky_slide_content_empty_icon"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_centerInParent="true"
+                            android:layout_marginTop="16dp"
+                            android:src="@drawable/lib_framework_empty"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@id/activity_similarity_screen_sticky_slide_content_empty_desc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:text="没有找到相似图书，先看看别的吧～"
+                            android:textColor="#99000000"
+                            android:textSize="14dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_sticky_slide_content_empty_icon" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!--按设计稿实现，紧随列表内容-->
+                <TextView
+                    android:id="@id/activity_similarity_screen_small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-未找到更多相似图书，先看看别的吧-"
+                    android:textColor="#99000000"
+                    android:textSize="14dp"
+                    android:visibility="gone"
+                    app:layout_constraintTop_toBottomOf="@id/activity_similarity_screen_sticky_slide_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent" />
+
+                <!--按原形实现，页面内容底部-->
+<!--                <TextView-->
+<!--                    android:id="@id/activity_similarity_screen_small"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_marginBottom="16dp"-->
+<!--                    android:text="-未找到更多相似图书，先看看别的吧-"-->
+<!--                    android:textColor="#99000000"-->
+<!--                    android:textSize="14dp"-->
+<!--                    android:visibility="gone"-->
+<!--                    app:layout_constraintBottom_toBottomOf="@id/activity_similarity_screen_sticky_slide_container_bg"-->
+<!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                    app:layout_constraintRight_toRightOf="parent" />-->
+
+                <!--阴影专用，在半展开收起时显示-->
+                <com.lihang.ShadowLayout
+                    android:id="@id/activity_similarity_screen_sticky_slide_book_cover_image_shadow"
+                    android:layout_width="106.9dp"
+                    android:layout_height="156.9dp"
+                    android:visibility="gone"
+                    app:clickable="false"
+                    app:hl_shadowColor="#66000000"
+                    app:hl_shadowHiddenLeft="true"
+                    app:hl_shadowHiddenTop="true"
+                    app:hl_shadowLimit="5dp"
+                    app:hl_shadowOffsetX="2dp"
+                    app:hl_shadowOffsetY="2dp"
+                    app:layout_constraintLeft_toLeftOf="@id/activity_similarity_screen_sticky_slide_book_cover_image"
+                    app:layout_constraintTop_toTopOf="@id/activity_similarity_screen_sticky_slide_book_cover_image">
+
+
+                    <ImageView
+                        android:id="@id/activity_similarity_screen_sticky_slide_book_cover_image_seat"
+                        android:layout_width="100dp"
+                        android:layout_height="150dp"
+                        android:adjustViewBounds="true"
+                        android:src="@mipmap/lib_framework_ic_book_right_angle_default"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                </com.lihang.ShadowLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.sisyphe.framework.view.StickyScrollView>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

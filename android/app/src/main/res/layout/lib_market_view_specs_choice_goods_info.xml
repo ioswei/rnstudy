@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:overScrollMode="never"
+    android:paddingLeft="8dp"
+    android:paddingRight="16dp">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_market_view_specs_choice_goods_info_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:book_radius="4dp"
+        app:book_width="90dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_7"
+        android:layout_marginTop="@dimen/lib_framework_dimen_12"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#E6000000"
+        android:textSize="18dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_view_specs_choice_goods_info_author"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_specs_choice_goods_info_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_view_specs_choice_goods_info_cover"
+        app:layout_constraintVertical_chainStyle="spread_inside"
+        app:typeFace="BOLD"
+        tools:text="西方美术发展史" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_author"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:singleLine="true"
+        android:textColor="#80000000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_view_specs_choice_goods_info_publisher"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_view_specs_choice_goods_info_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_view_specs_choice_goods_info_title"
+        app:typeFace="REGULAR"
+        tools:text="[英]克鲁格" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_publisher"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:singleLine="true"
+        android:textColor="#80000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_view_specs_choice_goods_info_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_view_specs_choice_goods_info_author"
+        app:typeFace="REGULAR"
+        tools:text="北京师范大学出版社" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_money_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:text="￥"
+        android:layout_marginBottom="1dp"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_specs_choice_goods_info_money"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_specs_choice_goods_info_cover"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_12"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="@dimen/lib_framework_font_16"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_view_specs_choice_goods_info_tip"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_specs_choice_goods_info_money_symbol"
+        app:layout_constraintVertical_chainStyle="spread_inside"
+        app:typeFace="BOLD"
+        tools:text="108.00" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_origin_money"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:textColor="#40000000"
+        android:textSize="14dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_specs_choice_goods_info_money"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_specs_choice_goods_info_money"
+        app:typeFace="BOLD"
+        tools:text="￥25.00"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_market_view_specs_choice_goods_info_tip"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingTop="2dp"
+        android:text="已选：哈哈哈哈"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_specs_choice_goods_info_bottom_line"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/lib_market_view_specs_choice_goods_info_title"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_market_view_specs_choice_goods_info_bottom_line"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="@dimen/lib_framework_font_12"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_specs_choice_goods_info_cover"
+        app:layout_constraintGuide_end="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_specs_choice_goods_info_cover" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

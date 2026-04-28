@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="2dp">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_gift_serial_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_gift_name"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_gift_name"
+        app:typeFace="MEDIUM"
+        tools:text="1." />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_gift_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_product_exhibition_gift_serial_number"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="MEDIUM"
+        tools:text="长安的荔枝" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

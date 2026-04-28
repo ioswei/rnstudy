@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:background="@drawable/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_ic_bg_shape"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="单卡充值金额"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="3dp"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="#C50000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#C50000"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD"
+        tools:text="399" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_card_code_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="卡号"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_price_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_card_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#999999"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_card_code_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_card_code_title"
+        tools:text="000***4499等" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_number_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="充值张数"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_card_code_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_card_code_title" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_number_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_ask_card_number_title"
+        tools:text="x25" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

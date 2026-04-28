@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="8dp">
+
+    <com.lihang.ShadowLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:clickable="false"
+        app:hl_cornerRadius="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_read_adapter_new_book_focus_root"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFF0F0F0"
+            android:padding="8dp">
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_read_adapter_new_book_focus_cover_cl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:clickable="false"
+                app:hl_shadowColor="#66000000"
+                app:hl_shadowHiddenLeft="true"
+                app:hl_shadowHiddenTop="true"
+                app:hl_shadowLimit="4dp"
+                app:hl_shadowOffsetX="2dp"
+                app:hl_shadowOffsetY="2dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@id/lib_read_adapter_new_book_focus_cover"
+                    android:layout_width="126dp"
+                    android:layout_height="189dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/lib_framework_ic_default_bg" />
+
+            </com.lihang.ShadowLayout>
+
+            <TextView
+                android:id="@id/lib_read_adapter_new_book_focus_tag"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@color/lib_framework_red"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:textColor="#FFFFFF"
+                android:textSize="9dp"
+                android:visibility="gone"
+                app:layout_constraintStart_toStartOf="@id/lib_read_adapter_new_book_focus_cover_cl"
+                app:layout_constraintTop_toTopOf="@id/lib_read_adapter_new_book_focus_cover_cl"
+                tools:text="文学"
+                tools:visibility="visible" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_adapter_new_book_focus_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="-4dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textColor="@android:color/white"
+                android:textSize="18dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/lib_read_adapter_new_book_focus_cover_cl"
+                app:layout_constraintTop_toTopOf="@id/lib_read_adapter_new_book_focus_cover_cl"
+                app:typeFace="BOLD"
+                tools:text="涉过愤怒的海涉过愤怒的海涉过愤怒的海涉过愤怒的海涉过愤怒的海涉过愤怒的海" />
+
+            <TextView
+                android:id="@id/lib_read_adapter_new_book_focus_author"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#80FFFFFF"
+                android:textSize="11dp"
+                app:layout_constraintEnd_toEndOf="@id/lib_read_adapter_new_book_focus_title"
+                app:layout_constraintStart_toStartOf="@id/lib_read_adapter_new_book_focus_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_new_book_focus_title"
+                tools:text="[美]老晃·老晃 著" />
+
+            <TextView
+                android:id="@id/lib_read_adapter_new_book_focus_publication"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#80FFFFFF"
+                android:textSize="11dp"
+                app:layout_constraintEnd_toEndOf="@id/lib_read_adapter_new_book_focus_title"
+                app:layout_constraintStart_toStartOf="@id/lib_read_adapter_new_book_focus_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_new_book_focus_author"
+                tools:text="江苏凤凰文艺出版社" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_read_adapter_new_book_focus_label"
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_marginTop="6dp"
+                android:clipToPadding="false"
+                android:paddingStart="-6dp"
+                app:layout_constraintEnd_toEndOf="@id/lib_read_adapter_new_book_focus_title"
+                app:layout_constraintStart_toStartOf="@id/lib_read_adapter_new_book_focus_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_new_book_focus_publication"
+                tools:itemCount="3" />
+
+            <View
+                android:id="@id/lib_read_adapter_new_book_focus_content_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginBottom="26dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_read_adapter_new_book_focus_editor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_read_adapter_new_book_focus_editor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_framework_shape_white_radius_4_two"
+                android:ellipsize="end"
+                android:minLines="2"
+                android:padding="8dp"
+                android:textColor="#333333"
+                android:textSize="11dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_read_adapter_new_book_focus_cover_cl"
+                tools:text="在尼采30岁出头的时候，他建议道带着这样的问题，让年轻的灵魂带着这样的问题回顾自己的生命历程，他建议道：“让年轻的灵魂带着这样的！你说到底为什么的原因到底是什么…" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

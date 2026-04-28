@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_culture_adapter_my_culture_list_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="12dp"
+        android:background="@drawable/ic_my_culture_item_bg"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_culture_adapter_my_culture_list_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.widget.RoundImageView
+                android:id="@id/lib_culture_adapter_my_culture_list_cover"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/lib_framework_pld_book_corner"
+                app:layout_constraintDimensionRatio="1.785f"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="8dp" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_culture_adapter_my_culture_list_title"
+                android:layout_width="@dimen/dp_0"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="@dimen/lib_framework_font_12"
+                android:ellipsize="end"
+                android:lineSpacingExtra="4dp"
+                android:maxLines="2"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_culture_adapter_my_culture_list_cover"
+                app:typeFace="BOLD"
+                tools:text="《尘埃落定》 - 写作是我介 入世界的一个途径" />
+
+            <!--            <View-->
+            <!--                android:layout_width="@dimen/dp_0"-->
+            <!--                android:layout_height="2dp"-->
+            <!--                android:layout_marginTop="@dimen/lib_framework_font_12"-->
+            <!--                android:background="@drawable/lib_culture_shape_stroke_line"-->
+            <!--                android:layerType="software"-->
+            <!--                app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_culture_list_title"-->
+            <!--                app:layout_constraintRight_toRightOf="@id/lib_culture_adapter_my_culture_list_title"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_culture_list_title" />-->
+
+            <TextView
+                android:id="@id/lib_culture_adapter_my_culture_list_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginRight="@dimen/lib_framework_font_16"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#FF333333"
+                android:textSize="@dimen/lib_framework_font_12"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/lib_culture_adapter_my_culture_list_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_culture_list_title"
+                tools:text="2021.10.26 14:30 - 16:30" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/lib_culture_adapter_my_culture_list_store_constraint"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:paddingBottom="15dp"
+                android:layout_marginTop="13dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/lib_culture_adapter_my_culture_list_time"
+                app:layout_constraintTop_toBottomOf="@+id/lib_culture_adapter_my_culture_list_time">
+
+                <TextView
+                    android:id="@+id/lib_culture_adapter_my_culture_list_store_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="start"
+                    android:textColor="#FF333333"
+                    android:textFontWeight="400"
+                    android:textSize="14sp"
+                    app:layout_constraintEnd_toStartOf="@+id/lib_culture_adapter_my_culture_list_location_icon"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="重庆万象城店" />
+
+
+                <TextView
+                    android:id="@id/lib_culture_adapter_my_culture_list_location"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_font_3"
+                    android:layout_marginRight="@dimen/lib_framework_font_16"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="#99000000"
+                    android:textSize="12sp"
+                    app:layout_constraintEnd_toStartOf="@+id/lib_culture_adapter_my_culture_list_location_icon"
+                    app:layout_constraintStart_toStartOf="@+id/lib_culture_adapter_my_culture_list_store_name"
+                    app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_culture_list_store_name"
+                    tools:text="天津市河西区乐园道9号万象城b1大厅地址最多两排" />
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/lib_culture_adapter_my_culture_list_location_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginEnd="16dp"
+                    android:padding="2dp"
+                    app:layout_constraintVertical_chainStyle="packed"
+                    android:background="@drawable/bg_my_culture_navigation_circle"
+                    app:layout_constraintBottom_toTopOf="@+id/lib_culture_adapter_my_culture_list_location_name"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="fitXY"
+                        android:background="@drawable/ic_navigation"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                <TextView
+                    android:id="@+id/lib_culture_adapter_my_culture_list_location_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="导航"
+                    android:layout_marginTop="2dp"
+                    android:textColor="#66000000"
+                    android:textSize="10sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="@+id/lib_culture_adapter_my_culture_list_location_icon"
+                    app:layout_constraintStart_toStartOf="@+id/lib_culture_adapter_my_culture_list_location_icon"
+                    app:layout_constraintTop_toBottomOf="@+id/lib_culture_adapter_my_culture_list_location_icon" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+            <TextView
+                android:id="@id/lib_culture_adapter_my_culture_list_button"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toTopOf="@+id/lib_culture_adapter_my_culture_list_store_constraint"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <ImageView
+                android:layout_width="12dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="-12dp"
+                android:src="@drawable/lib_user_semicircle_corners_right_shape"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_culture_adapter_my_culture_list_cover"
+                app:radius="12dp" />
+
+
+            <ImageView
+                android:layout_width="12dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="-12dp"
+                android:src="@drawable/lib_user_semicircle_corners_left_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_culture_adapter_my_culture_list_cover"
+                app:radius="12dp" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_culture_adapter_my_culture_list_qr"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_culture_list_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableRight="@drawable/lib_framework_ic_go_green"
+                android:drawablePadding="5dp"
+                android:text="查看报名二维码"
+                android:textColor="#FF004F23"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

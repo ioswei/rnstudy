@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lib_im_white_color">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_im_city_search_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_im_city_back_btn"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="12dp"
+            android:layout_marginBottom="4dp"
+            android:padding="30dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_im_nav_back_dark_icon"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginBottom="4dp"
+            android:gravity="center"
+            android:text="选择城市"
+            android:textColor="@color/lib_im_one_level_title_black_color"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_im_current_city_head_layout"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_city_search_action_bar">
+
+        <TextView
+            android:id="@id/lib_im_city_list_current_city_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="当前定位："
+            android:textColor="#999999"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_im_current_city_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_im_city_list_current_city_title"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="重庆" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_im_current_city_list_location_view"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@id/lib_im_refresh_img"
+                android:layout_width="@dimen/lib_im_12_dp"
+                android:layout_height="@dimen/lib_im_12_dp"
+                android:layout_marginRight="4dp"
+                android:background="@drawable/lib_im_refresh_icon"
+                app:layout_constraintBottom_toBottomOf="@id/lib_im_location_btn"
+                app:layout_constraintRight_toLeftOf="@id/lib_im_location_btn"
+                app:layout_constraintTop_toTopOf="@id/lib_im_location_btn" />
+
+            <TextView
+                android:id="@id/lib_im_location_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="重新定位"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textColor="#C9A063"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_im_current_city_list_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_current_city_head_layout"
+        tools:listitem="@layout/lib_im_adapter_city_list_item" />
+
+    <com.sisyphe.im.widget.SlideBar
+        android:id="@id/lib_im_slide_bar"
+        android:layout_width="46dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_current_city_head_layout" />
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_im_city_list_empty_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_im_city_search_action_bar"
+        tools:visibility="visible" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

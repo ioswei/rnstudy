@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="285dp"
+        android:background="#EBF4F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_user_activity_real_name_authorization_delete_confirm_nav_back"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:scaleType="center"
+        android:src="@drawable/lib_user_ic_nav_back_dark"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_user_activity_real_name_authorization_delete_confirm_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="删除实名认证信息"
+        android:textColor="@android:color/black"
+        android:textSize="22dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_activity_real_name_authorization_delete_confirm_nav_back"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_real_name_authorization_delete_confirm_nav_back" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_user_activity_real_name_authorization_delete_confirm_ic_bg"
+        android:paddingLeft="16dp"
+        android:paddingTop="14dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="40dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_real_name_authorization_delete_confirm_title">
+
+        <TextView
+            android:id="@id/lib_user_activity_real_name_authorization_delete_confirm_detail_content_zero"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:lineSpacingMultiplier="1.2"
+            android:text="温馨提示"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_activity_real_name_authorization_delete_confirm_detail_content_one"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:lineSpacingMultiplier="1.2"
+            android:text="删除实名信息后卡包功能将无法使用。后续如需使用卡包，需要再次进行实名认证。"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_activity_real_name_authorization_delete_confirm_detail_content_zero" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_user_activity_real_name_authorization_delete_confirm_cancel_button"
+        style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="6dp"
+        android:layout_marginBottom="42dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:text="取消"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        android:textStyle="normal"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        app:backgroundTint="@android:color/transparent"
+        app:cornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_weight=".5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_activity_real_name_authorization_delete_confirm_sure_button"
+        app:strokeColor="#046626"
+        app:strokeWidth="0.5dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_user_activity_real_name_authorization_delete_confirm_sure_button"
+        style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginLeft="6dp"
+        android:layout_marginRight="16dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:text="我已阅读，确认删除"
+        android:textColor="@android:color/white"
+        android:textSize="14dp"
+        android:textStyle="normal"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        app:backgroundTint="#046626"
+        app:cornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_real_name_authorization_delete_confirm_cancel_button"
+        app:layout_constraintHorizontal_weight=".6"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_activity_real_name_authorization_delete_confirm_cancel_button"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

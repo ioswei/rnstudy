@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_share_poster_activity_books_content_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="#EEEDE4"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/lib_share_poster_activity_bg"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_share_poster_activity_books_top_text_image"
+                android:layout_width="299.43dp"
+                android:layout_height="102.63dp"
+                android:layout_marginTop="40.07dp"
+                android:src="@drawable/lib_share_poster_activity_top_text"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_share_poster_activity_books_theme_text"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="16.14dp"
+                android:background="@drawable/lib_framework_shape_white_r22"
+                android:gravity="center"
+                android:letterSpacing="0.1"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="#那些对你影响深远的书"
+                android:textColor="#BC7F19"
+                android:textSize="22dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_top_text_image"
+                app:typeFace="BOLD" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_marginTop="12.16dp"
+                android:id="@id/lib_share_poster_activity_books_theme_tip_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_theme_text">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_share_poster_activity_books_theme_tip_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:letterSpacing="0.1"
+                    android:text="参与话题互动，领取限时"
+                    android:textColor="#BC7F19"
+                    android:textSize="15dp"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_share_poster_activity_books_theme_tip_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:letterSpacing="0.1"
+                    android:text="“阅读福利”"
+                    android:textColor="#BC7F19"
+                    android:textSize="15dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_activity_books_theme_tip_content"
+                    app:layout_constraintLeft_toRightOf="@id/lib_share_poster_activity_books_theme_tip_content"
+                    app:layout_constraintTop_toTopOf="@id/lib_share_poster_activity_books_theme_tip_content"
+                    app:typeFace="BOLD" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:background="#ffffff"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="33dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_theme_tip_container">
+
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/lib_share_ic_orange_line"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent" />
+
+                <!--头像展示-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_share_poster_activity_books_user_info_container"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="24dp"
+                    android:layout_marginRight="24dp"
+                    android:layout_marginTop="24dp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.sisyphe.framework.widget.SuperImageView
+                        android:id="@id/lib_share_poster_activity_books_avatar"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:scaleType="centerCrop"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:super_radius="24dp"
+                        app:super_stroke_color="#C1C1C1"
+                        app:super_stroke_width="0.56dp"
+                        tools:src="@drawable/lib_framework_man" />
+
+
+                    <TextView
+                        app:layout_constraintHorizontal_bias="0"
+                        android:id="@id/lib_share_poster_activity_books_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constrainedWidth="true"
+                        android:textColor="#000000"
+                        android:textSize="14dp"
+                        android:textStyle="bold"
+                        android:singleLine="true"
+                        android:ellipsize="end"
+                        android:layout_marginLeft="8dp"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        app:layout_constraintRight_toLeftOf="@id/lib_share_poster_activity_books_identity"
+                        app:layout_constraintLeft_toRightOf="@id/lib_share_poster_activity_books_avatar"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="小西西撒打算打算大达大厦大厦大厦大厦的" />
+
+                    <com.sisyphe.framework.view.UserIdentityView
+                        android:layout_marginLeft="4dp"
+                        android:id="@id/lib_share_poster_activity_books_identity"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:visibility="gone"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_share_poster_activity_books_title"
+                        app:layout_constraintLeft_toRightOf="@id/lib_share_poster_activity_books_title"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_activity_books_title"
+                        tools:background="@android:color/holo_green_dark"
+                        tools:visibility="visible" />
+
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="发布了阅读动态"
+                        android:textSize="12dp"
+                        android:textColor="#999999"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_title"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_activity_books_title"/>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@id/lib_share_poster_activity_books_description"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:layout_constraintRight_toRightOf="@id/lib_share_poster_activity_books_user_info_container"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_activity_books_user_info_container"
+                    app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_user_info_container"
+                    tools:text="大限制。抑郁症在现代社会越来越常见，了解抑郁症的真相，才能航过了解抑郁症的真相，才能航过。了抑郁症在现代社会越来越常见，了解抑郁症的相，" />
+
+                <com.sisyphe.framework.widget.SuperImageView
+                    android:id="@id/lib_share_poster_activity_books_cover"
+                    android:layout_width="254dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginBottom="25dp"
+                    android:adjustViewBounds="true"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_activity_books_description"
+                    app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_description"
+                    app:super_radius="4dp"
+                    tools:src="@mipmap/lib_framework_square_placeholder" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <com.sisyphe.share.view.ShareBottomView
+            android:id="@id/lib_share_poster_activity_books_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:background="#ffffff"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_books_content_container" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

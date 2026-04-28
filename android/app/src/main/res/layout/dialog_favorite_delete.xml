@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="300dp"
+        android:layout_height="160dp"
+        android:background="@drawable/shape_dialog_all_conner_bg"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/lib_framework_dimen_24"
+        android:paddingBottom="@dimen/lib_framework_dimen_24">
+
+        <TextView
+            android:id="@+id/tv_dialog_title"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingLeft="@dimen/dimen_35"
+            android:paddingRight="@dimen/dimen_35"
+            android:text="文章已被删除，是否需要取消收藏"
+            android:textColor="@color/color_000000_85"
+            android:textSize="@dimen/size_17" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_24"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_cancel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_24"
+                    android:background="@drawable/ic_unbind_dialog_cancel"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dimen_32"
+                    android:paddingTop="@dimen/dimen_9"
+                    android:paddingRight="@dimen/dimen_32"
+                    android:paddingBottom="@dimen/dimen_9"
+                    android:text="@string/text_cancel"
+                    android:textColor="@color/color333333"
+                    android:textSize="@dimen/font_16" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_sure"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_24"
+                    android:background="@drawable/ic_unbind_dialog"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/dimen_15"
+                    android:paddingTop="@dimen/dimen_9"
+                    android:paddingRight="@dimen/dimen_15"
+                    android:paddingBottom="@dimen/dimen_9"
+                    android:text="取消收藏"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/font_16" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

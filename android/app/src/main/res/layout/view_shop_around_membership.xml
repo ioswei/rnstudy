@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/view_shop_around_membership_parents"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#90000000">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/view_shop_around_membership_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_shop_around_member"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="1:1.48"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/lib_user_activity_user_member_code_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="5dp"
+            android:background="@drawable/bg_shop_around_member_top_indicator"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@+id/lib_user_member_code_content_layout"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_member_code_content_layout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="16dp"
+            app:layout_constraintDimensionRatio="1:1.4189"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <ImageView
+                android:id="@+id/lib_user_member_user_type_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:src="@drawable/member_code_bg_green"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_member_user_type_layout"
+                android:layout_width="0dp"
+                android:layout_height="33dp"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/lib_user_member_code_type_image"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/lib_user_activity_user_member_code_friend"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/lib_user_member_code_type"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <TextView
+                    android:id="@id/lib_user_member_code_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:textColor="#046626"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/lib_user_member_code_type_image"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="西西弗书友" />
+
+                <ImageView
+                    android:id="@+id/lib_user_member_code_arrow"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_marginStart="2dp"
+                    android:src="@mipmap/ic_membercode_right_arrow"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@+id/lib_user_member_code_type"
+                    app:layout_constraintStart_toEndOf="@+id/lib_user_member_code_type"
+                    app:layout_constraintTop_toTopOf="@+id/lib_user_member_code_type"
+                    tools:visibility="visible" />
+
+
+                <TextView
+                    android:id="@+id/lib_user_member_code_expiration_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="5dp"
+                    android:paddingTop="2dp"
+                    android:paddingBottom="2dp"
+                    android:textColor="#99000000"
+                    android:textSize="10sp"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="2026年1月1日 到期"
+                    tools:visibility="visible" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_member_code_qr_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_member_user_type_layout">
+
+                <ImageView
+                    android:id="@id/lib_user_member_code_qr_code_normal_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_marginStart="89dp"
+                    android:layout_marginEnd="89dp"
+                    android:scaleType="fitXY"
+                    app:layout_constraintDimensionRatio="1:1"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:src="@color/lib_framework_gray" />
+
+                <ImageView
+                    android:id="@id/lib_user_member_code_bar_code_normal_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_marginStart="59dp"
+                    android:layout_marginTop="60dp"
+                    android:layout_marginEnd="59dp"
+                    android:scaleType="fitXY"
+                    app:layout_constraintDimensionRatio="1:0.233"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_member_code_qr_code_normal_view" />
+                <!--            </com.sisyphe.framework.view.MyRectangle>-->
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <LinearLayout
+                android:id="@id/lib_user_member_code_number"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="59dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="59dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_member_code_qr_view"
+                app:layout_constraintRight_toRightOf="@id/lib_user_member_code_qr_view"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_member_code_qr_view"
+                tools:text="68529277065838" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_member_code_number_refresh_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="30dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_member_code_qr_view"
+                app:layout_constraintRight_toRightOf="@id/lib_user_member_code_qr_view"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_member_code_number">
+
+                <ProgressBar
+                    android:id="@id/lib_user_member_code_number_refresh_progress"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:indeterminateBehavior="cycle"
+                    android:indeterminateDrawable="@drawable/lib_user_activity_user_member_code_refresh_new"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_member_code_number_refresh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="3dp"
+                    android:gravity="center"
+                    android:text="点击刷新"
+                    android:textColor="#7A7A7A"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_member_code_number_refresh_progress"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_member_code_number_refresh_progress"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_member_code_number_refresh_progress" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

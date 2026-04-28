@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="107dp"
+    android:layout_marginTop="18dp">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_market_footer_theme_book_next_theme_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_market_footer_theme_book_next_theme_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/lib_market_footer_theme_book_next_theme_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_footer_theme_book_next_theme_title"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_footer_theme_book_next_theme_title"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_footer_theme_book_next_theme_title" />
+
+    <TextView
+        android:id="@id/lib_market_footer_theme_book_next_theme_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="12dp"
+        android:letterSpacing="0.1"
+        android:lineSpacingExtra="20dp"
+        android:text="上滑继续看下一主题"
+        android:textColor="#7a7a7a"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_market_footer_theme_book_next_theme_icon"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_footer_theme_book_next_theme_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="茅盾文学奖"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_footer_theme_book_next_theme_title"
+        app:typeFace="BOLD" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

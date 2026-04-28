@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingLeft="4dp"
+    android:paddingRight="4dp">
+
+<!--    <com.sisyphe.framework.view.SisypheBookCover-->
+<!--        android:id="@id/lib_market_adapter_book_detail_find_classify_cover"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:book_radius="4dp"-->
+<!--        app:book_width="90dp"-->
+<!--        app:cardCornerRadius="4dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--支持封面、运营标签-->
+    <com.sisyphe.framework.view.SisypheBookShadowCover
+        android:id="@id/lib_market_adapter_book_detail_find_classify_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cover_show_top_shadow="true"
+        app:cover_show_left_shadow="true"
+        app:cover_shadow_width="90dp"
+        app:cover_shadow_model="LIGHT"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_book_detail_find_classify_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:lines="2"
+        android:paddingLeft="6dp"
+        android:paddingRight="6dp"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_book_detail_find_classify_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_book_detail_find_classify_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_book_detail_find_classify_cover"
+        tools:text="神曲:地狱篇+炼狱篇+神灵篇+神灵篇" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,3338 @@
+{
+  "v": "5.5.7",
+  "meta": {
+    "g": "LottieFiles AE ",
+    "a": "",
+    "k": "",
+    "d": "",
+    "tc": ""
+  },
+  "fr": 60,
+  "ip": 0,
+  "op": 80,
+  "w": 1440,
+  "h": 1840,
+  "nm": "点赞_02",
+  "ddd": 0,
+  "assets": [
+    {
+      "id": "comp_0",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 1,
+          "ty": 4,
+          "nm": "矩形 2",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.833
+                    ],
+                    "y": [
+                      0.833
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.167
+                    ],
+                    "y": [
+                      0.167
+                    ]
+                  },
+                  "t": 38,
+                  "s": [
+                    0
+                  ]
+                },
+                {
+                  "t": 44,
+                  "s": [
+                    100
+                  ]
+                }
+              ],
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": -28,
+              "ix": 10
+            },
+            "p": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": 0.667,
+                    "y": 1
+                  },
+                  "o": {
+                    "x": 0.333,
+                    "y": 0
+                  },
+                  "t": 36,
+                  "s": [
+                    552,
+                    521,
+                    0
+                  ],
+                  "to": [
+                    -32,
+                    -59.833,
+                    0
+                  ],
+                  "ti": [
+                    32,
+                    59.833,
+                    0
+                  ]
+                },
+                {
+                  "t": 46,
+                  "s": [
+                    360,
+                    162,
+                    0
+                  ]
+                }
+              ],
+              "ix": 2,
+              "x": "var $bm_rt;\nvar amp, freq, decay, n, t, v;\ntry {\n    amp = $bm_div(effect('\\u4f4d\\u7f6e - Overshoot')('ADBE Slider Control-0001'), 2.5), freq = $bm_div(effect('\\u4f4d\\u7f6e - Bounce')('ADBE Slider Control-0001'), 20), decay = $bm_div(effect('\\u4f4d\\u7f6e - Friction')('ADBE Slider Control-0001'), 20), n = 0, 0 < numKeys && (n = nearestKey(time).index, key(n).time > time && n--), t = 0 === n ? 0 : $bm_sub(time, key(n).time), $bm_rt = 0 < n ? (v = velocityAtTime($bm_sub(key(n).time, $bm_div(thisComp.frameDuration, 10))), $bm_sum(value, $bm_div($bm_mul($bm_mul($bm_div(v, 100), amp), Math.sin($bm_mul($bm_mul($bm_mul(freq, t), 2), Math.PI))), Math.exp($bm_mul(decay, t))))) : value;\n} catch (e$$4) {\n    $bm_rt = value = value;\n}"
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                0,
+                -156,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.667,
+                      0.667,
+                      0.667
+                    ],
+                    "y": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.333,
+                      0.333,
+                      0.333
+                    ],
+                    "y": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "t": 68,
+                  "s": [
+                    100,
+                    100,
+                    100
+                  ]
+                },
+                {
+                  "t": 76,
+                  "s": [
+                    100,
+                    0,
+                    100
+                  ]
+                }
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "ef": [
+            {
+              "ty": 5,
+              "nm": "位置 - Overshoot",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 1,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 20,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Bounce",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 2,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Friction",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 3,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Overshoot",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 4,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 20,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Bounce",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 5,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Friction",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 6,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            }
+          ],
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ty": "rc",
+                  "d": 1,
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      28,
+                      104
+                    ],
+                    "ix": 2
+                  },
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 14,
+                    "ix": 4
+                  },
+                  "nm": "矩形路径 1",
+                  "mn": "ADBE Vector Shape - Rect",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [
+                      0.992156863213,
+                      0.717647075653,
+                      0.247058823705,
+                      1
+                    ],
+                    "ix": 4
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 5
+                  },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "填充 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 2
+                  },
+                  "a": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 1
+                  },
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      300,
+                      300
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 6
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 7
+                  },
+                  "sk": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  },
+                  "sa": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 5
+                  },
+                  "nm": "变换"
+                }
+              ],
+              "nm": "矩形",
+              "np": 2,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 300,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 2,
+          "ty": 4,
+          "nm": "矩形",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.833
+                    ],
+                    "y": [
+                      0.833
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.167
+                    ],
+                    "y": [
+                      0.167
+                    ]
+                  },
+                  "t": 38,
+                  "s": [
+                    0
+                  ]
+                },
+                {
+                  "t": 44,
+                  "s": [
+                    100
+                  ]
+                }
+              ],
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": 0.667,
+                    "y": 1
+                  },
+                  "o": {
+                    "x": 0.333,
+                    "y": 0
+                  },
+                  "t": 38,
+                  "s": [
+                    720,
+                    543,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    -75.833,
+                    0
+                  ],
+                  "ti": [
+                    0,
+                    75.833,
+                    0
+                  ]
+                },
+                {
+                  "t": 48,
+                  "s": [
+                    720,
+                    88,
+                    0
+                  ]
+                }
+              ],
+              "ix": 2,
+              "x": "var $bm_rt;\nvar amp, freq, decay, n, t, v;\ntry {\n    amp = $bm_div(effect('\\u4f4d\\u7f6e - Overshoot')('ADBE Slider Control-0001'), 2.5), freq = $bm_div(effect('\\u4f4d\\u7f6e - Bounce')('ADBE Slider Control-0001'), 20), decay = $bm_div(effect('\\u4f4d\\u7f6e - Friction')('ADBE Slider Control-0001'), 20), n = 0, 0 < numKeys && (n = nearestKey(time).index, key(n).time > time && n--), t = 0 === n ? 0 : $bm_sub(time, key(n).time), $bm_rt = 0 < n ? (v = velocityAtTime($bm_sub(key(n).time, $bm_div(thisComp.frameDuration, 10))), $bm_sum(value, $bm_div($bm_mul($bm_mul($bm_div(v, 100), amp), Math.sin($bm_mul($bm_mul($bm_mul(freq, t), 2), Math.PI))), Math.exp($bm_mul(decay, t))))) : value;\n} catch (e$$4) {\n    $bm_rt = value = value;\n}"
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                0,
+                -156,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.667,
+                      0.667,
+                      0.667
+                    ],
+                    "y": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.333,
+                      0.333,
+                      0.333
+                    ],
+                    "y": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "t": 70,
+                  "s": [
+                    100,
+                    100,
+                    100
+                  ]
+                },
+                {
+                  "t": 78,
+                  "s": [
+                    100,
+                    0,
+                    100
+                  ]
+                }
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "ef": [
+            {
+              "ty": 5,
+              "nm": "位置 - Overshoot",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 1,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 20,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Bounce",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 2,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Friction",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 3,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Overshoot",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 4,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 20,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Bounce",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 5,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Friction",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 6,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            }
+          ],
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ty": "rc",
+                  "d": 1,
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      28,
+                      104
+                    ],
+                    "ix": 2
+                  },
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 14,
+                    "ix": 4
+                  },
+                  "nm": "矩形路径 1",
+                  "mn": "ADBE Vector Shape - Rect",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [
+                      0.992156863213,
+                      0.717647075653,
+                      0.247058823705,
+                      1
+                    ],
+                    "ix": 4
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 5
+                  },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "填充 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 2
+                  },
+                  "a": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 1
+                  },
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      300,
+                      300
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 6
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 7
+                  },
+                  "sk": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  },
+                  "sa": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 5
+                  },
+                  "nm": "变换"
+                }
+              ],
+              "nm": "矩形",
+              "np": 2,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 300,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 3,
+          "ty": 4,
+          "nm": "矩形 3",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.833
+                    ],
+                    "y": [
+                      0.833
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.167
+                    ],
+                    "y": [
+                      0.167
+                    ]
+                  },
+                  "t": 38,
+                  "s": [
+                    0
+                  ]
+                },
+                {
+                  "t": 44,
+                  "s": [
+                    100
+                  ]
+                }
+              ],
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 30,
+              "ix": 10
+            },
+            "p": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": 0.667,
+                    "y": 1
+                  },
+                  "o": {
+                    "x": 0.333,
+                    "y": 0
+                  },
+                  "t": 40,
+                  "s": [
+                    878,
+                    529,
+                    0
+                  ],
+                  "to": [
+                    34.667,
+                    -59.833,
+                    0
+                  ],
+                  "ti": [
+                    -34.667,
+                    59.833,
+                    0
+                  ]
+                },
+                {
+                  "t": 50,
+                  "s": [
+                    1086,
+                    170,
+                    0
+                  ]
+                }
+              ],
+              "ix": 2,
+              "x": "var $bm_rt;\nvar amp, freq, decay, n, t, v;\ntry {\n    amp = $bm_div(effect('\\u4f4d\\u7f6e - Overshoot')('ADBE Slider Control-0001'), 2.5), freq = $bm_div(effect('\\u4f4d\\u7f6e - Bounce')('ADBE Slider Control-0001'), 20), decay = $bm_div(effect('\\u4f4d\\u7f6e - Friction')('ADBE Slider Control-0001'), 20), n = 0, 0 < numKeys && (n = nearestKey(time).index, key(n).time > time && n--), t = 0 === n ? 0 : $bm_sub(time, key(n).time), $bm_rt = 0 < n ? (v = velocityAtTime($bm_sub(key(n).time, $bm_div(thisComp.frameDuration, 10))), $bm_sum(value, $bm_div($bm_mul($bm_mul($bm_div(v, 100), amp), Math.sin($bm_mul($bm_mul($bm_mul(freq, t), 2), Math.PI))), Math.exp($bm_mul(decay, t))))) : value;\n} catch (e$$4) {\n    $bm_rt = value = value;\n}"
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                0,
+                -156,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.667,
+                      0.667,
+                      0.667
+                    ],
+                    "y": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.333,
+                      0.333,
+                      0.333
+                    ],
+                    "y": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "t": 72,
+                  "s": [
+                    100,
+                    100,
+                    100
+                  ]
+                },
+                {
+                  "t": 79,
+                  "s": [
+                    100,
+                    0,
+                    100
+                  ]
+                }
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "ef": [
+            {
+              "ty": 5,
+              "nm": "位置 - Overshoot",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 1,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 20,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Bounce",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 2,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Friction",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 3,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Overshoot",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 4,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 20,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Bounce",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 5,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            },
+            {
+              "ty": 5,
+              "nm": "位置 - Friction",
+              "np": 3,
+              "mn": "ADBE Slider Control",
+              "ix": 6,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "滑块",
+                  "mn": "ADBE Slider Control-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 40,
+                    "ix": 1,
+                    "x": "var $bm_rt;\n$bm_rt = clamp(value, 0, 100);"
+                  }
+                }
+              ]
+            }
+          ],
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ty": "rc",
+                  "d": 1,
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      28,
+                      104
+                    ],
+                    "ix": 2
+                  },
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 14,
+                    "ix": 4
+                  },
+                  "nm": "矩形路径 1",
+                  "mn": "ADBE Vector Shape - Rect",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [
+                      0.992156863213,
+                      0.717647075653,
+                      0.247058823705,
+                      1
+                    ],
+                    "ix": 4
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 5
+                  },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "填充 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 2
+                  },
+                  "a": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 1
+                  },
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      300,
+                      300
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 6
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 7
+                  },
+                  "sk": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  },
+                  "sa": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 5
+                  },
+                  "nm": "变换"
+                }
+              ],
+              "nm": "矩形",
+              "np": 2,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 300,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "ddd": 0,
+      "ind": 1,
+      "ty": 0,
+      "nm": "预合成 1",
+      "refId": "comp_0",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            768,
+            936,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            720,
+            920,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            100,
+            100,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "w": 1440,
+      "h": 1840,
+      "ip": 0,
+      "op": 80,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 2,
+      "ty": 4,
+      "nm": "未点",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10,
+          "x": "var $bm_rt;\nvar amp, freq, decay, n, t, v;\ntry {\n    amp = $bm_div(effect('\\u65cb\\u8f6c - Overshoot')('ADBE Slider Control-0001'), 2.5), freq = $bm_div(effect('\\u65cb\\u8f6c - Bounce')('ADBE Slider Control-0001'), 20), decay = $bm_div(effect('\\u65cb\\u8f6c - Friction')('ADBE Slider Control-0001'), 20), n = 0, 0 < numKeys && (n = nearestKey(time).index, key(n).time > time && n--), t = 0 === n ? 0 : $bm_sub(time, key(n).time), $bm_rt = 0 < n ? (v = velocityAtTime($bm_sub(key(n).time, $bm_div(thisComp.frameDuration, 10))), $bm_sum(value, $bm_div($bm_mul($bm_mul($bm_div(v, 100), amp), Math.sin($bm_mul($bm_mul($bm_mul(freq, t), 2), Math.PI))), Math.exp($bm_mul(decay, t))))) : value;\n} catch (e$$4) {\n    $bm_rt = value = value;\n}"
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            720.808,
+            1144.134,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            0.004,
+            -0.002,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833,
+                  0.833,
+                  0.833
+                ],
+                "y": [
+                  0.833,
+                  0.833,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.48,
+                  0.48,
+                  0.48
+                ],
+                "y": [
+                  0.04,
+                  0.04,
+                  0
+                ]
+              },
+              "t": 0,
+              "s": [
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "t": 14.400390625,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      -9.69,
+                      -7.97
+                    ],
+                    [
+                      -12.5,
+                      0.31
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -8.01,
+                      7.07
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -1.56,
+                      10.62
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.88,
+                      5.78
+                    ],
+                    [
+                      4.06,
+                      4.68
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      5.16,
+                      1.88
+                    ],
+                    [
+                      5.63,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      9.06,
+                      8.59
+                    ],
+                    [
+                      12.5,
+                      0
+                    ],
+                    [
+                      7.81,
+                      -5.15
+                    ],
+                    [
+                      3.75,
+                      -8.44
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      9.11,
+                      -8.61
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.56,
+                      -12.81
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      9.69,
+                      7.97
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      10.41,
+                      -0.61
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      8.13,
+                      -7.35
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.31,
+                      -6.25
+                    ],
+                    [
+                      -1.87,
+                      -5.78
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -4.06,
+                      -3.44
+                    ],
+                    [
+                      -5.15,
+                      -1.87
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.94,
+                      -12.18
+                    ],
+                    [
+                      -9.06,
+                      -8.59
+                    ],
+                    [
+                      -9.38,
+                      0
+                    ],
+                    [
+                      -7.82,
+                      5.16
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -11.97,
+                      0.61
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -9.22,
+                      8.91
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.5,
+                      12.5
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -171.362,
+                      170.151
+                    ],
+                    [
+                      -138.082,
+                      181.631
+                    ],
+                    [
+                      -138.082,
+                      181.631
+                    ],
+                    [
+                      -90.272,
+                      181.631
+                    ],
+                    [
+                      122.078,
+                      181.631
+                    ],
+                    [
+                      149.718,
+                      170.111
+                    ],
+                    [
+                      150.198,
+                      169.681
+                    ],
+                    [
+                      164.728,
+                      142.731
+                    ],
+                    [
+                      164.728,
+                      142.731
+                    ],
+                    [
+                      189.578,
+                      -19.459
+                    ],
+                    [
+                      190.048,
+                      -22.739
+                    ],
+                    [
+                      187.698,
+                      -40.789
+                    ],
+                    [
+                      178.798,
+                      -56.489
+                    ],
+                    [
+                      178.798,
+                      -56.489
+                    ],
+                    [
+                      173.638,
+                      -61.649
+                    ],
+                    [
+                      159.808,
+                      -69.619
+                    ],
+                    [
+                      143.638,
+                      -72.429
+                    ],
+                    [
+                      143.638,
+                      -72.429
+                    ],
+                    [
+                      45.668,
+                      -72.429
+                    ],
+                    [
+                      45.668,
+                      -137.589
+                    ],
+                    [
+                      30.668,
+                      -168.759
+                    ],
+                    [
+                      -1.672,
+                      -181.649
+                    ],
+                    [
+                      -27.452,
+                      -173.919
+                    ],
+                    [
+                      -44.802,
+                      -153.519
+                    ],
+                    [
+                      -44.802,
+                      -153.519
+                    ],
+                    [
+                      -95.662,
+                      -38.209
+                    ],
+                    [
+                      -141.832,
+                      -38.209
+                    ],
+                    [
+                      -173.452,
+                      -24.379
+                    ],
+                    [
+                      -173.942,
+                      -23.919
+                    ],
+                    [
+                      -190.112,
+                      8.661
+                    ],
+                    [
+                      -190.112,
+                      8.661
+                    ],
+                    [
+                      -190.112,
+                      135.691
+                    ],
+                    [
+                      -189.642,
+                      139.441
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "路径 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 1,
+              "ty": "sh",
+              "ix": 2,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -4.38,
+                      2.5
+                    ],
+                    [
+                      -4.69,
+                      0
+                    ],
+                    [
+                      -5.31,
+                      -5.31
+                    ],
+                    [
+                      0,
+                      -7.5
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -3.75,
+                      -3.44
+                    ],
+                    [
+                      -5,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.66,
+                      -1.25
+                    ],
+                    [
+                      -2.19,
+                      -2.19
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.78,
+                      -3.13
+                    ],
+                    [
+                      0.63,
+                      -3.44
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4.68,
+                      -3.75
+                    ],
+                    [
+                      5.94,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.19,
+                      -4.37
+                    ],
+                    [
+                      4.37,
+                      -2.5
+                    ],
+                    [
+                      7.5,
+                      0
+                    ],
+                    [
+                      5.31,
+                      5.31
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.62,
+                      5
+                    ],
+                    [
+                      3.75,
+                      3.44
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      3.12,
+                      0.31
+                    ],
+                    [
+                      2.65,
+                      1.25
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.88,
+                      2.5
+                    ],
+                    [
+                      0.78,
+                      3.12
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -1.56,
+                      5.63
+                    ],
+                    [
+                      -4.69,
+                      3.75
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      119.266,
+                      161.947
+                    ],
+                    [
+                      -80.424,
+                      161.947
+                    ],
+                    [
+                      -80.424,
+                      -24.153
+                    ],
+                    [
+                      -26.514,
+                      -145.083
+                    ],
+                    [
+                      -25.114,
+                      -147.433
+                    ],
+                    [
+                      -15.264,
+                      -157.743
+                    ],
+                    [
+                      -1.674,
+                      -161.493
+                    ],
+                    [
+                      17.546,
+                      -153.523
+                    ],
+                    [
+                      25.516,
+                      -134.303
+                    ],
+                    [
+                      25.516,
+                      -134.303
+                    ],
+                    [
+                      25.516,
+                      -72.433
+                    ],
+                    [
+                      25.986,
+                      -70.083
+                    ],
+                    [
+                      32.546,
+                      -57.433
+                    ],
+                    [
+                      45.666,
+                      -52.273
+                    ],
+                    [
+                      45.666,
+                      -52.273
+                    ],
+                    [
+                      146.456,
+                      -52.273
+                    ],
+                    [
+                      155.126,
+                      -49.933
+                    ],
+                    [
+                      162.386,
+                      -44.773
+                    ],
+                    [
+                      162.386,
+                      -44.773
+                    ],
+                    [
+                      164.266,
+                      -42.903
+                    ],
+                    [
+                      165.666,
+                      -40.553
+                    ],
+                    [
+                      169.656,
+                      -32.113
+                    ],
+                    [
+                      169.886,
+                      -22.273
+                    ],
+                    [
+                      169.886,
+                      -22.273
+                    ],
+                    [
+                      145.046,
+                      139.447
+                    ],
+                    [
+                      144.576,
+                      142.257
+                    ],
+                    [
+                      135.206,
+                      156.317
+                    ],
+                    [
+                      119.266,
+                      161.947
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "路径 2",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 2,
+              "ty": "sh",
+              "ix": 3,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      5.31,
+                      4.69
+                    ],
+                    [
+                      1.56,
+                      7.18
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -5.94,
+                      5.16
+                    ],
+                    [
+                      -7.19,
+                      -0.32
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -7.19,
+                      -0.31
+                    ],
+                    [
+                      -5.31,
+                      -4.69
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.87,
+                      -7.5
+                    ],
+                    [
+                      5.93,
+                      -5.15
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -100.114,
+                      161.947
+                    ],
+                    [
+                      -138.084,
+                      161.947
+                    ],
+                    [
+                      -140.894,
+                      161.477
+                    ],
+                    [
+                      -159.644,
+                      153.977
+                    ],
+                    [
+                      -169.954,
+                      136.167
+                    ],
+                    [
+                      -169.954,
+                      136.167
+                    ],
+                    [
+                      -170.424,
+                      134.287
+                    ],
+                    [
+                      -169.954,
+                      10.067
+                    ],
+                    [
+                      -169.954,
+                      8.197
+                    ],
+                    [
+                      -158.234,
+                      -10.793
+                    ],
+                    [
+                      -138.544,
+                      -18.053
+                    ],
+                    [
+                      -138.544,
+                      -18.053
+                    ],
+                    [
+                      -100.114,
+                      -18.053
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "路径 3",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "mm",
+              "mm": 1,
+              "nm": "合并路径 1",
+              "mn": "ADBE Vector Filter - Merge",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "bm": 0,
+              "nm": "填充 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  300,
+                  300
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "变换"
+            }
+          ],
+          "nm": "",
+          "np": 5,
+          "cix": 2,
+          "bm": 0,
+          "ix": 1,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        }
+      ],
+      "ip": 0,
+      "op": 16,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 3,
+      "ty": 4,
+      "nm": "点击",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.667
+                ],
+                "y": [
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.42
+                ],
+                "y": [
+                  0
+                ]
+              },
+              "t": 38,
+              "s": [
+                0
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.667
+                ],
+                "y": [
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.42
+                ],
+                "y": [
+                  0
+                ]
+              },
+              "t": 48,
+              "s": [
+                -16
+              ]
+            },
+            {
+              "t": 57.599609375,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 10,
+          "x": "var $bm_rt;\nvar amp, freq, decay, n, t, v;\ntry {\n    amp = $bm_div(effect('\\u65cb\\u8f6c - Overshoot')('ADBE Slider Control-0001'), 2.5), freq = $bm_div(effect('\\u65cb\\u8f6c - Bounce')('ADBE Slider Control-0001'), 20), decay = $bm_div(effect('\\u65cb\\u8f6c - Friction')('ADBE Slider Control-0001'), 20), n = 0, 0 < numKeys && (n = nearestKey(time).index, key(n).time > time && n--), t = 0 === n ? 0 : $bm_sub(time, key(n).time), $bm_rt = 0 < n ? (v = velocityAtTime($bm_sub(key(n).time, $bm_div(thisComp.frameDuration, 10))), $bm_sum(value, $bm_div($bm_mul($bm_mul($bm_div(v, 100), amp), Math.sin($bm_mul($bm_mul($bm_mul(freq, t), 2), Math.PI))), Math.exp($bm_mul(decay, t))))) : value;\n} catch (e$$4) {\n    $bm_rt = value = value;\n}"
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            174.564,
+            1665.048,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            -570.234,
+            544.945,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.58,
+                  0.58,
+                  0.58
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.001,
+                  0.001,
+                  0.001
+                ],
+                "y": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "t": 24,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            },
+            {
+              "t": 38,
+              "s": [
+                100,
+                100,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      -8.75,
+                      7.5
+                    ],
+                    [
+                      -1.56,
+                      11.25
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.88,
+                      6.56
+                    ],
+                    [
+                      4.37,
+                      5
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      5.63,
+                      2.35
+                    ],
+                    [
+                      6.25,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      9.22,
+                      9.22
+                    ],
+                    [
+                      13.12,
+                      0
+                    ],
+                    [
+                      7.81,
+                      -5.15
+                    ],
+                    [
+                      3.75,
+                      -8.44
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      -0.31
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.78,
+                      -0.78
+                    ],
+                    [
+                      -0.94,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      8.75,
+                      -7.5
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.94,
+                      -6.56
+                    ],
+                    [
+                      -1.87,
+                      -6.56
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -4.37,
+                      -4.37
+                    ],
+                    [
+                      -5.62,
+                      -2.34
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      -13.12
+                    ],
+                    [
+                      -9.22,
+                      -9.22
+                    ],
+                    [
+                      -9.38,
+                      0
+                    ],
+                    [
+                      -7.82,
+                      5.16
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.31,
+                      0.31
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0.94
+                    ],
+                    [
+                      0.78,
+                      0.78
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      11.56,
+                      0.31
+                    ]
+                  ],
+                  "v": [
+                    [
+                      149.302,
+                      170.85
+                    ],
+                    [
+                      164.762,
+                      142.73
+                    ],
+                    [
+                      189.612,
+                      -19.46
+                    ],
+                    [
+                      188.202,
+                      -39.15
+                    ],
+                    [
+                      178.832,
+                      -56.49
+                    ],
+                    [
+                      176.482,
+                      -58.84
+                    ],
+                    [
+                      161.482,
+                      -68.92
+                    ],
+                    [
+                      143.672,
+                      -72.43
+                    ],
+                    [
+                      45.702,
+                      -72.43
+                    ],
+                    [
+                      45.702,
+                      -134.31
+                    ],
+                    [
+                      31.872,
+                      -167.82
+                    ],
+                    [
+                      -1.638,
+                      -181.65
+                    ],
+                    [
+                      -27.418,
+                      -173.92
+                    ],
+                    [
+                      -44.768,
+                      -153.52
+                    ],
+                    [
+                      -99.608,
+                      -39.15
+                    ],
+                    [
+                      -100.078,
+                      -38.21
+                    ],
+                    [
+                      -100.078,
+                      177.88
+                    ],
+                    [
+                      -98.908,
+                      180.46
+                    ],
+                    [
+                      -96.328,
+                      181.63
+                    ],
+                    [
+                      118.832,
+                      181.63
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "路径 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 1,
+              "ty": "sh",
+              "ix": 2,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      -9.69,
+                      0.31
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.78,
+                      0.78
+                    ],
+                    [
+                      0,
+                      0.94
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.78,
+                      0.78
+                    ],
+                    [
+                      0.94,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      7.18,
+                      -9.21
+                    ],
+                    [
+                      1.25,
+                      -13.12
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -7.19,
+                      -8.6
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.94,
+                      0
+                    ],
+                    [
+                      0.78,
+                      -0.78
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      -1.25
+                    ],
+                    [
+                      -0.78,
+                      -0.78
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -9.37,
+                      -0.32
+                    ],
+                    [
+                      -7.19,
+                      9.22
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.25,
+                      13.75
+                    ],
+                    [
+                      7.18,
+                      8.59
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -152.108,
+                      181.632
+                    ],
+                    [
+                      -123.518,
+                      181.632
+                    ],
+                    [
+                      -120.938,
+                      180.462
+                    ],
+                    [
+                      -119.768,
+                      177.882
+                    ],
+                    [
+                      -119.768,
+                      -33.998
+                    ],
+                    [
+                      -120.938,
+                      -37.038
+                    ],
+                    [
+                      -123.518,
+                      -38.208
+                    ],
+                    [
+                      -152.578,
+                      -38.208
+                    ],
+                    [
+                      -177.418,
+                      -24.858
+                    ],
+                    [
+                      -190.078,
+                      8.662
+                    ],
+                    [
+                      -190.078,
+                      135.692
+                    ],
+                    [
+                      -177.418,
+                      169.212
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "路径 2",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "mm",
+              "mm": 1,
+              "nm": "合并路径 1",
+              "mn": "ADBE Vector Filter - Merge",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  0.839215695858,
+                  0.20000000298,
+                  0.227450981736,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "bm": 0,
+              "nm": "填充 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  300,
+                  300
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "变换"
+            }
+          ],
+          "nm": "",
+          "np": 4,
+          "cix": 2,
+          "bm": 0,
+          "ix": 1,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        }
+      ],
+      "ip": 16,
+      "op": 80,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 4,
+      "ty": 4,
+      "nm": "bian 2",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            719.63,
+            1119.49,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            0,
+            0,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.667,
+                  0.667,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.333,
+                  0.333,
+                  0.333
+                ],
+                "y": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "t": 10,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            },
+            {
+              "t": 28,
+              "s": [
+                106,
+                106,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "d": 2,
+              "ty": "el",
+              "s": {
+                "a": 0,
+                "k": [
+                  1200.113,
+                  1200.113
+                ],
+                "ix": 2
+              },
+              "p": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 3
+              },
+              "nm": "椭圆路径 1",
+              "mn": "ADBE Vector Shape - Ellipse",
+              "hd": false
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  0.839215746113,
+                  0.20000001496,
+                  0.227450995352,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 1,
+                "k": [
+                  {
+                    "i": {
+                      "x": [
+                        0.667
+                      ],
+                      "y": [
+                        1
+                      ]
+                    },
+                    "o": {
+                      "x": [
+                        0.333
+                      ],
+                      "y": [
+                        0
+                      ]
+                    },
+                    "t": 17,
+                    "s": [
+                      300
+                    ]
+                  },
+                  {
+                    "t": 40,
+                    "s": [
+                      0
+                    ]
+                  }
+                ],
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "bm": 0,
+              "nm": "描边 1",
+              "mn": "ADBE Vector Graphic - Stroke",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  2.057,
+                  0.057
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "变换"
+            }
+          ],
+          "nm": "椭圆 1",
+          "np": 3,
+          "cix": 2,
+          "bm": 0,
+          "ix": 1,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "op",
+          "nm": "位移路径 1",
+          "a": {
+            "a": 1,
+            "k": [
+              {
+                "i": {
+                  "x": [
+                    0.667
+                  ],
+                  "y": [
+                    1
+                  ]
+                },
+                "o": {
+                  "x": [
+                    0.333
+                  ],
+                  "y": [
+                    0
+                  ]
+                },
+                "t": 17,
+                "s": [
+                  -240
+                ]
+              },
+              {
+                "t": 36,
+                "s": [
+                  0
+                ]
+              }
+            ],
+            "ix": 1
+          },
+          "lj": 1,
+          "ml": {
+            "a": 0,
+            "k": 4,
+            "ix": 3
+          },
+          "ix": 2,
+          "mn": "ADBE Vector Filter - Offset",
+          "hd": false
+        }
+      ],
+      "ip": 0,
+      "op": 80,
+      "st": 0,
+      "bm": 0
+    }
+  ],
+  "markers": []
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_180"
+    android:layout_marginTop="10dp"
+    android:background="@drawable/ic_top_list_bg"
+    android:elevation="2dp"
+    android:paddingLeft="16dp"
+    android:paddingTop="20dp"
+    android:paddingRight="20dp">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#CC000000"
+        android:textSize="@dimen/dimen_14"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/tv_book_num"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="安抚心灵的好书" />
+
+    <TextView
+        android:id="@+id/tv_book_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/ic_arrow_right_gray"
+        android:drawablePadding="2dp"
+        android:textColor="#66000000"
+        android:textSize="@dimen/dimen_12"
+        app:layout_constraintBottom_toBottomOf="@id/tv_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_title"
+        tools:text="10本" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/sdv_view_good_book_first"
+        android:layout_width="66dp"
+        android:layout_height="100dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:riv_corner_radius="4dp"
+        tools:src="@mipmap/lib_framework_pld_book_corner" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/sdv_view_good_book_second"
+        android:layout_width="66dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="@dimen/dimen_15"
+        android:layout_toRightOf="@id/sdv_view_good_book_first"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@id/sdv_view_good_book_first"
+        app:layout_constraintLeft_toRightOf="@id/sdv_view_good_book_first"
+        app:layout_constraintTop_toTopOf="@id/sdv_view_good_book_first"
+        app:riv_corner_radius="4dp"
+        tools:src="@mipmap/lib_framework_pld_book_corner" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/sdv_view_good_book_third"
+        android:layout_width="66dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="@dimen/dimen_15"
+        android:layout_toRightOf="@id/sdv_view_good_book_second"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@id/sdv_view_good_book_second"
+        app:layout_constraintLeft_toRightOf="@id/sdv_view_good_book_second"
+        app:layout_constraintTop_toTopOf="@id/sdv_view_good_book_second"
+        app:riv_corner_radius="4dp"
+        tools:src="@mipmap/lib_framework_pld_book_corner" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

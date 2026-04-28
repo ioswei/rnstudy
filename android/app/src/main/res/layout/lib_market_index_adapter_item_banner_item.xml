@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_banner_item_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="300"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375">
+
+        <ImageView
+            android:id="@id/lib_market_index_adapter_item_banner_item_bg_cover_image_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/lib_market_index_item_banner_gradient_bg"
+            android:visibility="gone"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_index_adapter_item_banner_item_showcase_layout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_market_index_adapter_item_banner_item_showcase"
+                android:layout_width="306dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_market_index_item_banner_showcase"
+                android:visibility="invisible"
+                app:heightWeight="120"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:widthWeight="306"
+                tools:visibility="visible">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_market_index_adapter_item_banner_item_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="18dp"
+                    android:layout_marginRight="18dp"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15dp"
+                    android:drawablePadding="6dp"
+                    android:drawableRight="@drawable/lib_market_ic_arrow_right_white"
+                    app:layout_constraintBottom_toTopOf="@id/lib_market_index_adapter_item_banner_item_guide_line"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:typeFace="BOLD"
+                    tools:text="《形影不离 形影不离 形影不离 形影不离 形影不离 形影不离》 " />
+
+                <TextView
+                    android:id="@id/lib_market_index_adapter_item_banner_item_desc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="18dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginRight="18dp"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_banner_item_guide_line"
+                    tools:text="波伏瓦生前未公开手稿首度面世" />
+
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@id/lib_market_index_adapter_item_banner_item_guide_line"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintGuide_percent="0.72" />
+
+            </com.sisyphe.framework.view.MyRectangle>
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_market_index_adapter_item_banner_item_cover_layout"
+                android:layout_width="180dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="-19dp"
+                android:layout_marginRight="17dp"
+                app:heightWeight="165"
+                app:layout_constraintBottom_toTopOf="@id/lib_market_index_adapter_item_banner_item_showcase"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:widthWeight="180">
+
+                <ImageView
+                    android:id="@id/lib_market_index_adapter_item_banner_item_showcase_cover_image_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:src="@drawable/lib_market_index_banner_book_pld"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.sisyphe.framework.view.MyRectangle>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_market_index_adapter_item_banner_item_click_guide_line"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.38" />
+
+    <View
+        android:id="@id/lib_market_index_adapter_item_banner_item_cover_item_click"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_banner_item_click_guide_line"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

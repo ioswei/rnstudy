@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- 地图区域 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_indoor_activity_indoor_map_search_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:background="@android:color/black">
+
+            <!-- 一楼地图 -->
+            <com.sisyphe.indoormap.library.MapView
+                android:id="@id/lib_indoor_activity_indoor_map_search_floor_one_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <!-- 二楼地图 -->
+            <com.sisyphe.indoormap.library.MapView
+                android:id="@id/lib_indoor_activity_indoor_map_search_floor_two_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- 楼层切换控件 -->
+            <com.sisyphe.indoormap.view.IndoorFloorSwitchView
+                android:id="@id/lib_indoor_activity_indoor_map_search_floor_switch_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_indoor_ic_shape_orange_corner"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.sisyphe.indoormap.library.MarkerView
+                android:id="@id/lib_indoor_activity_indoor_map_search_marker"
+                android:layout_width="104dp"
+                android:layout_height="188dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_indoor_activity_indoor_map_search_nav_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/lib_indoor_activity_indoor_map_search_ic_nav_back"
+                android:scaleType="centerInside"
+                android:src="@drawable/lib_indoor_layout_search_bar_ic_nav_back"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@id/lib_indoor_activity_indoor_map_search_mask_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="#80000000"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 底部固定布局 -->
+        <com.sisyphe.indoormap.view.IndoorPinBottomView
+            android:id="@id/lib_indoor_activity_indoor_map_search_pin_bottom_view"
+            android:layout_width="match_parent"
+            android:layout_height="202dp"
+            android:layout_gravity="bottom" />
+
+        <!-- 交互区域 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_indoor_activity_indoor_map_search_behavior_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/lib_indoor_layout_indoor_top_mask_expanded"
+            app:layout_behavior="@string/bottom_sheet_behavior"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- 门店控件 -->
+            <com.sisyphe.indoormap.view.IndoorStoreBarView
+                android:id="@id/lib_indoor_activity_indoor_map_search_second_store_bar_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:elevation=".001dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:show_theme="expanded" />
+
+            <!-- 搜索框 -->
+            <com.sisyphe.indoormap.view.IndoorSearchBarView
+                android:id="@id/lib_indoor_activity_indoor_map_search_second_search_bar_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:elevation=".001dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_second_store_bar_view"
+                app:show_theme="expanded" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_indoor_activity_indoor_map_search_second_search_bar_view">
+
+                <!-- 搜索历史页 -->
+                <com.sisyphe.indoormap.view.IndoorSearchHistoryView
+                    android:id="@id/lib_indoor_activity_indoor_map_search_search_history_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@android:color/white"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible" />
+
+                <!-- 关联词列表页 -->
+                <com.sisyphe.indoormap.view.IndoorSearchRelatedWordsView
+                    android:id="@id/lib_indoor_activity_indoor_map_search_related_words_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- 搜索结果页 -->
+                <com.sisyphe.indoormap.view.IndoorSearchResultView
+                    android:id="@id/lib_indoor_activity_indoor_map_search_search_result_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="@android:color/white"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 商品详情 -->
+        <com.sisyphe.indoormap.view.IndoorProductShowView
+            android:id="@id/lib_indoor_activity_indoor_map_search_show_behavior_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            app:layout_behavior="@string/bottom_sheet_behavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

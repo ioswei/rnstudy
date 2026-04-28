@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_cl_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/lib_read_activity_focus_card_detail_bottom_guide_view"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="1.0">
+
+            <com.google.android.material.appbar.AppBarLayout
+                android:id="@+id/app_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:fitsSystemWindows="false"
+                android:theme="@style/lib_read_AppTheme.AppBarOverlay">
+
+                <com.google.android.material.appbar.CollapsingToolbarLayout
+                    android:id="@+id/collapsing"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#FFD0D0D0"
+                    app:layout_scrollFlags="scroll|enterAlwaysCollapsed|exitUntilCollapsed">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_read_activity_focus_card_detail_cover_image_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@id/lib_read_activity_focus_card_detail_cover_image"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:background="@android:color/white"
+                            android:scaleType="centerCrop"
+                            android:src="@mipmap/lib_read_ic_focus_topic_card"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:adjustViewBounds="true"
+                            android:background="#A8000000"
+                            android:scaleType="centerCrop"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <View
+                            android:id="@id/lib_read_activity_focus_card_detail_skeleton_top"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:background="#FFD0D0D0"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <!-- 标题和副标题 -->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_read_activity_focus_card_detail_top_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:background="@android:color/darker_gray">
+
+                        <LinearLayout
+                            android:id="@+id/title_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/lib_read_dimen_toolbar_height"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical"
+                            android:paddingTop="14dp"
+                            android:paddingBottom="26dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_read_activity_focus_card_detail_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:gravity="left|center_vertical"
+                                android:lineSpacingExtra="4dp"
+                                android:maxLines="2"
+                                android:paddingLeft="16dp"
+                                android:paddingRight="16dp"
+                                android:textColor="#E6FFFFFF"
+                                android:textSize="20dp"
+                                app:typeFace="BOLD"
+                                tools:text="利用 CollapsingToolbarLayout 完成联动的动画效果" />
+
+                            <TextView
+                                android:id="@id/lib_read_activity_focus_card_detail_sub_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:button="@null"
+                                android:checked="false"
+                                android:ellipsize="end"
+                                android:gravity="left"
+                                android:maxLines="2"
+                                android:paddingLeft="16dp"
+                                android:paddingRight="16dp"
+                                android:textColor="#BFFFFFFF"
+                                android:textSize="14dp"
+                                tools:text="最初的想法是自己去利用 Android 的嵌套滚动机制,去实现上面的嵌套滚动效果.最初的想法是自己去利用 Android 的嵌套滚动机制,去实现上面的嵌套滚动效果." />
+
+                        </LinearLayout>
+
+                        <com.sisyphe.framework.view.player.PlayerView
+                            android:id="@id/lib_read_activity_focus_card_detail_top_player"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:gravity="center_vertical"
+                            android:visibility="gone"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:visibility="visible" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.appcompat.widget.Toolbar
+                        android:id="@+id/toolbar"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/lib_read_dimen_toolbar_height"
+                        android:background="@android:color/transparent"
+                        android:fitsSystemWindows="true"
+                        android:padding="0dp"
+                        app:contentInsetStart="0dp"
+                        app:contentInsetStartWithNavigation="0dp"
+                        app:layout_collapseMode="pin">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_read_activity_focus_card_detail_toolbar_title_bar"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:visibility="invisible">
+
+                            <!-- 返回按钮和右侧按钮 -->
+                            <com.sisyphe.framework.view.IconFontView
+                                android:id="@id/lib_read_activity_focus_card_detail_nav_back"
+                                android:layout_width="50dp"
+                                android:layout_height="match_parent"
+                                android:gravity="center"
+                                android:text="@string/lib_framework_icon_left_back"
+                                android:textColor="@android:color/white"
+                                android:textSize="@dimen/lib_framework_dimen_24"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent" />
+
+                            <TextView
+                                android:id="@+id/toolbar_title"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:ellipsize="end"
+                                android:gravity="center_vertical"
+                                android:maxLines="1"
+                                android:textColor="@android:color/white"
+                                android:textSize="16dp"
+                                app:layout_constraintLeft_toRightOf="@id/lib_read_activity_focus_card_detail_nav_back"
+                                app:layout_constraintRight_toLeftOf="@id/toolbar_right_btn"
+                                app:layout_constraintTop_toTopOf="parent"
+                                tools:text="利用 CollapsingToolbarLayout 完成联动的动画效果" />
+
+                            <LinearLayout
+                                android:id="@+id/toolbar_right_btn"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_gravity="right"
+                                android:orientation="horizontal"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent">
+
+                                <com.sisyphe.framework.view.ShareImageView
+                                    android:id="@id/lib_read_activity_focus_card_detail_share_button"
+                                    android:layout_width="32dp"
+                                    android:layout_height="match_parent"
+                                    android:alpha="0.2"
+                                    android:visibility="visible"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_card_detail_shopping_cart_view"
+                                    app:layout_constraintTop_toTopOf="parent"
+                                    app:share_color="WHITE"
+                                    app:share_size="BIG"
+                                    tools:visibility="visible" />
+
+                                <androidx.constraintlayout.widget.ConstraintLayout
+                                    android:id="@id/lib_read_activity_focus_card_detail_shopping_cart_view"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginRight="16dp"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintRight_toRightOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent">
+
+                                    <com.sisyphe.framework.view.ShoppingCartImageView
+                                        android:id="@id/lib_read_activity_focus_card_detail_shopping_cart"
+                                        android:layout_width="32dp"
+                                        android:layout_height="32dp"
+                                        android:alpha="0.2"
+                                        app:layout_constraintBottom_toBottomOf="parent"
+                                        app:layout_constraintLeft_toLeftOf="parent"
+                                        app:layout_constraintTop_toTopOf="parent"
+                                        app:shopping_cart_color="WHITE"
+                                        app:shopping_cart_size="BIG" />
+
+                                    <TextView
+                                        android:id="@id/lib_read_activity_focus_card_detail_shopping_cart_number"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginLeft="@dimen/lib_framework_dimen_22"
+                                        android:layout_marginTop="15dp"
+                                        android:background="@drawable/lib_read_shape_little_red_dot_hollow"
+                                        android:gravity="center"
+                                        android:paddingLeft="4dp"
+                                        android:paddingRight="4dp"
+                                        android:textColor="@android:color/white"
+                                        android:textSize="10dp"
+                                        android:visibility="gone"
+                                        app:layout_constraintLeft_toLeftOf="parent"
+                                        app:layout_constraintRight_toRightOf="parent"
+                                        app:layout_constraintTop_toTopOf="parent"
+                                        tools:text="99+"
+                                        tools:visibility="visible" />
+
+                                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                            </LinearLayout>
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </androidx.appcompat.widget.Toolbar>
+
+                </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+                <!-- FloatView -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_read_activity_focus_card_detail_float"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/white">
+
+                    <View
+                        android:id="@id/lib_read_activity_focus_card_detail_float_blur"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:background="#E6E6E6"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_read_activity_focus_card_detail_float_bar"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:id="@id/lib_read_activity_focus_card_detail_float_onekey_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="0dp"
+                            android:layout_marginLeft="16dp"
+                            android:gravity="center_vertical"
+                            android:text="文中好物"
+                            android:textColor="#DE000000"
+                            android:textSize="14dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_read_activity_focus_card_detail_float_onekey"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="14dp"
+                            android:background="@drawable/lib_read_shape_white_corner"
+                            android:visibility="invisible"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_focus_card_detail_float_ext_action"
+                            app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_card_detail_float_ext_action"
+                            app:layout_constraintTop_toTopOf="@id/lib_read_activity_focus_card_detail_float_ext_action"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:id="@id/lib_read_activity_focus_card_detail_float_onekey_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingLeft="14dp"
+                                android:paddingTop="6dp"
+                                android:paddingRight="14dp"
+                                android:paddingBottom="6dp"
+                                android:text="一键加购"
+                                android:textColor="#FF000000"
+                                android:textSize="12dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_read_activity_focus_card_detail_float_ext_action"
+                            android:layout_width="wrap_content"
+                            android:layout_height="0dp"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_focus_card_detail_float_onekey_title"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/lib_read_activity_focus_card_detail_float_onekey_title">
+
+                            <TextView
+                                android:id="@id/lib_read_activity_focus_card_detail_float_ext_action_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="0dp"
+                                android:layout_marginRight="4dp"
+                                android:gravity="center_vertical"
+                                android:text="展开看看 "
+                                android:textColor="#7A7A7A"
+                                android:textSize="14dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_card_detail_float_ext_arrow"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <com.sisyphe.framework.view.IconFontView
+                                android:id="@id/lib_read_activity_focus_card_detail_float_ext_arrow"
+                                android:layout_width="wrap_content"
+                                android:layout_height="0dp"
+                                android:layout_marginRight="16dp"
+                                android:gravity="center_vertical"
+                                android:text="@string/lib_framework_icon_down_arrow"
+                                android:textColor="#7A7A7A"
+                                android:textSize="16dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_read_activity_focus_card_detail_float_recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:paddingLeft="@dimen/lib_framework_dimen_10"
+                        android:paddingRight="@dimen/lib_framework_dimen_10"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_card_detail_float_bar"
+                        tools:listitem="@layout/lib_read_activity_focus_books_item"
+                        tools:visibility="visible" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.google.android.material.appbar.AppBarLayout>
+
+            <!-- 滚动列表内容 -->
+            <com.sisyphe.framework.view.MyNestedScrollView
+                android:id="@id/lib_read_activity_focus_card_detail_nested_scroll_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/white"
+                android:overScrollMode="never"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:visibility="gone">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_read_activity_focus_card_detail_cl_web"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:descendantFocusability="blocksDescendants"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.sisyphe.framework.view.hybrid.SisypheX5WebView
+                        android:id="@id/lib_read_activity_focus_card_detail_web_view"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:overScrollMode="never"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.sisyphe.framework.view.MyNestedScrollView>
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_read_activity_focus_card_detail_bottom_guide_view"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_activity_focus_card_detail_bottom_interaction_view"
+        app:layout_constraintTop_toTopOf="@id/lib_read_activity_focus_card_detail_bottom_interaction_view" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_focus_card_detail_fake_action_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_read_dimen_toolbar_height"
+        android:elevation="4dp"
+        android:translationZ="4dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_red_dark"
+        tools:visibility="visible">
+
+        <com.sisyphe.framework.view.IconFontView
+            android:id="@id/lib_read_activity_focus_card_detail_fake_nav_back"
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/lib_framework_icon_left_back"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/lib_framework_dimen_24"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@+id/fake_toolbar_title"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColor="@android:color/white"
+            android:textSize="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_activity_focus_card_detail_fake_nav_back"
+            app:layout_constraintRight_toLeftOf="@id/fake_toolbar_right_btn"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="利用 CollapsingToolbarLayout 完成联动的动画效果" />
+
+        <LinearLayout
+            android:id="@+id/fake_toolbar_right_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:orientation="horizontal"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.view.IconFontView
+                android:id="@id/lib_read_activity_focus_card_detail_fake_share_button"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:alpha="0.2"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:text="@string/lib_framework_icon_share"
+                android:textColor="@android:color/white"
+                android:textSize="@dimen/lib_framework_dimen_24"
+                android:visibility="visible"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_card_detail_shopping_cart_view"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_read_activity_focus_card_detail_fake_shopping_cart_view"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <com.sisyphe.framework.view.IconFontView
+                    android:id="@id/lib_read_activity_focus_card_detail_fake_shopping_cart"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.2"
+                    android:padding="@dimen/lib_framework_dimen_8"
+                    android:text="@string/lib_framework_icon_cart"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/lib_framework_dimen_24"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_read_activity_focus_card_detail_fake_shopping_cart_number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_22"
+                    android:layout_marginTop="15dp"
+                    android:background="@drawable/lib_read_shape_little_red_dot_hollow"
+                    android:gravity="center"
+                    android:paddingLeft="4dp"
+                    android:paddingRight="4dp"
+                    android:textColor="@android:color/white"
+                    android:textSize="10dp"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="99+"
+                    tools:visibility="visible" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <include
+        android:id="@id/lib_read_activity_focus_card_detail_bottom_interaction_view"
+        layout="@layout/lib_read_include_theme_list_bottom"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_read_cl_content_skeleton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="80dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_cl_content"
+        app:layout_constraintRight_toRightOf="@id/lib_read_cl_content"
+        app:layout_constraintTop_toTopOf="@id/lib_read_cl_content" />
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@+id/lib_read_focus_card_faile"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="204dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_cl_content_del"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_read_iv_del_back"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_read_ic_nav_back_dark"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.view.FailedView
+            android:id="@+id/lib_read_focus_card_faile_two"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_read_iv_del_back" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@id/lib_read_activity_focus_card_detail_new_share"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="新分享"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_read_focus_card_switch_status_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/lib_framework_transparent"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <FrameLayout
+        android:id="@id/lib_read_activity_focus_video_frame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/black"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

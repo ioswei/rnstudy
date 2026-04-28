@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_culture_fragment_focus_index_culture_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:alpha="0.3"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_culture_fragment_focus_index_culture_cart"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_backgroundColor="#FFFFFF"
+            app:st_backgroundPressedColor="#FFFFFF"
+            app:st_radiusHalfHeightEnable="true" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_culture_fragment_focus_index_culture_search_icon"
+            android:layout_width="@dimen/lib_framework_dimen_20"
+            android:layout_height="@dimen/lib_framework_dimen_20"
+            android:layout_marginStart="@dimen/lib_framework_dimen_12"
+            android:src="@drawable/lib_search_ic_search_icon_dark"
+            android:tint="@color/lib_framework_black"
+            app:layout_constraintBottom_toBottomOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg" />
+
+        <com.sisyphe.framework.widget.MarqueeView
+            android:id="@id/lib_culture_fragment_focus_index_culture_marquee"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:layout_constraintLeft_toRightOf="@id/lib_culture_fragment_focus_index_culture_search_icon"
+            app:layout_constraintRight_toLeftOf="@id/lib_culture_fragment_focus_index_culture_search_scan"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:mvAnimDuration="500"
+            app:mvDirection="bottom_to_top"
+            app:mvGravity="left"
+            app:mvInterval="3000"
+            app:mvSingleLine="true"
+            app:mvTextColor="#B2FFFFFF"
+            app:mvTextSize="@dimen/lib_framework_font_14" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_culture_fragment_focus_index_culture_search_scan"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="@dimen/lib_framework_dimen_8"
+            android:padding="@dimen/lib_framework_dimen_8"
+            android:src="@drawable/lib_framework_scan_ico_main"
+            android:tint="@color/lib_framework_black"
+            app:layout_constraintBottom_toBottomOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:layout_constraintRight_toRightOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_culture_fragment_focus_index_culture_cart"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+            android:gravity="center_vertical"
+            android:padding="2dp"
+            android:src="@drawable/lib_framework_comm_shoppingcart_ico"
+            android:tint="@color/lib_framework_black"
+            app:layout_constraintBottom_toBottomOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_fragment_focus_index_culture_index_selected_search_bg" />
+
+        <com.sisyphe.framework.view.BadgeTextView
+            android:id="@id/lib_culture_fragment_focus_index_culture_cart_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="1dp"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/lib_framework_dimen_12"
+            android:translationX="10dp"
+            android:translationY="-4dp"
+            android:visibility="gone"
+            app:layout_constraintRight_toRightOf="@id/lib_culture_fragment_focus_index_culture_cart"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_fragment_focus_index_culture_cart"
+            tools:text="99+"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_culture_fragment_focus_index_culture_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        android:background="#FAFAFA"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_culture_fragment_focus_index_culture_search">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/lib_framework_dimen_5">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_culture_fragment_focus_index_culture_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never"
+                android:paddingLeft="@dimen/lib_framework_font_16"
+                android:paddingRight="9dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.sisyphe.framework.view.FailedView
+                android:id="@id/lib_culture_fragment_focus_index_culture_failed"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="40dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

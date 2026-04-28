@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="400dp"
+    android:background="@drawable/lib_order_dialog_offline_order_code_ic_corner_bg">
+
+    <TextView
+        android:id="@id/lib_order_dialog_offline_order_code_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="订单编码"
+        android:textColor="@android:color/black"
+        android:textSize="18dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_order_dialog_offline_order_code_code_bar"
+        android:layout_width="0dp"
+        android:layout_height="92dp"
+        android:layout_marginLeft="74dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginRight="74dp"
+        android:scaleType="fitXY"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_offline_order_code_title"
+        tools:background="@android:color/holo_purple" />
+
+    <TextView
+        android:id="@id/lib_order_dialog_offline_order_code_code"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:letterSpacing=".15"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_dialog_offline_order_code_code_bar"
+        app:layout_constraintRight_toRightOf="@id/lib_order_dialog_offline_order_code_code_bar"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_offline_order_code_code_bar"
+        tools:text="37K0J76B01TF0K0JC4S" />
+
+    <TextView
+        android:id="@id/lib_order_dialog_offline_order_code_copy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:background="@drawable/lib_order_dialog_offline_order_code_ic_copy_stroke_bg"
+        android:gravity="center"
+        android:paddingLeft="26dp"
+        android:paddingTop="5dp"
+        android:paddingRight="26dp"
+        android:paddingBottom="5dp"
+        android:text="复制"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_offline_order_code_code" />
+
+
+    <TextView
+        android:id="@id/lib_order_dialog_offline_order_tip"
+        android:layout_marginTop="42dp"
+        android:layout_marginLeft="54dp"
+        android:textColor="#7A7A7A"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_offline_order_code_copy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="*"/>
+    <TextView
+        android:id="@id/lib_order_dialog_offline_order_explain"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="42dp"
+        android:layout_marginRight="54dp"
+        android:layout_marginLeft="4dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_dialog_offline_order_tip"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_offline_order_code_copy"
+        tools:text="此订单码可作为电子凭证用于门店工作人员查询您的订单信息，以便于为您提供相关服务" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

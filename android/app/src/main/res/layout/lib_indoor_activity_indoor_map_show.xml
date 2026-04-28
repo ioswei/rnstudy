@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+        <!-- 地图区域 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_indoor_activity_indoor_map_show_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:background="@android:color/black">
+
+            <!-- 一楼地图 -->
+            <com.sisyphe.indoormap.library.MapView
+                android:id="@id/lib_indoor_activity_indoor_map_show_floor_one_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- 二楼地图 -->
+            <com.sisyphe.indoormap.library.MapView
+                android:id="@id/lib_indoor_activity_indoor_map_show_floor_two_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- 楼层切换控件 -->
+            <com.sisyphe.indoormap.view.IndoorFloorSwitchView
+                android:id="@id/lib_indoor_activity_indoor_map_show_floor_switch_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_indoor_ic_shape_orange_corner"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.sisyphe.indoormap.library.MarkerView
+                android:id="@id/lib_indoor_activity_indoor_map_show_marker"
+                android:layout_width="104dp"
+                android:layout_height="188dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_indoor_activity_indoor_map_show_reset_button"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="36dp"-->
+<!--                android:layout_marginRight="16dp"-->
+<!--                android:layout_marginBottom="250dp"-->
+<!--                android:background="@drawable/lib_indoor_map_ic_reset_background"-->
+<!--                android:drawableLeft="@drawable/lib_indoor_map_ic_reset"-->
+<!--                android:drawablePadding="8dp"-->
+<!--                android:gravity="center"-->
+<!--                android:paddingLeft="16dp"-->
+<!--                android:paddingRight="16dp"-->
+<!--                android:text="还原"-->
+<!--                android:textColor="#333333"-->
+<!--                android:textSize="14dp"-->
+<!--                android:textStyle="bold"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                app:layout_constraintRight_toRightOf="parent" />-->
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_indoor_activity_indoor_map_show_nav_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/lib_indoor_activity_indoor_map_search_ic_nav_back"
+                android:scaleType="centerInside"
+                android:src="@drawable/lib_indoor_layout_search_bar_ic_nav_back"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@id/lib_indoor_activity_indoor_map_show_mask_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="#80000000"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 商品详情 -->
+        <com.sisyphe.indoormap.view.IndoorProductShowView
+            android:id="@id/lib_indoor_activity_indoor_map_show_show_behavior_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/bottom_sheet_behavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <!--    &lt;!&ndash; 加载失败控件 &ndash;&gt;-->
+    <!--    <com.sisyphe.framework.view.FailedView-->
+    <!--        android:id="@id/lib_indoor_activity_map_failure_view"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:visibility="gone"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        tools:visibility="gone" />-->
+
+    <!--    &lt;!&ndash; 加载动画 &ndash;&gt;-->
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:id="@id/lib_indoor_activity_map_loading_view_container"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:background="@drawable/lib_indoor_ic_shape_white_corner"-->
+    <!--        android:paddingLeft="20dp"-->
+    <!--        android:paddingTop="17dp"-->
+    <!--        android:paddingRight="20dp"-->
+    <!--        android:paddingBottom="17dp"-->
+    <!--        android:visibility="gone"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent">-->
+
+    <!--        <com.airbnb.lottie.LottieAnimationView-->
+    <!--            android:id="@id/lib_indoor_activity_map_loading_view"-->
+    <!--            android:layout_width="45dp"-->
+    <!--            android:layout_height="45dp"-->
+    <!--            android:layout_marginBottom="@dimen/lib_framework_dimen_4"-->
+    <!--            android:visibility="visible"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent"-->
+    <!--            app:layout_constraintTop_toTopOf="parent"-->
+    <!--            app:lottie_loop="false" />-->
+
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

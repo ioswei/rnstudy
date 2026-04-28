@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center">
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_poster_head"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@mipmap/lib_share_ic_rob_tomb_subscribe"
+        app:layout_constraintDimensionRatio="375:750"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--用户名-->
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_head"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginStart="30dp"
+        android:src="@drawable/sobot_chatting_default_head"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_poster_head"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_poster_head"
+        app:layout_constraintVertical_bias="0.435" />
+
+
+    <TextView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_head_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:textColor="#000000"
+        android:textSize="10sp"
+        app:layout_constraintStart_toEndOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_head"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_head"
+        tools:ignore="InvalidId"
+        tools:text="用户名称用户名称" />
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_seal"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginEnd="30dp"
+        android:src="@mipmap/lib_share_ic_rob_tomb_subscribe_succeed"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_head"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_head" />
+
+    <TextView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_head_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:textColor="#000000"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_head"
+        app:layout_constraintStart_toStartOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_head_title"
+        tools:text="在 重庆大融城店购买成功" />
+
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_product_left"
+        android:layout_width="15dp"
+        android:layout_height="18dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_share_ic_rob_tomb_subscribe_left"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_poster_head"
+        app:layout_constraintEnd_toStartOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_name"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_poster_head"
+        app:layout_constraintVertical_bias="0.515" />
+
+    <TextView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_product_name"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:background="#FAC747"
+        android:text="产品名称"
+        android:textColor="#B26139"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_left"
+        app:layout_constraintEnd_toStartOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_right"
+        app:layout_constraintStart_toEndOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_left"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_left" />
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_product_right"
+        android:layout_width="15dp"
+        android:layout_height="18dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_share_ic_rob_tomb_subscribe_right"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_left"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_name"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_product_left" />
+
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_gift"
+        android:layout_width="119dp"
+        android:layout_height="104dp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_share_layout_rob_tomb_poster_head"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_share_layout_rob_tomb_poster_head"
+        app:layout_constraintVertical_bias="0.65" />
+
+
+    <TextView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_content"
+        android:layout_width="230dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:gravity="center|bottom"
+        android:maxLines="2"
+        android:textColor="#000000"
+        android:textSize="9sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_gift"
+        tools:text="主题联名饮品（奶茶/咖啡）x2+贴纸x2+帆布袋x1+双杯袋x1" />
+
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_qr_bg"
+        android:layout_width="76dp"
+        android:layout_height="77dp"
+        android:layout_marginBottom="-1dp"
+        android:background="@drawable/lib_share_ic_rob_tomb_subscribe_alert_top"
+        app:layout_constraintBottom_toTopOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_qr_alert"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <ImageView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_qr"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginBottom="3dp"
+        app:layout_constraintBottom_toTopOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_qr_alert"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_share_layout_rob_tomb_subscribe_poster_qr_alert"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:paddingBottom="2dp"
+        android:paddingTop="2dp"
+        android:background="@drawable/lib_share_ic_rob_tomb_subscribe_alert"
+        android:gravity="center"
+        android:text="扫码参与活动"
+        android:textColor="#93860D"
+        android:textSize="8sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_qr_bg"
+        app:layout_constraintStart_toStartOf="@+id/lib_share_layout_rob_tomb_subscribe_poster_qr_bg" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

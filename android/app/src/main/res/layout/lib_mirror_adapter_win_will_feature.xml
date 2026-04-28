@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:paddingStart="@dimen/lib_framework_dimen_12">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/viewBg"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:background="@mipmap/lib_mirror_ic_win_will_feature_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_ratio="1.27"
+        app:super_radius="4dp" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_mirror_win_will_feature_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="@dimen/lib_framework_dimen_10"
+        tools:text="重磅畅销"
+        android:textColor="#1E120A"
+        android:textSize="@dimen/lib_framework_font_20"
+        android:clickable="false"
+        android:focusable="false"
+        app:typeFace="BOLD"
+        app:layout_constraintStart_toStartOf="@id/viewBg"
+        app:layout_constraintTop_toTopOf="@id/viewBg" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/viewShape"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="@dimen/lib_framework_dimen_9"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_10"
+        android:background="@mipmap/lib_mirror_ic_win_will_feature_shape"
+        app:layout_constraintBottom_toTopOf="@id/lib_mirror_win_will_feature_more"
+        app:layout_constraintEnd_toEndOf="@id/viewBg"
+        app:layout_constraintStart_toStartOf="@id/viewBg"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_feature_title"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <TextView
+        android:id="@id/lib_mirror_win_will_feature_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_18"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_28"
+        android:gravity="center"
+        android:drawableTint="#1E120A"
+        android:drawableRight="@mipmap/lib_framework_ic_coupon_arrow_right"
+        android:drawablePadding="2dp"
+        android:text="查看更多"
+        android:textColor="#1E120A"
+        android:textSize="12dp"
+        android:clickable="false"
+        android:focusable="false"
+        app:layout_constraintBottom_toBottomOf="@id/viewBg"
+        app:layout_constraintRight_toRightOf="@id/viewBg" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_4"
+        android:layout_marginStart="@dimen/lib_framework_dimen_8"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_18"
+        app:layout_constraintEnd_toEndOf="@id/viewShape"
+        app:layout_constraintStart_toStartOf="@id/viewShape"
+        app:layout_constraintTop_toTopOf="@id/viewShape">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/container1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/image_view1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="4dp"
+                app:book_radius="4dp"
+                app:book_width="50dp" />
+
+            <TextView
+                android:id="@+id/text_name1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/lib_framework_dimen_3"
+                android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="文字标题可以显示两排"
+                android:textColor="@color/lib_framework_black"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toTopOf="@id/text_brief1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/image_view1"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/text_brief1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="文字标题可以显示两排"
+                android:textColor="#676767"
+                android:textSize="@dimen/lib_framework_font_13"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/text_name1"
+                app:layout_constraintStart_toStartOf="@id/text_name1"
+                app:layout_constraintTop_toBottomOf="@id/text_name1" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/container2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="85dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/container1">
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/image_view2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="4dp"
+                app:book_radius="4dp"
+                app:book_width="50dp" />
+
+            <TextView
+                android:id="@+id/text_name2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/lib_framework_dimen_3"
+                android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="文字标题可以显示两排，若字数过多超过两排用若字数过多超过两排用若字数过多超过两排用"
+                android:textColor="@color/lib_framework_black"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toTopOf="@id/text_brief2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/image_view2"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/text_brief2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="文字标题可以显示两排"
+                android:textColor="#676767"
+                android:textSize="@dimen/lib_framework_font_13"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/text_name2"
+                app:layout_constraintStart_toStartOf="@id/text_name2"
+                app:layout_constraintTop_toBottomOf="@id/text_name2" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/container3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="85dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/container2">
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/image_view3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="4dp"
+                app:book_radius="4dp"
+                app:book_width="50dp" />
+
+            <TextView
+                android:id="@+id/text_name3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/lib_framework_dimen_3"
+                android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="文字标题可以显示两排，若字数过多超过两排用若字数过多超过两排用若字数过多超过两排用"
+                android:textColor="@color/lib_framework_black"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toTopOf="@id/text_brief3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/image_view3"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/text_brief3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="文字标题可以显示两排，若字数过多超过两排用若字数过多超过两排用若字数过多超过两排用"
+                android:textColor="#676767"
+                android:textSize="@dimen/lib_framework_font_13"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/text_name3"
+                app:layout_constraintStart_toStartOf="@id/text_name3"
+                app:layout_constraintTop_toBottomOf="@id/text_name3" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

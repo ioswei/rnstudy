@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="163"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_mirror_layout_store_hatsune_banner_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:isAutoPlay="true"
+            app:isClipChildrenMode="false"
+            app:isHandLoop="true"
+            app:isShowIndicatorOnlyOne="false"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:pointLeftRightPadding="2dp"
+            app:pointNormal="@drawable/lib_mirror_shape_circle_alpha_point"
+            app:pointSelect="@drawable/lib_mirror_shape_circle_point"
+            app:pointTopBottomPadding="4dp"
+            app:pointsPosition="CENTER"
+            app:pointsVisibility="true"
+            app:tipTextSize="12dp" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

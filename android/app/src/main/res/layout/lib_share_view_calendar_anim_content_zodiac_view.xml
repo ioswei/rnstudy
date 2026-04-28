@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tool="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_title_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_line_0">
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_view_title_mouth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="十月"
+            android:textColor="#333333"
+            android:textSize="10dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_view_title"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_view_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="星期四"
+            android:textColor="#333333"
+            android:textSize="10dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_view_title_mouth"
+            app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_title_mouth" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_read_view_calendar_anim_view_day_image"
+        android:layout_width="140dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="5dp"
+        app:layout_constraintDimensionRatio="188:140"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_title_layout" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_view_alert_festival"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#333333"
+        android:textSize="10dp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_view_day_image"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_view_day_image"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_day_image"
+        tool:text="重阳节" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_view_day_describe"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:ellipsize="end"
+        android:gravity="top|center"
+        android:maxLines="2"
+        android:textColor="#046626"
+        android:textSize="13dp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_alert_festival"
+        app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_day_line"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_line_5"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_line_4"
+        tool:text="有哪些环境上的变化，让你想明白了哪些重要的事？" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_era_left_0"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="23dp"
+        android:background="@drawable/lib_share_calendar_anim_chinese_era_bg"
+        android:gravity="center"
+        android:text="唠"
+        android:textColor="#DBA45B"
+        android:textSize="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_title_layout" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_era_left_1"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:background="@drawable/lib_share_calendar_anim_chinese_era_bg"
+        android:gravity="center"
+        android:text="叨"
+        android:textColor="#DBA45B"
+        android:textSize="10dp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_left_0"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_left_0"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_left_0" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_view_alert_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:ems="1"
+        android:gravity="center"
+        android:textColor="#333333"
+        android:textSize="8dp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_left_0"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_left_0"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_left_1"
+        tool:text="癸酉年·农历冬月二十" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_era_right_0"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_marginTop="23dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/lib_share_calendar_anim_chinese_era_bg"
+        android:gravity="center"
+        android:text="唠"
+        android:textColor="#DBA45B"
+        android:textSize="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_title_layout" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_era_right_1"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:background="@drawable/lib_share_calendar_anim_chinese_era_bg"
+        android:gravity="center"
+        android:text="叨"
+        android:textColor="#DBA45B"
+        android:textSize="10dp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_right_0"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_right_0"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_right_0" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_view_alert_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:ems="1"
+        android:gravity="center_horizontal"
+        android:textColor="#333333"
+        android:textSize="6sp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_right_0"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_right_0"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_era_right_1"
+        tool:text="吃早餐多运动不熬夜常反思" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_view_day_line"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="28dp"
+        android:background="#333333"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_zodiac_view_boundary"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_line_2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_line_1" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_view_day_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="16dp"
+        android:maxLines="4"
+        android:ellipsize="end"
+        android:textColor="#333333"
+        android:textSize="10sp"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_view_calendar_anim_content_view_book_sl"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_line_2"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_line_1"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_day_line"
+        app:layout_constraintVertical_bias="0"
+        app:layout_constraintVertical_chainStyle="packed"
+        tool:text="不管将离我们而去的这一年，有多少喜悦、欢乐、幸运、遗憾，失算和痛苦，此刻都已经跑到身后，我们面对着驾驭着春风而来的新的一年。" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_boundary"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="343:316"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_read_view_calendar_anim_content_view_dragon_fount"
+        android:layout_width="33dp"
+        android:layout_height="33dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginBottom="18dp"
+        android:contentDescription="@string/app_name"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_line_3"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_read_view_calendar_anim_content_view_book_sl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        app:clickable="false"
+        app:hl_shadowColor="#4D000000"
+        app:hl_shadowLimit="4dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_line_2"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_read_view_calendar_anim_content_view_book"
+            android:layout_width="22dp"
+            android:layout_height="33dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </com.lihang.ShadowLayout>
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_view_book_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:gravity="end"
+        android:maxLines="2"
+        android:text="《深度思考：不断逼近问题的本质》"
+        android:textColor="#333333"
+        android:textSize="9dp"
+        app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_content_view_book_content"
+        app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_sl"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount" />
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_content_view_book_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:text="《深度思考：不断逼近问题的本质》"
+        android:textColor="#999999"
+        android:textSize="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+        app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_sl"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_book_title" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_zodiac_view_book_message"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_title"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount" />
+
+    <!--阅历背景-->
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_view_line_0"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="32dp"
+        android:background="#333333"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_line_2"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_line_1"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_view_line_1"
+        android:layout_width="0.5dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="11dp"
+        android:background="#333333"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_line_3"
+        app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_alert_left"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_view_line_2"
+        android:layout_width="0.5dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="11dp"
+        android:layout_marginTop="32dp"
+        android:background="#333333"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_line_3"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_alert_right"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_view_line_3"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        android:background="#333333"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_line_2"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_line_1" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_view_line_4"
+        android:layout_width="0.5dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="11dp"
+        android:layout_marginTop="32dp"
+        android:background="#333333"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_view_day_line"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_alert_left"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_read_view_calendar_anim_content_view_line_5"
+        android:layout_width="0.5dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="11dp"
+        android:background="#333333"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_view_day_line"
+        app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_alert_right"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

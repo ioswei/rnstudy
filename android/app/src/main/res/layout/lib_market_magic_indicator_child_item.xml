@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    tools:ignore="ResourceName">
+
+    <TextView
+        android:id="@+id/lib_framework_market_magic_indicator_item_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_market_shape_white_frame_gray"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:text="CEST"
+        android:textSize="12dp"
+        tools:ignore="ResourceName" />
+</FrameLayout>

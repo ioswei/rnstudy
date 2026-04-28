@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:fitsSystemWindows="false"
+            android:theme="@style/lib_mirror_AppTheme.AppBarOverlay">
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:id="@+id/collapsing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_mirror_activity_store_bg_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_activity_stroe_info_layout"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <!--店铺背景-->
+                        <ScrollView
+                            android:id="@id/lib_mirror_activity_stroe_bg_image_view_sc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <ImageView
+                                android:id="@id/lib_mirror_activity_stroe_bg_image_view"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:adjustViewBounds="true"
+                                android:src="@drawable/lib_mirror_store_top_store_bg" />
+
+                        </ScrollView>
+
+                        <ImageView
+                            android:id="@id/lib_mirror_activity_stroe_top_bar_bg_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="81dp"
+                            android:adjustViewBounds="true"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/lib_mirror_store_top_store_bar_bg"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_stroe_bg_image_view_sc" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_activity_stroe_top_bar_bg_layout"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent">
+                            <!-- 返回按钮和右侧按钮 -->
+                            <ImageView
+                                android:id="@id/lib_mirror_activity_store_navi_bar_back"
+                                android:layout_width="50dp"
+                                android:layout_height="45dp"
+                                android:scaleType="centerInside"
+                                android:src="@drawable/lib_framework_ic_back_light"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent" />
+                            <!-- 预留标题 -->
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_mirror_activity_store_navi_bar_title"
+                                android:layout_width="0dp"
+                                android:layout_height="45dp"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:textColor="@android:color/white"
+                                android:textSize="14dp"
+                                app:layout_constraintLeft_toRightOf="@id/lib_mirror_activity_store_navi_bar_back"
+                                app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_store_navi_bar_right_btn"
+                                app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_navi_bar_back"
+                                tools:text="title" />
+                            <!-- 预留右按钮 -->
+                            <LinearLayout
+                                android:id="@id/lib_mirror_activity_store_navi_bar_right_btn"
+                                android:layout_width="50dp"
+                                android:layout_height="45dp"
+                                android:layout_gravity="right"
+                                android:orientation="horizontal"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_navi_bar_back">
+
+                            </LinearLayout>
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                    <!-- 标题和副标题 -->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_mirror_activity_stroe_info_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_mirror_activity_stroe_info_title_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/lib_mirror_dimen_toolbar_height"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical"
+                            android:paddingTop="21dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <androidx.constraintlayout.widget.Guideline
+                                android:id="@id/lib_mirror_activity_stroe_info_guide_line"
+                                android:layout_width="0dp"
+                                android:layout_height="0dp"
+                                android:orientation="vertical"
+                                app:layout_constraintGuide_percent="0.66" />
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_mirror_activity_stroe_info_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:gravity="left|center_vertical"
+                                android:lineSpacingExtra="4dp"
+                                android:maxLines="2"
+                                android:paddingLeft="16dp"
+                                android:paddingRight="16dp"
+                                android:textColor="#6F5601"
+                                android:textSize="24dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:typeFace="BOLD"
+                                tools:text="上海月星环球港店" />
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@id/lib_mirror_activity_stroe_info_contact"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:minHeight="60dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_stroe_info_guide_line"
+                                app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_stroe_info_title">
+
+                                <ImageView
+                                    android:id="@id/lib_mirror_activity_stroe_info_phone_ico"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="16dp"
+                                    android:layout_marginTop="10dp"
+                                    android:paddingTop="1.5dp"
+                                    android:src="@drawable/lib_mirror_store_phone_yellow"
+                                    app:layout_constraintLeft_toLeftOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <TextView
+                                    android:id="@id/lib_mirror_activity_stroe_info_phone"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="7dp"
+                                    android:button="@null"
+                                    android:checked="false"
+                                    android:ellipsize="end"
+                                    android:gravity="left"
+                                    android:maxLines="2"
+                                    android:text="电话：--"
+                                    android:textColor="#997704"
+                                    android:textSize="12dp"
+                                    app:layout_constraintLeft_toRightOf="@id/lib_mirror_activity_stroe_info_phone_ico"
+                                    app:layout_constraintRight_toRightOf="parent"
+                                    app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_stroe_info_phone_ico"
+                                    tools:text="电话：023-67547630" />
+
+                                <ImageView
+                                    android:id="@id/lib_mirror_activity_stroe_info_address_ico"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="16dp"
+                                    android:layout_marginTop="10dp"
+                                    android:paddingTop="1.5dp"
+                                    android:src="@drawable/lib_mirror_store_local_yellow"
+                                    app:layout_constraintLeft_toLeftOf="parent"
+                                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_stroe_info_phone" />
+
+                                <TextView
+                                    android:id="@id/lib_mirror_activity_store_info_address"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="7dp"
+                                    android:button="@null"
+                                    android:checked="false"
+                                    android:ellipsize="end"
+                                    android:gravity="left"
+                                    android:lineSpacingExtra="3dp"
+                                    android:maxLines="3"
+                                    android:minHeight="40dp"
+                                    android:text="地址：--"
+                                    android:textColor="#997704"
+                                    android:textSize="12dp"
+                                    app:layout_constraintLeft_toRightOf="@id/lib_mirror_activity_stroe_info_address_ico"
+                                    app:layout_constraintRight_toRightOf="parent"
+                                    app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_stroe_info_address_ico"
+                                    tools:text="地址：中山北路3300号地上四层L4155、L4256号" />
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                            <LinearLayout
+                                android:id="@id/lib_mirror_activity_stroe_info_age_layout"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="16dp"
+                                android:layout_marginTop="11dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_stroe_info_contact">
+
+                                <TextView
+                                    android:id="@id/lib_mirror_activity_stroe_info_type"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="10dp"
+                                    android:background="@drawable/lib_mirror_store_shape_frame_corner"
+                                    android:paddingLeft="10dp"
+                                    android:paddingTop="4dp"
+                                    android:paddingRight="10dp"
+                                    android:paddingBottom="4dp"
+                                    android:textColor="#997704"
+                                    android:textSize="13dp"
+                                    android:visibility="gone"
+                                    tools:text="自定义店铺" />
+
+                                <TextView
+                                    android:id="@id/lib_mirror_activity_stroe_info_age"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/lib_mirror_store_shape_frame_corner"
+                                    android:paddingLeft="10dp"
+                                    android:paddingTop="4dp"
+                                    android:paddingRight="10dp"
+                                    android:paddingBottom="4dp"
+                                    android:text="N年老年"
+                                    android:textColor="#997704"
+                                    android:textSize="13dp" />
+
+                            </LinearLayout>
+
+                            <!--联系方式-->
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@id/lib_mirror_activity_store_float_contact_layout"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_stroe_info_age_layout">
+
+                                <ImageView
+                                    android:id="@id/lib_mirror_activity_store_float_bg"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="38dp"
+                                    android:layout_marginTop="17dp"
+                                    android:src="@drawable/lib_mirror_store_float_bar_shape_white_corner"
+                                    app:layout_constraintLeft_toLeftOf="parent"
+                                    app:layout_constraintRight_toRightOf="parent"
+                                    app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_float_contact_share_btn" />
+
+                                <ImageView
+                                    android:id="@id/lib_mirror_activity_store_float_contact_phone_btn"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="18dp"
+                                    android:background="@drawable/lib_mirror_store_shape_white_shadow_corner"
+                                    android:padding="12dp"
+                                    android:src="@drawable/lib_mirror_store_phone_green"
+                                    app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_store_float_contact_loacl_btn"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <ImageView
+                                    android:id="@id/lib_mirror_activity_store_float_contact_loacl_btn"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="18dp"
+                                    android:background="@drawable/lib_mirror_store_shape_white_shadow_corner"
+                                    android:padding="12dp"
+                                    android:src="@drawable/lib_mirror_store_local_green"
+                                    app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_store_float_contact_share_btn"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <ImageView
+                                    android:id="@id/lib_mirror_activity_store_float_contact_share_btn"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="16dp"
+                                    android:background="@drawable/lib_mirror_store_shape_white_shadow_corner"
+                                    android:padding="12dp"
+                                    android:src="@drawable/lib_mirror_store_share_green"
+                                    app:layout_constraintRight_toRightOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <!--可以设置背景部分蒙层-->
+                        <ImageView
+                            android:id="@id/lib_mirror_activity_store_bg_mantle"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:adjustViewBounds="true"
+                            android:background="#FFFFFF"
+                            android:scaleType="centerCrop"
+                            android:visibility="gone"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.appcompat.widget.Toolbar
+                    android:id="@+id/toolbar"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:background="@android:color/white"
+                    android:fitsSystemWindows="true"
+                    android:padding="0dp"
+                    android:visibility="invisible"
+                    app:contentInsetStart="0dp"
+                    app:contentInsetStartWithNavigation="0dp"
+                    app:layout_collapseMode="pin" />
+
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+            <!-- FloatView -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_mirror_activity_store_float_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white">
+
+                <ImageView
+                    android:id="@id/lib_mirror_activity_store_float_bar_bg_gradient_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:alpha="0.85"
+                    android:background="@drawable/lib_mirror_store_bookshelf_bg_gradient"
+                    android:scaleType="fitXY"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent" />
+
+                <!--搜索框+更多-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_mirror_activity_store_float_search_more_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@id/lib_mirror_activity_store_detail_nav_back"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:scaleType="centerInside"
+                        android:src="@mipmap/lib_mirror_ic_nav_back_dark"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_activity_store_float_search_layout"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_float_search_layout" />
+
+                    <!--搜索框-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_mirror_activity_store_float_search_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="36dp"
+                        android:layout_marginLeft="8dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/lib_mirror_store_float_search_shape_gray_corner"
+                        app:layout_constraintLeft_toRightOf="@id/lib_mirror_activity_store_detail_nav_back"
+                        app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_store_float_search_more"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:id="@id/lib_mirror_activity_store_float_search"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:drawableLeft="@drawable/lib_mirror_store_search_ico_gray"
+                            android:drawablePadding="6dp"
+                            android:gravity="center"
+                            android:paddingLeft="14dp"
+                            android:text="查询店内商品"
+                            android:textColor="#999999"
+                            android:textSize="14dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <!--更多按钮-->
+                    <ImageView
+                        android:id="@id/lib_mirror_activity_store_float_search_more"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginRight="16dp"
+                        android:scaleType="centerInside"
+                        android:src="@mipmap/lib_mirror_ic_win_will_search_more"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#4D000000" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/lib_mirror_activity_stroe_nested_scroll_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/white"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="gone">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:descendantFocusability="blocksDescendants"
+                android:orientation="vertical"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_mirror_activity_stroe_normal_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.sisyphe.mirror.view.TextureShaderView
+                        android:id="@id/lib_mirror_store_bookshelf_top_bg_layout"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:alpha="0.6"
+                        android:background="#00BCD4"
+                        android:scaleType="centerCrop"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:texture_drawable="@drawable/lib_mirror_store_bookshelf_bg"
+                        app:texture_radius="0dp" />
+
+                    <!--横向滑动区-->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_mirror_activity_stroe_recycle_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_store_bookshelf_top_bg_layout"
+                        tools:listitem="@layout/lib_mirror_activity_store_detail_vertical_item"
+                        tools:orientation="vertical" />
+
+                    <!--探索区-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_mirror_activity_stroe_grid_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="32dp"
+                        android:visibility="gone"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_stroe_recycle_view"
+                        tools:visibility="visible">
+
+                        <ImageView
+                            android:id="@id/lib_mirror_activity_stroe_recycle_div_label"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/lib_mirror_store_ic_label"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <!--GridView列表-->
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@id/lib_mirror_activity_stroe_grid_view"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginRight="16dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_stroe_recycle_div_label" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <com.sisyphe.framework.view.FailedView
+                    android:id="@id/lib_mirror_activity_stroe_faile"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="gone" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

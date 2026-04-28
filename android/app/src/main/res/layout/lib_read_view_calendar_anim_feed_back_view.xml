@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lib_read_view_calendar_anim_specific_data_view_parent"
+    android:layout_width="match_parent"
+    android:layout_height="38dp">
+
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_view_questionnaire_survey_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="喜欢今天的内容吗？"
+        android:textColor="#80ffffff"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_view_questionnaire_survey_thanks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:text="谢谢你的反馈"
+        android:textColor="#80ffffff"
+        android:textSize="10sp"
+        android:visibility="gone"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_title"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_title" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_view_calendar_anim_feed_back_view_survey_parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_title"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_title"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_title">
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_view_questionnaire_survey_yes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:background="@drawable/lib_read_calendar_anim_feedback_un_selected_bg"
+            android:paddingStart="6dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="6dp"
+            android:paddingBottom="2dp"
+            android:text="还可以"
+            android:textColor="#80ffffff"
+            android:textSize="9sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <View
+            android:id="@id/lib_read_view_calendar_anim_view_questionnaire_survey_view_yes"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:textColor="#80ffffff"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_yes"
+            app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_yes" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_view_questionnaire_survey_no"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:background="@drawable/lib_read_calendar_anim_feedback_un_selected_bg"
+            android:paddingStart="6dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="6dp"
+            android:paddingBottom="2dp"
+            android:text="要加油"
+            android:textColor="#80ffffff"
+            android:textSize="9sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_yes"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <View
+            android:id="@id/lib_read_view_calendar_anim_view_questionnaire_survey_view_no"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:textColor="#80ffffff"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_no"
+            app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_view_questionnaire_survey_no" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

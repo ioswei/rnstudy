@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--普通版-->
+    <com.sisyphe.read.view.CalendarAnimContentNormView
+        android:id="@id/lib_read_view_calendar_anim_content_view_norm"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!--明天见-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_view_calendar_anim_content_view_tomorrow_parent_norm"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="10dp"
+        android:background="#ffffff"
+        android:elevation="4dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_norm"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_view_norm"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_norm"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_norm">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@mipmap/lib_read_calendar_anim_norm_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="264dp"
+            android:layout_marginTop="88dp"
+            android:contentDescription="@string/app_name"
+            android:src="@mipmap/lib_read_calendar_book_anim_tomorrow"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:layout_width="108dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="71dp"
+            android:contentDescription="@string/app_name"
+            android:src="@mipmap/lib_read_calendar_book_anim_tomorrow_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

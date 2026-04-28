@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_framework_ic_water_mark_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_framework_fragment_login_close"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_framework_ic_back_dark"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@android:color/black" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_framework_fragment_login_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:lineHeight="32sp"
+        android:text="请输入验证码"
+        android:textColor="@android:color/black"
+        android:textSize="24sp"
+        app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_close"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_fragment_login_close"
+        app:typeFace="BOLD" />
+
+    <TextView
+        android:id="@id/lib_framework_fragment_login_tips_prefix"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="短信验证码已发送至"
+        android:textColor="#FF999999"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/lib_framework_fragment_login_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_fragment_login_title" />
+
+    <TextView
+        android:id="@id/lib_framework_fragment_login_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_fragment_login_tips_prefix"
+        app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_tips_prefix"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_fragment_login_tips_prefix"
+        tools:text="\u0020086\u0020185\u00202343\u00205623" />
+
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:id="@id/lib_login_activity_sms_code_input_view"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginStart="40dp"-->
+    <!--        android:layout_marginTop="56dp"-->
+    <!--        android:layout_marginEnd="40dp"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toStartOf="parent"-->
+    <!--        app:layout_constraintTop_toBottomOf="@id/lib_framework_fragment_login_tips">-->
+
+    <!--        <EditText-->
+    <!--            android:id="@id/lib_framework_fragment_login_sms_place_first"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            android:layout_marginEnd="6dp"-->
+    <!--            android:cursorVisible="true"-->
+    <!--            android:gravity="center"-->
+    <!--            android:inputType="number"-->
+    <!--            android:maxLength="1"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:singleLine="true"-->
+    <!--            app:layout_constraintDimensionRatio="1:1.2"-->
+    <!--            app:layout_constraintEnd_toStartOf="@id/lib_framework_fragment_login_sms_place_second"-->
+    <!--            app:layout_constraintHorizontal_chainStyle="spread_inside"-->
+    <!--            app:layout_constraintStart_toStartOf="parent"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <EditText-->
+    <!--            android:id="@id/lib_framework_fragment_login_sms_place_second"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            android:layout_marginStart="6dp"-->
+    <!--            android:layout_marginEnd="6dp"-->
+    <!--            android:cursorVisible="true"-->
+    <!--            android:gravity="center"-->
+    <!--            android:inputType="number"-->
+    <!--            android:maxLength="1"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:singleLine="true"-->
+    <!--            app:layout_constraintDimensionRatio="1:1.2"-->
+    <!--            app:layout_constraintEnd_toStartOf="@id/lib_framework_fragment_login_sms_place_third"-->
+    <!--            app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_sms_place_first"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <EditText-->
+    <!--            android:id="@id/lib_framework_fragment_login_sms_place_third"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            android:layout_marginStart="6dp"-->
+    <!--            android:layout_marginEnd="6dp"-->
+    <!--            android:cursorVisible="true"-->
+    <!--            android:gravity="center"-->
+    <!--            android:inputType="number"-->
+    <!--            android:maxLength="1"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:singleLine="true"-->
+    <!--            app:layout_constraintDimensionRatio="1:1.2"-->
+    <!--            app:layout_constraintEnd_toStartOf="@id/lib_framework_fragment_login_sms_place_fourth"-->
+    <!--            app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_sms_place_second"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <EditText-->
+    <!--            android:id="@id/lib_framework_fragment_login_sms_place_fourth"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            android:layout_marginStart="6dp"-->
+    <!--            android:layout_marginEnd="6dp"-->
+    <!--            android:cursorVisible="true"-->
+    <!--            android:gravity="center"-->
+    <!--            android:inputType="number"-->
+    <!--            android:maxLength="1"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:singleLine="true"-->
+    <!--            app:layout_constraintDimensionRatio="1:1.2"-->
+    <!--            app:layout_constraintEnd_toStartOf="@id/lib_framework_fragment_login_sms_place_fifth"-->
+    <!--            app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_sms_place_third"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <EditText-->
+    <!--            android:id="@id/lib_framework_fragment_login_sms_place_fifth"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            android:layout_marginStart="6dp"-->
+    <!--            android:layout_marginEnd="6dp"-->
+    <!--            android:cursorVisible="true"-->
+    <!--            android:gravity="center"-->
+    <!--            android:inputType="number"-->
+    <!--            android:maxLength="1"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:singleLine="true"-->
+    <!--            app:layout_constraintDimensionRatio="1:1.2"-->
+    <!--            app:layout_constraintEnd_toStartOf="@id/lib_framework_fragment_login_sms_place_sixth"-->
+    <!--            app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_sms_place_fourth"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <EditText-->
+    <!--            android:id="@id/lib_framework_fragment_login_sms_place_sixth"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            android:layout_marginStart="6dp"-->
+    <!--            android:cursorVisible="true"-->
+    <!--            android:gravity="center"-->
+    <!--            android:inputType="number"-->
+    <!--            android:maxLength="1"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:singleLine="true"-->
+    <!--            app:layout_constraintDimensionRatio="1:1.2"-->
+    <!--            app:layout_constraintEnd_toEndOf="parent"-->
+    <!--            app:layout_constraintStart_toEndOf="@id/lib_framework_fragment_login_sms_place_fifth"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <com.sisyphe.login.widget.VerificationView
+        android:id="@+id/lib_login_model_sms_verification_sms"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="55dp"
+        android:layout_marginEnd="40dp"
+        android:tag="0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_framework_fragment_login_tips"
+        app:vAutoShowInputBoard="false"
+        app:vTextCount="6"
+        app:vTextSize="20dp" />
+
+    <TextView
+        android:id="@id/lib_login_activity_sms_code_count_down"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="#046626"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@id/lib_login_model_sms_verification_sms"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_sms_verification_sms"
+        tools:text="59秒" />
+
+    <TextView
+        android:id="@id/lib_login_activity_sms_code_count_down_suffix"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="后重新获取"
+        android:textColor="#999999"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_login_activity_sms_code_count_down"
+        app:layout_constraintStart_toEndOf="@id/lib_login_activity_sms_code_count_down"
+        app:layout_constraintTop_toTopOf="@id/lib_login_activity_sms_code_count_down" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

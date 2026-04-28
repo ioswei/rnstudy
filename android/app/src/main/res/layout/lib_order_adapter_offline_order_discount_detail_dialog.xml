@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="12dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginRight="12dp">
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="储值卡" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_amount_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="3dp"
+        android:text="- ¥"
+        android:textColor="#666666"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_amount"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_amount"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_amount" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#666666"
+        android:textSize="11dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_name"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_ticket_preview_discount_name"
+        tools:text="69" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

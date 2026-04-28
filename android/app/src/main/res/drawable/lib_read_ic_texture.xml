@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="343dp"
+    android:height="60dp"
+    android:viewportWidth="343"
+    android:viewportHeight="60">
+    <path
+        android:pathData="M4,-1L339,-1C341.21,-1 343,0.79 343,3L343,367C343,369.21 341.21,371 339,371L4,371C1.79,371 0,369.21 0,367L0,3C0,0.79 1.79,-1 4,-1Z"
+        android:strokeWidth="1"
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:strokeColor="#00000000" />
+    <group>
+        <clip-path android:pathData="M4,-1L339,-1C341.21,-1 343,0.79 343,3L343,367C343,369.21 341.21,371 339,371L4,371C1.79,371 0,369.21 0,367L0,3C0,0.79 1.79,-1 4,-1Z" />
+        <path
+            android:pathData="M4,-1L339,-1C341.21,-1 343,0.79 343,3L343,59L343,59L0,59L0,3C-0,0.79 1.79,-1 4,-1Z"
+            android:strokeWidth="1"
+            android:fillColor="#F2FAF4"
+            android:fillType="evenOdd"
+            android:strokeColor="#00000000" />
+        <group>
+            <clip-path android:pathData="M4,-1L339,-1C341.21,-1 343,0.79 343,3L343,59L343,59L0,59L0,3C0,0.79 1.79,-1 4,-1Z" />
+            <path
+                android:pathData="M316.6,39.3L316.6,33.68L252.6,33.68C249.75,33.68 247.11,32.38 245.69,30.26C244.26,28.15 244.26,22.19 245.69,20.08C247.11,17.97 249.75,16.67 252.6,16.67L303.18,16.67L303.18,25.65L308.57,25.65L308.57,12L252.6,12C248.36,12 244.29,13.43 241.29,15.99C238.29,18.55 238,22.03 238,25.65L238,73.42C238,77.04 238.29,80.52 241.29,83.08C244.29,85.64 246.93,87.07 249.8,87.07L257.8,87.07L257.8,59.77C257.83,48.47 268.55,39.32 281.77,39.3L316.6,39.3ZM278.97,65.39C275.94,65.65 273.01,64.41 271.4,62.21C269.8,60 269.8,57.2 271.4,55C273.01,52.79 275.06,50.61 278.97,50.61L328.34,50.61L328.34,57.43L334.94,57.43L334.94,43.73L278.97,43.73C270.16,43.74 263.02,51.04 263,58.57L263,106.35C263.01,113.88 270.15,119.99 278.97,120L343,120L343,65.39L278.97,65.39Z"
+                android:strokeAlpha="0.26625425"
+                android:strokeWidth="1"
+                android:fillColor="#006934"
+                android:fillType="nonZero"
+                android:strokeColor="#00000000"
+                android:fillAlpha="0.26625425" />
+        </group>
+    </group>
+</vector>

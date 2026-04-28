@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@+id/lib_search_adapter_recommend_list_cover"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:cardElevation="8dp"
+        app:cardCornerRadius="4dp"
+        app:book_radius="4dp"
+        app:book_width="0dp" />
+
+    <TextView
+        android:id="@id/lib_search_adapter_recommend_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-4dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_9"
+        android:layout_marginRight="@dimen/lib_framework_dimen_9"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#434A52"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_search_adapter_recommend_list_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_search_adapter_recommend_list_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_search_adapter_recommend_list_cover"
+        tools:text="文化苦旅" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_user_item_check"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/lib_framework_selector_ic_check"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.lihang.ShadowLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="-2dp"
+        android:layout_marginBottom="-8dp"
+        app:clickable="false"
+        app:hl_shadowColor="#4D000000"
+        app:hl_shadowHiddenLeft="true"
+        app:hl_shadowHiddenTop="true"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="3dp"
+        app:hl_shadowOffsetY="4dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_item_coupon"
+        app:layout_constraintEnd_toEndOf="@id/lib_user_item_coupon"
+        app:layout_constraintStart_toStartOf="@id/lib_user_item_coupon"
+        app:layout_constraintTop_toTopOf="@id/lib_user_item_coupon">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.lihang.ShadowLayout>
+
+    <com.sisyphe.framework.view.CouponView
+        android:id="@id/lib_user_item_coupon"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_user_item_check"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_user_item_click_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FAFAFA">
+
+    <!-- 发票模块 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_daily_account_invoice_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_invoice_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="发票状态"
+            android:layout_marginTop="12dp"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_invoice_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            android:paddingBottom="12dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_daily_account_invoice_title"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_invoice_invoicing"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_invoice_title"
+            tools:text="未申请开票未申请开票未申请开票未申请开票未申请开票未申请开票" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_invoice_invoicing"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:layout_marginTop="-5dp"
+            android:insetBottom="0dp"
+            android:stateListAnimator="@null"
+            android:text="申请开票"
+            android:textAppearance="?attr/textAppearanceBody1"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            android:visibility="gone"
+            app:backgroundTint="@android:color/white"
+            app:cornerRadius="4dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_invoice_title"
+            app:strokeColor="#CCCCCC"
+            app:strokeWidth=".5dp"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- 订单信息模块 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_daily_account_order_info_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingTop="4dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_invoice_container">
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_card_type_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="卡类型"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_card_type"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_card_type" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_card_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="储值卡" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="订单编码"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginRight="4dp"
+            android:text="查看订单编码"
+            android:textColor="#046626"
+            android:textSize="14dp"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code_indicator"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_card_type" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code_indicator"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_marginTop="1dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_order_ic_right_arrow"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code"
+            app:tint="#046626" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="下单时间"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_order_time"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_order_time" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_order_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_check_out_order_code"
+            tools:text="2023-02-09 10:52:23" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_pay_time_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="支付时间"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_pay_time"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_pay_time" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_pay_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_order_time"
+            tools:text="2023-02-09 10:52:23" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- 金额模块 -->
+
+    <!-- 积分模块 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_daily_account_money_info_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/white"
+        android:padding="16dp"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_order_info_container">
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="应付金额"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="2dp"
+            android:layout_marginBottom="1dp"
+            android:text="¥"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount_title"
+            app:typeFace="BOLD"
+            tools:text="199.00" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="实付金额"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_payable_amount_title" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="2dp"
+            android:layout_marginBottom="1dp"
+            android:text="¥"
+            android:textColor="#C50000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#C50000"
+            android:textSize="16dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount_title"
+            app:typeFace="BOLD"
+            tools:text="399.00" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="抹零"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_actual_amount_title" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="2dp"
+            android:layout_marginBottom="1dp"
+            android:text="- ¥"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount_title"
+            app:typeFace="BOLD"
+            tools:text="0.01" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_discount_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_erase_amount_title">
+
+            <TextView
+                android:id="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="商品优惠"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_detail_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:src="@drawable/lib_order_ic_gray_warning"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_title"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_title"
+                app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_title"
+                app:tint="#7A7A7A" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="2dp"
+                android:layout_marginBottom="1dp"
+                android:text="- ¥"
+                android:textColor="#7A7A7A"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount"
+                app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount"
+                app:typeFace="BOLD" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_title"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_amount_title"
+                app:typeFace="BOLD"
+                tools:text="0.01" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_coupon_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_discount_container">
+
+            <TextView
+                android:id="@id/lib_order_layout_offline_order_detail_daily_account_coupon_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="优惠券"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_daily_account_coupon_amount_symbol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="2dp"
+                android:layout_marginBottom="1dp"
+                android:text="- ¥"
+                android:textColor="#7A7A7A"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_coupon_amount"
+                app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_daily_account_coupon_amount"
+                app:typeFace="BOLD" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_daily_account_coupon_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_coupon_title"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_coupon_title"
+                app:typeFace="BOLD"
+                tools:text="0.01" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_money_info_container_cut_line"
+            android:layout_width="0dp"
+            android:layout_height=".5dp"
+            android:layout_marginTop="10dp"
+            android:background="#F0F0F0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_coupon_container" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_payment_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="支付方式"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_money_info_container_cut_line" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_payment_list"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="6dp"
+            android:overScrollMode="never"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_payment_title" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_daily_account_integral_info_container"
+        android:layout_width="0dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/white"
+        android:padding="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_money_info_container">
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_integral_info_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="积分"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_integral_explain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="2dp"
+            android:text="订单完成7天内到账"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_integral_info_title"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_daily_account_integral_info_title"
+            app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_daily_account_integral_info_title" />
+
+        <TextView
+            android:id="@id/lib_order_layout_offline_order_detail_daily_account_integral_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="+532.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="8dp"
+        android:background="#FAFAFA"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_daily_account_integral_info_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

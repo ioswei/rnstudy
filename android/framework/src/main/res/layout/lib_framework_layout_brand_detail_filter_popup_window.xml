@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="110dp"
+    android:layout_height="130dp"
+    android:background="@mipmap/lib_framework_layout_brand_detail_filter_popup_window_ic_bg">
+
+    <TextView
+        android:id="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="近24小时"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:src="@drawable/lib_framework_layout_brand_detail_filter_popup_window_ic_indicator"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="最近一周"
+        android:textColor="#666666"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_month"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_day" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:src="@drawable/lib_framework_layout_brand_detail_filter_popup_window_ic_indicator"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_month"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="最近一月"
+        android:textColor="#666666"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_week" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_month_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:src="@drawable/lib_framework_layout_brand_detail_filter_popup_window_ic_indicator"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_month"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_month"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_brand_detail_filter_popup_window_latest_month" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.lihang.ShadowLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:clickable="false"
+        app:hl_cornerRadius="8dp"
+        app:hl_shadowColor="#7B7B7B"
+        app:hl_shadowHiddenTop="true"
+        app:hl_shadowLimit="8dp"
+        app:hl_shadowOffsetY="3dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_market_shape_white_8"
+            android:paddingBottom="15dp">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_market_activity_cultural_museum_model_important_banner_rectangle"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:layout_marginBottom="10dp"
+                app:heightWeight="1"
+                app:layout_constraintBottom_toTopOf="@id/lib_market_activity_cultural_museum_model_important_banner_text_container"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:widthWeight="1"
+                tools:visibility="visible">
+
+                <com.lihang.ShadowLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:clickable="false"
+                    app:hl_cornerRadius="8dp"
+                    app:hl_layoutBackground="@android:color/transparent"
+                    app:hl_shadowColor="#FFCACACA"
+                    app:hl_shadowHiddenBottom="true"
+                    app:hl_shadowHiddenLeft="true"
+                    app:hl_shadowHiddenRight="true"
+                    app:hl_shadowHiddenTop="true"
+                    app:hl_shadowLimit="0dp"
+                    app:hl_shadowOffsetY="0dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.stx.xhb.androidx.XBanner
+                        android:id="@id/lib_market_activity_cultural_museum_model_important_banner_cover"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:visibility="gone"
+                        app:isAutoPlay="false"
+                        app:isClipChildrenMode="false"
+                        app:isHandLoop="false"
+                        app:isShowIndicatorOnlyOne="true"
+                        app:isShowNumberIndicator="true"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:numberIndicatorBacgroud="@drawable/lib_market_shape_point_bg"
+                        app:pointContainerLeftRightPadding="10dp"
+                        app:pointTopBottomPadding="10dp"
+                        app:pointsPosition="RIGHT"
+                        app:tipTextSize="12dp"
+                        tools:background="@color/lib_framework_red" />
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@id/lib_market_activity_cultural_museum_model_important_cover"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:riv_corner_radius="8dp"
+                        tools:background="@color/lib_framework_red"/>
+                </com.lihang.ShadowLayout>
+
+            </com.sisyphe.framework.view.MyRectangle>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_market_activity_cultural_museum_model_important_banner_text_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_market_activity_cultural_museum_model_important_banner_mark"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <TextView
+                        android:id="@id/lib_market_activity_cultural_museum_model_important_banner_mark_pre"
+                        android:layout_width="34dp"
+                        android:layout_height="14dp"
+                        android:background="@drawable/lib_market_shape_red_1"
+                        android:gravity="center"
+                        android:text="预售"
+                        android:textColor="#FFFFFF"
+                        android:textSize="7dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.sisyphe.framework.view.FlowLayout
+                        android:id="@id/lib_market_activity_cultural_museum_model_important_banner_activity"
+                        android:layout_width="0dp"
+                        android:layout_height="20dp"
+                        android:layout_marginLeft="3dp"
+                        android:paddingRight="10dp"
+                        app:layout_constraintLeft_toRightOf="@id/lib_market_activity_cultural_museum_model_important_banner_mark_pre"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:background="@color/lib_framework_blue"
+                        tools:visibility="visible" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_market_activity_cultural_museum_model_important_banner_price_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginBottom="4dp"
+                    android:text="￥"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="11dp"
+                    app:layout_constraintTop_toBottomOf="@id/lib_market_activity_cultural_museum_model_important_banner_mark"
+                    app:layout_constraintBottom_toTopOf="@id/lib_market_activity_cultural_museum_model_important_product_name"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_market_activity_cultural_museum_model_important_banner_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="3dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:paddingLeft="1dp"
+                    android:text="0.00"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toTopOf="@id/lib_market_activity_cultural_museum_model_important_product_name"
+                    app:layout_constraintLeft_toRightOf="@id/lib_market_activity_cultural_museum_model_important_banner_price_symbol"
+                    app:typeFace="BOLD" />
+
+                <TextView
+                    android:id="@id/lib_market_activity_cultural_museum_model_important_product_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_10"
+                    android:layout_marginTop="0dp"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_10"
+                    android:layout_marginBottom="4dp"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:text="惜福系列珍藏时礼阅历惜福系列珍藏时礼阅历珍藏时礼阅历惜福系列珍藏时礼阅历惜福系列珍藏时礼阅历珍藏时礼阅历"
+                    android:textColor="#000000"
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.lihang.ShadowLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

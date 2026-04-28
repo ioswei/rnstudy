@@ -1,0 +1,72 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="18dp"
+    tools:ignore="MissingDefaultResource">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_video_detail_video_item_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:textColor="#333333"
+        android:textSize="20dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD"
+        tools:text="她比诗歌更有诗意，对话一个奇妙的人" />
+
+    <TextView
+        android:id="@id/lib_read_video_detail_video_item_desc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_video_detail_video_item_title"
+        tools:text="她的诗具有自然力般的作用，复苏了一个大陆的命运与梦想" />
+
+    <TextView
+        android:id="@id/lib_read_video_detail_video_item_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="8dp"
+        android:textColor="#989898"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_video_detail_video_item_count"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_video_detail_video_item_title"
+        app:layout_constraintTop_toTopOf="@id/lib_read_video_detail_video_item_count"
+        tools:text="2022-11-01" />
+
+    <TextView
+        android:id="@id/lib_read_video_detail_video_item_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="8dp"
+        android:paddingRight="16dp"
+        android:textColor="#989898"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_video_detail_video_item_date"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_video_detail_video_item_desc"
+        tools:text="1.3w次播放" />
+
+    <View
+        android:id="@id/lib_read_video_detail_video_item_divide"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="16dp"
+        android:background="#F7F7F7"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_video_detail_video_item_count" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

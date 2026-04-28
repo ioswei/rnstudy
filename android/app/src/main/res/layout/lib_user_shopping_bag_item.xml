@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_user_shopping_bag_item_parent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@id/lib_user_shopping_bag_item_check_box"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:button="@drawable/lib_shopping_bag_ic_check_selector"
+        android:checked="true"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <View
+        android:id="@id/lib_user_shopping_bag_item_check_box_big_area"
+        android:layout_width="30dp"
+        android:layout_height="60dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!--图书封面-->
+    <ImageView
+        android:id="@id/lib_user_shopping_bag_item_check_cover"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="10dp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toEndOf="@+id/lib_user_shopping_bag_item_check_box"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="#00ff00" />
+
+    <!--已下架图标-->
+    <TextView
+        android:id="@id/lib_user_shopping_bag_item_sold_out"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/lib_shopping_bag_count_shape_sold_out"
+        android:gravity="center"
+        android:text="已下架"
+        android:textColor="#ffffff"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_user_shopping_bag_item_check_cover"
+        app:layout_constraintEnd_toEndOf="@+id/lib_user_shopping_bag_item_check_cover"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_item_check_cover"
+        app:layout_constraintTop_toTopOf="@+id/lib_user_shopping_bag_item_check_cover"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_user_shopping_bag_item_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="#E5000000"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/lib_user_shopping_bag_item_check_cover"
+        app:layout_constraintTop_toTopOf="@+id/lib_user_shopping_bag_item_check_cover"
+        tools:text="这个文创怎么是这样的名字的名字不能再长dada下" />
+
+    <TextView
+        android:id="@id/lib_user_shopping_bag_item_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="#99000000"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_item_title"
+        app:layout_constraintTop_toBottomOf="@+id/lib_user_shopping_bag_item_title"
+        tools:text="辅助信息" />
+
+    <TextView
+        android:id="@id/lib_user_shopping_bag_item_integral"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFD7A462"
+        android:textFontWeight="500"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_user_shopping_bag_item_check_cover"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_item_content"
+        tools:text="12000积分" />
+
+    <com.sisyphe.user.activity.integral.view.ShoppingBagCountDownView
+        android:id="@id/lib_user_shopping_bag_item_step_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_user_shopping_bag_item_integral"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_user_shopping_bag_item_integral" />
+
+    <!--长按状态删除-->
+    <TextView
+        android:id="@id/lib_user_shopping_bag_item_mask"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#4DFFFFFF"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--长按删除状态-->
+    <include
+        android:id="@id/lib_user_shopping_bag_item_cancel"
+        layout="@layout/lib_user_cancel_shopping_bag_item"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_user_shopping_bag_item_under_line"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="12dp"
+        android:background="#f0f0f0"
+        app:layout_constraintEnd_toEndOf="@+id/lib_user_shopping_bag_item_step_view"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_item_check_cover"
+        app:layout_constraintTop_toBottomOf="@+id/lib_user_shopping_bag_item_check_cover" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

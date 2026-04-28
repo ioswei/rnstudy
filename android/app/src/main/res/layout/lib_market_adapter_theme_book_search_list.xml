@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_theme_book_search_list_model_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="全部主题"
+        android:textColor="#000000"
+        android:textSize="18dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_adapter_theme_book_search_list_container"
+        android:layout_width="match_parent"
+        android:layout_height="246dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_theme_book_search_list_model_title">
+
+        <ImageView
+            android:id="@id/lib_market_adapter_theme_book_search_list_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/lib_market_index_item_theme_book_explore_6_shape_black" />
+
+        <ImageView
+            android:id="@id/lib_market_adapter_theme_book_search_list_bg_ico"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_market_adapter_theme_book_search_list_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:textColor="@android:color/white"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_theme_book_search_list_bg_ico"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_theme_book_search_list_description"
+            app:layout_constraintTop_toTopOf="@id/lib_market_adapter_theme_book_search_list_bg_ico"
+            app:typeFace="BOLD"
+            tools:text="探索与思考" />
+
+        <TextView
+            android:id="@id/lib_market_adapter_theme_book_search_list_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="9dp"
+            android:textColor="#99FFFFFF"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_theme_book_search_list_title"
+            tools:text="观想世界万象，探寻认知边界" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_adapter_theme_book_search_list_tags"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_theme_book_search_list_bg_ico"
+            tools:alpha="1">
+
+            <com.sisyphe.framework.view.AutoPollRecyclerView2
+                android:id="@id/lib_market_adapter_theme_book_search_list_tags_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintBottom_toBottomOf="parent"
+                tools:itemCount="2"
+                tools:layout_height="@dimen/lib_framework_dimen_80"
+                tools:listitem="@layout/lib_market_adapter_topic_barrage" />
+
+
+            <View
+                android:id="@id/lib_market_adapter_theme_book_search_list_tags_bg_gradient"
+                android:layout_width="73dp"
+                android:layout_height="36dp"
+                android:background="@drawable/lib_market_index_item_theme_book_explore_6_shape_black_gradient"
+                app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_theme_book_search_list_tags_bg"
+                app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_theme_book_search_list_tags_bg" />
+
+            <View
+                android:id="@id/lib_market_adapter_theme_book_search_list_tags_bg"
+                android:layout_width="97dp"
+                android:layout_height="36dp"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_6"
+                android:background="#FF303748"
+                app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_theme_book_search_list_tags_recycler"
+                app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_theme_book_search_list_tags_recycler" />
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_market_adapter_theme_book_search_list_tags_all"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_marginEnd="@dimen/lib_framework_dimen_15"
+                android:background="#4CFFFFFF"
+                android:drawablePadding="@dimen/lib_framework_dimen_4"
+                android:gravity="top"
+                android:paddingLeft="@dimen/lib_framework_dimen_16"
+                android:paddingTop="@dimen/lib_framework_dimen_8"
+                android:paddingRight="@dimen/lib_framework_dimen_16"
+                android:paddingBottom="@dimen/lib_framework_dimen_8"
+                android:text="全部"
+                android:textColor="@color/lib_framework_white"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_theme_book_search_list_tags_bg"
+                app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_theme_book_search_list_tags_bg"
+                app:layout_constraintTop_toTopOf="@id/lib_market_adapter_theme_book_search_list_tags_bg"
+                app:st_radiusHalfHeightEnable="true"
+                app:st_rightDrawable="@drawable/lib_market_ic_arrow_right_white" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

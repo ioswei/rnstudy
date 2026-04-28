@@ -1,0 +1,254 @@
+<resources>
+    <string name="app_name">西西弗</string>
+    <string name="main">首页</string>
+    <string name="shopping_cart">购物车</string>
+    <string name="personal">我的</string>
+
+    <string name="input_phone_hint">请输入手机号</string>
+    <string name="text_register">注    册</string>
+
+
+    <string name="text_commit_success_tips">提交成功！</string>
+
+    <!-- 个人中心模块-->
+    <string name="personal_show_code">请向收银员出示</string>
+    <string name="text_save">保存</string>
+    <string name="text_commit">提交</string>
+    <string name="text_message_notification">消息通知</string>
+    <string name="text_opinion_back">反馈意见</string>
+    <string name="text_input_opinion">请写下您宝贵的意见</string>
+    <string name="text_input_length">反馈内容不能少于10个字</string>
+    <string name="text_about">关于我们</string>
+    <string name="text_nick_name">昵称</string>
+    <string name="text_input_nick_name">请输入昵称</string>
+    <string name="text_take_picture">拍照</string>
+    <string name="text_photo_album">相册</string>
+    <string name="text_cancel">取消</string>
+    <string name="text_sure"></string>
+    <string name="text_head">头像</string>
+    <string name="text_exchange">更换</string>
+    <string name="text_coupon">优惠券</string>
+    <string name="text_coupon_detail">优惠券详情</string>
+    <string name="text_know">我知道了</string>
+    <string name="text_official_news">官方消息</string>
+    <string name="text_member_news">会员消息</string>
+    <string name="text_pay_news">支付消息</string>
+    <string name="text_interaction_news">互动消息</string>
+    <string name="text_order_news">订单消息</string>
+    <string name="text_order_after">售后订单消息</string>
+    <string name="text_shop_cart_tips">暂无内容，先看看别的吧</string>
+
+    <string name="text_notuse_coupon">未使用(</string>
+    <string name="text_alreadyuse_coupon">已使用(</string>
+    <string name="text_outdate_coupon">已过期(</string>
+    <string name="text_right_on">)</string>
+
+    <!-- 购物车模块-->
+    <string name="text_address_manger">地址管理</string>
+    <string name="text_add_address">新增地址</string>
+    <string name="text_hint_addressee">请输入收件人</string>
+    <string name="text_contact_number">联系电话</string>
+    <string name="text_location">所在地区</string>
+    <string name="text_hint_location">选择地区</string>
+    <string name="text_detailed_address">详细地址</string>
+    <string name="text_hint_detailed_address">请输入详细地址</string>
+    <string name="text_default_address">设为默认地址</string>
+    <string name="text_select_area">选择地区</string>
+    <string name="text_select_province">请选择省</string>
+    <string name="text_select_city">请选择城市</string>
+    <string name="text_select_address_tips">请选择地址</string>
+    <string name="text_delete_address_tips">地址删除成功!</string>
+    <string name="text_aomen">澳门</string>
+    <string name="text_taiwen">台湾</string>
+    <string name="text_xianggang">香港</string>
+    <string name="text_simple_price">￥</string>
+    <string name="text_shopping_cart_enough_tips">商品库存不足</string>
+    <string name="text_not_enough">库存不足</string>
+
+    <!--订单模块 -->
+    <string name="text_cancel_order">取消订单</string>
+    <string name="text_cancel_order_tips_1">确定不要了吗？</string>
+    <string name="text_cancel_order_tips_2">我不想买了</string>
+    <string name="text_cancel_order_tips_3">信息填写错误，重新下单</string>
+    <string name="text_cancel_order_tips_4">其他原因</string>
+    <string name="text_no_need">不需要</string>
+    <string name="text_personal_invoice">个人发票</string>
+    <string name="text_company_invoice">公司发票</string>
+    <string name="text_invoice_detail">开票详情</string>
+    <string name="text_company_name">公司名称</string>
+    <string name="text_email">电子邮箱</string>
+    <string name="text_hint_name">请输入姓名</string>
+    <string name="text_hint_email">请输入电子邮箱</string>
+    <string name="text_hint_company_name">请输入公司名称</string>
+    <string name="text_hint_duty_paragraph">请输入税号</string>
+    <string name="text_integral_description">积分说明</string>
+    <string name="text_pay">支付</string>
+    <string name="text_select_deliver_company">选择快递公司</string>
+    <string name="text_wechat_payment">微信支付</string>
+    <string name="text_alipay_payment">支付宝支付</string>
+    <string name="text_quyi">去意已决</string>
+    <string name="text_zanbu">暂不取消</string>
+
+    <string-array name="search_tab">
+        <!--<item>图书</item>    Kevin.He 图书改为商品 2020-05-21-->
+        <item>商品</item>
+        <item>文章</item>
+
+    </string-array>
+
+    <string name="search_history">搜索历史</string>
+
+    <string name="the_member_code">会员码</string>
+    <string name="scan">扫一扫</string>
+    <string name="add_car">加入购物车</string>
+    <string name="add_car_success">已加入购物车</string>
+    <string name="buy_now">立即购买</string>
+
+
+    <string name="good_book_list_title">精选榜单</string>
+    <string name="empty">暂无内容，先看看别的吧</string>
+    <string name="search_hint">搜索书名、关键词</string>
+    <string name="search_keyword_null">关键字不能为空</string>
+
+
+    <string name="no_address">可配送区域仅限中国大陆，港澳台地区暂不可配送</string>
+
+    <string name="comment">评论</string>
+    <string name="comment_like">点赞</string>
+    <string name="favorite">收藏</string>
+    <string name="comment_reply">评论回复</string>
+
+    <string name="str_view_more_type">查看更多分类</string>
+    <string name="str_close_more_type">收起</string>
+    <string name="search_book">搜图书</string>
+    <string name="test_json">{\"name\":\"\",\"data\":[{\"cardID\":10000,\"info\":{\"operationPositionPatternUrl\":\"\",\"linkType\":\"\",\"skipName\":\"\",\"skipValue\":\"\",\"subSkipType\":\"\",\"subSkipValue\":\"\"}},{\"cardID\":10001,\"info\":{\"bannerList\":[{\"operationPositionPatternUrl\":\"\",\"themeColor\":\"\",\"linkType\":\"\",\"skipName\":\"\",\"skipValue\":\"\",\"subSkipType\":\"\",\"subSkipValue\":\"\"}]}}]}</string>
+
+    <string name="lib_culture_user_protocol">用户协议</string>
+
+    <string name="lib_market_isbn_str">I&#8201;S&#8201;B&#8201;N：</string>
+    <string name="lib_market_translator_str">译\u3000者：</string>
+    <string name="lib_market_author_str">作\u3000者：</string>
+    <string name="lib_market_price_str">定\u3000价：</string>
+    <string name="lib_market_press_str">出版社：</string>
+    <string name="lib_market_">商品数据这里写</string>
+
+    <string name="lib_order_comfirm_receipt">确认收货</string>
+    <string name="lib_order_request_invoice">补开发票</string>
+    <string name="lib_order_edit_invoice">修改发票</string>
+    <string name="lib_order_show_detail">查看详情</string>
+    <string name="lib_order_delete">删除订单</string>
+    <string name="lib_order_extend_receipt">延长收货</string>
+    <string name="lib_order_after_sale">申请售后</string>
+    <string name="lib_order_pay">立即支付</string>
+
+    <string name="lib_order_text_cancel_order">取消订单</string>
+    <string name="lib_order_text_cancel_order_tips_1">确定不要了吗？</string>
+    <string name="lib_order_text_cancel_order_tips_2">我不想买了</string>
+    <string name="lib_order_text_cancel_order_tips_3">信息填写错误，重新下单</string>
+    <string name="lib_order_text_cancel_order_tips_4">其他原因</string>
+    <string name="lib_order_text_cancel_order_tips_5">请选择退款原因</string>
+    <string name="lib_order_text_cancel_order_tips_6">请输入退款原因</string>
+    <string name="lib_order_text_quyi">去意已决</string>
+    <string name="lib_order_text_zanbu">暂不取消</string>
+    <string name="lib_order_max_length_tips">最多输入200字</string>
+
+    <string name="lib_order_text_cancel">取消</string>
+    <string name="lib_order_text_sure">确定</string>
+    <string name="lib_order_text_save">保存</string>
+
+    <string name="lib_order_text_pay">支付</string>
+    <string name="lib_order_text_wechat_payment">微信支付</string>
+    <string name="lib_order_text_alipay_payment">支付宝支付</string>
+    <string name="lib_order_text_result_pay">支付结果</string>
+    <string name="lib_order_text_pay_success">支付成功</string>
+    <string name="lib_order_text_pay_fail">支付失败</string>
+
+    <string name="lib_order_text_invoice_detail">开票详情</string>
+    <string name="lib_order_text_personal_invoice">个人</string>
+    <string name="lib_order_text_company_invoice">单位</string>
+    <string name="lib_order_text_company_name">公司名称</string>
+    <string name="lib_order_text_duty_paragraph">税号</string>
+    <string name="lib_order_text_email">电子邮箱</string>
+    <string name="lib_order_text_name">姓       名</string>
+    <string name="lib_order_text_hint_name">请输入姓名</string>
+    <string name="lib_order_text_hint_email">请输入电子邮箱</string>
+    <string name="lib_order_text_hint_company_name">请输入公司名称</string>
+    <string name="lib_order_text_hint_duty_paragraph">请输入税号</string>
+    <string name="lib_order_text_email_tips">邮箱格式不正确</string>
+
+    <string name="lib_order_text_title_discount">优惠明细</string>
+    <string name="lib_order_text_integral_description">积分说明</string>
+    <string name="lib_order_text_integral_description_tips">本次购买积分将在确认收货7天后发放到您的会员账户。如有申请售后，会扣除相应的积分。</string>
+    <string name="lib_order_text_know">我知道了</string>
+
+
+    <string name="lib_order_shopping_cart_rmb_symbol">¥%1$.2f</string>
+    <!--    <string name="lib_order_shopping_cart_rmb_symbol">¥&#160;%1$.2f</string>-->
+    <string name="lib_order_shopping_cart_rmb_total">%1$.2f</string>
+    <string name="lib_order_shopping_cart_title_cart">购物车(%1$d)</string>
+    <string name="lib_order_shopping_cart_title_manager">管理</string>
+    <string name="lib_order_shopping_cart_title_manager_done">完成</string>
+    <string name="lib_order_shopping_cart_commit_settle_count">去结算(%1$d)</string>
+    <string name="lib_order_shopping_cart_commit_settle">去结算</string>
+
+    <string name="lib_order_dialog_write_invoice_head_type_label_str"><htlm><font color="#E91331">*</font>抬头类型</htlm></string>
+    <string name="lib_order_dialog_write_invoice_content_label_str"><htlm><font color="#E91331">*</font>发票内容</htlm></string>
+    <string name="lib_order_dialog_write_invoice_head_label_str"><htlm><font color="#E91331">*</font>发票抬头</htlm></string>
+    <string name="lib_order_dialog_write_invoice_identifier_label_str"><htlm><font color="#E91331">*</font>纳税人识别号</htlm></string>
+    <string name="lib_order_dialog_write_invoice_identifier_label_str_two"><htlm>纳税人识别号</htlm></string>
+    <string name="lib_order_dialog_write_invoice_email_label_str"><htlm><font color="#E91331">*</font>电子邮箱</htlm></string>
+
+    <string-array name="lib_order_new_list_indicator_tab">
+        <item>线上订单</item>
+        <item>线下订单</item>
+    </string-array>
+
+    <string-array name="lib_order_online_after_sale_order_list_indicator_tab">
+        <item>售后中</item>
+        <item>售后完成</item>
+    </string-array>
+
+    <string name="lib_read_time_out">网络连接不顺畅，请检查网络!</string>
+
+    <string name="lib_read_text_save">保存</string>
+    <string name="lib_read_text_cancel">取消</string>
+    <string name="lib_read_search_hint">商品 文章</string>
+    <string name="lib_read_search_history">搜索历史</string>
+    <string name="lib_read_search_hot">热门搜索</string>
+    <string name="lib_read_guess_you_like">猜你喜欢</string>
+    <string name="lib_read_search_refresh">不感兴趣，换一批</string>
+    <string name="lib_read_load_more">查看更多</string>
+    <string name="lib_read_search_keyword_null">关键字不能为空</string>
+    <string name="lib_read_empty">暂无内容，先看看别的吧</string>
+    <string name="lib_read_add_to_car">已加入购物车</string>
+    <string name="lib_read_search_goods_type_01">默认</string>
+    <string name="lib_read_search_goods_type_02">价格</string>
+    <string name="lib_read_search_goods_type_03">销量</string>
+
+
+    <string name="lib_read_search_book_hot_type">热度</string>
+    <string name="lib_read_search_book_time_type">最新</string>
+    <string name="lib_read_add_car_success">已加入购物车</string>
+    <string name="lib_read_add_car_fail">加入购物车失败</string>
+
+    <string name="lib_read_focus_header">com.sisyphe.read.widget.behavior.MainHeaderBehavior</string>
+    <string name="lib_read_focus_content">com.sisyphe.read.widget.behavior.MainContentBehavior</string>
+    <string name="lib_read_xixifu">西西弗</string>
+
+    <string-array name="lib_read_search_tab">
+        <item>文章</item>
+        <item>商品</item>
+        <item>用户</item>
+    </string-array>
+
+    <string name="lib_user_text_title_xieyi">西西弗APP用户协议</string>
+    <string name="lib_user_text_title_zhengce">西西弗APP隐私政策</string>
+    <string name="lib_user_text_title_zhengce_content">了解详细信息，可点击《西西弗APP隐私政策》查看</string>
+    <string name="lib_user_activity_report_user_describe_title_str"><font color="#E91331">*</font>为帮助审核人员更快处理，请补充问题类型</string>
+    <string name="lib_user_privacy_protocol_content">欢迎来到西西弗！我们非常重视您的个人信息和隐私保护。为了更好的保障您的个人权益，在您使用我们的产品前，请您认真阅读西西弗《用户协议》和《隐私政策》的全部内容，包括但不限于：为了向您推荐周边的西西弗书店以及文化活动，我们可能会收集您的地理位置信息。您可以在您的设备设置中管理您对于本产品的授权。您可以选择查看《隐私政策》中的《西西弗APP收集个人信息清单（含权限使用规则）》以便您快速了解我们收集的个人信息的种类、处理目的及收集方式。\n未经您的授权同意，我们不会主动向任何第三方共享您的个人信息。您可以通过《隐私政策》中的《西西弗APP第三方信息共享清单》了解本软件接入的第三方SDK服务商的具体信息以及其他我们与第三方共享信息的情况。\n我们不会主动直接向未成年人收集其个人信息。若您是18周岁以下的未成年人，在使用我们的产品与/或服务前，请您事先取得您监护人的同意。\n如您已阅读上述链接文件并同意全部内容，请点击“同意”开始接受我们的服务。</string>
+    <string name="lib_user_transitions_cover">fromPersonalHomeToCoverSetting</string>
+    <string name="lib_user_behavior_author_scroll">com.sisyphe.user.widget.AuthorScrollBehavior</string>
+    <string name="lib_user_exchange_coupon_describe">3.兑换成功后的优惠券，可前往底部导航栏<font color="#046626">“我的”-优惠券</font>查看</string>
+
+    <string name="lib_mirror_win_will_talk">四年前，当我们决定要搬迁至这栋新的总部办公楼的时候，我们就在想，这个三层楼的半独栋建筑，我们应该怎样用好它。那时西西弗总部的人数总共才两百多，单就办公来说空间相对宽裕，于是我们说，要不在一楼开家店吧。这个主意迅速获得了所有人的附赞，也因此就拉开了这家店的创作序幕。\n\n但开一家什么样的店呢？\n\n在探索完善西西弗书店模型的过程中，我们总是在标准化运营的框架下，尝试着书店的种种演化的可能。然而在体系化运作的约束下，对于商业环境中的连锁店，我们的调整和尝试需要是审慎而细微的。而这个新办公场所的一楼，给了我们一个全新的环境条件：独立、临街的落位，略轻松的运营成本，邻近总部的丰富资源，似乎让我们看到了一种更加大胆的可能性。\n\n最终我们觉得，我们想开一家有一些不一样的西西弗，想开一家从空间结构到主题内容，从动线规划到商品组合，从形式到运营，从外观到内涵，都有点“任性”的定制店。\n\n它的“任性”，首先就表现在，它甚至都不叫“西西弗书店”。\n\n既然要不一样，那就索性连名字也不一样。各种绞尽脑汁和稀奇古怪的创意纷纷折戟，老金一次酒桌饭后的即兴起意，一个名字蹦了出来：问闻。\n\n书店想去表达的内容，是放眼全球的文明汇聚、人类华彩和理性光辉，无论是主题内容的视觉表达，还是图书商品的主题细分，如此宽宏的视野与信息密度，我们需要容纳在仅仅930平方的面积之中！不仅如此，我们还需要让这小小的空间保持较强的探索发现感、阅读的沉浸感和游逛的乐趣。这大概是在设计阶段遇到的第一个难题。如何在不牺牲空间舒适度的前提下最大程度提升空间利用效率、保留文化内容和商品品种，我们为此尝试了不计其数的方案，最终实现了文化元素与空间审美的融合统一，在立体空间结构和动线分流中形成层叠、递进的空间秩序，达到了园林般移步换景的曲折的美，在通透与隐蔽的交替中回归阅读的深沉和纯粹。\n\n空间形态和卖场规划截然不同于我们标准店型，这使得店内的所有道具需要全部重新设计，形式、结构、功能，甚至细微到螺丝、固定件，都需要设计到。一个一个道具概念的提出，一遍一遍地调整细化图纸，一次又一次地跟生产供应商沟通，一件一件地选材打样确认，填充了筹备期的全过程。\n\n不只是道具，为匹配空间主题文化内容，在不破坏产品运营核心逻辑的条件下，我们对图书、文创、咖啡的产品进行了专属差异化定位。尤其是图书，舍弃了全国标准店通用的、历经十年持续完善的分类结构，在不到三个月的时间里，为这家店从零开始建设了一套全新的、深度定制的主题类目，在几十万种公司商品库中挑选出适配这家店的几万个品种。繁琐和细密的程度，至今回望仍觉难以想像。\n\n最最巨大的挑战，仍然来自于“天地问闻”的主题内容创作和设计。\n\n哪怕是表现文明历程中的一个小小的浪花，都需要严谨而适度的素材去支撑。除了搜罗各种图书，世界知名博物馆网站、学术网站也是常常光顾的地方。我们的一位设计师说，那段时间每天在上班的公交车上，都在学习四大文明古国的历史知识。我们当然知道，不仅有古文明，还有传播史、工业革命史、文字学、书籍设计、世界符号、机器的历史背景和机械结构、神话故事……而最耗神的是，在纷繁的资料和文化元素中，要选择出适配主题的、合适的时代背景的、适于进行视觉呈现的内容，作为参考，再进行创作。我们震撼于印刷机器和打字机的工学之美，于是采用手绘临摹的方式复刻了它们的机械结构；我们觉得哲学家的思想源流逻辑关系不好表现，于是干脆自己创作了一幅树状家族谱系图。\n\n如果说视觉设计的难题在于形式表达，那么内容本身、尤其是文字内容，就是一件真正称得上卷帙浩繁的工作了。为了将书店每一个设计想法完整呈现，视觉设计往往都需要文字的加入。虽然主题是明确的，但聚焦同一主题的文字以及符号，在人类文明进程中亮点浩如烟海，有万千排列组合。我们选什么？该如何选？从哪里下手，一时间都找不到头绪。在无数次沟通后，负责文字内容的小伙伴，先建立了八个板块的完整内容体系，再进一步垂直拆分，把感性的“文本”理性管理，对应到每一个单位面积呈现什么文字内容，具体到多少字、符号，再定向搜罗。整个文字内容创作过程中，属地面“天地千问”的概念实现最为“折腾”，总共历时两年多的时间，从最开始创意点的提出，到最终所有“问题”的定稿，前后经历了多次逻辑上的颠覆，数次推倒重来。通过这些工作，哲学历史天文地理物理生物……这些“硬核”领域都快被团队碰了个遍。\n\n海量、超高难度的文字创作也给后续的校对工作提出了挑战。正因为我们需要从世界范围内大量引用各国古今文字和符号，不仅要逐字逐句核校，还需要查阅出处，仔细核实引文是否是真原文，细节到连视觉图形里的内容，都要符合时间和场景的设定。\n\n西西弗的新店设计，都是由西西弗的设计团队而非聘请外部设计师完成的，而西西弗的“设计团队”，严格来说并不只有几位空间和软装设计师。模式、设计、产品、内容、文化、拓展、营运等等，这些重要的中心职能都有伙伴参与其中，有的负责概念和创意，有的负责规划，有的负责内容创作，有的负责设计和实现，有的负责核校把关……甚至是经常出现跨领域的交叉补充。正是由于“设计师”的多元和团队“群架”作战，我们才能在全面打造一家店时，在不同的方向上尽可能地深入钻研。尤其这家问闻书店，可说是集结了这些“设计师”们最大努力和当前最高才智的共同结晶。\n\n值得强调的是，这些都是在支撑我们的连锁店常态业务的同时并行发生的。这家店原定2020年开业，席卷世界的疫情打乱了全部的业务节奏，问闻书店项目也被迫搁置了相当长的时间。参与项目的很多部门本身还有着支撑常态业务的本职，当我们重启项目时，设计团队的这些伙伴，正在全力帮助门店前端业务复苏和改善。在错综复杂的项目线条中，我们的设计力、商品主题策划力、内容策划力、项目统筹力、管理力、协同力，经历了巨大的考验和锤炼。团队的成长、承担和默契，是开启这家店让我们收获的最大价值之一。\n\n我们为什么要这么“费劲”地去开一家店？\n\n在书和阅读这件事上，我们可说有一种固执，源自西西弗企业价值根源的一种执着。书店在我们看来，是一种连接场，一端连接着人类共有的知识、思想、他者的思考与生命体验，一端连接着每一位阅读者的发问、见闻、所思所想。思考是精神得以强大的起点，我们希望让读者在书店里，能够收获丰实的当下、开启未来的精神强大。也因此，我们不希望我们的店只有轻薄空泛的主题概念，也不希望仅仅是形式的堆砌，更不希望出现虚假和错误的信息误导读者。开书店，我们是认真的；关于阅读推动，我们是严谨而扎实的。\n\n这家问闻书店，在文化与商业的天平上，我们给了它文化一端更多的倾斜。希望尽我们所能，提供好的空间、好的书，好的服务、好的文化活动，成为一家好的书店，在周围的“天地”环抱之中，开启和保留一处文化的天地，寄托一份文化小愿景。\n\n这家店是属于读者的店，也是属于西西弗员工的店。它的创生，本就是西西弗团队共同驱动的结果，开店筹备的过程，也是团队集体承担的过程。这是西西弗第一次挑战户外独立建筑的改造施工，许多的未知和困难。楼下每一阶段的进展和调整，楼上的团队都切身感知，我们都能清晰记起那些震耳轰鸣、沟通靠吼的日子。进场开货上架，来自60多个部门的伙伴热火朝天加入其中；每天上下班路过，我们是欣喜而期待的。亲历和参与，是我们迎接这家店的本色。\n\n在设计初期，我们对它的概念设想还有很多很多，大多数天马行空的想象，受制于物理条件、成本、技术实现能力、设计的取舍、内容难度、团队时间精力等等诸多因素，我们在过程中不得不选择阶段性放弃。但能肯定的是，这家店直到开业的今日，仍然是个我们心目中的“半成品”，有非常丰富和广阔的成长空间，这也是一家我们会持续“折腾”下去、持续成长的店。\n\n最终，这个店是什么？我们忽然发现哪怕是我们自己，也难以给它一个完整的定义概括。它是西西弗的总部直属定制店，对我们来说，它是实验场、文化自留地，是我们对书店边界的探索和精神表达；对读者来说，它是书店、文化休闲公园，是人文积淀包围的空间结构场、思考者的栖息地和图书馆藏，是文化作品的微型展览馆、文化活动聚集地……\n\n走进这间书店的人，是开阔自由的。藏量丰满的图书，多元的内容，给人思想驰骋的沃土，在这里，我们窥见世界的1%。哪怕是人类文明壮阔进程中的微小一瞥，乃至一个问号，一段思绪，一种闻识，也许就在个体身上完成了思维的开天辟地。那些认识世界的观念、文明进程的闪光、个体的生命体验、人类的思想见闻，那些历史你我都不在场，而这个空间域，让我们听到他们的声音，个体与个体，在精神的深远处相聚。\n\n问闻之间，口耳之门。人类渺小至今也强大至今，平凡至今也非凡至今。通过阅读的桥梁，历阅感悟于大千；向外无尽的探索，向内无限的求证，都是完成自我超越的过程。以思想为石，筑造内心的坚韧与深邃。问真闻切中，阅见深我。\n\n现在，问闻的大门，已经向你打开。</string>
+</resources>

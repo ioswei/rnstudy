@@ -1,0 +1,377 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!--用于申请调用A-GPS模块,卫星定位加速-->
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+    <!--允许写入扩展存储，用于写入缓存定位数据-->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <!--打开相机权限-->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.FLASHLIGHT" />
+
+    <uses-feature android:name="android.hardware.camera" />
+    <uses-feature android:name="android.hardware.camera.autofocus" />
+
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:resizeable="true"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
+    <application
+        android:allowBackup="false"
+        tools:replace="android:allowBackup">
+        <!-- 以下声明不能删除，用于适配 Android 12 -->
+        <activity
+            android:name=".LoginTipsDialogActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="behind"
+            android:theme="@style/lib_framework_theme_dialog_activity" />
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.sina.weibo.sdk.share.ShareResultActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.sisyphe.comments.activities.AllCommentsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_comments_activityTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.sisyphe.comments.activities.OneCommentActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_comments_activityTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.sisyphe.search.SearchNewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_search_SearchAppTheme"
+            android:windowSoftInputMode="adjustResize|stateVisible" />
+        <activity
+            android:name="com.sisyphe.login.LoginActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_login_AppTheme.Light.NoActionBar" />
+        <activity
+            android:name="com.sisyphe.login.SmsCodeActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_login_AppTheme.Light.NoActionBar"
+            android:windowSoftInputMode="stateVisible|adjustPan" />
+        <activity
+            android:name="com.sisyphe.login.SetupPasswordActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_login_AppTheme.Light.NoActionBar"
+            android:windowSoftInputMode="stateVisible|adjustPan" />
+
+        <activity
+            android:name="com.sobot.chat.sissyphe.SobotChatARoutActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_transparentTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+
+        <activity
+            android:name="com.sisyphe.search.view.ShoppingCardAnimActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_transparentTheme"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+
+        <activity
+            android:name="com.sisyphe.login.BindPhoneActivity"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_login_AppTheme.WhiteTheme"
+            android:windowSoftInputMode="stateAlwaysVisible|adjustPan" />
+        <activity
+            android:name="com.sisyphe.login.ForgetPasswordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_login_AppTheme.WhiteTheme" />
+        <activity
+            android:name="com.sisyphe.login.AgreementWebsiteActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_login_AppTheme.WhiteTheme" />
+        <activity
+            android:name="com.sisyphe.mobile.wxapi.WXEntryActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.sisyphe.mobile"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity
+            android:name="com.sisyphe.im.acticitys.ShopSearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_im_activityTheme" />
+        <activity
+            android:name="com.sisyphe.im.acticitys.CityListActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_im_activityTheme" />
+        <activity
+            android:name="com.sisyphe.im.acticitys.NoticeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_message_activityTheme" />
+        <activity
+            android:name="com.sisyphe.im.acticitys.CommentActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_message_activityTheme" />
+        <activity
+            android:name="com.sisyphe.im.acticitys.PreViewImageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.sobot.chat.conversation.SobotChatActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotPhotoActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:hardwareAccelerated="false" />
+        <activity
+            android:name="com.sobot.chat.activity.WebViewActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotSkillGroupActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotPostMsgActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotConsultationListActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotPhotoListActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:hardwareAccelerated="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotCusFieldActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotPostCategoryActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotQueryFromActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotChooseCityActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotChooseFileActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotFileDetailActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotCameraActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotVideoActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotTicketDetailActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotHelpCenterActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotProblemCategoryActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotProblemDetailActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.activity.SobotPostLeaveMsgActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.sobot.chat.widget.dialog.SobotRobotListActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.widget.dialog.SobotReplyActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.widget.dialog.SobotTicketEvaluateActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+        <activity
+            android:name="com.sobot.chat.widget.dialog.SobotEvaluateActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+
+        <activity
+            android:name="com.sobot.chat.widget.dialog.SobotPostMsgTmpListActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize|touchscreen|navigation|locale|fontScale|uiMode|screenLayout|smallestScreenSize"
+            android:exported="false"
+            android:theme="@style/AppThemeDialogIsTranslucent" />
+
+        <activity
+            android:name="com.sisyphe.search.SearchResultPressProductActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:hardwareAccelerated="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_im_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.scan.activity.ScanAddBookInfoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_scan_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.scan.activity.ScanAddBookInfoCommitSuccessActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_scan_activityTheme" />
+
+        <activity
+            android:name="com.sisyphe.scan.activity.ScanNonSpecifiedTypeActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_scan_activityTheme" />
+
+        <activity android:name=".jsBridge.ShoppingCartDialog" />
+
+        <activity
+            android:name=".inject.InjectCommonActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:theme="@style/lib_framework_no_title_full_screen" />
+
+        <activity
+            android:name=".web.WebContainerActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait" />
+
+        <service
+            android:name="com.sobot.chat.core.channel.SobotTCPServer"
+            android:exported="false"
+            android:label="SobotChatTCPServer" />
+
+        <service
+            android:name="com.sobot.chat.server.SobotSessionServer"
+            android:exported="false" />
+
+        <provider
+            android:name="com.sobot.chat.provider.SobotFileProvider"
+            android:authorities="${applicationId}.sobot_fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/sobot_provider_paths" />
+        </provider>
+
+        <receiver
+            android:name="com.sisyphe.ui.AppRegister"
+            android:exported="true"
+            android:permission="com.tencent.mm.plugin.permission.SEND">
+            <intent-filter>
+                <action android:name="com.tencent.mm.plugin.openapi.Intent.ACTION_REFRESH_WXAPP" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.sisyphe.ui.broadcast.CloseOneKeyReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.sisyphe.ui.Intent_ACTION_CLOSE_ONE_KEY" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="com.tencent.smtt.export.external.DexClassLoaderProviderService"
+            android:label="dexopt"
+            android:process=":dexopt" />
+
+        <!-- 高德相关配置 -->
+        <service
+            android:name="com.amap.api.location.APSService"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.amap.api.v2.apikey"
+            android:value="80ebf4705bf7849432e409f66585539c" />
+
+<!--        <meta-data-->
+<!--            android:name="com.sisyphe.framework.okhttp.GlideCache"-->
+<!--            android:value="AppGlideModule" />-->
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true"
+            tools:replace="android:authorities">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/lib_framework_provider_paths"
+                tools:replace="android:resource" />
+        </provider>
+    </application>
+</manifest>

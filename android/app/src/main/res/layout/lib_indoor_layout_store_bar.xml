@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_indoor_layout_store_bar_location_view"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/lib_indoor_activity_win_will_map_ic_location_shape"
+        android:elevation="3dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_indoor_activity_win_will_map_ic_location"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_indoor_layout_store_bar_container"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginLeft="18dp"
+        android:background="@drawable/lib_indoor_activity_win_will_map_ic_location_store_shape"
+        android:elevation="2dp"
+        android:paddingRight="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_indoor_layout_store_bar_location_view"
+        app:layout_constraintLeft_toLeftOf="@id/lib_indoor_layout_store_bar_location_view"
+        app:layout_constraintTop_toTopOf="@id/lib_indoor_layout_store_bar_location_view">
+
+        <TextView
+            android:id="@id/lib_indoor_layout_store_bar_location_store"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_marginLeft="30dp"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="#046626"
+            android:textSize="13dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="问闻书店（西西弗总部概念店）" />
+
+        <TextView
+            android:id="@id/lib_indoor_layout_store_bar_change_button"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:layout_marginLeft="8dp"
+            android:background="@drawable/lib_indoor_activity_win_will_map_ic_location_change_shape"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:singleLine="true"
+            android:text="换一家"
+            android:textColor="#046626"
+            android:textSize="10dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_indoor_layout_store_bar_location_store"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_indoor_layout_store_bar_collapsed_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:src="@drawable/lib_indoor_activity_win_will_map_ic_collapsed"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_indoor_layout_store_bar_container"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_indoor_layout_store_bar_container"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

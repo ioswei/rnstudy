@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/lib_user_activity_card_packages_floot_bar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_user_shape_white_card_packages_float_radius">
+    <!-- FloatView -->
+    <com.sisyphe.user.widget.DisInterceptNestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <net.lucode.hackware.magicindicator.MagicIndicator
+                android:id="@id/lib_user_activity_card_packages_float_bar_indicator"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:paddingTop="@dimen/lib_framework_font_14"
+                android:background="@android:color/transparent"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tabBackground="@android:color/transparent"
+                app:tabIndicatorColor="#E91231" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.sisyphe.user.widget.DisInterceptNestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:paddingLeft="11dp"
+    android:paddingTop="12dp"
+    android:paddingRight="11dp"
+    android:paddingBottom="16dp">
+
+    <!--老需求保留备用-->
+    <!--    <androidx.recyclerview.widget.RecyclerView-->
+    <!--        android:id="@id/lib_market_index_adapter_item_king_category_recycler_view"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:paddingLeft="16dp"-->
+    <!--        android:clipToPadding="false"-->
+    <!--        android:orientation="horizontal"-->
+    <!--        android:paddingBottom="14dp"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="4.5dp"
+        app:heightWeight="66"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_index_adapter_item_king_category_container2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="167"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_large1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="4dp"
+            tools:src="@color/lib_framework_red" />
+
+        <TextView
+            android:id="@id/lib_market_index_adapter_item_king_category_text_large1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="少儿" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4.5dp"
+        android:layout_marginRight="5dp"
+        app:heightWeight="66"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_index_adapter_item_king_category_container1"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="167"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_large2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:riv_corner_radius="4dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@color/lib_framework_yellow" />
+
+        <TextView
+            android:id="@id/lib_market_index_adapter_item_king_category_text_large2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#000000"
+            android:visibility="gone"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="文创" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="11dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="11dp"
+        app:heightWeight="48"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_index_adapter_item_king_category_container4"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_king_category_container1"
+        app:widthWeight="48"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_little1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@color/lib_framework_red" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_king_category_text_little1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_king_category_container3"
+        tools:text="重磅" />
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="11dp"
+        android:layout_marginRight="11dp"
+        app:heightWeight="48"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_index_adapter_item_king_category_container5"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:widthWeight="48"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_little2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@color/lib_framework_yellow" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_king_category_text_little2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_king_category_container4"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_king_category_container4"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_king_category_container4"
+        tools:text="文学" />
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="11dp"
+        android:layout_marginRight="11dp"
+        app:heightWeight="48"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_index_adapter_item_king_category_container4"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_index_adapter_item_king_category_container6"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:widthWeight="48"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_little3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@color/lib_framework_yellow" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_king_category_text_little3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_king_category_container5"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_king_category_container5"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_king_category_container5"
+        tools:text="心理" />
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="11dp"
+        android:layout_marginRight="11dp"
+        app:heightWeight="48"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_index_adapter_item_king_category_container5"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_index_adapter_item_king_category_container7"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:widthWeight="48"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_little4"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@color/lib_framework_yellow" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_king_category_text_little4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_king_category_container6"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_king_category_container6"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_king_category_container6"
+        tools:text="社科" />
+
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_king_category_container7"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="11dp"
+        android:layout_marginRight="11dp"
+        app:heightWeight="48"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_index_adapter_item_king_category_container6"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_king_category_container3"
+        app:widthWeight="48"
+        android:visibility="invisible"
+        tools:visibility="visible">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_index_adapter_item_king_category_Image_little5"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@color/lib_framework_yellow" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_king_category_text_little5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="11dp"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_index_adapter_item_king_category_container7"
+        app:layout_constraintRight_toRightOf="@id/lib_market_index_adapter_item_king_category_container7"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_king_category_container7"
+        tools:text="全部" />
+
+
+    <View
+        android:id="@id/lib_market_index_adapter_item_king_category_div"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:background="#F9F9F9"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

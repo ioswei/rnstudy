@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/lib_user_activity_apply_logout_root_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFAFAFA">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_user_activity_logout_account_assets_nest_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_activity_logout_account_assets_bottom_btn"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_user_activity_logout_account_assets_top_bg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:heightWeight="329"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="375">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:background="#FFECF4F0"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.sisyphe.framework.view.MyRectangle>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/lib_user_shape_gradient_white_vertical"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_logout_account_assets_top_bg"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_logout_account_assets_title_name" />
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_user_activity_logout_account_assets_right_pic"
+                android:layout_width="126dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="82dp"
+                app:heightWeight="138"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="126">
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:src="@drawable/lib_user_logout_account_assets_ico_unlucky"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.sisyphe.framework.view.MyRectangle>
+
+            <TextView
+                android:id="@id/lib_user_activity_logout_account_assets_title_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginTop="100dp"
+                android:text="注销账号"
+                android:textColor="#000000"
+                android:textSize="24dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginRight="16dp"
+                android:lineSpacingExtra="2dp"
+                android:text="很遗憾，西西弗不能继续为您提供服务，期待与您的下一次相遇。注销账号前，我们需要确认一些信息，以保证您的账号、财产安全。"
+                android:textColor="#7A7A7A"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_user_activity_logout_account_assets_right_pic"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_logout_account_assets_title_name" />
+
+            <!--资产内容-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginBottom="18dp"
+                android:minHeight="420dp"
+                android:background="@drawable/lib_user_shape_white"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_logout_account_assets_right_pic">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_user_activity_logout_account_assets_content_recycler_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:paddingBottom="20dp"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_activity_logout_account_assets_bottom_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_activity_logout_account_assets_next_step"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent">
+
+            <CheckBox
+                android:id="@id/lib_user_activity_logout_account_assets_agreement_checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@drawable/lib_user_logout_account_assets_checkbox_selector"
+                android:gravity="center_vertical"
+                android:text="  申请注销前需阅读并同意"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_activity_logout_account_assets_agreement_link"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="《西西弗APP账号注销须知》"
+                android:textColor="#DFA450"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_logout_account_assets_agreement_checkbox"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_activity_logout_account_assets_agreement_checkbox"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_logout_account_assets_agreement_checkbox" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@id/lib_user_activity_logout_account_assets_next_step"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/lib_user_shape_green_disable_button"
+            android:enabled="false"
+            android:gravity="center"
+            android:text="下一步"
+            android:textColor="@android:color/white"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_activity_logout_account_assets_title_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:elevation="1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_activity_logout_account_assets_title_bar_back"
+            android:layout_width="52dp"
+            android:layout_height="0dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_user_ic_nav_back_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_user_activity_logout_account_assets_title_bar_background"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_logout_account_assets_title_bar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

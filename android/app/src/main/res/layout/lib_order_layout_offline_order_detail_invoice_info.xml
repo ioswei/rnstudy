@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_invoice_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="发票状态"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_invoice_status"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:paddingBottom="16dp"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_invoice_title"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_invoice_invoicing"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_invoice_title"
+        tools:text="未申请开票未申请开票未申请开票未申请开票未申请开票未申请开票" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_order_layout_offline_order_detail_invoice_invoicing"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginTop="-5dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:stateListAnimator="@null"
+        android:text="申请开票"
+        android:textAppearance="?attr/textAppearanceBody1"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        android:visibility="gone"
+        app:backgroundTint="@android:color/white"
+        app:cornerRadius="4dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_invoice_title"
+        app:strokeColor="#CCCCCC"
+        app:strokeWidth=".5dp"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

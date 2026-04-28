@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.card.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@android:color/white"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="3.5dp"
+    android:layout_marginStart="1.75dp"
+    android:layout_marginEnd="1.75dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="false"
+    app:contentPadding="0dp"
+    app:endColor="#0Cf7f7f7"
+    app:startColor="#1AC9C9C9">
+    
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@id/lib_market_view_exclusive_book_cover"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:super_ratio="1"
+            app:super_top_radius="4dp"/>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_view_exclusive_book_cover"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:background="@drawable/lib_market_shape_bottom_radius_4">
+
+            <TextView
+                android:id="@id/lib_market_view_exclusive_book_name"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                tools:text="dsdsd;sd;s[ds;ds[;ds[dl[sld[sld[sldsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdssds"
+                android:textSize="12dp"
+                android:textColor="#000"
+                android:singleLine="true"
+                android:ellipsize="end"/>
+
+            <com.sisyphe.framework.view.FlowLayout
+                android:layout_marginTop="4dp"
+                app:layout_constraintStart_toStartOf="@id/lib_market_view_exclusive_book_name"
+                app:layout_constraintTop_toBottomOf="@id/lib_market_view_exclusive_book_name"
+                android:id="@id/lib_market_view_exclusive_book_flow"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="@id/lib_market_view_exclusive_book_name"
+                tools:background="@android:color/holo_red_light"
+                tools:layout_height="17dp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.sisyphe.framework.widget.card.CardView>

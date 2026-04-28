@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_read_activity_native_anim_calendar_parent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#046626">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@id/lib_read_activity_native_anim_calendar_top"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="44dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!--单独提出来的顶部标题-->
+            <com.sisyphe.read.view.CalendarAnimActionBarView
+                android:id="@+id/lib_read_activity_native_anim_calendar_action_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!--阅历动画部分-->
+            <com.sisyphe.read.view.CalendarAnimView
+                android:id="@id/lib_read_activity_native_anim_calendar_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_read_activity_native_anim_calendar_action_bar" />
+
+
+            <!--顶部动画效果-->
+            <com.sisyphe.read.view.CalendarAnimCommentTopTitleView
+                android:id="@+id/lib_read_activity_native_anim_calendar_small"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="34dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.sisyphe.framework.view.StickyScrollView
+            android:id="@id/lib_read_activity_native_anim_calendar_slide"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/lib_share_shape_write_radius_top_8"
+            app:behavior_hideable="false"
+            app:behavior_peekHeight="54dp"
+            app:layout_behavior="@string/bottom_sheet_behavior"
+            tools:background="@color/lib_framework_blue">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.sisyphe.read.view.CalendarAnimCommentView
+                    android:id="@id/lib_read_activity_native_anim_calendar_comment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+                <View
+                    android:id="@id/lib_read_activity_native_anim_calendar_bottom_view_two"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.sisyphe.framework.view.StickyScrollView>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.sisyphe.comments.view.CommentInputView
+        android:id="@id/lib_read_activity_native_anim_calendar_comment_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:id="@id/lib_read_activity_native_anim_calendar_bottom_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_native_anim_calendar_comment_input"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_activity_native_anim_calendar_comment_input" />
+
+
+    <!--由上倒下的日历,真实的日历，供用户选择日期的日历view-->
+    <com.sisyphe.read.view.SolarCalenderView
+        android:id="@id/lib_read_activity_native_anim_calendar_solar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!--单独提出来的顶部标题，标准版或生肖版-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_native_anim_calendar_tabbar_parent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <!--主题选择器-->
+        <com.sisyphe.read.view.CalenderAnimViewTabBar
+            android:id="@+id/lib_read_activity_native_anim_calendar_tabbar"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="44dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--显示的时候设置不能操作阅历主页-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_native_anim_calendar_un_click_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_native_anim_calendar_un_click_box_top_layout"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_native_anim_calendar_un_click_box_bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

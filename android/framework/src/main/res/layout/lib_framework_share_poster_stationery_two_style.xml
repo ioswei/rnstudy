@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:background="@drawable/lib_framework_share_stationery_bg"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_share_poster_stationery_two_style_top_content"
+            android:layout_width="0dp"
+            android:layout_height="513dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/lib_framework_stationery_texture"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_share_poster_stationery_two_style_book_shadow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="80dp"
+                app:hl_cornerRadius="8dp"
+                app:hl_shadowColor="#CC7C7C7C"
+                app:hl_shadowHiddenLeft="true"
+                app:hl_shadowHiddenTop="true"
+                app:hl_shadowLimit="6dp"
+                app:hl_shadowOffsetX="4dp"
+                app:hl_shadowOffsetY="4dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/lib_share_poster_stationery_two_style_book_cover"
+                    android:layout_width="213dp"
+                    android:layout_height="213dp"
+                    android:scaleType="fitCenter"
+                    tools:src="@mipmap/lib_framework_new_book_pld_2" />
+            </com.lihang.ShadowLayout>
+
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_share_poster_stationery_two_style_book_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="16dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="2"
+                android:textColor="#333333"
+                android:textSize="20dp"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_stationery_two_style_book_shadow"
+                app:typeFace="BOLD"
+                tools:text="无规则的游戏" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@+id/lib_share_poster_stationery_two_style_book_des"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginBottom="107dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#7A7A7A"
+                android:textSize="12dp"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_stationery_two_style_book_name"
+                tools:text="[美] 约翰•布罗" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <com.sisyphe.share.view.ShareBottomView
+            android:id="@id/lib_share_poster_stationery_two_style_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:background="#ffffff"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_stationery_two_style_top_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_share_poster_anniversary_medal_style_ic_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_header_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:scaleType="center"
+            android:src="@mipmap/lib_framework_share_poster_anniversary_medal_style_ic_header_logo"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@id/lib_share_poster_user_medal_style_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="48dp"
+            android:layout_marginTop="22dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_lib_share_poster_user_medal_style_header_logo"
+            app:super_radius="20dp"
+            tools:src="@mipmap/lib_framework_pld_banner_square" />
+
+        <TextView
+            android:id="@id/lib_share_poster_user_medal_style_user_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:textColor="#FFFDEA"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_share_poster_user_medal_style_avatar"
+            app:layout_constraintTop_toTopOf="@id/lib_share_poster_user_medal_style_avatar"
+            tools:text="小西西" />
+
+        <TextView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_station_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#FFFDEA"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_user_medal_style_avatar"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_user_medal_style_user_name"
+            tools:text="在\u0020重庆龙湖时代天街店" />
+
+        <ImageView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_appointment_success"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="48dp"
+            android:src="@mipmap/lib_framework_share_poster_anniversary_medal_style_ic_appointment_success"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_user_medal_style_avatar"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_share_poster_user_medal_style_avatar" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_photo_frame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-20dp"
+            android:src="@mipmap/lib_framework_lib_share_poster_user_medal_style_ic_photo_frame"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_lib_share_poster_user_medal_style_header_logo" />
+
+        <ImageView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_medal_view"
+            android:layout_width="196dp"
+            android:layout_height="196dp"
+            android:layout_marginBottom="10dp"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_lib_share_poster_user_medal_style_medal_description_view"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_medal_description_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="26dp"
+            android:text="西西弗三十周年纪念徽章"
+            android:textColor="#FFFDEA"
+            android:textSize="16dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_lib_share_poster_user_medal_style_photo_frame"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:typeFace="BOLD" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_medal_list"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginTop="23dp"
+            android:overScrollMode="never"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_lib_share_poster_user_medal_style_photo_frame" />
+
+        <TextView
+            android:id="@id/lib_share_poster_user_medal_style_get_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="【免费赠送】线上预约 · 线下门店领取（5选1）"
+            android:textColor="#CCFFFDEA"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_lib_share_poster_user_medal_style_medal_list" />
+
+        <View
+            android:id="@id/lib_framework_lib_share_poster_user_medal_style_cut_line"
+            android:layout_width="0dp"
+            android:layout_height=".5px"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginRight="24dp"
+            android:background="#4DFEE2BE"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_get_time" />
+
+        <com.sisyphe.share.view.ShareAnniversaryBottomView
+            android:id="@id/lib_share_poster_user_medal_style_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:paddingBottom="24dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_lib_share_poster_user_medal_style_cut_line"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_lib_share_poster_user_medal_style_cut_line"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_lib_share_poster_user_medal_style_cut_line" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

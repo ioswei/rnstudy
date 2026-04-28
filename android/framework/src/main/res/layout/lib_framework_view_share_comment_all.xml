@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_view_share_comment_all_root"
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_framework_view_share_comment_all_cl_show_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@id/lib_framework_view_share_comment_all_iv_show_logo"
+                    android:layout_width="79dp"
+                    android:layout_height="65dp"
+                    android:layout_marginTop="46dp"
+                    android:paddingBottom="@dimen/lib_framework_dimen_20"
+                    android:src="@drawable/lib_framework_ic_share_long_img_logo"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible" />
+
+                <View
+                    android:layout_width="@dimen/lib_framework_dimen_0"
+                    android:layout_height="160dp"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_20"
+                    android:background="@drawable/lib_framework_share_shape_gray_gradient_bg"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    tools:visibility="visible" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="@dimen/lib_framework_dimen_0"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_iv_show_logo">
+
+                    <com.sisyphe.framework.view.TextureShaderView
+                        android:id="@id/lib_framework_view_share_comment_all_card_bg"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="@dimen/lib_framework_dimen_0"
+                        android:background="@drawable/lib_framework_share_shape_white_bg"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_comment_all_qr"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:textureRadius="@dimen/lib_framework_dimen_8"
+                        tools:background="@drawable/lib_share_bitmap_comment_card_bg" />
+
+                    <View
+                        android:id="@id/lib_framework_view_share_comment_all_card_top_bg"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/lib_framework_dimen_0"
+                        android:background="@drawable/lib_share_shape_write_radius_top_8"
+                        android:visibility="visible"
+                        app:layout_constraintBottom_toTopOf="@id/lib_framework_view_share_comment_all_tv_comment_num"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:visibility="visible" />
+
+                    <ImageView
+                        android:id="@id/lib_framework_view_share_comment_all_bg_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/lib_share_ic_comment_card_bg_icon"
+                        android:visibility="gone"
+                        app:layout_constraintRight_toRightOf="@id/lib_framework_view_share_comment_all_card_bg"
+                        app:layout_constraintTop_toTopOf="@id/lib_framework_view_share_comment_all_card_bg"
+                        tools:visibility="visible" />
+
+                    <ImageView
+                        android:id="@id/lib_framework_view_share_comment_all_tv_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+                        android:src="@mipmap/lib_share_ic_all_comment_label"
+                        android:text="西西弗 · 阅读温暖生活"
+                        android:textColor="#66000000"
+                        android:textSize="14dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD" />
+
+                    <include
+                        android:id="@id/lib_framework_view_share_comment_all_cl_subject_all"
+                        layout="@layout/lib_share_include_comment_subject"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_font_12"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+                        android:layout_marginRight="@dimen/lib_framework_font_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_tv_title" />
+
+                    <View
+                        android:layout_width="98dp"
+                        android:layout_height="86dp"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+                        android:background="@drawable/lib_share_comment_symbol_two"
+                        android:visibility="gone"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_cl_subject_all" />
+
+                    <TextView
+                        android:id="@id/lib_framework_view_share_comment_all_tv_comment_num"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/lib_framework_font_16"
+                        android:background="#FAFAFA"
+                        android:paddingLeft="@dimen/lib_framework_font_16"
+                        android:paddingTop="@dimen/lib_framework_font_16"
+                        android:paddingRight="@dimen/lib_framework_font_16"
+                        android:paddingBottom="@dimen/lib_framework_dimen_6"
+                        android:singleLine="true"
+                        android:textColor="#333333"
+                        android:textSize="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_cl_subject_all"
+                        tools:text="共234条精彩评论" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_framework_view_share_comment_all_rv_comment"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="wrap_content"
+                        android:background="#FAFAFA"
+                        android:minHeight="268dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_tv_comment_num"
+                        tools:itemCount="4"
+                        tools:listitem="@layout/lib_share_item_comment_style_one" />
+
+                    <View
+                        android:id="@id/lib_framework_view_share_comment_all_bg_view"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="@dimen/lib_framework_dimen_0"
+                        android:background="@drawable/lib_share_shape_gray_radius_bottom_8"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_share_comment_all_qr"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_rv_comment"
+                        app:layout_goneMarginTop="@dimen/lib_framework_dimen_10"
+                        tools:background="@drawable/lib_share_shape_gray_radius_bottom_8"
+                        tools:ignore="UnknownId" />
+
+                    <!-- 底标二维码 -->
+                    <com.sisyphe.share.view.ShareBottomView
+                        android:id="@id/lib_framework_view_share_comment_all_qr"
+                        android:layout_width="0dp"
+                        android:layout_height="86dp"
+                        android:background="@drawable/lib_framework_shape_bottom_white_corner8"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_rv_comment" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

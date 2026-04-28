@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_home_charts_title_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_market_home_charts_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="20dp"
+            android:text="西西弗畅销榜"
+            android:textColor="#000000"
+            android:textSize="22dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD" />
+
+        <TextView
+            android:id="@id/lib_market_home_charts_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="3dp"
+            android:gravity="center_vertical"
+            android:text="全部"
+            android:textColor="#999999"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_home_charts_title"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_home_charts_more_arrow"
+            app:layout_constraintTop_toTopOf="@id/lib_market_home_charts_title" />
+
+        <ImageView
+            android:id="@id/lib_market_home_charts_more_arrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:layout_marginRight="16dp"
+            android:src="@drawable/lib_market_floor_gray_arrow_right"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_home_charts_more"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_home_charts_more" />
+
+        <View
+            android:id="@id/lib_market_home_charts_more_layout"
+            android:layout_width="45dp"
+            android:layout_height="0dp"
+            android:layout_marginRight="16dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_home_charts_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_market_home_charts_more_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-6dp"
+        android:layout_marginTop="6dp"
+        android:clipToPadding="false"
+        android:orientation="horizontal"
+        android:paddingRight="11dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_home_charts_title_container"
+        tools:itemCount="2"
+        tools:listitem="@layout/lib_market_index_adapter_item_ranking_item" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

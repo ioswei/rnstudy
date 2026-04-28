@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="86dp"
+    android:layout_height="@dimen/lib_framework_dimen_36"
+    android:layout_gravity="center"
+    android:background="@null"
+    android:button="@null"
+    android:checked="false"
+    android:gravity="center"
+    android:textColor="@drawable/lib_order_activity_logistics_detail_tab_rb_textcolor"
+    android:textSize="16dp"
+    tools:text="包裹2" />

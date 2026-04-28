@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/lib_login_model_phone_area"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+86"
+        android:textColor="@android:color/black"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_login_model_phone_area_indicator"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_framework_ic_down_arrow_black_two"
+        app:layout_constraintBottom_toBottomOf="@id/lib_login_model_phone_area"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintStart_toEndOf="@id/lib_login_model_phone_area"
+        app:layout_constraintTop_toTopOf="@id/lib_login_model_phone_area"
+        app:tint="#AAAAAA" />
+
+    <com.sisyphe.login.widget.PhoneNumberEditText
+        android:id="@+id/lib_login_model_phone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/transparent"
+        android:hint="请输入您的手机号码"
+        android:inputType="phone"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:textColor="@android:color/black"
+        android:textColorHint="#33000000"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_phone_area" />
+
+    <ImageView
+        android:id="@+id/lib_login_model_phone_clear"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_login_editor_login_close"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_login_model_phone"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_login_model_phone"
+        tools:visibility="visible" />
+
+    <com.sisyphe.login.widget.AnimatedView
+        android:id="@+id/lib_login_model_phone_editor_line"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="6dp"
+        android:background="#FFF0F0F0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_phone" />
+
+    <TextView
+        android:id="@id/lib_login_activity_error_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#F43434"
+        android:textSize="12sp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="@id/lib_login_model_phone_editor_line"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_phone_editor_line"
+        tools:text="请输入正确的手机号"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_login_activity_sms_protocol_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_activity_error_view">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@id/lib_login_model_phone_check_box"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/lib_login_ic_check_box_icon_select"
+            android:checked="false"
+            android:gravity="center"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_login_model_phone_agreement" />
+
+        <TextView
+            android:id="@+id/lib_login_model_phone_agreement"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:textColor="#FF999999"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/lib_login_model_phone_check_box"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="未注册的手机号验证通过后将自动为你注册，我已阅读并同意《用户协议》和《隐私协议》《2025版会员协议》" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_framework_lib_login_activity_password_login_icon"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:drawableStart="@drawable/toggle"
+        android:src="@drawable/lib_login_fragment_ic_login_switch"
+        app:layout_constraintBottom_toBottomOf="@id/lib_login_model_phone_send"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_login_model_phone_send"
+        app:tint="@color/lego_design_color_text_icon_black_3" />
+
+    <TextView
+        android:id="@id/lib_login_activity_password_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="密码登录"
+        android:textColor="@color/lego_design_color_text_icon_black_3"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_lib_login_activity_password_login_icon"
+        app:layout_constraintStart_toEndOf="@+id/lib_framework_lib_login_activity_password_login_icon"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_lib_login_activity_password_login_icon" />
+
+    <Button
+        android:id="@+id/lib_login_model_phone_send"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/lib_login_gray_commit"
+        android:enabled="false"
+        android:paddingLeft="24dp"
+        android:paddingTop="12dp"
+        android:paddingRight="24dp"
+        android:paddingBottom="12dp"
+        android:text="获取验证码"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_activity_sms_protocol_view" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

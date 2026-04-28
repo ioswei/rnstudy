@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="@layout/lib_mirror_fragment_store_detail">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_mirror_fragment_store_detail_special_area_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="20dp"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:text="特色专区"
+        android:textColor="@android:color/black"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.mirror.view.StoreSpecialAreaItem
+        android:id="@id/lib_mirror_fragment_store_detail_special_area_children"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_special_area_title" />
+
+    <com.sisyphe.mirror.view.StoreSpecialAreaItem
+        android:id="@id/lib_mirror_fragment_store_detail_special_area_stationery"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_special_area_children"
+        app:layout_goneMarginTop="18dp" />
+
+</merge>

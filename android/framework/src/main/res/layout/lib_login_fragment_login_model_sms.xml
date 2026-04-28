@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <com.sisyphe.login.widget.SongTypefaceTextView
+        android:id="@+id/lib_login_model_sms_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:text="手机号验证登录/注册"
+        android:textColor="#FF000000"
+        android:textSize="20dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeStyle="BOLD" />
+
+    <TextView
+        android:id="@+id/lib_login_model_sms_notify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="输入6位验证码"
+        android:textColor="#FF333333"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_login_model_sms_verification_code"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_sms_title" />
+
+    <LinearLayout
+        android:id="@+id/lib_login_model_sms_verification_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:orientation="horizontal"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_sms_title">
+
+        <com.sisyphe.login.widget.VerificationView
+            android:id="@+id/lib_login_model_sms_verification_sms"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:tag="0"
+            app:vAutoShowInputBoard="false"
+            app:vTextCount="6"
+            app:vTextSize="20dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/lib_login_model_sms_phone_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:text="已发送至"
+        android:textColor="#FF999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_sms_verification_code" />
+
+    <TextView
+        android:id="@+id/lib_login_model_sms_phone_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:text="+18514022557"
+        android:textColor="#FF999999"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_login_model_sms_phone_tag"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_sms_verification_code" />
+
+
+    <TextView
+        android:id="@+id/lib_login_model_sms_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:textColor="#FF999999"
+        android:textSize="12dp"
+        app:layout_constraintRight_toRightOf="@id/lib_login_model_sms_verification_code"
+        app:layout_constraintTop_toBottomOf="@id/lib_login_model_sms_verification_code"
+        tools:text="58秒后再次发送" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

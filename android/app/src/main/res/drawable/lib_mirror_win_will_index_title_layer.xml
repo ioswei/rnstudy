@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:height="@dimen/lib_framework_dimen_8"
+        android:bottom="@dimen/lib_framework_dimen_3"
+        android:gravity="bottom"
+        android:left="@dimen/lib_framework_dimen_22">
+        <shape>
+            <solid android:color="@android:color/black" />
+            <size android:height="@dimen/lib_framework_dimen_10" />
+        </shape>
+    </item>
+
+    <item>
+        <bitmap
+            android:gravity="left"
+            android:src="@mipmap/lib_mirror_ic_win_will_index_title_bg" />
+    </item>
+</layer-list>

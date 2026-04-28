@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.view.MyRectangle xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:background="@color/lib_framework_blue"
+    app:heightWeight="240"
+    app:widthWeight="360"
+    android:paddingBottom="3dp"
+    android:paddingStart="1.75dp"
+    android:paddingEnd="1.75dp"
+    tools:ignore="MissingDefaultResource">
+
+    <com.sisyphe.framework.widget.RvBanner
+        android:id="@id/lib_market_view_exclusive_customization_banner"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:rvb_autoPlaying="true"
+        app:rvb_indicatorGravity="center"
+        app:rvb_indicatorMargin="20dp"
+        app:rvb_indicatorSelectedSrc="@drawable/lib_market_shape_indicator_selected"
+        app:rvb_indicatorSize="6dp"
+        app:rvb_indicatorSpace="10dp"
+        app:rvb_indicatorUnselectedSrc="@drawable/lib_market_shape_indicator_unselected"
+        app:rvb_isLoop="true"/>
+
+</com.sisyphe.framework.view.MyRectangle>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?><!--定位权限弹窗-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/lib_framework_request_permission_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_framework_request_permission_view_location_icon"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="12dp"
+            android:src="@mipmap/lib_framework_ic_request_permission_location"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@id/lib_framework_request_permission_view_location_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="定位权限使用说明"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/lib_framework_request_permission_view_location_icon"
+            app:layout_constraintTop_toTopOf="@+id/lib_framework_request_permission_view_location_icon" />
+
+        <TextView
+            android:id="@id/lib_framework_request_permission_view_location_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="-2dp"
+            android:text="获取周边门店及文化活动需要访问您的位置"
+            android:textColor="#7A7A7A"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_framework_request_permission_view_location_icon"
+            app:layout_constraintStart_toEndOf="@+id/lib_framework_request_permission_view_location_icon"
+            app:layout_constraintStart_toStartOf="@+id/lib_framework_request_permission_view_location_title" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_share_mirror_bg"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:adjustViewBounds="true"
+        android:background="@android:color/white"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_share_travel_shop_icon"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@id/lib_share_mirror_bg_bottom"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_share_mirror_bg_bottom"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:background="@android:color/white"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintRight_toRightOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintTop_toTopOf="@+id/lib_framework_share_mark_qr"
+        tools:visibility="visible" />
+
+    <!-- 背景封面 -->
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/lib_share_mirror_cover_image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_share_travel_shop_icon"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:riv_corner_radius_bottom_left="@dimen/lib_framework_dimen_0"
+        app:riv_corner_radius_bottom_right="@dimen/lib_framework_dimen_0"
+        app:riv_corner_radius_top_left="8dp"
+        app:riv_corner_radius_top_right="8dp" />
+
+    <TextView
+        android:id="@id/lib_share_mirror_dialog_shop_name_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:text="上海世茂广场店"
+        android:textSize="@dimen/lib_framework_dimen_12"
+        android:textColor="#6F6F6F"
+        android:layout_marginTop="@dimen/lib_framework_dimen_18" />
+
+    <View
+        android:layout_width="67dp"
+        android:layout_height="1dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_12"
+        android:background="@drawable/lib_share_shape_travel_line"
+        app:layout_constraintTop_toTopOf="@id/lib_share_mirror_dialog_shop_name_tv"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_mirror_dialog_shop_name_tv"
+        app:layout_constraintRight_toLeftOf="@id/lib_share_mirror_dialog_shop_name_tv" />
+
+    <View
+        android:layout_width="67dp"
+        android:layout_height="1dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_12"
+        android:rotation="180"
+        android:background="@drawable/lib_share_shape_travel_line"
+        app:layout_constraintTop_toTopOf="@id/lib_share_mirror_dialog_shop_name_tv"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_mirror_dialog_shop_name_tv"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_mirror_dialog_shop_name_tv" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_share_mirror_dialog_shop_flag"
+        android:layout_width="match_parent"
+        android:layout_marginLeft="25dp"
+        android:layout_marginRight="25dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_mirror_dialog_shop_name_tv"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_marginTop="14dp"
+        android:src="@mipmap/lib_share_ic_travel_index_header_title"
+        android:scaleType="fitXY"
+        app:super_ratio="0.107" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_horizontal"
+        app:layout_constraintLeft_toLeftOf="@id/lib_share_mirror_dialog_shop_flag"
+        app:layout_constraintRight_toRightOf="@id/lib_share_mirror_dialog_shop_flag"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_mirror_dialog_shop_flag"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@id/lib_share_mirror_dialog_shop_location_img"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="2dp"
+            android:src="@drawable/lib_share_mirror_shop_location_icon"
+            android:tint="@color/lib_framework_black"
+            tools:ignore="UseAppTint" />
+
+        <TextView
+            android:id="@id/lib_share_mirror_dialog_shop_address_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@color/lib_framework_black"
+            android:textSize="11dp"
+            android:gravity="center"
+            tools:text="深圳市盐田区海景二路与东和路交界壹海城ONE MALL三层" />
+    </LinearLayout>
+
+
+    <!-- 底标二维码 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_framework_share_mark_qr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_share_shape_white_bottom_mark_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_share_mirror_cover_image"
+        app:layout_constraintRight_toRightOf="@id/lib_share_mirror_cover_image">
+
+        <ImageView
+            android:layout_width="79dp"
+            android:layout_height="45dp"
+            android:layout_marginLeft="19dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="24dp"
+            android:src="@drawable/lib_framework_ic_sisyphe_logo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/lib_framework_share_mark_qr_image"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginRight="19dp"
+            android:layout_marginBottom="4dp"
+            android:src="@drawable/lib_framework_ic_qr_placeholder"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_framework_share_mark_qr_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="西西弗APP"
+            android:textColor="#A6000000"
+            android:textSize="9dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_mark_qr_image"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_share_mark_qr_image" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="24dp"
+    android:paddingTop="16dp"
+    android:paddingRight="24dp"
+    android:paddingBottom="16dp"
+    tools:background="@android:color/white">
+
+    <ImageView
+        android:id="@id/lib_share_layout_poster_footer_logo_view"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_share_layout_poster_footer_ic_logo"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_share_layout_poster_footer_title_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_layout_poster_footer_logo_view"
+        app:layout_constraintTop_toTopOf="@id/lib_share_layout_poster_footer_logo_view"
+        tools:text="打开西西弗APP" />
+
+    <TextView
+        android:id="@id/lib_share_layout_poster_footer_description_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:textColor="@android:color/black"
+        android:textSize="11dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_layout_poster_footer_logo_view"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_layout_poster_footer_logo_view"
+        tools:text="查看更多书单" />
+
+    <ImageView
+        android:id="@id/lib_share_layout_poster_footer_qr_code_view"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_orange_light" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:background="@drawable/lib_order_shape_dialog_refund_reason_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <TextView
+            android:id="@+id/lib_order_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_16"
+            android:text="申请原因"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_order_tv_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableRight="@drawable/lib_order_ic_dialog_refund_reason_cancel"
+            android:padding="@dimen/lib_framework_dimen_16"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_order_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/lib_order_title" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/lib_order_cl_empty_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@android:color/white"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@+id/lib_order_tv_confirm"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_order_title"
+            tools:visibility="visible">
+
+            <ImageView
+                android:id="@+id/lib_order_empty_image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/lib_order_ic_empty"
+                app:layout_constraintBottom_toTopOf="@+id/lib_order_empty_title"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/lib_order_empty_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:text="暂无内容，先看看别的吧"
+                android:textColor="#40000000"
+                android:textSize="15sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/lib_order_empty_image" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/lib_order_rv_content"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_0"
+            android:layout_marginTop="@dimen/lib_framework_dimen_24"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+            app:layout_constraintBottom_toTopOf="@+id/lib_order_tv_confirm"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_order_title" />
+
+        <TextView
+            android:id="@+id/lib_order_tv_confirm"
+            android:layout_height="44dp"
+            style="@style/lib_framework_common_button_two"
+            android:text="确定"
+            android:layout_marginBottom="@dimen/lib_framework_font_12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

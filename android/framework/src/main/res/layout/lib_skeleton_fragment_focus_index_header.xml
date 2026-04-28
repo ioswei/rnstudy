@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="191dp"
+    android:paddingLeft="@dimen/lib_framework_dimen_5"
+    android:paddingRight="@dimen/lib_framework_dimen_5"
+    tools:ignore="ResourceName">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/view1"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_90"
+        android:background="#B2ffffff"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_top_radius="@dimen/lib_framework_dimen_8" />
+
+    <View
+        android:id="@id/view2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_80"
+        android:background="@drawable/lib_skeleton_shape_focus_index_header_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="@id/view1" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/view3"
+        android:layout_width="40dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_10"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_30"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:background="#F2F2F2"
+        app:layout_constraintLeft_toLeftOf="@id/view1"
+        app:layout_constraintTop_toTopOf="@id/view1"
+        app:layout_constraintBottom_toBottomOf="@id/view1"
+        app:super_radius="@dimen/lib_framework_dimen_2" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:layout_width="28dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:background="#F2F2F2"
+        app:layout_constraintLeft_toRightOf="@id/view3"
+        app:layout_constraintTop_toTopOf="@id/view3"
+        app:super_radius="@dimen/lib_framework_dimen_2" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:layout_width="55dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:background="#F2F2F2"
+        app:layout_constraintLeft_toRightOf="@id/view3"
+        app:layout_constraintBottom_toBottomOf="@id/view3"
+        app:super_radius="@dimen/lib_framework_dimen_2" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:layout_width="68dp"
+        android:layout_height="27dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        android:background="#F2F2F2"
+        app:layout_constraintTop_toTopOf="@id/view1"
+        app:layout_constraintRight_toRightOf="@id/view1"
+        app:super_radius="@dimen/lib_framework_dimen_2" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:layout_width="264dp"
+        android:layout_height="32dp"
+        android:background="#F2F2F2"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="@dimen/lib_framework_dimen_12"
+        app:layout_constraintTop_toTopOf="@id/view2"
+        app:layout_constraintLeft_toLeftOf="@id/view2"
+        app:super_radius="@dimen/lib_framework_dimen_2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

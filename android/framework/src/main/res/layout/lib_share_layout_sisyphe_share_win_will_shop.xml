@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_share_mirror_bg"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:adjustViewBounds="true"
+        android:background="@android:color/white"
+        android:scaleType="centerCrop"
+        android:src="@drawable/lib_share_win_will_shop_icon"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@id/lib_share_mirror_bg_bottom"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_share_mirror_bg_bottom"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:background="@android:color/white"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintRight_toRightOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintTop_toTopOf="@+id/lib_framework_share_mark_qr"
+        tools:visibility="visible" />
+
+    <!-- 背景封面 -->
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/lib_share_mirror_cover_image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/lib_share_win_will_shop_icon"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:riv_corner_radius_bottom_left="@dimen/lib_framework_dimen_0"
+        app:riv_corner_radius_bottom_right="@dimen/lib_framework_dimen_0"
+        app:riv_corner_radius_top_left="8dp"
+        app:riv_corner_radius_top_right="8dp" />
+
+    <!-- 底标二维码 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_framework_share_mark_qr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_share_shape_white_bottom_mark_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_share_mirror_cover_image"
+        app:layout_constraintRight_toRightOf="@id/lib_share_mirror_cover_image">
+
+        <ImageView
+            android:layout_width="79dp"
+            android:layout_height="45dp"
+            android:layout_marginLeft="19dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="24dp"
+            android:src="@drawable/lib_framework_ic_sisyphe_logo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/lib_framework_share_mark_qr_image"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginRight="19dp"
+            android:layout_marginBottom="4dp"
+            android:src="@drawable/lib_framework_ic_qr_placeholder"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_framework_share_mark_qr_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="西西弗APP"
+            android:textColor="#A6000000"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_mark_qr_image"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_share_mark_qr_image" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

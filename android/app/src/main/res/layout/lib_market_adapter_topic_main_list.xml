@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_activity_topic_main_item_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="9dp"
+        tools:text="如何应对不可为之的未来"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_dimen_18"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:typeFace="BOLD"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_activity_topic_main_item_des"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_4"
+        android:layout_marginRight="9dp"
+        tools:text="“卷”不动的成年人，稳定在哪里"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:typeFace="BOLD"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_activity_topic_main_item_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_topic_main_item_title" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_market_activity_topic_main_item_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableTint="#999999"
+        app:st_rightDrawable="@drawable/lib_market_arrow_right_gray"
+        app:st_rightDrawableWidth="@dimen/lib_framework_dimen_12"
+        app:st_rightDrawableHeight="@dimen/lib_framework_dimen_12"
+        android:drawablePadding="@dimen/lib_framework_dimen_2"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_2"
+        android:text="全部"
+        android:textColor="#999999"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:typeFace="BOLD"
+        android:paddingTop="@dimen/lib_framework_dimen_10"
+        android:paddingBottom="@dimen/lib_framework_dimen_2"
+        android:paddingLeft="@dimen/lib_framework_dimen_16"
+        android:paddingRight="@dimen/lib_framework_dimen_16"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_topic_main_item_title" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_market_activity_topic_main_item_child_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/lib_framework_dimen_12"
+        android:paddingBottom="@dimen/lib_framework_dimen_16"
+        android:paddingLeft="@dimen/lib_framework_dimen_8"
+        android:paddingRight="@dimen/lib_framework_dimen_8"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_topic_main_item_des"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        android:orientation="horizontal"
+        tools:listitem="@layout/lib_market_adapter_topic_main_child_list" />
+
+    <View
+        android:layout_width="@dimen/lib_framework_dimen_36"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="@id/lib_market_activity_topic_main_item_child_recycler"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_topic_main_item_child_recycler"
+        app:layout_constraintRight_toRightOf="parent"
+        android:background="@drawable/lib_market_topic_main_gradient" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

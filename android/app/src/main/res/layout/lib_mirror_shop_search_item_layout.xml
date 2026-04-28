@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="16dp"
+    android:layout_marginTop="12dp"
+    android:layout_marginRight="16dp"
+    android:background="@drawable/lib_mirror_shop_search_item_layout_bg"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@id/lib_mirror_search_item_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_8"
+        android:paddingRight="10dp"
+        android:text="西西弗全球概念店"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_mirror_adapter_mirror_list_cut_line"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_mirror_search_item_layout_phone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:drawablePadding="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:drawableLeftCompat="@drawable/lib_mirror_ic_phone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_search_item_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_search_item_title"
+        tools:text="023-70603988" />
+
+    <TextView
+        android:id="@id/lib_mirror_search_item_dsc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:drawablePadding="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingRight="10dp"
+        android:singleLine="true"
+        android:text="瑞天路56号企业天地4号楼"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:drawableLeftCompat="@drawable/lib_mirror_ic_location"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_search_item_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_search_item_layout_phone" />
+
+    <View
+        android:id="@id/lib_mirror_adapter_mirror_list_cut_line"
+        android:layout_width="0.5px"
+        android:layout_height="56dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_18"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_search_shop_search_item_layout_nav_action_view"
+        app:layout_constraintRight_toLeftOf="@id/lib_mirror_search_shop_search_item_layout_nav_action_view"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_search_shop_search_item_layout_nav_action_view" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_search_shop_search_item_layout_nav_action_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_mirror_search_item_nav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <ImageView
+                android:id="@id/lib_mirror_search_shop_search_item_layout_nav_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:scaleType="centerInside"
+                android:src="@drawable/lib_im_nav_icon"
+                app:layout_constraintBottom_toTopOf="@id/lib_mirror_search_item_distance_nav"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_mirror_search_item_distance_nav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_search_shop_search_item_layout_nav_button"
+                tools:text="199.99km" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_mirror_search_item_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <TextView
+                android:id="@id/lib_mirror_search_item_go_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="进店看看"
+                android:textColor="#046626"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_mirror_search_item_distance"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_mirror_search_item_distance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_search_item_go_btn"
+                tools:text="199.99km" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_search_item_dsc">
+
+        <TextView
+            android:id="@id/lib_mirror_adapter_mirror_list_tag_type"
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:layout_marginRight="8dp"
+            android:background="@drawable/lib_mirror_store_shape_frame_corner"
+            android:gravity="center"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:textColor="#C9A063"
+            android:textSize="10dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_mirror_adapter_mirror_list_tag"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="自定义店铺"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_mirror_adapter_mirror_list_tag"
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:background="@drawable/lib_mirror_ic_shape_mirror_list_item_age"
+            android:gravity="center"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:textColor="#D7A462"
+            android:textSize="10dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_adapter_mirror_list_tag_type"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="开业一年" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

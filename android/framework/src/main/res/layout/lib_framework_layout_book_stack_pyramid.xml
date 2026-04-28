@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_framework_layout_book_stack_pyramid_min_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="-16dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_pld_product"
+        android:translationZ="0.01dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        app:riv_corner_radius="4dp"
+        tools:background="#800000FF"
+        tools:layout_height="88dp"
+        tools:layout_width="42dp" />
+
+    <ImageView
+        android:layout_width="57dp"
+        android:layout_height="93dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_spine_shadow"
+        android:translationZ="0.01dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_min_left"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_min_left"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_min_left" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_cover_shadow_left"
+        android:translationZ="0.01dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_min_left"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_min_left" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_framework_layout_book_stack_pyramid_min_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-16dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_pld_product"
+        android:translationZ="0.01dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_medium_right"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_book_stack_pyramid_medium_right"
+        app:riv_corner_radius="4dp"
+        tools:background="#800000FF"
+        tools:layout_height="88dp"
+        tools:layout_width="42dp" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="-16dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_pld_product"
+        android:translationZ="0.02dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:riv_corner_radius="4dp"
+        tools:background="#8000FF00"
+        tools:layout_height="110dp"
+        tools:layout_width="64dp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_cover_shadow_left"
+        android:translationZ="0.02dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_medium_left" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_spine_shadow"
+        android:translationZ="0.02dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_medium_left"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_medium_left" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_framework_layout_book_stack_pyramid_medium_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-16dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_pld_product"
+        android:translationZ="0.02dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:riv_corner_radius="4dp"
+        tools:background="#8000FF00"
+        tools:layout_height="110dp"
+        tools:layout_width="64dp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_cover_shadow_right"
+        android:translationZ="0.02dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_min_right"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_book_stack_pyramid_medium_right"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_min_right" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_framework_layout_book_stack_pyramid_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_pld_product"
+        android:translationZ="0.03dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:riv_corner_radius="4dp"
+        tools:background="#80FF0000"
+        tools:layout_height="132dp"
+        tools:layout_width="86dp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_spine_shadow"
+        android:translationZ="0.03dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_center" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_ic_book_stack_view_cover_shadow_right"
+        android:translationZ="0.03dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_book_stack_pyramid_medium_right"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_book_stack_pyramid_center"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_book_stack_pyramid_medium_right" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

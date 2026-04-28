@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/lib_order_shape_dialog_common_bg"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:minHeight="200dp"
+    android:orientation="vertical">
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="vertical"-->
+<!--        android:paddingBottom="@dimen/lib_framework_dimen_40">-->
+
+<!--        <RelativeLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="16dp"-->
+<!--            android:layout_marginRight="16dp">-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_centerInParent="true"-->
+<!--                android:paddingTop="@dimen/lib_framework_dimen_16"-->
+<!--                android:paddingBottom="@dimen/lib_framework_dimen_16"-->
+<!--                android:text="@string/lib_order_text_cancel_order"-->
+<!--                android:textColor="#000000"-->
+<!--                android:textSize="16dp" />-->
+
+
+<!--        </RelativeLayout>-->
+
+<!--        <LinearLayout-->
+<!--            android:id="@+id/ll_notify"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="16dp"-->
+<!--            android:layout_marginRight="16dp"-->
+<!--            android:background="@drawable/lib_order_shape_gray_bg_corner2"-->
+<!--            android:orientation="vertical"-->
+<!--            android:padding="16dp">-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="温馨提示："-->
+<!--                android:textColor="#000000"-->
+<!--                android:textSize="14dp"-->
+<!--                android:textStyle="bold" />-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/tv_notify"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="4dp"-->
+<!--                android:text="限时优惠活动、预售、秒杀等资格可能失效订单一旦取消，无法恢复"-->
+<!--                android:textColor="#333333"-->
+<!--                android:textSize="13dp" />-->
+<!--        </LinearLayout>-->
+
+<!--        <TextView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="16dp"-->
+<!--            android:layout_marginRight="16dp"-->
+<!--            android:layout_marginBottom="8dp"-->
+<!--            android:gravity="center_vertical"-->
+<!--            android:paddingTop="@dimen/lib_framework_dimen_8"-->
+<!--            android:text="@string/lib_order_text_cancel_order_tips_1"-->
+<!--            android:textColor="#000000"-->
+<!--            android:textSize="14dp" />-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="16dp"-->
+<!--            android:layout_marginRight="16dp"-->
+<!--            android:orientation="vertical">-->
+<!--            <androidx.recyclerview.widget.RecyclerView-->
+<!--                android:id="@+id/rv_reason"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                tools:itemCount="3"-->
+<!--                tools:listitem="@layout/lib_order_dialog_adapter_cancel_order_reason_item"/>-->
+
+<!--            <RelativeLayout-->
+<!--                android:id="@+id/rl_not_want"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="34dp">-->
+
+<!--                <TextView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_centerVertical="true"-->
+<!--                    android:text="@string/lib_order_text_cancel_order_tips_2"-->
+<!--                    android:textColor="#999999"-->
+<!--                    android:textSize="14dp" />-->
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/img_not_want"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_alignParentRight="true"-->
+<!--                    android:layout_centerVertical="true"-->
+<!--                    android:background="@drawable/lib_order_ic_selected_n" />-->
+<!--            </RelativeLayout>-->
+
+<!--            <RelativeLayout-->
+<!--                android:id="@+id/rl_error"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="34dp">-->
+
+<!--                <TextView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_centerVertical="true"-->
+<!--                    android:text="@string/lib_order_text_cancel_order_tips_3"-->
+<!--                    android:textColor="#999999"-->
+<!--                    android:textSize="14dp" />-->
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/img_error"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_alignParentRight="true"-->
+<!--                    android:layout_centerVertical="true"-->
+<!--                    android:background="@drawable/lib_order_ic_selected_n" />-->
+<!--            </RelativeLayout>-->
+
+<!--            <RelativeLayout-->
+<!--                android:id="@+id/rl_other"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="34dp">-->
+
+<!--                <TextView-->
+<!--                    android:id="@+id/tv_001"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_centerVertical="true"-->
+<!--                    android:text="@string/lib_order_text_cancel_order_tips_4"-->
+<!--                    android:textColor="#999999"-->
+<!--                    android:textSize="14dp" />-->
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/img_other"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_alignParentRight="true"-->
+<!--                    android:layout_centerVertical="true"-->
+<!--                    android:background="@drawable/lib_order_ic_selected_n" />-->
+<!--            </RelativeLayout>-->
+
+<!--            <EditText-->
+<!--                android:id="@+id/et_other_reason"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="146dp"-->
+<!--                android:layout_marginTop="@dimen/lib_framework_dimen_10"-->
+<!--                android:background="@drawable/lib_order_shape_other_reason_bg"-->
+<!--                android:gravity="top"-->
+<!--                android:inputType="textMultiLine"-->
+<!--                android:hint="请输入其他原因"-->
+<!--                android:textColorHint="#597A7A7A"-->
+<!--                android:maxLength="200"-->
+<!--                android:paddingLeft="12dp"-->
+<!--                android:paddingTop="16dp"-->
+<!--                android:paddingRight="12dp"-->
+<!--                android:paddingBottom="10dp"-->
+<!--                android:textColor="#7A7A7A"-->
+<!--                android:textSize="14dp" />-->
+
+
+<!--            <TextView-->
+<!--                android:id="@+id/tv_num"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_centerVertical="true"-->
+<!--                android:layout_gravity="right"-->
+<!--                android:layout_marginTop="8dp"-->
+<!--                android:layout_toRightOf="@+id/tv_001"-->
+<!--                android:text="0/200"-->
+<!--                android:textColor="#C1C1C1"-->
+<!--                android:textSize="13dp" />-->
+
+<!--        </LinearLayout>-->
+
+<!--        <RelativeLayout-->
+<!--            android:id="@+id/rl_resume_cart"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="23dp"-->
+<!--            android:orientation="horizontal">-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_centerHorizontal="true"-->
+<!--                android:layout_centerVertical="true"-->
+<!--                android:text="* 提交后，本单的商品可以放回购物车中"-->
+<!--                android:textColor="#666666"-->
+<!--                android:textSize="12dp" />-->
+
+<!--            <CheckBox-->
+<!--                android:id="@id/lib_order_checkbox_resume_cart"-->
+<!--                android:layout_width="28dp"-->
+<!--                android:layout_height="28dp"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_marginRight="16dp"-->
+<!--                android:checked="true"-->
+<!--                android:button="@drawable/lib_order_checkbox_selector" />-->
+
+<!--        </RelativeLayout>-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tv_go"-->
+<!--            android:layout_width="165dp"-->
+<!--            android:layout_height="42dp"-->
+<!--            android:layout_gravity="center_horizontal"-->
+<!--            android:layout_marginTop="10dp"-->
+<!--            android:layout_marginRight="6dp"-->
+<!--            android:layout_weight="1.0"-->
+<!--            android:background="@drawable/lib_framework_shape_gray_radius_4_disable"-->
+<!--            android:gravity="center"-->
+<!--            android:text="提交"-->
+<!--            android:enabled="false"-->
+<!--            android:textColor="#FFFFFF"-->
+<!--            android:textSize="14dp" />-->
+<!--    </LinearLayout>-->
+</LinearLayout>

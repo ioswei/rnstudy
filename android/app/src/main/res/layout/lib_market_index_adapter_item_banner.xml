@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#4D7A7A7A">
+
+    <include layout="@layout/lib_market_index_adapter_item_banner_bg" />
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_market_index_adapter_item_banner_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="300"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_market_index_adapter_item_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="5dp"
+            app:clipChildrenLeftMargin="15dp"
+            app:clipChildrenRightMargin="15dp"
+            app:isAutoPlay="true"
+            app:isHandLoop="true"
+            app:isShowIndicatorOnlyOne="true"
+            app:pointLeftRightPadding="6dp"
+            app:pointNormal="@drawable/lib_market_ic_banner_selected_indicator_normal_point"
+            app:pointSelect="@drawable/lib_market_ic_banner_selected_indicator_focus_point"
+            app:pointsPosition="CENTER"
+            app:pointsVisibility="true"
+            app:pointTopBottomPadding="6dp"
+            app:tipTextSize="12dp"
+            app:viewpagerMargin="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_market_index_adapter_item_banner_item_arrow_click_top_guide_line"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.32" />
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_market_index_adapter_item_banner_item_arrow_click_bottom_guide_line"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.83" />
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_banner_item_arrow_left"
+        android:layout_width="60dp"
+        android:layout_height="0dp"
+        android:paddingLeft="16dp"
+        android:visibility="invisible"
+        android:drawableLeft="@drawable/lib_market_arrow_left_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_banner_item_arrow_click_top_guide_line"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_banner_item_arrow_click_bottom_guide_line" />
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_banner_item_arrow_right"
+        android:layout_width="60dp"
+        android:layout_height="0dp"
+        android:paddingRight="16dp"
+        android:visibility="invisible"
+        android:drawableRight="@drawable/lib_market_arrow_right_gray"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_index_adapter_item_banner_item_arrow_click_top_guide_line"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_index_adapter_item_banner_item_arrow_click_bottom_guide_line" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

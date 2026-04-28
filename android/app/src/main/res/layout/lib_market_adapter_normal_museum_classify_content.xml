@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    tools:background="#FFFFFF">
+
+    <View
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        android:layout_width="match_parent"
+        android:layout_height="188dp"
+        android:background="@drawable/lib_framework_shape_gray_corners_4_six"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_normal_museum_classify_line"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="31dp"
+        android:layout_marginEnd="19dp"
+        android:lineSpacingExtra="4dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_normal_museum_classify_book_price_label"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        tools:text="现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者现实主义者" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_price_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="2dp"
+        android:layout_marginBottom="2dp"
+        android:text="￥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_normal_museum_classify_book_price"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_normal_museum_classify_book_price"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_normal_museum_classify_book_title"
+        app:typeFace="BOLD"
+        tools:text="10000.00" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_activity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_normal_museum_classify_book_price"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_normal_museum_classify_book_price"
+        tools:layout_height="14dp"
+        tools:layout_width="40dp" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_author"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#B3000000"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_normal_museum_classify_book_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_normal_museum_classify_book_title"
+        tools:text="[中]柯律格克" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_press"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#B3000000"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_normal_museum_classify_book_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_normal_museum_classify_book_author"
+        tools:text="中国出版社" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_normal_museum_classify_book_introduction"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/lib_framework_shape_white_4"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_normal_museum_classify_line"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_normal_museum_classify_book_bg"
+        tools:text=" 《现实主义者》是一本值得一看的书，书中讲的内容是《现实主义者》是一本值" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_market_adapter_normal_museum_classify_line"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintGuide_percent="1"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

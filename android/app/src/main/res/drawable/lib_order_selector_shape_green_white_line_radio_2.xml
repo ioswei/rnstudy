@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_selected="true">
+        <shape>
+            <stroke android:width="@dimen/lib_framework_dividing_line_height" android:color="@color/lib_framework_theme_color" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+
+    <item android:state_selected="false">
+        <shape>
+            <stroke android:width="@dimen/lib_framework_dividing_line_height" android:color="@color/lib_framework_price_color" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+
+</selector>

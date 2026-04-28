@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <path
+        android:fillColor="#6FC0FF"
+        android:fillType="evenOdd"
+        android:pathData="M18,0L18,0A18,18 0,0 1,36 18L36,18A18,18 0,0 1,18 36L18,36A18,18 0,0 1,0 18L0,18A18,18 0,0 1,18 0z"
+        android:strokeWidth="1"
+        android:strokeColor="#00000000" />
+    <path
+        android:fillAlpha="0"
+        android:fillColor="#000000"
+        android:fillType="nonZero"
+        android:pathData="M6.75,6.75h22.2222v22.2222h-22.2222z"
+        android:strokeWidth="1"
+        android:strokeAlpha="0"
+        android:strokeColor="#00000000" />
+    <path
+        android:fillAlpha="0"
+        android:fillColor="#000000"
+        android:fillType="nonZero"
+        android:pathData="M8.6944,6.8611h20v20h-20z"
+        android:strokeWidth="1"
+        android:strokeAlpha="0"
+        android:strokeColor="#00000000" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="nonZero"
+        android:pathData="M21.3306,15.1256C23.1311,8.4759 20.09,8.1363 20.09,8.1363C18.8011,8.1363 19.0683,9.1555 18.9708,9.3254C18.9708,12.5774 15.5167,15.1256 15.5167,15.1256L15.5167,24.3477C15.5167,25.258 16.7573,25.5859 17.2439,25.5859L24.2254,25.5859C24.8825,25.5859 25.4175,23.8628 25.4175,23.8628C27.1448,17.9896 27.1448,16.2421 27.1448,16.2421C27.1448,15.0287 25.9772,15.1256 25.9772,15.1256L21.3306,15.1256ZM13.6099,15.1287L10.8275,15.1287C10.2529,15.1287 10.2441,15.6931 10.2441,15.6931L10.8187,24.9939C10.8187,25.5859 11.4117,25.5859 11.4117,25.5859L13.8198,25.5859C14.3215,25.5859 14.3171,25.1943 14.3171,25.1943L14.3171,15.834C14.3171,15.1197 13.6099,15.1287 13.6099,15.1287L13.6099,15.1287L13.6099,15.1287Z"
+        android:strokeWidth="1"
+        android:strokeColor="#00000000" />
+    <path
+        android:fillColor="#000000"
+        android:fillType="nonZero"
+        android:pathData="M24.1875,18.6875L22.7406,23.3605"
+        android:strokeWidth="1"
+        android:strokeColor="#00000000" />
+</vector>

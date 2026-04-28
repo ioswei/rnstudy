@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="@dimen/lib_framework_dimen_50">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dimen_12"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_backgroundColor="@color/lib_framework_white"
+        app:st_bottomLeftRadius="@dimen/lib_framework_dimen_8"
+        app:st_bottomRightRadius="@dimen/lib_framework_dimen_8" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

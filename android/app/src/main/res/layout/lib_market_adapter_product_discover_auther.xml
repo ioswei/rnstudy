@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="316dp"
+    android:layout_height="64dp"
+    android:background="@drawable/lib_market_adapter_product_discover_bg_gary_radius_4">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_market_adapter_product_discover_auther_logo"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="12dp"
+        android:gravity="center"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_backgroundColor="#666"
+        app:st_radius="20dp"
+        app:st_textColor="#fff"
+        tools:text="维" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_market_adapter_product_discover_auther_more"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="10dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_market_icon_right_gary_arrow"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_discover_auther_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="#000"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_adapter_product_discover_auther_book"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_product_discover_auther_more"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@id/lib_market_adapter_product_discover_auther_logo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="维斯拉瓦·辛波斯卡" />
+
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_discover_auther_book"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textSize="12dp"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_product_discover_auther_more"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@id/lib_market_adapter_product_discover_auther_logo"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_discover_auther_name"
+        tools:text="主要作品《我曾这样寂寞生活》" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

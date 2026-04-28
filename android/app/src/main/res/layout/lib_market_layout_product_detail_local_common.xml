@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@id/lib_market_layout_product_detail_spec_local_common_local_div"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="#FAFAFA"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_market_layout_product_detail_spec_local_common_local_div_line"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginRight="16dp"
+        android:background="#F0F0F0"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_div"
+        tools:visibility="visible" />
+
+    <!--门店信息-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_layout_product_detail_spec_local_common_local_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_div_line">
+        <!--标题-->
+        <TextView
+            android:id="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="附近有货门店"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--有无货/门店地址处理-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="65dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_title">
+
+            <TextView
+                android:id="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="重庆时代天街B馆店重庆时代天街B馆店" />
+
+            <TextView
+                android:id="@id/lib_market_layout_product_detail_spec_local_common_local_stock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:background="@drawable/lib_framework_shape_green_e7f2eb"
+                android:paddingStart="9dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="2dp"
+                android:text="有现货"
+                android:textColor="#046626"
+                android:textSize="10dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                app:layout_constraintLeft_toRightOf="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                tools:visibility="gone" />
+
+            <ImageView
+                android:id="@id/lib_market_layout_product_detail_spec_local_common_local_navi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingTop="2dp"
+                android:src="@drawable/lib_market_icon_nearby_store_navi"
+                android:visibility="visible"
+                app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                app:layout_constraintLeft_toRightOf="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_detail_spec_local_common_local_address"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--更多门店-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_layout_product_detail_spec_local_common_local_nearby_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            tools:visibility="gone">
+
+            <TextView
+                android:id="@id/lib_market_layout_product_detail_spec_local_common_local_nearby"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="更多门店"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="-2dp"
+                android:src="@drawable/lib_framework_ic_svg_arrow_right_999999"
+                app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_nearby"
+                app:layout_constraintLeft_toRightOf="@id/lib_market_layout_product_detail_spec_local_common_local_nearby"
+                app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_detail_spec_local_common_local_nearby" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--去授权-->
+        <TextView
+            android:id="@id/lib_market_layout_product_detail_spec_local_common_local_grant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_framework_shape_orange_d7a462"
+            android:paddingStart="8dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="3dp"
+            android:layout_marginTop="2dp"
+            android:text="去授权"
+            android:textColor="#D7A462"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_market_layout_product_detail_spec_local_common_local_indoor_map"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/lib_framework_shape_green_frame_radius_20"
+            android:paddingStart="9dp"
+            android:paddingTop="1dp"
+            android:paddingEnd="9dp"
+            android:paddingBottom="2dp"
+            android:text="店内位置"
+            android:textColor="#046626"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_layout_product_detail_spec_local_common_local_title"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

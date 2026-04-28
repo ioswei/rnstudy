@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    tools:background="@color/lib_framework_orange">
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_framework_item_common_tab_three_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:background="#BB4285F4"
+        android:includeFontPadding="false"
+        android:paddingBottom="@dimen/lib_framework_dimen_6"
+        android:gravity="bottom|center_horizontal"
+        android:textColor="#FF000000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:textSize="@dimen/lib_framework_dimen_22"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:typeFace="REGULAR"
+        tools:text="类目" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

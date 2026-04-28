@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="44dp"
+    android:paddingRight="@dimen/lib_framework_font_12">
+
+    <TextView
+        android:id="@id/lib_framework_item_common_tab_four_content"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/lib_framework_dimen_28"
+        android:background="@drawable/lib_framework_shape_white_bg"
+        android:gravity="center"
+        android:maxLines="1"
+        android:textColor="@color/lib_framework_select_yellow_black"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="类目" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,162 @@
+# This file contains the fastlane.tools configuration
+# You can find the documentation at https://docs.fastlane.tools
+#
+# For a list of all available actions, check out
+#
+#     https://docs.fastlane.tools/actions
+#
+# For a list of all available plugins, check out
+#
+#     https://docs.fastlane.tools/plugins/available-plugins
+#
+
+# Uncomment the line if you want fastlane to automatically update itself
+# update_fastlane
+
+# 解决 xcodebuild -showBuildSettings timed-out after 10 seconds and 3 retries. You can override the timeout value with the environment variable FASTLANE_XCODEBUILD_SETTINGS_TIMEOUT, 
+# and the number of retries with the environment variable FASTLANE_XCODEBUILD_SETTINGS_RETRIES
+ENV["FASTLANE_XCODEBUILD_SETTINGS_TIMEOUT"] = "180"
+ENV["FASTLANE_XCODE_LIST_TIMEOUT"] = "180"
+
+# 获取 git branch 名称
+branch_name = sh("git rev-parse --abbrev-ref HEAD").strip
+ENV["GIT_BRANCH_NAME"] = branch_name
+
+# 获取最后三条提交信息
+last_three_commits = sh("git log --pretty=format:'%h %s' -n 3").strip
+ENV["GIT_LAST_THREE_COMMITS"] = last_three_commits
+
+
+default_platform(:ios)
+
+#scheme = "SISYPHE.Test"
+#api_key = "b98296685cdf69e66111754524d9bb42"
+#user_key = "62059af784dfffd6fdb36e5799ef4440"
+
+platform :ios do
+  before_all do
+    cocoapods
+  end
+
+  desc "Archive SiSYPHE iOS App and export ipa"
+  lane :test do |option|
+    update_info_plist(
+      plist_path: "SISYPHE/Resources/Info.plist",
+      display_name: "西西弗测试"
+    )
+    gym(
+      export_xcargs: "-allowProvisioningUpdates", 
+      workspace: "SISYPHE.xcworkspace",
+      configuration: "Test",
+      scheme: "SISYPHE",
+      export_method: "development",
+      output_name: "sisyphe",
+      include_bitcode: false,
+      silent: true,
+      archive_path: "../archive",
+      output_directory: "../Build/ipa",
+      xcargs: "SWIFT_ACTIVE_COMPILATION_CONDITIONS='test DEBUG'",
+      clean: true)
+    answer = pgyer(
+      api_key: "2f8e6b33a3518c6125396a0358815fe9", 
+      password: "Sisyphe1993", 
+      update_description: "Branch: #{ENV['GIT_BRANCH_NAME']}, Commits: #{ENV['GIT_LAST_THREE_COMMITS']}"
+    )
+    puts answer
+    puts "pgyBuildQRCodeURL = #{answer["buildQRCodeURL"]}"
+    puts "pgyBuildKey = #{answer["buildKey"]}"
+    puts "pgyBuildVersion = #{answer["buildVersion"]}"
+  end
+
+ lane :preprod do |option|
+    update_info_plist(
+      plist_path: "SISYPHE/Resources/Info.plist",
+      display_name: "西西弗预发布"
+    )
+    gym(
+      export_xcargs: "-allowProvisioningUpdates", 
+      workspace: "SISYPHE.xcworkspace",
+      configuration: "Test",
+      scheme: "SISYPHE",
+      export_method: "development",
+      output_name: "sisyphe",
+      include_bitcode: false,
+      silent: true,
+      archive_path: "../archive",
+      output_directory: "../Build/ipa",
+      xcargs: "SWIFT_ACTIVE_COMPILATION_CONDITIONS='preProd DEBUG'",
+      clean: true)
+    answer = pgyer(
+      api_key: "2f8e6b33a3518c6125396a0358815fe9", 
+      password: "Sisyphe1993", 
+      update_description: "Branch: #{ENV['GIT_BRANCH_NAME']}, Commits: #{ENV['GIT_LAST_THREE_COMMITS']}"
+    )
+    puts answer
+    puts "pgyBuildQRCodeURL = #{answer["buildQRCodeURL"]}"
+    puts "pgyBuildKey = #{answer["buildKey"]}"
+    puts "pgyBuildVersion = #{answer["buildVersion"]}"
+  end
+
+lane :product do |option|
+    update_info_plist(
+      plist_path: "SISYPHE/Resources/Info.plist",
+      display_name: "西西弗生产"
+    )
+    gym(
+      export_xcargs: "-allowProvisioningUpdates", 
+      workspace: "SISYPHE.xcworkspace",
+      configuration: "Release",
+      scheme: "SISYPHE",
+      export_method: "ad-hoc",
+      output_name: "sisyphe_release",
+      include_bitcode: false,
+      silent: true,
+      archive_path: "../archive",
+      output_directory: "../Build/ipa",
+      xcargs: "SWIFT_ACTIVE_COMPILATION_CONDITIONS='product'",
+      clean: true)
+    answer = pgyer(
+      api_key: "548b08970982e3598af8dbeec636dfe6", 
+      password: "Sisyphe1993", 
+      update_description: "Branch: #{ENV['GIT_BRANCH_NAME']}, Commits: #{ENV['GIT_LAST_THREE_COMMITS']}"
+    )
+      puts answer
+    puts "pgyBuildQRCodeURL = #{answer["buildQRCodeURL"]}"
+    puts "pgyBuildKey = #{answer["buildKey"]}"
+    puts "pgyBuildVersion = #{answer["buildVersion"]}"
+  end
+
+lane :store do |option|
+    increment_build_number
+    gym(
+      export_xcargs: "-allowProvisioningUpdates", 
+      workspace: "SISYPHE.xcworkspace",
+      configuration: "Release",
+      scheme: "SISYPHE",
+      export_method: "app-store",
+      output_name: "sisyphe_store",
+      include_bitcode: false,
+      silent: true,
+      archive_path: "../archive",
+      output_directory: "../Build/ipa",
+      xcargs: "SWIFT_ACTIVE_COMPILATION_CONDITIONS='product'",
+      clean: true)
+
+      unlock_keychain(
+          path: "login.keychain",
+          password: "ruipeach0627"
+      )
+
+api_key = app_store_connect_api_key(
+    key_id: "JRWJ8U7865",
+    issuer_id: "80add028-627a-43b4-b18f-fbbc87e0f4df",
+    key_filepath: "./fastlane/AuthKey_JRWJ8U7865.p8",
+    duration: 1200, 
+    in_house: false 
+  )
+
+  pilot(api_key: api_key)	
+
+  end
+
+end

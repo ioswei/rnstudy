@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="fitXY"
+            android:src="@mipmap/lib_framework_share_user_medal_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@id/lib_share_poster_user_medal_style_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="32dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:super_radius="20dp"
+            tools:src="@mipmap/lib_framework_pld_banner_square" />
+
+
+        <TextView
+            android:id="@id/lib_share_poster_user_medal_style_user_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_avatar"
+            tools:text="小西西 获得了此勋章" />
+
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_share_poster_user_medal_style_logo"
+            android:layout_width="172dp"
+            android:layout_height="172dp"
+            android:layout_marginTop="64dp"
+            android:scaleType="fitXY"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_user_name"
+            tools:src="@mipmap/lib_framework_pld_banner_square" />
+
+
+        <TextView
+            android:id="@id/lib_share_poster_user_medal_style_get_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_logo"
+            tools:text="2023.4.23 获得" />
+
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:layout_width="32dp"
+            android:layout_height="2dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_framework_user_medal_left_divide_line"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_user_medal_style_get_time"
+            app:layout_constraintRight_toLeftOf="@id/lib_share_poster_user_medal_style_get_time"
+            app:layout_constraintTop_toTopOf="@id/lib_share_poster_user_medal_style_get_time" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:layout_width="32dp"
+            android:layout_height="2dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_framework_user_medal_right_divide_line"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_user_medal_style_get_time"
+            app:layout_constraintLeft_toRightOf="@id/lib_share_poster_user_medal_style_get_time"
+            app:layout_constraintTop_toTopOf="@id/lib_share_poster_user_medal_style_get_time" />
+
+
+        <TextView
+            android:id="@id/lib_share_poster_user_medal_style_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            android:textColor="#000000"
+            android:textSize="24dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_get_time"
+            tools:text="图书推荐官" />
+
+        <TextView
+            android:id="@id/lib_share_poster_user_medal_style_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginRight="16dp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_name"
+            tools:text="西西弗2023年阅读月活动专属勋章" />
+
+
+        <View
+            android:id="@id/lib_share_poster_user_medal_style_line"
+            android:layout_width="0dp"
+            android:layout_height="0.5dp"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="56dp"
+            android:layout_marginRight="25dp"
+            android:background="#F0F0F0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_description" />
+
+        <com.sisyphe.share.view.ShareBottomView
+            android:id="@id/lib_share_poster_user_medal_style_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:background="@android:color/white"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_user_medal_style_line" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

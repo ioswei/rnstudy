@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/lib_framework_dimen_70"
+    android:layout_height="wrap_content">
+
+    <Button
+        android:id="@id/lib_message_include_delete_btn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/lib_framework_shape_delete_bg"
+        android:text="删除"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/lib_framework_font_16" />
+
+</LinearLayout>

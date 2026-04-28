@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_read_ic_dragon_word_achievement_wall_corner_shape">
+
+        <TextView
+            android:id="@id/lib_read_layout_calendar_dragon_word_accumulated_check_in_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="12dp"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="累计签到2天" />
+
+        <TextView
+            android:id="@id/lib_read_layout_calendar_dragon_word_accumulated_check_in_remaining"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="12dp"
+            android:textColor="#7A7A7A"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_dragon_word_accumulated_check_in_progress"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_dragon_word_accumulated_check_in_progress"
+            tools:text="再签到1天，即可开启神秘宝箱" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_read_layout_calendar_dragon_word_accumulated_check_in_schedule"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:overScrollMode="never"
+            android:paddingBottom="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_dragon_word_accumulated_check_in_progress" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</merge>

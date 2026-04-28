@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.sisyphe.mirror.view.TextureShaderView
+        android:id="@+id/textureView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="#00BCD4"
+        app:texture_drawable="@mipmap/lib_mirror_ic_win_will_talk_bg"
+        app:texture_radius="0dp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@mipmap/lib_mirror_ic_win_will_talk_top"
+        android:scaleType="fitXY" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/lib_mirror_activity_talk_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingBottom="@dimen/lib_framework_dimen_74">
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                app:typeFace="BOLD"
+                android:id="@+id/talk_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:text="设计者说"
+                android:textStyle="bold"
+                android:textColor="@color/lib_framework_black"
+                android:textSize="@dimen/lib_framework_dimen_30" />
+
+            <TextView
+                android:id="@+id/talk_brief"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:layout_constraintTop_toBottomOf="@id/talk_title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:text="西西弗设计团队"
+                android:textColor="@color/lib_framework_black"
+                android:textSize="@dimen/lib_framework_font_14" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="@dimen/lib_framework_dimen_32"
+                android:layout_marginEnd="@dimen/lib_framework_dimen_32"
+                android:layout_marginTop="@dimen/lib_framework_dimen_24"
+                app:layout_constraintTop_toBottomOf="@id/talk_brief"
+                android:text="@string/lib_mirror_win_will_talk"
+                android:textSize="@dimen/lib_framework_font_14"
+                android:textColor="#414143"
+                android:lineSpacingMultiplier="1.4" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_mirror_activity_talk_top_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:background="#000000"
+        android:alpha="0">
+
+        <TextView
+            android:id="@id/lib_mirror_activity_store_navi_bar_share"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="设计者说"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/lib_framework_font_16"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.framework.view.IconFontView
+        android:id="@+id/lib_mirror_activity_talk_navi_bar_back"
+        android:layout_width="50dp"
+        android:layout_height="45dp"
+        android:gravity="center"
+        android:text="@string/lib_framework_icon_left_back"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_dimen_24"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,44 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 边 -->
+    <item>
+        <shape android:shape="rectangle">
+            <padding android:top="2dp" />
+            <solid android:color="#00DFDFDF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding android:top="2dp" />
+            <solid android:color="#10DFDFDF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding android:top="2dp" />
+            <solid android:color="#1ADFDFDF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding android:top="2dp" />
+            <solid android:color="#26DFDFDF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding android:top="2dp" />
+            <solid android:color="#33DFDFDF" />
+        </shape>
+    </item>
+
+    <!-- 中心背景 -->
+    <item>
+        <shape
+            android:shape="rectangle"
+            android:useLevel="false">
+            <!-- 实心 -->
+            <solid android:color="#4DDFDFDF" />
+            <padding android:top="10dp" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="92dp"
+    android:layout_height="@dimen/sobot_xlistview_layout_width_60"
+    android:background="@drawable/lib_market_select_item_list_category_list_category_bg">
+
+    <TextView
+        android:id="@id/lib_market_item_list_category_list_category_content"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:drawableStart="@drawable/lib_market_select_item_list_category_list_category_left"
+        android:drawableEnd="@drawable/lib_market_select_item_list_category_list_category_right"
+        android:gravity="center"
+        android:textColor="@color/lib_market_select_item_list_category_list_category_two"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="榜单名称" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

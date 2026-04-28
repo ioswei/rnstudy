@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:background="@drawable/lib_framework_shape_white_corner12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_comments_tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:text="其他原因"
+            android:textColor="#333333"
+            android:textSize="16dp"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/lib_framework_dimen_16"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/lib_comments_et_report_content"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_marginTop="@dimen/lib_framework_dimen_24"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_20"
+            android:layout_marginRight="@dimen/lib_framework_dimen_20"
+            android:background="@drawable/lib_comments_shape_et_line_bg"
+            android:hint="举报原因（选填）"
+            android:paddingLeft="@dimen/lib_framework_dimen_12"
+            android:paddingTop="@dimen/lib_framework_dimen_8"
+            android:paddingRight="@dimen/lib_framework_dimen_12"
+            android:paddingBottom="@dimen/lib_framework_dimen_8"
+            android:gravity="left"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:textColorHint="#7A7A7A"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_comments_tv_title" />
+
+        <TextView
+            android:id="@id/lib_comments_tv_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/lib_framework_dimen_24"
+            android:paddingTop="@dimen/lib_framework_dimen_12"
+            android:paddingBottom="@dimen/lib_framework_dimen_12"
+            android:text="取消"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_et_report_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_comments_tv_sure" />
+
+        <TextView
+            android:id="@id/lib_comments_tv_sure"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/lib_framework_dimen_24"
+            android:paddingTop="@dimen/lib_framework_dimen_12"
+            android:paddingBottom="@dimen/lib_framework_dimen_12"
+            android:text="确认"
+            android:textColor="#1B8649"
+            android:textSize="14dp"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_et_report_content"
+            app:layout_constraintLeft_toRightOf="@id/lib_comments_tv_cancel"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <View
+            android:layout_width="0.5dp"
+            android:layout_height="0dp"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toTopOf="@id/lib_comments_tv_cancel"
+            app:layout_constraintBottom_toBottomOf="@id/lib_comments_tv_cancel"
+            app:layout_constraintLeft_toRightOf="@id/lib_comments_tv_cancel" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toTopOf="@id/lib_comments_tv_cancel" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

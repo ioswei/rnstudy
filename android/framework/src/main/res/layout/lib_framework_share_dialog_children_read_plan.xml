@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_share_dialog_share_read_plan_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="44dp">
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_share_dialog_share_read_plan_close"
+                android:layout_width="26dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="74dp"
+                android:layout_marginRight="@dimen/lib_framework_font_20"
+                android:scaleType="fitXY"
+                android:src="@drawable/lib_framework_share_ic_close"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                app:layout_constraintTop_toTopOf="@id/lib_share_dialog_share_read_plan_close">
+
+                <View
+                    android:id="@id/lib_share_dialog_share_read_plan_avater_bg"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_marginLeft="36dp"
+                    android:background="@drawable/lib_framework_share_children_read_plan_avatar_bg"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="20dp"
+                    android:background="@drawable/lib_framework_share_children_read_plan_content_bg"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_product_texture_bg"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_share_dialog_share_read_user_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="19dp"
+                        android:layout_marginTop="36dp"
+                        android:textColor="#99000000"
+                        android:textSize="12sp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="推荐给你" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="8dp"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/lib_framework_share_children_read_plan_bottom_line"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_share_dialog_share_read_plan_title"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_share_dialog_share_read_plan_title"
+                        app:layout_constraintRight_toRightOf="@id/lib_share_dialog_share_read_plan_title" />
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_share_dialog_share_read_plan_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:paddingBottom="4dp"
+                        android:textColor="#000000"
+                        android:textSize="20dp"
+                        app:layout_constraintLeft_toLeftOf="@id/lib_share_dialog_share_read_user_name"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_dialog_share_read_user_name"
+                        app:typeFace="BOLD"
+                        tools:text="习惯养成初阶" />
+
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_share_dialog_share_read_plan_right_container"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginRight="17dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_dialog_share_read_plan_title">
+
+                        <TextView
+                            android:id="@id/lib_share_dialog_share_read_plan_right_content"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="15dp"
+                            android:layout_marginBottom="6dp"
+                            android:ellipsize="end"
+                            android:singleLine="true"
+                            android:textColor="#333333"
+                            android:textSize="11dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            tools:text="孩子阅读不专心，老半途而废怎么办？最多二十五字一行" />
+
+                        <androidx.constraintlayout.utils.widget.ImageFilterView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/lib_framework_children_read_plan_right_bubble"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="@id/lib_share_dialog_share_read_plan_right_content" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                    <TextView
+                        android:id="@id/lib_share_dialog_share_read_plan_left_content"
+                        android:layout_width="198dp"
+                        android:layout_height="46dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/lib_framework_children_read_plan_left_bubble"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical"
+                        android:lineSpacingExtra="2dp"
+                        android:maxLines="2"
+                        android:minHeight="46dp"
+                        android:paddingLeft="17dp"
+                        android:paddingRight="9dp"
+                        android:textColor="#333333"
+                        android:textSize="11dp"
+                        app:layout_constraintLeft_toRightOf="@id/lib_share_dialog_share_read_plan_left_icon"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_dialog_share_read_plan_right_container"
+                        tools:text="看看这个《习惯养成计划习惯养成 最多共三十字》，适龄引导很关键！" />
+
+                    <ImageView
+                        android:id="@id/lib_share_dialog_share_read_plan_left_icon"
+                        android:layout_width="25dp"
+                        android:layout_height="34dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="9.45dp"
+                        android:src="@drawable/lib_framework_children_read_plan_right_icon"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_share_dialog_share_read_plan_left_content" />
+
+
+                    <com.lihang.ShadowLayout
+                        android:id="@id/lib_share_dialog_share_read_plan_des"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="121dp"
+                        android:layout_marginEnd="16dp"
+                        app:clickable="false"
+                        app:hl_cornerRadius="8dp"
+                        app:hl_shadowColor="#99F4EAD5"
+                        app:hl_shadowHiddenTop="true"
+                        app:hl_shadowLimit="5dp"
+                        app:hl_shadowOffsetY="5dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_share_dialog_share_read_plan_cover">
+
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/lib_framework_share_read_plan_content_bg"
+                            android:minHeight="97dp">
+
+                            <TextView
+                                android:id="@id/lib_share_dialog_share_read_plan_tro"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="27dp"
+                                android:layout_marginBottom="10dp"
+                                android:lineSpacingExtra="4dp"
+                                android:paddingLeft="16dp"
+                                android:paddingRight="14dp"
+                                android:textColor="#333333"
+                                android:textSize="12dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                tools:text="「习惯养成初阶」是西西弗专为0-3岁儿童提供阅读服务，根据当前儿童成长阶段分级整合全球优秀图书。包括40个字最多。" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.lihang.ShadowLayout>
+
+
+                    <com.sisyphe.framework.view.SisypheBookShadowCover
+                        android:id="@id/lib_share_dialog_share_read_plan_cover"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="11dp"
+                        app:cover_shadow_color="#F5EDDD"
+                        app:cover_shadow_width="128dp"
+                        app:cover_shadow_height="128dp"
+                        app:cover_shadow_radius="10dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_dialog_share_read_plan_left_content" />
+
+
+                    <!-- 底标二维码 -->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/lib_framework_share_mark_qr"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_dialog_share_read_plan_des">
+
+                        <ImageView
+                            android:layout_width="79dp"
+                            android:layout_height="45dp"
+                            android:layout_marginLeft="19dp"
+                            android:layout_marginTop="22dp"
+                            android:layout_marginBottom="24dp"
+                            android:src="@drawable/lib_framework_ic_sisyphe_logo"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageView
+                            android:id="@+id/lib_framework_share_mark_qr_image"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_marginTop="14dp"
+                            android:layout_marginRight="19dp"
+                            android:layout_marginBottom="4dp"
+                            android:src="@drawable/lib_framework_ic_qr_placeholder"
+                            app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr_name"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/lib_framework_share_mark_qr_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:text="西西弗APP"
+                            android:textColor="#A6000000"
+                            android:textSize="9dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_mark_qr_image"
+                            app:layout_constraintRight_toRightOf="@id/lib_framework_share_mark_qr_image" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <ImageView
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="9dp"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/lib_framework_share_read_plan_avatar_shadow"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_dialog_share_read_plan_avater"
+                    app:layout_constraintRight_toRightOf="@id/lib_share_dialog_share_read_plan_avater"
+                    app:layout_constraintTop_toTopOf="@id/lib_share_dialog_share_read_plan_avater" />
+
+
+                <com.sisyphe.framework.view.UserHeadView
+                    android:id="@id/lib_share_dialog_share_read_plan_avater"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="6dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/lib_framework_man"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_dialog_share_read_plan_avater_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_share_dialog_share_read_plan_avater_bg"
+                    app:riv_border_color="#FFE4E4E4"
+                    app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+                    app:riv_corner_radius="24dp" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

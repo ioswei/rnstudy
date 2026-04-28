@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="34dp"
+    android:paddingBottom="30dp">
+
+
+    <ImageView
+        android:id="@id/lib_market_theme_book_theme_goods_update_location_view_0"
+        android:layout_width="100dp"
+        android:layout_height="1dp"
+        android:background="@mipmap/lib_market_adapter_theme_book_search_list_update_done_left_bg"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_theme_book_theme_goods_update_location_alert"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_theme_book_theme_goods_update_location_alert"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_theme_book_theme_goods_update_location_alert" />
+
+    <TextView
+        android:id="@id/lib_market_theme_book_theme_goods_update_location_alert"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="上次更新位置"
+        android:textColor="#7a7a7a"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_theme_book_search_list_update_location_view_1"
+        app:layout_constraintStart_toEndOf="@id/lib_market_theme_book_theme_goods_update_location_view_0"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_market_theme_book_search_list_update_location_view_1"
+        android:layout_width="100dp"
+        android:layout_height="1dp"
+        android:background="@mipmap/lib_market_adapter_theme_book_search_list_update_done_bg"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_theme_book_theme_goods_update_location_alert"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/lib_market_theme_book_theme_goods_update_location_alert"
+        app:layout_constraintTop_toTopOf="@id/lib_market_theme_book_theme_goods_update_location_alert" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

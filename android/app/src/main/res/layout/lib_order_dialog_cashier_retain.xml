@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:background="@drawable/lib_framework_shape_white_corner12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <TextView
+            android:id="@id/lib_order_dialog_cashier_retain_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="28dp"
+            android:textColor="#333333"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_dialog_cashier_retain_div_horizontal"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="本单已享限时优惠金额34.00元，取消订单将放弃该优惠，确定继续操作吗？" />
+
+
+        <TextView
+            android:id="@id/lib_order_dialog_cashier_retain_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="确认离开"
+            android:textColor="#999999"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_dialog_cashier_retain_commit" />
+
+        <TextView
+            android:id="@id/lib_order_dialog_cashier_retain_commit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="继续支付"
+            android:textColor="#046626"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_dialog_cashier_retain_cancel"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <View
+            android:id="@id/lib_order_dialog_cashier_retain_div_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#F0F0F0"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_dialog_cashier_retain_cancel"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <View
+            android:layout_width="0.5dp"
+            android:layout_height="0dp"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toTopOf="@id/lib_order_dialog_cashier_retain_div_horizontal"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_dialog_cashier_retain_cancel"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_dialog_cashier_retain_cancel"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_dialog_cashier_retain_commit"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

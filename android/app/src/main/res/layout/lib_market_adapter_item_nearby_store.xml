@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="90dp"
+    android:background="@drawable/lib_market_adapter_nearby_store_bg">
+
+    <TextView
+        android:id="@id/lib_market_adapter_nearby_store_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_nearby_store_line"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="问闻书店（西西弗总部概念店）" />
+
+    <ImageView
+        android:id="@id/lib_market_adapter_nearby_store_addr_ico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="1dp"
+        android:paddingEnd="3dp"
+        android:src="@drawable/lib_market_icon_nearby_store_location"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_adapter_nearby_store_line"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_nearby_store_title"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_nearby_store_addr"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_nearby_store_addr"/>
+
+    <TextView
+        android:id="@id/lib_market_adapter_nearby_store_addr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="12dp"
+        android:paddingLeft="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_adapter_nearby_store_line"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_nearby_store_navi"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_nearby_store_title"
+        tools:text="瑞天路5号企业天地4号楼瑞天路256号…"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingEnd="12dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <com.sisyphe.framework.widget.supertext.SuperTextView
+            android:id="@id/lib_market_adapter_nearby_store_stock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:paddingStart="9dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="9dp"
+            android:paddingBottom="2dp"
+            android:text="有现货"
+            android:textColor="#046626"
+            android:textSize="10dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:st_backgroundColor="#E7F2EB"
+            app:st_radius="2dp" />
+
+        <TextView
+            android:id="@id/lib_market_adapter_nearby_store_indoor_map"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingStart="9dp"
+            android:paddingEnd="9dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="4dp"
+            android:text="查看位置"
+            android:textSize="10dp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/lib_framework_green_radius_14"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_nearby_store_stock"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_market_adapter_nearby_store_line"
+        android:layout_width="0.5dp"
+        android:layout_height="65dp"
+        android:layout_marginEnd="71dp"
+        android:background="#E4E0E0"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_market_adapter_nearby_store_navi"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginLeft="-2dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_market_icon_nearby_store_navi"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_nearby_store_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_nearby_store_addr"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_nearby_store_distance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_nearby_store_navi"
+        app:layout_constraintStart_toEndOf="@id/lib_market_adapter_nearby_store_navi"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_nearby_store_navi"
+        tools:text="7.4m" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

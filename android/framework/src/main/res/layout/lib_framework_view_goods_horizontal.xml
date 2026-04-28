@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_view_goods_horizontal_pick_product"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="5dp"
+    android:paddingBottom="5dp"
+    tools:background="@color/lib_framework_white">
+
+    <!--封面、广告标签、运营标签-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_view_goods_horizontal_pick_product_cover_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--封面、运营标签-->
+        <com.sisyphe.framework.view.SisypheBookShadowCover
+            android:id="@+id/lib_framework_view_goods_horizontal_pick_product_cover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cover_show_top_shadow="false"
+            app:cover_show_left_shadow="false"
+            app:cover_shadow_width="96dp"
+            app:cover_shadow_model="HEAVY"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--广告标签-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_framework_view_goods_horizontal_pick_product_label_model"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="14dp"
+            android:layout_marginBottom="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_horizontal_pick_product_cover"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_goods_horizontal_pick_product_cover"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_view_goods_horizontal_pick_product_cover">
+
+            <com.sisyphe.framework.view.blur.RoundCornerBlurView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:src="@drawable/lib_framework_product_label_bg"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_horizontal_pick_product_label"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_goods_horizontal_pick_product_label"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_view_goods_horizontal_pick_product_label"
+                app:realtimeBlurRadius="25"
+                app:realtimeBlurRoundCornerRadius="4dp"
+                app:realtimeOverlayColor="#66666666" />
+
+            <TextView
+                android:id="@id/lib_framework_view_goods_horizontal_pick_product_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|bottom"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingLeft="6dp"
+                android:paddingTop="3dp"
+                android:paddingRight="6dp"
+                android:paddingBottom="3dp"
+                android:textColor="#E6FFFFFF"
+                android:textSize="10dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="励志精选好书" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@mipmap/lib_framework_pick_product_cover_mantle"
+            android:visibility="gone" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.framework.view.SisypheBookContentSmall
+        android:id="@id/lib_framework_view_goods_horizontal_pick_product_content_small"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="4dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_goods_horizontal_pick_product_cover_layout"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_view_goods_horizontal_pick_product_cover_layout"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_goods_horizontal_pick_product_cover_layout"
+        tools:visibility="visible"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

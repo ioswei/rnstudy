@@ -1,0 +1,1186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:background="@drawable/lib_framework_shape_white_corner12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <!--通用标题-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_title_card_num_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="16dp"
+                android:text="卡号绑定"
+                android:textColor="#000000"
+                android:textSize="@dimen/lib_framework_font_16"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@id/lib_user_dialog_card_action_back"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:paddingLeft="16dp"
+                android:paddingTop="16dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="12dp"
+                android:src="@drawable/lib_framework_ic_back_dark"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_card_action_valid_num_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FAFAFA"
+                android:paddingLeft="16dp"
+                android:paddingTop="15dp"
+                android:paddingRight="16dp"
+                android:paddingBottom="15dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title">
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_valid_num_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="卡号  "
+                    android:textColor="#000000"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_valid_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#046626"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_valid_num_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_valid_num_title"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_valid_num_title"
+                    tools:text="1234 5678 9123" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_user_dialog_card_action_valid_notify_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/lib_user_shape_white_frame_orange_light"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_num_title"
+                    tools:visibility="gone">
+
+                    <ImageView
+                        android:id="@id/lib_user_dialog_card_action_valid_notify_ico"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="6dp"
+                        android:layout_marginTop="6dp"
+                        android:src="@drawable/lib_user_dialog_notify_orange_ico"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_user_dialog_card_action_valid_notify"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:padding="6dp"
+                        android:textColor="#D98D23"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_valid_notify_ico"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="您的密码强度较弱，为了您的财物安全，请重新设置密码。密码只能是6到24位的 数字，且数字不能连续6位相同或者连续。" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--卡号绑定-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_number_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="54dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_commit_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title_card_num_layout"
+            tools:visibility="gone">
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_number_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="请输入您此次绑定的卡号："
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <EditText
+                android:id="@id/lib_user_dialog_card_action_number_editor"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"
+                android:digits="0123456789"
+                android:hint="请输入2-18位卡号"
+                android:inputType="numberSigned"
+                android:maxLines="1"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:tag="0"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_number_title" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_number_verification"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:drawableLeft="@drawable/lib_user_ic_tips"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:text="请输入正确位数卡号"
+                android:textColor="#E91231"
+                android:textSize="10dp"
+                android:visibility="invisible"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_number_editor"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_number_editor"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--已激活卡绑定（输入密码-单密码输入）-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_password_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="54dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_commit_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title_card_num_layout">
+
+            <View
+                android:id="@id/lib_user_dialog_card_action_password_val_line"
+                android:layout_width="4dp"
+                android:layout_height="15dp"
+                android:layout_marginLeft="16dp"
+                android:background="#046626"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_password_val_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:text="输入卡密码："
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_password_val_line"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_password_val_line"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_password_val_line" />
+
+            <EditText
+                android:id="@id/lib_user_dialog_card_action_password_editor"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="16dp"
+                android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"
+                android:digits="0123456789"
+                android:hint="请输入6-24位数字"
+                android:inputType="textPassword"
+                android:maxLength="24"
+                android:maxLines="1"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:tag="0"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_password_val_line" />
+
+            <ImageView
+                android:id="@id/lib_user_dialog_card_action_password_editor_show"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:scaleType="center"
+                android:src="@drawable/lib_framework_pwd_un_show"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_password_editor"
+                app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_password_editor"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_password_editor" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_password_verification"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="16dp"
+                android:gravity="center_vertical"
+                android:textColor="#E91231"
+                android:textSize="10dp"
+                android:visibility="invisible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_password_editor"
+                tools:text="错误提示，xxxx"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--激活绑定-单/双密码输入-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_valid_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="54dp"
+            android:tag="1"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_commit_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title_card_num_layout"
+            tools:visibility="gone">
+
+            <!--激活码-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_card_action_valid_num_val_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible">
+
+                <View
+                    android:id="@id/lib_user_dialog_card_action_valid_num_val_line"
+                    android:layout_width="4dp"
+                    android:layout_height="15dp"
+                    android:background="#046626"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_valid_num_val_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:text="输入激活码："
+                    android:textColor="#000000"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_valid_num_val_line"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_valid_num_val_line"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_valid_num_val_line" />
+
+                <EditText
+                    android:id="@id/lib_user_dialog_card_action_valid_num_val_editor"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"
+                    android:hint="请输入激活码"
+                    android:inputType="text"
+                    android:maxLength="24"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:tag="0"
+                    android:textColor="#000000"
+                    android:textColorHint="#999999"
+                    android:textSize="12dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_num_val_line" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_valid_num_val_notify"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="*请见实体卡卡面上的激活码信息"
+                    android:textColor="#999999"
+                    android:textSize="10dp"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_valid_num_val_editor"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_num_val_editor" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_valid_num_val_uneditor"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/lib_user_shape_transparent_frame_solid_gray_radius_4"
+                    android:gravity="center_vertical"
+                    android:maxLength="24"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:textColor="#999999"
+                    android:textSize="12dp"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_num_val_line"
+                    tools:text="102938" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <!--设置新密码-->
+            <!--            <androidx.constraintlayout.widget.ConstraintLayout-->
+            <!--                android:id="@id/lib_user_dialog_card_action_valid_password_new_layout"-->
+            <!--                android:layout_width="match_parent"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_num_val_layout">-->
+
+            <!--                <View-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_new_line"-->
+            <!--                    android:layout_width="4dp"-->
+            <!--                    android:layout_height="15dp"-->
+            <!--                    android:layout_marginLeft="16dp"-->
+            <!--                    android:layout_marginTop="18dp"-->
+            <!--                    android:background="#046626"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_new_title"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginLeft="8dp"-->
+            <!--                    android:text="设置新密码："-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textSize="14dp"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_line"-->
+            <!--                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_valid_password_new_line"-->
+            <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_valid_password_new_line" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_new_title_name"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginLeft="16dp"-->
+            <!--                    android:layout_marginTop="16dp"-->
+            <!--                    android:text="请输入密码："-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textSize="14dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_line" />-->
+
+            <!--                <EditText-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_new_editor"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:layout_marginLeft="16dp"-->
+            <!--                    android:layout_marginTop="9dp"-->
+            <!--                    android:layout_marginRight="16dp"-->
+            <!--                    android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"-->
+            <!--                    android:hint="请输入6-24位数字"-->
+            <!--                    android:inputType="numberPassword"-->
+            <!--                    android:maxLength="24"-->
+            <!--                    android:paddingLeft="12dp"-->
+            <!--                    android:paddingRight="12dp"-->
+            <!--                    android:tag="0"-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textColorHint="#999999"-->
+            <!--                    android:textSize="12dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_title_name" />-->
+
+            <!--                <ImageView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_new_editor_show"-->
+            <!--                    android:layout_width="40dp"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:scaleType="center"-->
+            <!--                    android:src="@drawable/lib_framework_pwd_un_show"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_valid_password_new_editor"-->
+            <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_valid_password_new_editor" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_new_notify"-->
+            <!--                    android:layout_width="0dp"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="6dp"-->
+            <!--                    android:textColor="#E91231"-->
+            <!--                    android:visibility="gone"-->
+            <!--                    android:textSize="@dimen/lib_framework_dimen_10"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_valid_password_new_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_valid_password_new_editor"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_editor"-->
+            <!--                    tools:text="密码错误提示，xxx"-->
+            <!--                    tools:visibility="visible" />-->
+            <!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+            <!--再次确认密码-->
+            <!--            <androidx.constraintlayout.widget.ConstraintLayout-->
+            <!--                android:id="@id/lib_user_dialog_card_action_valid_password_check_layout"-->
+            <!--                android:layout_width="match_parent"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_layout">-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_check_title"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginLeft="16dp"-->
+            <!--                    android:layout_marginTop="18dp"-->
+            <!--                    android:text="再次确认密码："-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textSize="14dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+            <!--                <EditText-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_check_editor"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:layout_marginLeft="16dp"-->
+            <!--                    android:layout_marginTop="9dp"-->
+            <!--                    android:layout_marginRight="16dp"-->
+            <!--                    android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"-->
+            <!--                    android:inputType="numberPassword"-->
+            <!--                    android:maxLength="24"-->
+            <!--                    android:paddingLeft="12dp"-->
+            <!--                    android:paddingRight="12dp"-->
+            <!--                    android:tag="0"-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textColorHint="#999999"-->
+            <!--                    android:textSize="12dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_check_title" />-->
+
+            <!--                <ImageView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_check_editor_show"-->
+            <!--                    android:layout_width="40dp"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:scaleType="center"-->
+            <!--                    android:src="@drawable/lib_framework_pwd_un_show"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_valid_password_check_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_valid_password_check_editor"-->
+            <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_valid_password_check_editor" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_valid_password_check_notify"-->
+            <!--                    android:layout_width="0dp"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="6dp"-->
+            <!--                    android:textColor="#E91231"-->
+            <!--                    android:visibility="gone"-->
+            <!--                    android:textSize="@dimen/lib_framework_dimen_10"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_valid_password_check_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_valid_password_check_editor"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_check_editor"-->
+            <!--                    tools:text="两次密码不一致"-->
+            <!--                    tools:visibility="visible" />-->
+            <!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+            <!--设置新密码-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_card_action_valid_password_new_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_num_val_layout"
+                tools:visibility="gone">
+
+                <View
+                    android:id="@id/lib_user_dialog_card_action_valid_password_new_line"
+                    android:layout_width="4dp"
+                    android:layout_height="15dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="18dp"
+                    android:background="#046626"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_valid_password_new_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:text="设置新密码："
+                    android:textColor="#000000"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_line"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_valid_password_new_line"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_valid_password_new_line" />
+
+                <com.sisyphe.framework.widget.VerifySetPasswordView
+                    android:id="@id/lib_user_dialog_card_action_valid_password_new"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:password_softKeyboardAutoShow="false"
+                    app:password_softKeyboardAutoClose="false"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_valid_password_new_title" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--设置密码(老卡-无密码-设置密码-双密码输入)-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_update_password_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="54dp"
+            android:tag="1"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_commit_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title_card_num_layout"
+            tools:visibility="gone">
+
+            <!--身份验证-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_card_action_update_password_valid_code_cl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_18"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="gone">
+
+                <!--验证码-->
+                <View
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_line"
+                    android:layout_width="4dp"
+                    android:layout_height="15dp"
+                    android:layout_marginLeft="16dp"
+                    android:background="#046626"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:text="请验证你的身份"
+                    android:textColor="#000000"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_line"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_line"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_update_password_valid_code_line" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_phone_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:text="手机号"
+                    android:textColor="#000000"
+                    android:textSize="13dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_title" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_phone_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:textColor="#046626"
+                    android:textSize="13dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_phone_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_phone_title"
+                    tools:text="+86 135****7364" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_input_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:text="输入验证码："
+                    android:textColor="#333333"
+                    android:textSize="12dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_phone_num" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_request_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginRight="16dp"
+                    android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_input_title"
+                    tools:visibility="gone">
+
+                    <EditText
+                        android:id="@id/lib_user_dialog_card_action_update_password_valid_code_editor"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:background="@android:color/transparent"
+                        android:hint="请输入验证码"
+                        android:inputType="numberSigned"
+                        android:maxLength="24"
+                        android:paddingLeft="12dp"
+                        android:paddingRight="12dp"
+                        android:tag="0"
+                        android:textColor="#000000"
+                        android:textColorHint="#999999"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_card_action_update_password_valid_code_request"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_user_dialog_card_action_update_password_valid_code_request"
+                        android:layout_width="83dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/lib_user_shape_transparent_frame_green_right_radius_4"
+                        android:gravity="center"
+                        android:text="发送验证码"
+                        android:textColor="#046626"
+                        android:textSize="12dp"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_uneditor"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_marginRight="16dp"
+                    android:background="@drawable/lib_user_shape_transparent_frame_solid_gray_radius_4"
+                    android:gravity="center_vertical"
+                    android:maxLength="24"
+                    android:paddingLeft="12dp"
+                    android:paddingRight="12dp"
+                    android:textColor="#999999"
+                    android:textSize="12dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_input_title"
+                    tools:text="102938" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--设置密码-->
+            <!--            <androidx.constraintlayout.widget.ConstraintLayout-->
+            <!--                android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_layout"-->
+            <!--                android:layout_width="match_parent"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginLeft="16dp"-->
+            <!--                android:layout_marginTop="18dp"-->
+            <!--                android:layout_marginRight="16dp"-->
+            <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_cl">-->
+
+            <!--                <View-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_line"-->
+            <!--                    android:layout_width="4dp"-->
+            <!--                    android:layout_height="15dp"-->
+            <!--                    android:background="#046626"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_title"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginLeft="8dp"-->
+            <!--                    android:text="设置新密码"-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textSize="14dp"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line"-->
+            <!--                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line"-->
+            <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_input_title"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="16dp"-->
+            <!--                    android:text="请输入密码："-->
+            <!--                    android:textColor="#333333"-->
+            <!--                    android:textSize="12dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line" />-->
+
+            <!--                <EditText-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:layout_marginTop="9dp"-->
+            <!--                    android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"-->
+            <!--                    android:hint="请输入6-24位数字"-->
+            <!--                    android:inputType="numberPassword"-->
+            <!--                    android:maxLength="24"-->
+            <!--                    android:paddingLeft="12dp"-->
+            <!--                    android:paddingRight="12dp"-->
+            <!--                    android:tag="0"-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textColorHint="#999999"-->
+            <!--                    android:textSize="12dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_input_title" />-->
+
+            <!--                <ImageView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor_show"-->
+            <!--                    android:layout_width="40dp"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:scaleType="center"-->
+            <!--                    android:src="@drawable/lib_framework_pwd_un_show"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor"-->
+            <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_notify"-->
+            <!--                    android:layout_width="0dp"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="6dp"-->
+            <!--                    android:textColor="#E91231"-->
+            <!--                    android:textSize="@dimen/lib_framework_dimen_10"-->
+            <!--                    android:visibility="gone"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_editor"-->
+            <!--                    tools:text="密码错误提示，xxx"-->
+            <!--                    tools:visibility="visible" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_title"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="16dp"-->
+            <!--                    android:text="再次确认密码："-->
+            <!--                    android:textColor="#333333"-->
+            <!--                    android:textSize="12dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_notify" />-->
+
+            <!--                <EditText-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:layout_marginTop="9dp"-->
+            <!--                    android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"-->
+            <!--                    android:inputType="numberPassword"-->
+            <!--                    android:maxLength="24"-->
+            <!--                    android:paddingLeft="12dp"-->
+            <!--                    android:paddingRight="12dp"-->
+            <!--                    android:tag="0"-->
+            <!--                    android:textColor="#000000"-->
+            <!--                    android:textColorHint="#999999"-->
+            <!--                    android:textSize="12dp"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_title" />-->
+
+            <!--                <ImageView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor_show"-->
+            <!--                    android:layout_width="40dp"-->
+            <!--                    android:layout_height="40dp"-->
+            <!--                    android:scaleType="center"-->
+            <!--                    android:src="@drawable/lib_framework_pwd_un_show"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor"-->
+            <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_notify"-->
+            <!--                    android:layout_width="0dp"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="6dp"-->
+            <!--                    android:textColor="#E91231"-->
+            <!--                    android:textSize="@dimen/lib_framework_dimen_10"-->
+            <!--                    android:visibility="gone"-->
+            <!--                    app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor"-->
+            <!--                    app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_check_editor"-->
+            <!--                    tools:text="两次密码不一致"-->
+            <!--                    tools:visibility="visible" />-->
+            <!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+            <!--设置密码-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="16dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_cl">
+
+                <View
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_line"
+                    android:layout_width="4dp"
+                    android:layout_height="15dp"
+                    android:background="#046626"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_action_update_password_valid_code_password_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:text="设置新密码"
+                    android:textColor="#000000"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_line" />
+
+                <com.sisyphe.framework.widget.VerifySetPasswordView
+                    android:id="@id/lib_user_dialog_card_action_update_password_new"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:password_softKeyboardAutoShow="false"
+                    app:password_softKeyboardAutoClose="false"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_update_password_valid_code_password_title" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--安全校验（老卡-有密码-单密码输入）-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_safe_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="54dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_commit_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title_card_num_layout">
+
+            <View
+                android:id="@id/lib_user_dialog_card_action_safe_password_line"
+                android:layout_width="4dp"
+                android:layout_height="15dp"
+                android:layout_marginLeft="16dp"
+                android:background="#046626"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_safe_password_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:text="输入卡密码："
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_safe_password_line"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_safe_password_line"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_safe_password_line" />
+
+            <EditText
+                android:id="@id/lib_user_dialog_card_action_safe_password_editor"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="13dp"
+                android:layout_marginRight="16dp"
+                android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"
+                android:hint="请输入6-24位数字"
+                android:maxLength="24"
+                android:inputType="numberPassword"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:tag="0"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_safe_password_line" />
+
+            <ImageView
+                android:id="@id/lib_user_dialog_card_action_safe_password_editor_show"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:scaleType="center"
+                android:src="@drawable/lib_framework_pwd_un_show"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_safe_password_editor"
+                app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_safe_password_editor"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_safe_password_editor" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_safe_password_notify"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginRight="16dp"
+                android:textColor="#E91231"
+                android:textSize="10dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_safe_password_editor"
+                tools:text="密码错误提示，xxx密码错误提示，xxx密码错误提示，xxx密码错误提示，xxx"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_safe_password_forget"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:layout_marginRight="16dp"
+                android:gravity="center_vertical"
+                android:tag="1"
+                android:text="忘记密码？"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_safe_password_editor"
+                app:layout_constraintRight_toRightOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--重新设置密码(老卡-有密码-弱密码/密码过期-双密码输入)-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_reset_password_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="54dp"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_card_action_commit_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_title_card_num_layout">
+
+            <View
+                android:id="@id/lib_user_dialog_card_action_reset_password_line"
+                android:layout_width="4dp"
+                android:layout_height="15dp"
+                android:layout_marginLeft="16dp"
+                android:background="#046626"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_reset_password_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:text="设置新密码"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_reset_password_line"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_reset_password_line"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_reset_password_line" />
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_input_title"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginLeft="16dp"-->
+<!--                android:layout_marginTop="16dp"-->
+<!--                android:text="请输入密码："-->
+<!--                android:textColor="#333333"-->
+<!--                android:textSize="12dp"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_line" />-->
+
+<!--            <EditText-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_editor"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:layout_marginLeft="16dp"-->
+<!--                android:layout_marginTop="9dp"-->
+<!--                android:layout_marginRight="16dp"-->
+<!--                android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"-->
+<!--                android:hint="请输入6-24位数字"-->
+<!--                android:inputType="numberPassword"-->
+<!--                android:maxLength="24"-->
+<!--                android:paddingLeft="12dp"-->
+<!--                android:paddingRight="12dp"-->
+<!--                android:tag="0"-->
+<!--                android:textColor="#000000"-->
+<!--                android:textColorHint="#999999"-->
+<!--                android:textSize="12dp"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_input_title" />-->
+
+<!--            <ImageView-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_editor_show"-->
+<!--                android:layout_width="40dp"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:scaleType="center"-->
+<!--                android:src="@drawable/lib_framework_pwd_un_show"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_reset_password_editor"-->
+<!--                app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_reset_password_editor"-->
+<!--                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_reset_password_editor" />-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_notify"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="6dp"-->
+<!--                android:textColor="#E91231"-->
+<!--                android:textSize="@dimen/lib_framework_dimen_10"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_reset_password_editor"-->
+<!--                app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_reset_password_editor"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_editor"-->
+<!--                tools:text="密码错误提示，xxx"-->
+<!--                tools:visibility="visible" />-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_check_title"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginLeft="16dp"-->
+<!--                android:layout_marginTop="16dp"-->
+<!--                android:text="再次确认密码："-->
+<!--                android:textColor="#333333"-->
+<!--                android:textSize="12dp"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_notify" />-->
+
+<!--            <EditText-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_check_editor"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:layout_marginLeft="16dp"-->
+<!--                android:layout_marginTop="9dp"-->
+<!--                android:layout_marginRight="16dp"-->
+<!--                android:background="@drawable/lib_user_shape_transparent_frame_gray_radius_4"-->
+<!--                android:inputType="numberPassword"-->
+<!--                android:maxLength="24"-->
+<!--                android:paddingLeft="12dp"-->
+<!--                android:paddingRight="12dp"-->
+<!--                android:tag="0"-->
+<!--                android:textColor="#000000"-->
+<!--                android:textColorHint="#999999"-->
+<!--                android:textSize="12dp"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_check_title" />-->
+
+<!--            <ImageView-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_check_editor_show"-->
+<!--                android:layout_width="40dp"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:scaleType="center"-->
+<!--                android:src="@drawable/lib_framework_pwd_un_show"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_card_action_reset_password_check_editor"-->
+<!--                app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_reset_password_check_editor"-->
+<!--                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_card_action_reset_password_check_editor" />-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_user_dialog_card_action_reset_password_check_notify"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="6dp"-->
+<!--                android:textColor="#E91231"-->
+<!--                android:textSize="@dimen/lib_framework_dimen_10"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_card_action_reset_password_check_editor"-->
+<!--                app:layout_constraintRight_toRightOf="@id/lib_user_dialog_card_action_reset_password_check_editor"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_check_editor"-->
+<!--                tools:text="两次密码不一致"-->
+<!--                tools:visibility="visible" />-->
+
+
+            <com.sisyphe.framework.widget.VerifySetPasswordView
+                android:id="@id/lib_user_dialog_card_action_reset_password_bad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:password_softKeyboardAutoShow="false"
+                app:password_softKeyboardAutoClose="false"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_action_reset_password_title" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <!--底部按钮-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_action_commit_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F0F0F0"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="45dp"
+                android:background="#F0F0F0"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_commit_cancel"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:gravity="center"
+                android:text="取消"
+                android:textColor="#999999"
+                android:textSize="14dp"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_card_action_commit_confirm"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_action_commit_confirm"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:background="@drawable/lib_user_shape_dialog_right_bottom_radius_12_gray"
+                android:enabled="false"
+                android:gravity="center"
+                android:text="下一步"
+                android:textColor="#999999"
+                android:textSize="14dp"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_action_commit_cancel"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

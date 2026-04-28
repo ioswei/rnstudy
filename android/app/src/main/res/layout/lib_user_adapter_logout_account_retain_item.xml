@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_adapter_logout_account_retain_item_normal_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_user_shape_radius_eight_white"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_retain_item_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14dp"
+            android:textColor="#046626"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_adapter_logout_account_retain_item_more"
+            tools:text="西西弗会员身份" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_retain_item_more"
+            android:layout_width="65dp"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textColor="#DFA450"
+            android:gravity="right"
+            android:drawableRight="@drawable/lib_user_ic_green_right_arrow"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_logout_account_retain_item_title"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_logout_account_retain_item_title"
+            tools:text="去兑换" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_retain_item_desc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="12dp"
+            android:textColor="#7A7A7A"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_logout_account_retain_item_title"
+            app:layout_constraintLeft_toRightOf="parent"
+            tools:text="1. 每周三、生日当天，门店购买图书、文创享八折；\n 2. 每日自制饮品享9折；\n 3. 指定华夫饼每日享8折" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_user_adapter_logout_account_retain_item_notify_model"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="#7A7A7A"
+        android:lineSpacingExtra="1dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

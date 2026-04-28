@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/lib_framework_dimen_30">
+
+    <TextView
+        android:id="@id/lib_user_privacy_setting_recommend_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/lib_framework_dimen_16"
+        android:text="推荐管理"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_privacy_setting_recommend_view"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_recommend_title">
+
+        <TextView
+            android:id="@id/lib_user_privacy_setting_recommend_view_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginBottom="2dp"
+            android:text="个性化内容推荐"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_privacy_setting_recommend_view_description"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <TextView
+            android:id="@id/lib_user_privacy_setting_recommend_view_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="开启后将为您展示个性化推荐内容和服务"
+            android:textColor="#7A7A7A"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_privacy_setting_recommend_view_name"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_recommend_view_name" />
+
+        <ImageView
+            android:id="@id/lib_user_privacy_setting_recommend_view_check_box"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="16dp"
+            android:enabled="false"
+            android:src="@drawable/lib_user_ic_checkbox_white_gray_close"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/lib_framework_dimen_16"
+        android:text="系统权限设置"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_recommend_view" />
+
+    <View
+        android:id="@+id/lib_user_privacy_setting_location"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_12"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_title" />
+
+    <View
+        android:id="@+id/lib_user_privacy_setting_notify"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_location" />
+
+    <View
+        android:id="@+id/lib_user_privacy_setting_camera"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_notify" />
+
+    <View
+        android:id="@+id/lib_user_privacy_setting_mic"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_camera" />
+
+    <View
+        android:id="@+id/lib_user_privacy_setting_gallery"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_mic" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_location" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_notify" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_camera" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_mic" />
+
+    <TextView
+        android:id="@+id/view1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:text="允许西西弗访问位置信息权限"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toTopOf="@id/view11"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_privacy_setting_location"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_location"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/view11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用于为您推荐附近的西西弗书店、文化活动"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_location"
+        app:layout_constraintLeft_toLeftOf="@id/view1"
+        app:layout_constraintTop_toBottomOf="@id/view1" />
+
+    <ImageView
+        android:id="@+id/view111"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:src="@drawable/lib_user_activity_address_ic_more_gray"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_location"
+        app:layout_constraintRight_toRightOf="@id/lib_user_privacy_setting_location"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_location" />
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_location_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:text="去设置"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_location"
+        app:layout_constraintRight_toLeftOf="@id/view111"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_location" />
+
+    <TextView
+        android:id="@+id/view2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:text="允许西西弗访问消息通知权限"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toTopOf="@id/view22"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_privacy_setting_notify"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_notify"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/view22"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用于通知您重要消息、推荐优质内容"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_notify"
+        app:layout_constraintLeft_toLeftOf="@id/view2"
+        app:layout_constraintTop_toBottomOf="@id/view2" />
+
+    <ImageView
+        android:id="@+id/view222"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:src="@drawable/lib_user_activity_address_ic_more_gray"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_notify"
+        app:layout_constraintRight_toRightOf="@id/lib_user_privacy_setting_notify"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_notify" />
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_notify_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:text="去设置"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_notify"
+        app:layout_constraintRight_toLeftOf="@id/view222"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_notify" />
+
+    <TextView
+        android:id="@+id/view3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:text="允许西西弗访问系统相机权限"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toTopOf="@id/view33"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_privacy_setting_camera"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_camera"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/view33"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用于拍照来修改头像与个人背景图、客服反馈"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_camera"
+        app:layout_constraintLeft_toLeftOf="@id/view3"
+        app:layout_constraintTop_toBottomOf="@id/view3" />
+
+    <ImageView
+        android:id="@+id/view333"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:src="@drawable/lib_user_activity_address_ic_more_gray"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_camera"
+        app:layout_constraintRight_toRightOf="@id/lib_user_privacy_setting_camera"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_camera" />
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_camera_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:text="去设置"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_camera"
+        app:layout_constraintRight_toLeftOf="@id/view333"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_camera" />
+
+    <TextView
+        android:id="@+id/view4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:text="允许西西弗访问麦克风权限"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toTopOf="@id/view44"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_privacy_setting_mic"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_mic"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/view44"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用于使用客服功能时，拍摄视频时的声音录入"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_mic"
+        app:layout_constraintLeft_toLeftOf="@id/view4"
+        app:layout_constraintTop_toBottomOf="@id/view4" />
+
+    <ImageView
+        android:id="@+id/view444"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:src="@drawable/lib_user_activity_address_ic_more_gray"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_mic"
+        app:layout_constraintRight_toRightOf="@id/lib_user_privacy_setting_mic"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_mic" />
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_mic_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:text="去设置"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_mic"
+        app:layout_constraintRight_toLeftOf="@id/view444"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_mic" />
+
+    <TextView
+        android:id="@+id/view5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:text="允许西西弗访问系统相册权限"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toTopOf="@id/view55"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_privacy_setting_gallery"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_gallery"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/view55"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用于修改头像与背景图、保存图片、客服反馈"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_gallery"
+        app:layout_constraintLeft_toLeftOf="@id/view5"
+        app:layout_constraintTop_toBottomOf="@id/view5" />
+
+    <ImageView
+        android:id="@+id/view555"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:src="@drawable/lib_user_activity_address_ic_more_gray"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_gallery"
+        app:layout_constraintRight_toRightOf="@id/lib_user_privacy_setting_gallery"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_gallery" />
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_gallery_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:text="去设置"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_gallery"
+        app:layout_constraintRight_toLeftOf="@id/view555"
+        app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_gallery" />
+
+    <TextView
+        android:id="@id/lib_user_privacy_setting_personal_info_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/lib_framework_dimen_16"
+        android:text="个人信息"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_gallery"
+        tools:visibility="visible" />
+
+    <FrameLayout
+        android:id="@id/lib_user_privacy_setting_personal_info_bg"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_personal_info_title"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@id/lib_user_privacy_setting_personal_info_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:gravity="center_vertical"
+            android:text="个人信息查询"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|right"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:src="@drawable/lib_user_activity_address_ic_more_gray"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_privacy_setting_gallery"
+            app:layout_constraintRight_toRightOf="@id/lib_user_privacy_setting_gallery"
+            app:layout_constraintTop_toTopOf="@id/lib_user_privacy_setting_gallery" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/lib_user_privacy_setting_footer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="了解详细信息，可点击"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_privacy_setting_personal_info_bg" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

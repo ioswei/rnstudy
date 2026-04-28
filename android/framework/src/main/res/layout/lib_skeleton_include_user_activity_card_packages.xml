@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_head_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF5F5F5"
+        app:heightWeight="240"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375" />
+
+    <ImageView
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_skeleton_user_activity_card_top_money_bg"
+        app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_head_layout"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_head_money_item1"
+        android:layout_width="170dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="19dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+        app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg"
+        app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg"
+        app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg" />
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_head_money_item2"
+        android:layout_width="213dp"
+        android:layout_height="12dp"
+        android:layout_marginTop="9dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_item1"
+        app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg"
+        app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg" />
+
+    <View
+        android:layout_width="151dp"
+        android:layout_height="12dp"
+        android:layout_marginTop="3dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_2"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_item2"
+        app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg"
+        app:layout_constraintRight_toRightOf="@id/lib_skeleton_include_user_activity_card_packages_head_money_bg" />
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-20dp"
+        android:background="@drawable/lib_skeleton_user_shape_white_card_packages_float_radius"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_head_layout" />
+
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_btn1"
+        android:layout_width="72dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginLeft="63dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_head_layout" />
+
+    <View
+        android:layout_width="72dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginRight="63dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_head_layout" />
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_line1"
+        android:layout_width="171dp"
+        android:layout_height="2dp"
+        android:layout_marginLeft="16dp"
+        android:background="@color/lib_framework_skeleton_gray"
+        android:layout_marginTop="9dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_btn1" />
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_skeleton_shape_white_gray_8"
+        android:layout_marginTop="13dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_line1" />
+
+    <View
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_tag1"
+        android:layout_width="72dp"
+        android:layout_height="14dp"
+        android:layout_marginLeft="19dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1"
+        app:layout_constraintLeft_toLeftOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1"
+        app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1" />
+
+    <View
+        android:layout_width="72dp"
+        android:layout_height="18dp"
+        android:layout_marginLeft="7dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:layout_constraintTop_toTopOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_tag1"
+        app:layout_constraintBottom_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1" />
+
+    <ImageView
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld1"
+        android:layout_width="match_parent"
+        android:layout_height="217dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="13dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_skeleton_card_pld"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_bg1" />
+
+
+    <ImageView
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld2"
+        android:layout_width="match_parent"
+        android:layout_height="217dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="13dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_skeleton_card_pld"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld1" />
+
+
+    <ImageView
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld3"
+        android:layout_width="match_parent"
+        android:layout_height="217dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="13dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_skeleton_card_pld"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld2" />
+
+
+    <ImageView
+        android:id="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld4"
+        android:layout_width="match_parent"
+        android:layout_height="217dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="13dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_skeleton_card_pld"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_include_user_activity_card_packages_skeleton_item_pld3" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

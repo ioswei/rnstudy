@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:background="@drawable/lib_framework_shape_white_corner12"
+        android:paddingBottom="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_title_bg"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@mipmap/lib_user_card_family_get_notify_top_bg"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="温馨提示"
+            android:textColor="#333333"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_desc1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="16dp"
+            android:text="注销操作完成后，该亲情卡将无法再使用，且无法恢复，请谨慎操作；"
+            android:textColor="#7A7A7A"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_notify_dialog_title_bg" />
+
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_desc2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:text="注销操作有次数限制，每张阅读卡每年可注销 3 次亲情卡；"
+            android:textColor="#7A7A7A"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_notify_dialog_desc1" />
+
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_desc3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:text="确定要注销这张亲情卡吗？"
+            android:textColor="#7A7A7A"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_notify_dialog_desc2" />
+
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="8dp"
+            android:background="@drawable/lib_framework_shape_green_stroke_corners_4"
+            android:gravity="center"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            android:text="取消"
+            android:textColor="#046626"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_layout_family_card_logoff_notify_dialog_ok"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_notify_dialog_desc3" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_notify_dialog_ok"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_framework_shape_green_corners_4"
+            android:gravity="center"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            android:text="继续注销"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_layout_family_card_logoff_notify_dialog_cancel"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_notify_dialog_desc3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

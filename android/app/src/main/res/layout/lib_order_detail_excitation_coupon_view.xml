@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_order_detail_excitation_coupon_view_image_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_8"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:src="@drawable/lib_framework_pld_excitation_coupon"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_order_detail_excitation_coupon_view_num"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+        android:gravity="right|top"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_excitation_coupon_view_display_name"
+        tools:text="x2" />
+
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_detail_excitation_coupon_view_display_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_6"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:layout_marginEnd="16dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_detail_excitation_coupon_view_image_view"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_detail_excitation_coupon_view_num"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_excitation_coupon_view_image_view"
+        app:typeFace="BOLD"
+        tools:text="这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

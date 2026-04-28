@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="ResourceName">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_comments_cl_item_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:padding="@dimen/lib_framework_dimen_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.UserHeadView
+            android:id="@+id/lib_comments_iv_head"
+            android:layout_width="@dimen/lib_framework_dimen_36"
+            android:layout_height="@dimen/lib_framework_dimen_36"
+            android:scaleType="fitCenter"
+            android:src="@drawable/lib_framework_man"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_border_color="#FFE4E4E4"
+            app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+            app:riv_corner_radius="@dimen/lib_framework_dimen_18" />
+
+        <TextView
+            android:id="@+id/lib_comments_tv_username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_12"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="#7A7A7A"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_comments_iv_head"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_head"
+            app:layout_constraintRight_toLeftOf="@+id/lib_comments_icon"
+            app:layout_constraintTop_toTopOf="@+id/lib_comments_iv_head"
+            tools:text="张笑天是小甜甜" />
+
+        <com.sisyphe.framework.view.UserIdentityView
+            android:id="@+id/lib_comments_icon"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="@dimen/lib_framework_font_12"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_comments_tv_username"
+            app:layout_constraintLeft_toRightOf="@id/lib_comments_tv_username"
+            app:layout_constraintRight_toLeftOf="@id/lib_comments_adapter_cancel_label"
+            app:layout_constraintTop_toTopOf="@id/lib_comments_tv_username"
+            tools:background="@android:color/holo_green_dark"
+            tools:visibility="visible" />
+
+        <include
+            android:id="@id/lib_comments_adapter_cancel_label"
+            layout="@layout/lib_framework_include_user_cancel_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_comments_tv_username"
+            app:layout_constraintLeft_toRightOf="@+id/lib_comments_icon"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_comments_tv_username"
+            tools:visibility="visible" />
+
+        <com.sisyphe.comments.view.CommentTextView
+            android:id="@id/lib_comments_tv_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_comments_tv_username"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_comments_tv_username"
+            tools:text="我觉得这篇文章写的蛮好的，简直就是写出了我的心声，喜欢。" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_comments_cl_item_comment_object"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_comments_tv_username"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_comments_tv_content">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/lib_comments_cl_subject_all"
+                android:layout_width="@dimen/lib_framework_dimen_0"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/lib_comments_cl_subject"
+                    android:layout_width="@dimen/lib_framework_dimen_0"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/lib_comments_shape_comment_subject"
+                    android:padding="@dimen/lib_framework_dimen_4"
+                    android:visibility="visible"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.sisyphe.framework.widget.SuperImageView
+                        android:id="@+id/lib_comments_iv_subject_cover"
+                        android:layout_width="@dimen/lib_framework_dimen_28"
+                        android:layout_height="@dimen/lib_framework_dimen_42"
+                        android:background="#E9E9E9"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/lib_comments_ic_subject_cover_calendar"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:super_radius="2dp"
+                        app:super_stroke_color="#FFCBCBCB"
+                        app:super_stroke_width="@dimen/lib_framework_dividing_line_height" />
+
+                    <TextView
+                        android:id="@+id/tv_comments_tv_subject_time"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="@dimen/lib_framework_dimen_0"
+                        android:background="@drawable/lib_comments_shape_transparent_radius_2"
+                        android:gravity="center"
+                        android:textColor="#FFFFFF"
+                        android:textSize="@dimen/lib_framework_dimen_16"
+                        app:layout_constraintBottom_toBottomOf="@+id/lib_comments_iv_subject_cover"
+                        app:layout_constraintLeft_toLeftOf="@+id/lib_comments_iv_subject_cover"
+                        app:layout_constraintRight_toRightOf="@+id/lib_comments_iv_subject_cover"
+                        app:layout_constraintTop_toTopOf="@+id/lib_comments_iv_subject_cover"
+                        tools:text="27" />
+
+                    <ImageView
+                        android:id="@+id/lib_comments_iv_subject_cover_shadow"
+                        android:layout_width="@dimen/lib_framework_dimen_8"
+                        android:layout_height="@dimen/lib_framework_dimen_42"
+                        android:layout_marginLeft="-2dp"
+                        android:src="@drawable/lib_comments_ic_subject_cover_shadow"
+                        app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_subject_cover"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/lib_comments_tv_subject_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:ellipsize="end"
+                        android:singleLine="true"
+                        android:textColor="#999999"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintBottom_toTopOf="@+id/lib_comments_tv_subject_type"
+                        app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_subject_cover_shadow"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/lib_comments_iv_subject_cover"
+                        app:layout_constraintVertical_chainStyle="packed"
+                        tools:text="风景都是一样的，因为风景中最要紧的距离" />
+
+                    <TextView
+                        android:id="@+id/lib_comments_tv_subject_type"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                        android:background="@drawable/lib_comments_shape_comment_subject_type_one"
+                        android:paddingLeft="@dimen/lib_framework_dimen_8"
+                        android:paddingRight="@dimen/lib_framework_dimen_8"
+                        android:paddingBottom="1dp"
+                        android:textSize="@dimen/lib_framework_dimen_10"
+                        app:layout_constraintBottom_toBottomOf="@+id/lib_comments_iv_subject_cover"
+                        app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_subject_cover_shadow"
+                        app:layout_constraintTop_toBottomOf="@+id/lib_comments_tv_subject_content"
+                        tools:text="阅历" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <com.sisyphe.framework.view.CommentVideoView
+                    android:id="@+id/lib_comments_cl_subject_video"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/lib_comments_cl_subject" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/lib_comments_cl_no_subject"
+                    android:layout_width="@dimen/lib_framework_dimen_0"
+                    android:layout_height="@dimen/lib_framework_dimen_50"
+                    android:background="@drawable/lib_comments_shape_comment_subject"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_comments_cl_subject_video"
+                    tools:visibility="visible">
+
+                    <ImageView
+                        android:id="@+id/lib_comments_iv_no_subject_cover"
+                        android:layout_width="@dimen/lib_framework_dimen_28"
+                        android:layout_height="@dimen/lib_framework_dimen_42"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/lib_framework_ic_default_one"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <View
+                        android:layout_width="@dimen/lib_framework_dividing_line_height"
+                        android:layout_height="0dp"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+                        android:background="#CBCBCB"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_no_subject_cover"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/lib_comments_tv_no_subject_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:gravity="center"
+                        android:singleLine="true"
+                        android:text="— 该内容已被删除 —"
+                        android:textColor="#999999"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_no_subject_cover"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintVertical_chainStyle="packed" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/lib_comments_cl_no_subject2"
+                    android:layout_width="@dimen/lib_framework_dimen_0"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/lib_comments_shape_comment_subject"
+                    android:padding="@dimen/lib_framework_dimen_4"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_comments_cl_no_subject"
+                    tools:visibility="visible">
+
+                    <com.sisyphe.framework.widget.SuperImageView
+                        android:id="@+id/lib_comments_iv_subject_cover1"
+                        android:layout_width="105dp"
+                        android:layout_height="wrap_content"
+                        android:background="#E9E9E9"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/lib_comments_video_comment_pld"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:super_radius="2dp"
+                        app:super_ratio="0.5619" />
+
+                    <TextView
+                        android:id="@id/lib_comments_tv_no_subject_content2"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:gravity="center"
+                        android:singleLine="true"
+                        android:text="— 该内容已被删除 —"
+                        android:textColor="#999999"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toRightOf="@+id/lib_comments_iv_subject_cover1"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintVertical_chainStyle="packed" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <com.sobot.chat.widget.EllipsizeTextView
+                android:id="@id/lib_comments_cl_item_comment_by"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:background="@drawable/lib_comments_shape_gray_radius_4"
+                android:ellipsize="end"
+                android:lineSpacingExtra="@dimen/lib_framework_dimen_4"
+                android:maxLines="5"
+                android:padding="@dimen/lib_framework_font_12"
+                android:textColor="#999999"
+                android:textSize="@dimen/lib_framework_font_12"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_comments_cl_subject_all"
+                tools:text="                     ：这是我的梦想，你的梦想是什么？这是我的梦想，你的梦想是什么？"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/lib_comments_tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_font_13"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_12"
+            app:layout_constraintLeft_toLeftOf="@+id/lib_comments_tv_username"
+            app:layout_constraintTop_toBottomOf="@+id/lib_comments_cl_item_comment_object"
+            tools:text="2019-5-14" />
+
+        <TextView
+            android:id="@+id/lib_comments_tv_address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_12"
+            app:layout_constraintLeft_toRightOf="@+id/lib_comments_tv_time"
+            app:layout_constraintTop_toTopOf="@+id/lib_comments_tv_time"
+            tools:text="来自重庆" />
+
+        <com.sisyphe.framework.view.ThumpUpCommentCollectMoreView
+            android:id="@+id/lib_comments_cl_item_comment_operate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/lib_comments_tv_time" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_comments_v_divide"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dividing_line_height"
+        android:background="#E0E0E0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_comments_cl_item_content" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

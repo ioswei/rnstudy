@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>buildTime</key>
+	<string>2025.06.09 17:18</string>
+	<key>gitBranch</key>
+	<string>release/2.12.1</string>
+	<key>gitCommit</key>
+	<string>256b3cae6</string>
+	<key>gitLog</key>
+	<string>feat[2.12.0](app):[T-2025-4397] 修改2.12.1对应版本号 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 删除废弃的引用 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 自动进入逻辑优化 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 代码优化 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 修复逛店自动进入问题 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 增加混淆配置 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 增加混淆配置 - zhangtongju
+feat[2.12.0](app):[T-2025-4397] 增加混淆配置 - zhangtongju
+feat[2.12.0](app):[T-2025-4650] 处理点击底导逛店，数据未返回时，用户又点击切入其他页面，逛店数据返回，会显示逛店 - yuhuan
+feat[2.12.0](app):[T-2025-4650] 根据UI调整全局Tabbar高度 - yuhuan</string>
+	<key>gitStatus</key>
+	<string></string>
+	<key>macName</key>
+	<string>张传海的Mac mini</string>
+	<key>macOS</key>
+	<string>14.5</string>
+	<key>xcode</key>
+	<string>Xcode 16.2</string>
+</dict>
+</plist>

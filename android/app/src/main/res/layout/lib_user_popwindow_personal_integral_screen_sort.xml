@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="23dp"
+        android:paddingBottom="23dp"
+        android:paddingStart="30dp"
+        android:layout_marginStart="-10dp"
+        android:paddingEnd="20dp"
+        android:background="@mipmap/lib_user_integral_product_screen_sort"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RadioGroup
+            android:id="@id/lib_user_popwindow_personal_integral_screen_sort_radiogroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <RadioButton
+                android:id="@id/lib_user_popwindow_personal_integral_screen_sort_radio1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:drawablePadding="6dp"
+                android:textSize="14sp"
+                android:textFontWeight="400"
+                android:text="默认排序"
+                android:textColor="@drawable/lib_user_integral_product_screen_sort_check_color_selector"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck" />
+
+            <RadioButton
+                android:id="@id/lib_user_popwindow_personal_integral_screen_sort_radio2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:button="@null"
+                android:textSize="14sp"
+                android:textFontWeight="400"
+                android:drawablePadding="6dp"
+                android:text="所需积分从低到高"
+                android:textColor="@drawable/lib_user_integral_product_screen_sort_check_color_selector"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck" />
+
+            <RadioButton
+                android:id="@id/lib_user_popwindow_personal_integral_screen_sort_radio3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:button="@null"
+                android:textSize="14sp"
+                android:textFontWeight="400"
+                android:drawablePadding="6dp"
+                android:text="所需积分从高到低"
+                android:textColor="@drawable/lib_user_integral_product_screen_sort_check_color_selector"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck" />
+
+            <!--1.7.5版本不显示改选项（该筛选选项隐藏）-->
+            <RadioButton
+                android:id="@id/lib_user_popwindow_personal_integral_screen_sort_radio4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:button="@null"
+                android:drawablePadding="6dp"
+                android:text="有货优先"
+                android:textColor="@drawable/lib_user_integral_product_screen_sort_check_color_selector"
+                android:visibility="gone"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck" />
+
+        </RadioGroup>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

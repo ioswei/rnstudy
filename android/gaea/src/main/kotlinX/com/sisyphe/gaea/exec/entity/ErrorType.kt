@@ -1,0 +1,55 @@
+package com.sisyphe.gaea.exec.entity
+
+enum class ErrorType(val code: Int, val errorMessage: String) {
+
+    OK(200, "请求成功"),
+    AUTHORIZATION_INVALID(401, "登录状态失效"),
+    FLOW_CONTROL(429, "系统繁忙，请稍后再试"),
+    PARAMS_MISS(403, "请求参数不正确"),
+    NOT_FOUNT(404, "请求接口不存在"),
+    NETWORK_ERROR(500, "网络异常，请检查网络"),
+    NETWORK_UNREACHABLE(503, "网络不可用，请检查网络"),
+    NO_PERMISSION(200019, "无权限"),
+    BE_IN_BLACKLIST(200005, "由于对方的权限设置，暂时不能向TA发送私信"),
+    IN_BLACKLIST(200020, "你已将对方加入黑名单，不能收发对方私信"),
+    ACTIVITY_INVALID(200026, "活动失效"),
+    ORDER_WARN(200027, "请稍后查看"),
+
+    LOGIN_EXPIRE(-993, "登录失效"),
+    NULL_RESPONSE(-994, "返回数据为空"),
+    SOCKET_TIMEOUT(504, "请求超时，请重新尝试"),
+
+    CULTURAL_LOST(200012, "活动信息不存在（删除）"),
+    CULTURAL_OVER(400101, "活动已经结束"),
+    CULTURAL_VERIFY(400102, "报名信息已核销"),
+    CULTURAL_CANCEL_RELEASE(400103, "活动已经下架"),
+
+    UNKNOWN_HOST(-998, "网络不可用，请稍后再试"),
+    IO_ERROR(-999, "网络不可用，请稍后再试"),
+    OTHER(-1000, "网络不可用，请稍后再试"),
+
+    PRESALE_FINISH(200102, "网络不可用，请稍后再试"),
+    PRESALE_OUT_STOCK(200103, "网络不可用，请稍后再试"),
+    PRESALE_OUT_LIMIT(200104, "网络不可用，请稍后再试"),
+    PRESALE_REMIND_ERROR(200105, "网络不可用，请稍后再试"),
+    PRESALE_BUY_ERROR(200106, "预售活动未开始"),
+    VALUE_PASSWORD_ERROR(600001, "24小时内密码错误5次，该卡已被锁定，请前往线下门店进行解锁"),
+    GOODS_ACTIVITY_INVALID(60004, "活动已失效"),
+    PRODUCT_GROUP_INVALID(200003, "页面找不到，商品列表已失效"),
+    UN_DELIVER_APPLY_REFUND(200031, "当前订单包含赠品，暂不可取消！若需退款，请收到货后与赠品一起寄回"),
+    EXCHANGE_CODE_ERROR(70003, "兑换码校验连续错误5次，今日无法再进行兑换，请明天再试"),
+    INTEGRAL_LUCKY_DRAW(10004, "再抽一次的消耗令牌(againToken)"),
+    BOOK_COMMENT_EXTRACT_BOOK_DELETE(100016, "没有找到书本资源或已书本下架"),
+    BOOK_COMMENT_EXTRACT_DELETE(100018, "资源已被删除"),
+    BOOK_COMMENT_EXTRACT_SHIELD(100019, "资源已被屏蔽"),
+
+    MORE_THAN_REPLACEMENT_COUNT(200033, "换购超数量"),
+    REPLACEMENT_NOT_USE(200034, "换购商品不可用"),
+    REPLACEMENT_CANT_USE(200035, "换购活动已失效"),
+    REPLACEMENT_GOOD_MORE_COUNT(200036, "换购商品超过限购数量"),
+    APPLY_CURRENT_LIMITING(10008, "应用限流"),
+    OPERATION_FAILED(10005, "操作失败"),
+    UPDATE_INTERCEPTOR(111591, "请检查更新"),
+    EASTER_EGG_REPEAT(100030, "您已经领取过该福利了，请勿重复领取!"),
+    EASTER_EGG_EMPTY(100031, "福利已经被领完了，下次早点来吧!"),
+}

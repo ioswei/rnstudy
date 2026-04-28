@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_apply_after_sale_information_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_order_activity_apply_after_sale_information_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_order_ic_nav_back_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_apply_after_sale_information_title"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:text="填写售后信息"
+            android:textColor="@android:color/black"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_activity_apply_after_sale_confirm_bg"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_order_activity_apply_after_sale_information_action_bar">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_apply_after_sale_product_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:background="@color/lib_framework_white"
+                android:paddingBottom="@dimen/lib_framework_dimen_12"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_16"
+                    android:text="商品"
+                    android:textColor="@color/lib_framework_black"
+                    android:textSize="@dimen/lib_framework_font_14"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!--正常商品-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_order_activity_apply_after_sale_product_container_normal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/text_view">
+
+                    <!--单个退款-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_order_activity_apply_after_sale_product_container_single"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/lib_framework_white"
+                        android:paddingBottom="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:visibility="visible">
+
+                        <com.sisyphe.order.activity.view.OrderDetailGoodsView
+                            android:id="@+id/lib_order_activity_apply_after_sale_product_goods"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <!--                    <com.sisyphe.order.activity.view.AfterSaleGiftView-->
+                        <!--                        android:id="@+id/lib_order_activity_apply_after_sale_activity_goods"-->
+                        <!--                        android:layout_width="match_parent"-->
+                        <!--                        android:layout_height="wrap_content"-->
+                        <!--                        android:layout_marginTop="@dimen/lib_framework_dimen_7"-->
+                        <!--                        android:orientation="vertical"-->
+                        <!--                        app:layout_constraintLeft_toLeftOf="parent"-->
+                        <!--                        app:layout_constraintRight_toRightOf="parent"-->
+                        <!--                        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_num" />-->
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="8dp"
+                            android:text="申请数量"
+                            android:textColor="#7A7A7A"
+                            android:textSize="@dimen/lib_framework_dimen_12"
+                            app:layout_constraintBottom_toBottomOf="@+id/lib_order_activity_apply_after_sale_product_counter"
+                            app:layout_constraintEnd_toStartOf="@+id/lib_order_activity_apply_after_sale_product_counter"
+                            app:layout_constraintTop_toTopOf="@+id/lib_order_activity_apply_after_sale_product_counter" />
+
+                        <com.sisyphe.framework.view.CounterView
+                            android:id="@+id/lib_order_activity_apply_after_sale_product_counter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                            android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_product_goods"
+                            app:layout_constraintEnd_toEndOf="parent" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_order_activity_apply_after_sale_num"
+                            android:layout_width="match_parent"
+                            android:layout_height="28dp"
+                            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+                            android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+                            android:background="@drawable/lib_order_shape_gray_radius_2"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_product_goods">
+
+                            <TextView
+                                android:id="@+id/lib_order_activity_apply_after_sale_product_amount"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:text="购买数量：6"
+                                android:textColor="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_dimen_12"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/lib_order_activity_apply_after_sale_product_applied"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <View
+                                android:layout_width="0.5dp"
+                                android:layout_height="20dp"
+                                android:background="#E5E5E5"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/lib_order_activity_apply_after_sale_product_amount"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <!--已售后数量 = 已退款数量 + 已退货数量 + 售后中的数量(version:1.10.0)-->
+                            <TextView
+                                android:id="@+id/lib_order_activity_apply_after_sale_product_applied"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:text="已售后数量：2"
+                                android:textColor="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_dimen_12"
+                                app:layout_constraintEnd_toStartOf="@+id/lib_order_activity_apply_after_sale_product_available_refund"
+                                app:layout_constraintStart_toEndOf="@id/lib_order_activity_apply_after_sale_product_amount"
+                                app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_product_amount" />
+
+                            <View
+                                android:layout_width="0.5dp"
+                                android:layout_height="20dp"
+                                android:background="#E5E5E5"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/lib_order_activity_apply_after_sale_product_applied"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <!--可申请数量 = 购买数量 - 已售后数量(version:1.10.0)-->
+                            <TextView
+                                android:id="@+id/lib_order_activity_apply_after_sale_product_available_refund"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:text="可申请数量：2"
+                                android:textColor="#C1C1C1"
+                                android:textSize="@dimen/lib_framework_dimen_12"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/lib_order_activity_apply_after_sale_product_applied"
+                                app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_product_amount" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                    <!--批量退款-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_order_activity_apply_after_sale_product_container_multiple"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                        android:background="@color/lib_framework_white"
+                        android:paddingBottom="@dimen/lib_framework_dimen_12"
+                        android:visibility="gone"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:visibility="visible">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@id/lib_order_activity_apply_after_sale_goods_list"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:background="@drawable/lib_framework_shape_gray_corners_4_five"
+                            app:layout_constraintEnd_toStartOf="@id/lib_order_activity_apply_after_sale_product_container_multiple_count_layout"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <View
+                            android:layout_width="21dp"
+                            android:layout_height="0dp"
+                            android:background="@drawable/lib_framework_shape_gradient_white_transparent"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_goods_list"
+                            app:layout_constraintEnd_toEndOf="@id/lib_order_activity_apply_after_sale_goods_list"
+                            app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_goods_list" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_order_activity_apply_after_sale_product_container_multiple_count_layout"
+                            android:layout_width="wrap_content"
+                            android:layout_height="0dp"
+                            android:paddingRight="16dp"
+                            android:paddingBottom="20dp"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_goods_list"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_goods_list">
+
+                            <TextView
+                                android:id="@id/lib_order_activity_apply_after_sale_product_container_multiple_count"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="#7A7A7A"
+                                android:textSize="14dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toLeftOf="@id/lib_order_activity_apply_after_sale_product_container_multiple_arrow"
+                                app:layout_constraintTop_toTopOf="parent"
+                                tools:text="共2件" />
+
+                            <ImageView
+                                android:id="@id/lib_order_activity_apply_after_sale_product_container_multiple_arrow"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@drawable/lib_order_ic_right_arrow"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!--赠品-->
+                <com.sisyphe.order.activity.view.AfterSaleGiftView
+                    android:id="@+id/lib_order_activity_apply_after_sale_activity_goods"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/lib_framework_dimen_4"
+                    android:orientation="vertical"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_product_container_normal" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/lib_order_activity_apply_after_sale_refund_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:background="@color/lib_framework_white"
+                android:paddingLeft="@dimen/lib_framework_dimen_16"
+                android:paddingTop="@dimen/lib_framework_dimen_12"
+                android:paddingRight="@dimen/lib_framework_dimen_16"
+                android:paddingBottom="@dimen/lib_framework_dimen_12"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_product_container">
+
+                <TextView
+                    android:id="@+id/text_view1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="*"
+                    android:textColor="#FFE91331"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:text="售后方式"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/text_view1"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@+id/lib_order_apply_after_sale_refund"
+                    android:layout_width="@dimen/lib_framework_dimen_70"
+                    android:layout_height="@dimen/lib_framework_dimen_30"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_8"
+                    android:gravity="center"
+                    android:text="仅退款"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintHorizontal_bias="1"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_apply_after_sale_refund_all"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:st_backgroundColor="@color/lib_framework_transparent"
+                    app:st_backgroundSelectedColor="#00000000"
+                    app:st_radius="@dimen/lib_framework_dimen_4"
+                    app:st_strokeColor="#FFC1C1C1"
+                    app:st_strokeSelectedColor="@color/lib_framework_theme_color"
+                    app:st_strokeWidth="0.6dp"
+                    app:st_textColor="#000000"
+                    app:st_textSelectedColor="@color/lib_framework_theme_color" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@+id/lib_order_apply_after_sale_refund_all"
+                    android:layout_width="@dimen/lib_framework_dimen_70"
+                    android:layout_height="@dimen/lib_framework_dimen_30"
+                    android:layout_marginRight="8dp"
+                    android:gravity="center"
+                    android:text="退货退款"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_apply_after_sale_refund"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_apply_after_sale_exchange"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:st_backgroundColor="@color/lib_framework_transparent"
+                    app:st_backgroundSelectedColor="#00000000"
+                    app:st_radius="@dimen/lib_framework_dimen_4"
+                    app:st_strokeColor="#FFC1C1C1"
+                    app:st_strokeSelectedColor="@color/lib_framework_theme_color"
+                    app:st_strokeWidth="0.6dp"
+                    app:st_textColor="#000000"
+                    app:st_textSelectedColor="@color/lib_framework_theme_color" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@+id/lib_order_apply_after_sale_exchange"
+                    android:layout_width="@dimen/lib_framework_dimen_70"
+                    android:layout_height="@dimen/lib_framework_dimen_30"
+                    android:gravity="center"
+                    android:text="换货"
+                    android:textSize="14dp"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_apply_after_sale_refund_all"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:st_backgroundColor="@color/lib_framework_transparent"
+                    app:st_backgroundSelectedColor="#00000000"
+                    app:st_radius="@dimen/lib_framework_dimen_4"
+                    app:st_strokeColor="#FFC1C1C1"
+                    app:st_strokeSelectedColor="@color/lib_framework_theme_color"
+                    app:st_strokeWidth="0.6dp"
+                    app:st_textColor="#000000"
+                    app:st_textSelectedColor="@color/lib_framework_theme_color"
+                    tools:visibility="visible" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_apply_after_sale_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:paddingLeft="@dimen/lib_framework_font_16"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_refund_type"
+                tools:visibility="visible">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="#F0F0F0"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_state_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="*"
+                    android:textColor="#FFE91331"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_state_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:paddingTop="@dimen/lib_framework_font_16"
+                    android:paddingBottom="@dimen/lib_framework_font_16"
+                    android:text="货物状态"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_activity_apply_after_sale_state_label"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_state_case"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0dp"
+                    android:layout_marginRight="16dp"
+                    android:drawableRight="@mipmap/lib_framework_ic_more_gray"
+                    android:drawablePadding="@dimen/lib_framework_dimen_4"
+                    android:gravity="center_vertical|right"
+                    android:hint="请选择"
+                    android:textColor="#999999"
+                    android:textColorHint="#C1C1C1"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/lib_order_activity_apply_after_sale_information_refund"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:background="@android:color/white"
+                android:paddingLeft="@dimen/lib_framework_dimen_16"
+                android:paddingTop="@dimen/lib_framework_dimen_20"
+                android:paddingRight="@dimen/lib_framework_dimen_16"
+                android:paddingBottom="@dimen/lib_framework_dimen_20"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_state">
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="预计退款金额"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_money_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="￥"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_money_number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_information_refund_title"
+                    app:typeFace="BOLD"
+                    tools:text="29.00" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--退款金额-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_apply_after_sale_information_refund_edit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:background="@android:color/white"
+                android:paddingLeft="@dimen/lib_framework_dimen_16"
+                android:paddingTop="10dp"
+                android:paddingRight="@dimen/lib_framework_dimen_16"
+                android:paddingBottom="10dp"
+                android:visibility="gone"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund"
+                tools:visibility="visible">
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_state_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="*"
+                    android:textColor="#FFE91331"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_title_edit"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_information_refund_title_edit" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_title_edit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="申请退款金额"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_activity_apply_after_sale_information_refund_state_label"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_money_symbol_edit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="￥"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit"
+                    app:typeFace="BOLD" />
+
+                <ImageView
+                    android:id="@id/lib_order_activity_apply_after_sale_edit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_order_ic_edit"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit" />
+
+                <EditText
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="#00FFFFFF"
+                    android:inputType="numberDecimal"
+                    android:minWidth="40dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="19dp"
+                    android:textColor="@color/lib_framework_price_color"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toTopOf="@id/lib_order_activity_apply_after_sale_all_money"
+                    app:layout_constraintEnd_toEndOf="@id/lib_order_activity_apply_after_sale_edit"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD"
+                    tools:text="29.00" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_all_money"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="#C1C1C1"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_money_number_edit"
+                    tools:text="请填写与客服协商一致的金额（本次最高可退5000元）" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_activity_apply_after_sale_reason"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@android:color/white"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_edit"
+                app:layout_goneMarginTop="@dimen/lib_framework_dimen_8">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/lib_order_refund_reason"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <TextView
+                        android:id="@id/lib_order_refund_reason_label_star"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="*"
+                        android:textColor="#FFE91331"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/lib_order_refund_reason_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:text="请选择原因"
+                        android:textColor="@android:color/black"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toRightOf="@id/lib_order_refund_reason_label_star"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_order_activity_apply_after_sale_case"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="1dp"
+                        android:hint="请选择"
+                        android:textColor="#999999"
+                        android:textColorHint="#C1C1C1"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toLeftOf="@id/lib_order_refund_reason_content"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/lib_order_refund_reason_content"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableRight="@mipmap/lib_framework_ic_more_gray"
+                        android:gravity="right"
+                        android:singleLine="true"
+                        android:textColor="@android:color/black"
+                        android:textSize="14dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <EditText
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_reason"
+                    android:layout_width="0dp"
+                    android:layout_height="124dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/lib_order_shape_line_bg"
+                    android:gravity="top"
+                    android:hint="为尽快处理您的售后申请，请填写详细描述。"
+                    android:lineSpacingExtra="1.2dp"
+                    android:maxLength="100"
+                    android:padding="12dp"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="#C1C1C1 "
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/lib_order_refund_reason" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_reason_counter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_4"
+                    android:paddingBottom="@dimen/lib_framework_dimen_12"
+                    android:text="0/100"
+                    android:textColor="#7A7A7A"
+                    android:textSize="12dp"
+                    app:layout_constraintRight_toRightOf="@id/lib_order_activity_apply_after_sale_information_refund_reason"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_reason" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@android:color/white"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:paddingBottom="@dimen/lib_framework_dimen_80"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_reason"
+                app:layout_goneMarginTop="@dimen/lib_framework_dimen_8">
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_pic_label_star"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="*"
+                    android:textColor="#FFE91331"
+                    android:textSize="14dp"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_pic_title"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_refund_pic_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/lib_framework_dimen_12"
+                    android:text="上传图片（最多6张）"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_activity_apply_after_sale_information_refund_pic_label_star"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_order_activity_apply_after_sale_information_recycler_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                    android:overScrollMode="never"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_activity_apply_after_sale_information_refund_pic_title"
+                    tools:itemCount="1"
+                    tools:listitem="@layout/lib_framework_adapter_pic_grid_view" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_apply_after_sale_confirm_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/lib_framework_background"
+        android:paddingTop="@dimen/lib_framework_font_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_activity_apply_after_sale_information_submit"
+            style="@style/lib_framework_common_button_two"
+            android:layout_marginBottom="@dimen/lib_framework_font_16"
+            android:text="提交"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

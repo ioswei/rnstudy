@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F7F7">
+
+    <com.sisyphe.framework.view.NormalTitleView
+        android:id="@id/lib_user_personal_integral_record_conversion_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_user_personal_integral_record_conversion_smart_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_record_conversion_title">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_user_personal_integral_record_conversion_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="true"
+            android:paddingBottom="16dp"
+            tools:listitem="@layout/lib_user_adapter_personal_integral_record_conversion_item" />
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_user_personal_integral_record_conversion_faile"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_record_conversion_title" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_user_personal_integral_record_conversion_loading"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="4dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_loop="false"
+        tools:visibility="visible" />
+</androidx.constraintlayout.widget.ConstraintLayout>

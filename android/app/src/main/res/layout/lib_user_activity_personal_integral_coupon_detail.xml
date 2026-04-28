@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!--    <androidx.core.widget.NestedScrollView-->
+    <!--        android:id="@id/lib_user_personal_integral_coupon_detail_nested_scroll_view"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:layout_marginBottom="8dp"-->
+    <!--        app:layout_constraintBottom_toTopOf="@id/lib_user_personal_integral_coupon_detail_commit"-->
+    <!--        app:layout_constraintTop_toTopOf="parent">-->
+
+    <!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="match_parent">-->
+
+    <!--            <com.sisyphe.framework.view.MyRectangle-->
+    <!--                android:id="@id/lib_user_personal_integral_coupon_detail_banner_view"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                app:heightWeight="3.75"-->
+    <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                app:layout_constraintTop_toTopOf="parent"-->
+    <!--                app:widthWeight="3.75">-->
+
+    <!--                <com.stx.xhb.androidx.XBanner xmlns:app="http://schemas.android.com/apk/res-auto"-->
+    <!--                    android:id="@id/lib_user_personal_integral_coupon_detail_xbanner"-->
+    <!--                    android:layout_width="match_parent"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    app:isAutoPlay="false"-->
+    <!--                    app:isShowNumberIndicator="true"-->
+    <!--                    app:isShowIndicatorOnlyOne="true"-->
+    <!--                    app:pointsPosition="RIGHT"-->
+    <!--                    app:tipTextSize="12sp" />-->
+
+    <!--                <View-->
+    <!--                    android:id="@id/lib_user_personal_integral_coupon_detail_placeholder"-->
+    <!--                    android:layout_width="match_parent"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    android:background="@mipmap/lib_framework_pld_banner_square"-->
+    <!--                    android:visibility="visible" />-->
+
+    <!--            </com.sisyphe.framework.view.MyRectangle>-->
+
+
+    <!--            <TextView-->
+    <!--                android:id="@id/lib_user_personal_integral_coupon_detail_name"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:background="#FFFFFF"-->
+    <!--                android:paddingLeft="16dp"-->
+    <!--                android:paddingTop="15dp"-->
+    <!--                android:paddingRight="16dp"-->
+    <!--                android:paddingBottom="15dp"-->
+    <!--                android:textColor="#000000"-->
+    <!--                android:textSize="14dp"-->
+    <!--                android:textStyle="bold"-->
+    <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_banner_view"-->
+    <!--                tools:text="图书通用抵扣券20元" />-->
+
+    <!--            <View-->
+    <!--                android:id="@id/lib_user_personal_integral_coupon_detail_recycler_div"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="12dp"-->
+    <!--                android:background="#FAFAFA"-->
+    <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_name" />-->
+
+
+    <!--            <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:background="@android:color/white"-->
+    <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_recycler_div">-->
+
+    <!--                <View-->
+    <!--                    android:id="@id/lib_user_personal_integral_coupon_detail_recycler_desc_div"-->
+    <!--                    android:layout_width="3dp"-->
+    <!--                    android:layout_height="16dp"-->
+    <!--                    android:layout_marginRight="8dp"-->
+    <!--                    android:background="#046626"-->
+    <!--                    app:layout_constraintBottom_toBottomOf="@id/lib_user_personal_integral_coupon_detail_recycler_desc"-->
+    <!--                    app:layout_constraintRight_toLeftOf="@id/lib_user_personal_integral_coupon_detail_recycler_desc"-->
+    <!--                    app:layout_constraintTop_toTopOf="@id/lib_user_personal_integral_coupon_detail_recycler_desc" />-->
+
+    <!--                <TextView-->
+    <!--                    android:id="@id/lib_user_personal_integral_coupon_detail_recycler_desc"-->
+    <!--                    android:layout_width="wrap_content"-->
+    <!--                    android:layout_height="wrap_content"-->
+    <!--                    android:layout_marginLeft="27dp"-->
+    <!--                    android:paddingTop="16dp"-->
+    <!--                    android:paddingBottom="16dp"-->
+    <!--                    android:text="礼品介绍"-->
+    <!--                    android:textColor="#010101"-->
+    <!--                    android:textSize="16dp"-->
+    <!--                    android:textStyle="bold"-->
+    <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--                <androidx.recyclerview.widget.RecyclerView-->
+    <!--                    android:id="@id/lib_user_personal_integral_coupon_detail_recycler_view"-->
+    <!--                    android:layout_width="match_parent"-->
+    <!--                    android:layout_height="match_parent"-->
+    <!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                    app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_recycler_desc"-->
+    <!--                    tools:listitem="@layout/lib_user_adapter_personal_integral_detail_item_coupon_introduce" />-->
+
+    <!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+    <!--    </androidx.core.widget.NestedScrollView>-->
+
+
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:id="@id/lib_user_personal_integral_coupon_detail_title"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent">-->
+
+    <!--        <ImageView-->
+    <!--            android:id="@id/lib_user_personal_integral_coupon_detail_title_normal_arrow"-->
+    <!--            android:layout_width="36dp"-->
+    <!--            android:layout_height="36dp"-->
+    <!--            android:layout_marginLeft="16dp"-->
+    <!--            android:layout_marginTop="34dp"-->
+    <!--            android:layout_marginBottom="4dp"-->
+    <!--            android:background="@drawable/lib_user_ic_circle_shape"-->
+    <!--            android:padding="10dp"-->
+    <!--            android:scaleType="centerCrop"-->
+    <!--            android:src="@drawable/lib_framework_ic_back_light"-->
+    <!--            android:alpha="1"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--            android:id="@id/lib_user_personal_integral_coupon_detail_title_black_arrow_view"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:paddingTop="34dp"-->
+    <!--            android:paddingBottom="4dp"-->
+    <!--            android:alpha="0"-->
+    <!--            android:background="@android:color/white"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintTop_toTopOf="parent">-->
+
+    <!--            <ImageView-->
+    <!--                android:id="@id/lib_user_personal_integral_coupon_detail_title_black_arrow"-->
+    <!--                android:layout_width="36dp"-->
+    <!--                android:layout_height="36dp"-->
+    <!--                android:layout_marginLeft="16dp"-->
+    <!--                android:padding="6dp"-->
+    <!--                android:scaleType="centerCrop"-->
+    <!--                android:src="@drawable/lib_framework_ic_back_dark"-->
+    <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--            <TextView-->
+    <!--                android:layout_width="wrap_content"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:text="兑换礼品详情"-->
+    <!--                android:textColor="#000000"-->
+    <!--                android:textSize="18dp"-->
+    <!--                android:textStyle="bold"-->
+    <!--                app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--                app:layout_constraintRight_toRightOf="parent"-->
+    <!--                app:layout_constraintTop_toTopOf="parent" />-->
+    <!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:id="@id/lib_user_personal_integral_coupon_detail_commit"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginLeft="16dp"-->
+    <!--        android:layout_marginRight="16dp"-->
+    <!--        android:layout_marginBottom="30dp"-->
+    <!--        android:background="@drawable/lib_user_shape_blue_coner_button"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent">-->
+
+    <!--        <TextView-->
+    <!--            android:id="@id/lib_user_personal_integral_coupon_detail_commit_simple_txt"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:gravity="center"-->
+    <!--            android:paddingTop="11dp"-->
+    <!--            android:paddingBottom="11dp"-->
+    <!--            android:textColor="#FFFFFF"-->
+    <!--            android:textSize="14dp"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent"-->
+    <!--            tools:text="15000积分 兑换" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@id/lib_user_personal_integral_coupon_detail_commit_mult_txt1"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:gravity="center_horizontal"-->
+    <!--            android:paddingTop="4dp"-->
+    <!--            android:textColor="#FFFFFF"-->
+    <!--            android:textSize="14dp"-->
+    <!--            android:visibility="gone"-->
+    <!--            app:layout_constraintTop_toTopOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent"-->
+    <!--            tools:text="15000积分 兑换" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@id/lib_user_personal_integral_coupon_detail_commit_mult_txt2"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:gravity="center_horizontal"-->
+    <!--            android:paddingBottom="6dp"-->
+    <!--            android:textColor="#FFFFFF"-->
+    <!--            android:textSize="10dp"-->
+    <!--            android:visibility="gone"-->
+    <!--            app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_commit_mult_txt1"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent"-->
+    <!--            tools:text="（限最多兑换一次）" />-->
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <!--    <com.airbnb.lottie.LottieAnimationView-->
+    <!--        android:id="@id/lib_user_personal_integral_coupon_detail_commit_loading"-->
+    <!--        android:layout_width="45dp"-->
+    <!--        android:layout_height="45dp"-->
+    <!--        android:layout_marginBottom="4dp"-->
+    <!--        android:visibility="gone"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        app:lottie_loop="false"-->
+    <!--        tools:visibility="visible" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

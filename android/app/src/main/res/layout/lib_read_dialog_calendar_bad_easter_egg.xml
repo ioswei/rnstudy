@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#000000">
+
+    <ImageView
+        android:id="@id/lib_read_dialog_calendar_bad_easter_egg_main_cover"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_bad_easter_egg_close_button"
+        app:layout_constraintDimensionRatio="h,1:1"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:src="@mipmap/lib_read_ic_calendar_bad_easter_egg_main_picture_repeat" />
+
+    <TextView
+        android:id="@id/lib_read_dialog_calendar_bad_easter_egg_to_record"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:drawableRight="@drawable/lib_read_arrow_right_orange"
+        android:drawableTint="#046626"
+        android:text="查看我的领取记录"
+        android:textColor="#046626"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_dialog_calendar_bad_easter_egg_main_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_dialog_calendar_bad_easter_egg_main_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_read_dialog_calendar_bad_easter_egg_main_cover"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_read_dialog_calendar_bad_easter_egg_close_button"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/lib_framework_dialog_new_user_award_close_button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_bad_easter_egg_main_cover" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    android:paddingTop="16dp">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_framework_dialog_view_scan_product_list_close"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_framework_scan_back_black_left_arrow"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:text="为你找到"
+        android:textColor="#000000"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_view_scan_product_list_close"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_dialog_view_scan_product_list_close"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_view_scan_product_list_close" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_framework_dialog_view_scan_product_list_rv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginRight="16dp"
+        android:background="#ffffff"
+        android:overScrollMode="never"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_view_scan_product_list_close"
+        tools:itemCount="10" />
+</androidx.constraintlayout.widget.ConstraintLayout>

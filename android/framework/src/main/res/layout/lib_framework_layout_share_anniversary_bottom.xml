@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_framework_layout_share_anniversary_bottom_logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/lib_framework_layout_share_anniversary_bottom_ic_logo"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_share_anniversary_bottom_qr_code"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_share_anniversary_bottom_qr_code" />
+
+    <View
+        android:id="@id/lib_framework_layout_share_anniversary_bottom_cut_line"
+        android:layout_width=".5dp"
+        android:layout_height="28dp"
+        android:layout_marginLeft="10dp"
+        android:background="#FF817466"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_share_anniversary_bottom_logo"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_share_anniversary_bottom_logo"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_share_anniversary_bottom_logo" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_share_anniversary_bottom_top_slogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="-2dp"
+        android:text="打开西西弗APP"
+        android:textColor="#FF817466"
+        android:textSize="10dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_share_anniversary_bottom_cut_line"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_share_anniversary_bottom_cut_line" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_share_anniversary_bottom_bottom_slogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="-2dp"
+        android:text="30周年精彩活动"
+        android:textColor="#FF817466"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_share_anniversary_bottom_cut_line"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_share_anniversary_bottom_top_slogan" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_share_anniversary_bottom_qr_code"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:scaleType="fitXY"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@mipmap/ic_share_download_logo" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

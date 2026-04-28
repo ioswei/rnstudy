@@ -1,0 +1,101 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="1px"
+                android:left="1px"
+                android:right="1px"
+                android:top="2px" />
+            <solid android:color="#00E5E5E5" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="1px"
+                android:left="1px"
+                android:right="1px"
+                android:top="2px" />
+            <solid android:color="#03E5E5E5" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="1px"
+                android:left="1px"
+                android:right="1px"
+                android:top="2px" />
+            <solid android:color="#03E5E5E5" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="2px"
+                android:left="2px"
+                android:right="2px"
+                android:top="1px" />
+            <solid android:color="#032C2C2C" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="3px"
+                android:left="2px"
+                android:right="2px"
+                android:top="1px" />
+            <solid android:color="#052C2C2C" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="4px"
+                android:left="3px"
+                android:right="3px"
+                android:top="1px" />
+            <solid android:color="#052C2C2C" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="5px"
+                android:left="3px"
+                android:right="3px"
+                android:top="0.5px" />
+            <solid android:color="#082C2C2C" />
+            <corners android:radius="6dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#0A2C2C2C" />
+            <corners android:radius="6dp" />
+            <padding
+                android:bottom="6px"
+                android:left="4px"
+                android:right="4px"
+                android:top="0.5px" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="6dp" />
+            <solid android:color="#0A2C2C2C" />
+            <padding
+                android:bottom="8px"
+                android:left="5px"
+                android:right="5px"
+                android:top="0px" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingEnd="12dp"
+    android:paddingBottom="12dp">
+
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_market_view_brand_home_theme_item_cover"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_framework_pld_book_corner"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            app:layout_constraintRight_toRightOf="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            app:layout_constraintTop_toTopOf="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            app:riv_corner_radius="2dp"
+            app:riv_mutate_background="true" />
+
+        <ImageView
+            android:id="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:alpha="0.7"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/lib_market_view_brand_home_category_gradient_gray" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="7dp"
+            android:src="@drawable/lib_market_view_brand_home_category_bottom_gray"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_view_brand_home_theme_item_gradient_bg"
+            app:layout_constraintRight_toRightOf="@id/lib_market_view_brand_home_theme_item_gradient_bg" />
+
+        <TextView
+            android:id="@id/lib_market_view_brand_home_theme_item_title"
+            android:layout_width="77dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="2"
+            android:text="探索思考榜\n TOP 10"
+            android:textColor="#FFFFFF"
+            android:textSize="15dp"
+            android:lineSpacingExtra="2dp"
+            android:shadowColor="#73000000"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:shadowRadius="1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_view_brand_home_theme_item_title_line"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_view_brand_home_theme_item_title_line"/>
+
+        <ImageView
+            android:id="@id/lib_market_view_brand_home_theme_item_title_line"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:layout_marginRight="8dp"
+            android:src="@drawable/lib_market_view_brand_home_theme_line_left"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_view_brand_home_theme_item_title"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:src="@drawable/lib_market_view_brand_home_theme_line_right"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_view_brand_home_theme_item_title_line"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_view_brand_home_theme_item_title"
+            app:layout_constraintTop_toTopOf="@id/lib_market_view_brand_home_theme_item_title_line" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="-9dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <!--第二.左边-->
+        <com.lihang.ShadowLayout
+            android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="-30dp"
+            android:visibility="invisible"
+            tools:visibility="visible"
+            app:clickable="false"
+            app:hl_cornerRadius="2dp"
+            app:hl_shadowColor="#99000000"
+            app:hl_shadowLimit="8dp"
+            app:hl_shadowOffsetX="0dp"
+            app:hl_shadowOffsetY="-5dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_center"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_center">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_left_rectangle"
+                android:layout_width="51dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_framework_shape_white_corners_2"
+                app:heightWeight="78"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="51">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_left_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/lib_framework_pld_book_corner"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_corner_radius="2dp"
+                    app:riv_mutate_background="true" />
+            </com.sisyphe.framework.view.MyRectangle>
+
+        </com.lihang.ShadowLayout>
+
+        <ImageView
+            android:id="@+id/lib_image_view_brand_home_theme_item_cover_shadow_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:layout_marginTop="2dp"
+            android:src="@drawable/lib_market_view_brand_home_theme_second"
+            android:visibility="invisible"
+            tools:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_left"
+            app:layout_constraintTop_toTopOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_left" />
+
+        <!--第三.右边-->
+        <com.lihang.ShadowLayout
+            android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="-30dp"
+            android:visibility="invisible"
+            tools:visibility="visible"
+            app:clickable="false"
+            app:hl_cornerRadius="2dp"
+            app:hl_shadowColor="#99000000"
+            app:hl_shadowLimit="8dp"
+            app:hl_shadowOffsetX="0dp"
+            app:hl_shadowOffsetY="-5dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_center"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_center">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_right_rectangle"
+                android:layout_width="51dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_framework_shape_white_corners_2"
+                app:heightWeight="78"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="51">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_right_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/lib_framework_pld_book_corner"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_corner_radius="2dp"
+                    app:riv_mutate_background="true" />
+            </com.sisyphe.framework.view.MyRectangle>
+
+        </com.lihang.ShadowLayout>
+
+        <!--第一.中间-->
+        <com.lihang.ShadowLayout
+            android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="55dp"
+            app:clickable="false"
+            app:hl_cornerRadius="2dp"
+            app:hl_shadowColor="#99000000"
+            app:hl_shadowLimit="8dp"
+            app:hl_shadowOffsetX="0dp"
+            app:hl_shadowOffsetY="-5dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <com.sisyphe.framework.view.MyRectangle
+                android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_center_rectangle"
+                android:layout_width="64dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/lib_framework_shape_white_corners_2"
+                app:heightWeight="97"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:widthWeight="64">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_market_view_brand_home_theme_item_cover_shadow_center_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/lib_framework_pld_book_corner"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_corner_radius="2dp"
+                    app:riv_mutate_background="true" />
+            </com.sisyphe.framework.view.MyRectangle>
+
+        </com.lihang.ShadowLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/lib_market_view_brand_home_theme_first"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_center"
+            app:layout_constraintTop_toTopOf="@id/lib_market_view_brand_home_theme_item_cover_shadow_center" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

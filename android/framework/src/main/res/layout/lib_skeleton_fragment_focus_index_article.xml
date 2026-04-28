@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#00000000">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_one"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_fragment_focus_index_article_type_two"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_two"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="18dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_fragment_focus_index_article_type_one"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_fragment_focus_index_article_type_three"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_three"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="18dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_fragment_focus_index_article_type_two"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_fragment_focus_index_article_type_four"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_four"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="18dp"
+        android:layout_marginRight="24dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_fragment_focus_index_article_type_three"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_five"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_fragment_focus_index_article_type_six"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_fragment_focus_index_article_type_one"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_six"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="18dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_fragment_focus_index_article_type_five"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_fragment_focus_index_article_type_seven"
+        app:layout_constraintTop_toTopOf="@id/lib_skeleton_fragment_focus_index_article_type_five"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_seven"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="18dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_fragment_focus_index_article_type_six"
+        app:layout_constraintRight_toLeftOf="@id/lib_skeleton_fragment_focus_index_article_type_eight"
+        app:layout_constraintTop_toTopOf="@id/lib_skeleton_fragment_focus_index_article_type_five"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@+id/lib_skeleton_fragment_focus_index_article_type_eight"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="18dp"
+        android:layout_marginRight="24dp"
+        android:background="@drawable/lib_skeleton_shape_white_radius_2"
+        app:heightWeight="88"
+        app:layout_constraintLeft_toRightOf="@id/lib_skeleton_fragment_focus_index_article_type_seven"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_skeleton_fragment_focus_index_article_type_five"
+        app:widthWeight="68">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="34dp"
+            android:background="@color/lib_framework_skeleton_gray" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <View
+        android:layout_width="168dp"
+        android:layout_height="28dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="22dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_fragment_focus_index_article_type_five" />
+
+    <View
+        android:layout_width="68dp"
+        android:layout_height="28dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="22dp"
+        android:background="@drawable/lib_skeleton_shape_gray_radius_4"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_fragment_focus_index_article_type_five" />
+
+    <include
+        android:id="@+id/lib_read_skeleton_focus_index_selected_item_article"
+        layout="@layout/lib_skeleton_include_focus_index_selected_item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_16"
+        android:layout_marginTop="62dp"
+        android:layout_marginRight="@dimen/lib_framework_font_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_skeleton_fragment_focus_index_article_type_five" />
+
+    <include
+        android:id="@+id/lib_read_skeleton_focus_index_selected_item_article_two"
+        layout="@layout/lib_skeleton_include_focus_index_selected_item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_16"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="@dimen/lib_framework_font_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_skeleton_focus_index_selected_item_article" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

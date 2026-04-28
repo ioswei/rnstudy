@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_user_shopping_bag_warn_item_parent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="12dp">
+
+    <!--图书封面-->
+    <ImageView
+        android:id="@id/lib_user_shopping_bag_warn_item_check_cover"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="@string/app_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="#00ff00" />
+
+
+    <TextView
+        android:id="@id/lib_user_shopping_bag_warn_item_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="#E5000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/lib_user_shopping_bag_warn_item_check_cover"
+        app:layout_constraintTop_toTopOf="@+id/lib_user_shopping_bag_warn_item_check_cover"
+        tools:text="这个文创怎么是这样的名字的名字不能再长dada下" />
+
+    <TextView
+        android:id="@id/lib_user_shopping_bag_warn_item_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:textSize="12sp"
+        android:textColor="#99000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_warn_item_title"
+        app:layout_constraintTop_toBottomOf="@+id/lib_user_shopping_bag_warn_item_title"
+        tools:text="辅助信息" />
+
+
+    <TextView
+        android:id="@id/lib_user_shopping_bag_warn_item_integral"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        android:textColor="#FFD7A462"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_warn_item_content"
+        app:layout_constraintTop_toBottomOf="@+id/lib_user_shopping_bag_warn_item_content"
+        tools:text="12000积分" />
+
+    <com.sisyphe.user.activity.integral.view.ShoppingBagCountDownView
+        android:id="@id/lib_user_shopping_bag_item_step_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_user_shopping_bag_warn_item_integral"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_user_shopping_bag_warn_item_integral" />
+
+
+    <View
+        android:id="@id/lib_user_shopping_bag_warn_item_line"
+        android:layout_width="wrap_content"
+        android:layout_height="0.5dp"
+        android:background="#e0e0e0"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="@+id/lib_user_shopping_bag_item_step_view"
+        app:layout_constraintStart_toStartOf="@+id/lib_user_shopping_bag_warn_item_check_cover"
+        app:layout_constraintTop_toBottomOf="@+id/lib_user_shopping_bag_warn_item_check_cover" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

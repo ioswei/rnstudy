@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:layout_height="58dp">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@+id/book_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_backgroundColor="#F0F0F0"
+        app:st_backgroundPressedColor="#F4F4F4"
+        app:st_radius="4dp" />
+
+    <com.sisyphe.framework.widget.card.CardView
+        android:id="@+id/card_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginStart="5dp"
+        app:cardBackgroundColor="#FFFAEF"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="5dp"
+        app:cardPreventCornerOverlap="false"
+        app:cardUseCompatPadding="false"
+        app:contentPadding="0dp"
+        app:endColor="#0Cf7f7f7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:startColor="#66C9C9C9">
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@+id/book_cover"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@color/lib_framework_white"
+            android:src="@mipmap/lib_framework_new_book_pld"
+            app:super_radius="0dp"
+            app:super_ratio="1.5" />
+
+    </com.sisyphe.framework.widget.card.CardView>
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/book_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="3dp"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:maxLines="1"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toTopOf="@id/book_author"
+        app:layout_constraintLeft_toRightOf="@id/card_view"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/card_view"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:typeFace="BOLD"
+        tools:text="XXXXXXX" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/book_author"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:maxLines="1"
+        android:textColor="#7A7A7A"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/card_view"
+        app:layout_constraintLeft_toLeftOf="@id/book_title"
+        app:layout_constraintRight_toRightOf="@id/book_title"
+        app:layout_constraintTop_toBottomOf="@id/book_title"
+        tools:text="[X]*** ,[X]***" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/del_cl"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/lib_comments_shape_comment_subject"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@+id/del_image"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:src="@mipmap/lib_framework_new_book_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:super_radius="4dp"
+            app:super_ratio="1.5" />
+
+        <View
+            android:layout_width="0.5dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="8dp"
+            android:background="#CBCBCB"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/del_image"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/del_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="— 该商品已失效 —"
+            android:textColor="#CBCBCB"
+            android:textSize="11dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/del_image"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

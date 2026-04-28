@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_layout_store_heavy_item_twice_container_left"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginRight="6dp"
+        android:background="@mipmap/lib_mirror_ic_store_heavy_item_twice_bg"
+        android:paddingBottom="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_container_right"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_title_left"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="73dp"
+            android:layout_marginRight="12dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#E6000000"
+            app:typeFace="BOLD"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="北海北海" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_author_left"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#99333333"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_title_left"
+            app:layout_constraintRight_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_title_left"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_title_left"
+            tools:text="[英]福尔摩斯" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_price_symbol_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¥"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_price_left"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_author_left"
+            app:layout_constraintRight_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_price_left"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_heavy_item_twice_price_left"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_price_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="2dp"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_price_symbol_left"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_author_left"
+            app:typeFace="BOLD"
+            tools:text="23.00" />
+
+        <com.sisyphe.framework.view.FlowLayout
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_product_activity_left"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:paddingTop="4dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_title_left"
+            app:layout_constraintRight_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_title_left"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_price_left" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="1dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_mirror_ic_store_cover_shadow"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_cover_left"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_container_left"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_heavy_item_twice_cover_left" />
+
+
+    <com.sisyphe.framework.view.SisypheBookShadowCover
+        android:id="@id/lib_mirror_layout_store_heavy_item_twice_cover_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cover_shadow_height="111dp"
+        app:cover_shadow_width="80dp"
+        android:layout_marginLeft="12dp"
+        android:scaleType="fitXY"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_container_left"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_purple" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_layout_store_heavy_item_twice_container_right"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="6dp"
+        android:layout_marginRight="16dp"
+        android:background="@mipmap/lib_mirror_ic_store_heavy_item_twice_bg"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_container_left"
+        app:layout_constraintLeft_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_container_left"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_heavy_item_twice_container_left">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_title_right"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="73dp"
+            android:layout_marginRight="12dp"
+            android:ellipsize="end"
+            app:typeFace="BOLD"
+            android:maxLines="1"
+            android:textColor="#E6000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="北海北海" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_author_right"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#99333333"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_title_right"
+            app:layout_constraintRight_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_title_right"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_title_right"
+            tools:text="[英]福尔摩斯" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_price_symbol_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¥"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_price_right"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_author_right"
+            app:layout_constraintRight_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_price_right"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_heavy_item_twice_price_right"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_price_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="2dp"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_price_symbol_right"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_author_right"
+            app:typeFace="BOLD"
+            tools:text="23.00" />
+
+        <com.sisyphe.framework.view.FlowLayout
+            android:id="@id/lib_mirror_layout_store_heavy_item_twice_product_activity_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginBottom="20dp"
+            android:paddingTop="4dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_title_right"
+            app:layout_constraintRight_toRightOf="@id/lib_mirror_layout_store_heavy_item_twice_title_right"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_price_right" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="1dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_mirror_ic_store_cover_shadow"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_layout_store_heavy_item_twice_cover_right"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_container_right"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_layout_store_heavy_item_twice_cover_right" />
+
+    <com.sisyphe.framework.view.SisypheBookShadowCover
+        android:id="@id/lib_mirror_layout_store_heavy_item_twice_cover_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cover_shadow_width="80dp"
+        app:cover_shadow_height="111dp"
+        android:layout_marginLeft="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_layout_store_heavy_item_twice_container_right"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_orange_light" />
+
+</merge>

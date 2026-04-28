@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:padding="@dimen/lib_framework_dimen_12">
+
+    <TextView
+        android:id="@id/lib_user_adapter_detail_record_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingRight="@dimen/lib_framework_dimen_12"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_adapter_detail_record_money_label"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="充值（重庆时代天街A馆店重庆时代天街A馆店重庆时代天街A馆店）" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_detail_record_money_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#048726"
+        android:textSize="@dimen/lib_framework_font_16"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_detail_record_money"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_adapter_detail_record_money"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_detail_record_money"
+        tools:text="-" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_user_adapter_detail_record_money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingLeft="@dimen/lib_framework_dimen_4"
+        android:textColor="#048726"
+        android:textSize="@dimen/lib_framework_font_16"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD"
+        tools:text="23.00" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_detail_record_describe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_6"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_font_11"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_detail_record_title"
+        tools:text="调整原因：由于系统错误导致之前余额搞错了乱写的一行。调整原因：由于系统错误导致之前余额搞错了乱写的一行。" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_detail_record_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_6"
+        android:textColor="#999999"
+        android:textSize="@dimen/lib_framework_dimen_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_detail_record_describe"
+        tools:text="2021-05-02  17:35:02" />
+
+    <TextView
+        android:id="@id/lib_user_adapter_detail_record_balance"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:gravity="right"
+        android:maxLines="1"
+        android:paddingLeft="@dimen/lib_framework_dimen_12"
+        android:textColor="#999999"
+        android:textSize="@dimen/lib_framework_dimen_12"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_detail_record_time"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_adapter_detail_record_time"
+        tools:text="卡余额：332.23 元" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

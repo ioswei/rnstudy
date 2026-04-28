@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:paddingLeft="16dp"
+    android:paddingTop="16dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="42dp">
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="22dp"
+        android:text="订单信息"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line"
+        android:layout_width="0dp"
+        android:layout_height=".5dp"
+        android:layout_marginTop="12dp"
+        android:background="#E5E5E5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_title" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="售后单号"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="22dp"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code_title"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code_copy_icon"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code_title"
+        tools:text="478013949820348055" />
+
+    <ImageView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code_copy_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:paddingLeft="6dp"
+        android:src="@drawable/lib_framework_ico_copy"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_time_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="申请时间"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_after_sale_code_title" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dp"
+        android:lineSpacingExtra="22dp"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_time_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_time_title"
+        tools:text="2019-5-23 15:23:23" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_type_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="售后类型"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_time_title" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dp"
+        android:lineSpacingExtra="22dp"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_type_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_type_title"
+        tools:text="退款" />
+
+    <View
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line_two"
+        android:layout_width="0dp"
+        android:layout_height=".5dp"
+        android:layout_marginTop="12dp"
+        android:background="#E5E5E5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_type_title" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_return_type_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="退款方式"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line_two" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_return_type_list"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:overScrollMode="never"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_return_type_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_return_type_title"
+        tools:background="@android:color/holo_purple"
+        tools:layout_height="64dp" />
+
+    <View
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line_three"
+        android:layout_width="0dp"
+        android:layout_height=".5dp"
+        android:layout_marginTop="12dp"
+        android:background="#E5E5E5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_return_type_list" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="原订单号"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line_three" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="22dp"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code_title"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code_copy_icon"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code_title"
+        tools:text="478013949820348055" />
+
+    <ImageView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code_copy_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:paddingLeft="6dp"
+        android:src="@drawable/lib_framework_ico_copy"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_order_time_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="下单时间"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_origin_order_code_title" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_order_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dp"
+        android:lineSpacingExtra="22dp"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_order_time_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_order_time_title"
+        tools:text="2019-5-23 15:23:23" />
+
+    <View
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line_four"
+        android:layout_width="0dp"
+        android:layout_height=".5dp"
+        android:layout_marginTop="12dp"
+        android:background="#E5E5E5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_create_order_time_title" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_station_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="22dp"
+        android:text="消费门店"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_cut_line_four" />
+
+    <TextView
+        android:id="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_station"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dp"
+        android:lineSpacingExtra="22dp"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_station_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_ib_order_layout_offline_after_sale_order_order_info_station_title"
+        tools:text="重庆东原店" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

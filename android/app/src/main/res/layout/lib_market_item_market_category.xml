@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_market_item_market_category_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableLeft="@drawable/lib_market_selector_market_category"
+        android:drawablePadding="@dimen/lib_framework_dimen_5"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingStart="@dimen/lib_framework_dimen_5"
+        android:paddingTop="@dimen/lib_framework_font_11"
+        android:paddingEnd="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_font_11"
+        android:textColor="@android:color/black"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="分类分类分类分类分类分类分类分类分类分类分类分类分类分类分类分类分类" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

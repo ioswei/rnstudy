@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <corners android:radius="5dp" />
+            <solid android:color="#E91331" />
+            <size android:width="@dimen/lib_framework_dimen_5" android:height="@dimen/lib_framework_dimen_5" />
+        </shape>
+    </item>
+    <item android:state_selected="false">
+        <shape>
+            <corners android:radius="5dp" />
+            <solid android:color="@android:color/transparent" />
+            <size android:width="@dimen/lib_framework_dimen_5" android:height="@dimen/lib_framework_dimen_5" />
+        </shape>
+    </item>
+</selector>

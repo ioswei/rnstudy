@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#99000000">
+
+    <ImageView
+        android:id="@id/lib_read_dialog_calendar_easter_egg_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/lib_read_dialog_calendar_easter_egg_ic_title"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_easter_egg_card"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_dialog_calendar_easter_egg_card"
+        app:layout_constraintRight_toRightOf="@id/lib_read_dialog_calendar_easter_egg_card"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias=".35"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_dialog_calendar_easter_egg_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="32dp"
+        android:layout_marginRight="32dp"
+        android:background="@drawable/lib_read_ic_calendar_easter_egg_corner_bg"
+        android:overScrollMode="never"
+        android:paddingLeft="16dp"
+        android:paddingTop="32dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_easter_egg_title">
+
+        <TextView
+            android:id="@id/lib_read_dialog_calendar_easter_egg_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/black"
+            android:textSize="18dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="西西弗优惠券" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_read_dialog_calendar_easter_egg_box"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp"
+            app:layout_constraintHeight_max="400dp"
+            app:layout_constraintHeight_min="0dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_easter_egg_type" />
+
+        <TextView
+            android:id="@id/lib_read_dialog_calendar_easter_egg_negative_button"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/ic_dialog_calendar_easter_egg_bg"
+            android:gravity="center"
+            android:text="我知道了"
+            android:textColor="@android:color/white"
+            android:textSize="14dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_easter_egg_box" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_read_dialog_calendar_easter_egg_left_flag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:src="@mipmap/lib_read_dialog_calendar_easter_egg_ic_left_flag"
+        app:layout_constraintRight_toLeftOf="@id/lib_read_dialog_calendar_easter_egg_card"
+        app:layout_constraintTop_toTopOf="@id/lib_read_dialog_calendar_easter_egg_card" />
+
+    <ImageView
+        android:id="@id/lib_read_dialog_calendar_easter_egg_right_flag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:src="@mipmap/lib_read_dialog_calendar_easter_egg_ic_right_flag"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_dialog_calendar_easter_egg_card"
+        app:layout_constraintTop_toTopOf="@id/lib_read_dialog_calendar_easter_egg_card" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

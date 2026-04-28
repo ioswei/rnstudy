@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".activity.GiftsListActivity">
+
+    <!--固定-标题栏模块-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_normal_museum_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--返回-->
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_market_activity_normal_museum_title_bar_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="16dp"
+            android:paddingTop="10dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="10dp"
+            android:src="@drawable/lib_market_common_svg_black_left_arrow"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="通用馆"
+            android:textColor="#000000"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--分享-->
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_market_activity_normal_museum_title_bar_share"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:paddingTop="10dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="10dp"
+            android:src="@drawable/lib_market_common_svg_black_share"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_activity_normal_museum_title_bar_cart"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <!--购物车-->
+        <com.sisyphe.framework.widget.ShoppingCartView
+            android:id="@id/lib_market_activity_normal_museum_title_bar_cart"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--复杂滚动控件（支持吸顶和列表跟随），此处吸顶上部直接滚出，底部列表跟随吸顶滚动-->
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@id/lib_market_activity_normal_museum_content_cl"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_normal_museum_title_bar">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@id/lib_market_activity_normal_museum_app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            app:elevation="0dp"
+            app:layout_behavior="com.sisyphe.framework.AppBarLayoutBehavior">
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <!--滑出内容，布局存放位置-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!--搜索区-->
+                    <com.sisyphe.market.activity.view.cultural.CulturalMuseumSearchView
+                        android:id="@id/lib_market_activity_normal_museum_search_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintTop_toTopOf="parent" />
+                    <!--金刚区，需求描述：1.根据后台配置数量，前台有两种样式（固定、横滑）；2.超过10个时，显示横滑提示条（10个时隐藏横提示条）-->
+                    <com.sisyphe.market.activity.view.cultural.CulturalMuseumKingDistrictView
+                        android:id="@id/lib_market_activity_normal_museum_king_district_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_normal_museum_search_view" />
+                    <!--banner和广告模块，需求描述：- 固定：banner1 、banner2、文创畅销榜；- 可配置：下方2个图片广告区域。注意：广告图片区域在没有配置时隐藏此区域-->
+                    <com.sisyphe.market.activity.view.cultural.CulturalMuseumBannerAdvView
+                        android:id="@id/lib_market_activity_normal_museum_banner_adv_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_normal_museum_king_district_view" />
+                    <!--营销营销楼层区-->
+                    <com.sisyphe.market.activity.view.cultural.CulturalMuseumMarketingView
+                        android:id="@id/lib_market_activity_normal_museum_marketing_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_normal_museum_banner_adv_view" />
+
+                    <!--分类楼层区-->
+                    <com.sisyphe.market.activity.view.cultural.NormalMuseumClassifyView
+                        android:id="@id/lib_market_activity_normal_museum_classify_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_normal_museum_marketing_view" />
+
+                    <!--更多推荐（标题文案，跟随滑出）-->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_market_activity_normal_museum_recommend_title_cl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="20dp"
+                        android:paddingBottom="20dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_normal_museum_classify_view">
+
+                        <View
+                            android:layout_width="74dp"
+                            android:layout_height="1.5dp"
+                            android:layout_marginEnd="14dp"
+                            android:background="@drawable/lib_market_shape_orange_gradient_left"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_normal_museum_recommend_title"
+                            app:layout_constraintEnd_toStartOf="@id/lib_market_activity_normal_museum_recommend_title"
+                            app:layout_constraintTop_toTopOf="@id/lib_market_activity_normal_museum_recommend_title" />
+
+                        <TextView
+                            android:id="@id/lib_market_activity_normal_museum_recommend_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="更多推荐"
+                            android:textColor="#333333"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <View
+                            android:layout_width="74dp"
+                            android:layout_height="1.5dp"
+                            android:layout_marginStart="14dp"
+                            android:background="@drawable/lib_market_shape_orange_gradient_right"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_normal_museum_recommend_title"
+                            app:layout_constraintStart_toEndOf="@id/lib_market_activity_normal_museum_recommend_title"
+                            app:layout_constraintTop_toTopOf="@id/lib_market_activity_normal_museum_recommend_title" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!--吸顶内容，布局存放位置-->
+                <net.lucode.hackware.magicindicator.MagicIndicator
+                    android:id="@id/lib_market_activity_normal_museum_recommend_indicator"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:paddingLeft="4dp"
+                    android:paddingRight="4dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:tabIndicatorColor="#DFA450" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <!--列表内容，布局存放位置-->
+        <androidx.viewpager.widget.ViewPager
+            android:id="@id/lib_market_activity_normal_museum_recommend_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

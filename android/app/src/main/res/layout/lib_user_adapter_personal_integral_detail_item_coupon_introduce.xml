@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:paddingBottom="27dp"
+    android:paddingTop="2dp">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_user_personal_integral_coupon_detail_item_cover_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        app:heightWeight="204"
+        app:widthWeight="750"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_personal_integral_coupon_detail_item_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:src="@drawable/lib_user_ic_coupon"
+            tools:src="@drawable/lib_user_ic_coupon" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_coupon_detail_item_rule"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="16dp"
+        android:text="使用规则"
+        android:textStyle="bold"
+        android:textColor="#010101"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_item_cover_view" />
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_coupon_detail_item_rule_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:textSize="12dp"
+        android:textColor="#7A7A7A"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_item_rule"
+        tools:text="1. 优惠券兑换后立即到账，该券有效期发放日当天起7天内有效 \n2. 适用范围：全国西西弗书店、矢量咖啡馆使用 \n3. 优惠券满75元即可使用（除购买储值卡），每单限用一张 \n4. 本券不与其他优惠券同享" />
+
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_coupon_detail_item_notify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginLeft="16dp"
+        android:text="兑换提示"
+        android:textStyle="bold"
+        android:textColor="#010101"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_item_rule_content" />
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_coupon_detail_item_notify_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:textSize="12dp"
+        android:text="数量有限，兑完即止"
+        android:textColor="#7A7A7A"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_coupon_detail_item_notify" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

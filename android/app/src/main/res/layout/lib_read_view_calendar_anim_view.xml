@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tool="http://schemas.android.com/tools"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--纸张底部背景-->
+    <ImageView
+        android:id="@id/lib_read_view_calendar_anim_view_page_bottom"
+        android:layout_width="0dp"
+        android:layout_height="10dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_read_calendar_bottom_bg"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_view_view_pager_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="#ffffff"
+        app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_page_bottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_view_pager_view" />
+
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@id/lib_read_view_calendar_anim_view_view_pager_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        app:layout_constraintDimensionRatio="343:536"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--骨架屏-->
+    <ImageView
+        android:id="@id/lib_read_view_calendar_anim_view_skeleton_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="@string/app_name"
+        android:src="@mipmap/lib_read_calendar_book_anim_norm_skeleton_bg"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_view_view_pager_view"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_view_view_pager_view"
+        app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_view_view_pager_view"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_view_pager_view"
+        tool:visibility="gone" />
+
+
+    <!--引导配置-->
+    <com.sisyphe.read.view.CalendarAnimGuideConfigView
+        android:id="@id/lib_read_activity_native_anim_calendar_guide_config"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!--特殊日期进来的view-->
+    <com.sisyphe.read.view.CalendarAnimSpecificDateView
+        android:id="@id/lib_read_view_calendar_anim_view_specific_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintDimensionRatio="375:343"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--喜欢今天的内容吗-->
+    <com.sisyphe.read.view.CalendarAnimFeedbackView
+        android:id="@id/lib_read_view_calendar_anim_view_questionnaire"
+        android:layout_width="0dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="16dp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_page_bottom"
+        tools:visibility="visible" />
+
+    <!--明天显示-->
+    <com.sisyphe.read.view.CalendarAnimTomorrowView
+        android:id="@id/lib_read_view_calendar_anim_view_tomorrow_bottom_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_questionnaire" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

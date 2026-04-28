@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_framework_ic_bottom_sheet_background_top_corner">
+
+    <TextView
+        android:id="@id/lib_framework_dialog_select_media_bottom_sheet_take_photo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:text="拍照"
+        android:textColor="#CC000000"
+        android:textSize="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_framework_dialog_select_media_bottom_sheet_choose_photo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:text="相册"
+        android:textColor="#CC000000"
+        android:textSize="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_select_media_bottom_sheet_take_photo" />
+
+    <View
+        android:id="@id/lib_framework_dialog_select_media_bottom_sheet_cut_line"
+        android:layout_width="0dp"
+        android:layout_height="8dp"
+        android:background="#FAFAFA"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_select_media_bottom_sheet_choose_photo" />
+
+    <TextView
+        android:id="@id/lib_framework_dialog_select_media_bottom_sheet_cancel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:text="取消"
+        android:textColor="#CC000000"
+        android:textSize="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_select_media_bottom_sheet_cut_line" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

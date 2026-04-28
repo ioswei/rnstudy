@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.scwang.smart.refresh.layout.SmartRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_account_author_details_refresh_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:ignore="ResourceName">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:id="@id/lib_account_author_details_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="500dp">
+
+                <ImageView
+                    android:id="@id/lib_account_author_details_top_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/lib_account_author_top_bg"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:layout_width="@dimen/dp_0"
+                    android:layout_height="@dimen/dp_0"
+                    android:background="#99000000"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_account_author_details_top_bg"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_account_author_details_top_bg"
+                    app:layout_constraintRight_toRightOf="@id/lib_account_author_details_top_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_account_author_details_top_bg" />
+
+                <androidx.core.widget.NestedScrollView
+                    android:id="@id/lib_account_author_details_top"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingBottom="44dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_account_author_details_top_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingBottom="48dp">
+
+                        <com.sisyphe.framework.widget.SongTypefaceTextView
+                            android:id="@id/lib_account_author_details_top_name"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="106dp"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="@dimen/lib_framework_font_16"
+                            android:paddingRight="@dimen/lib_framework_font_16"
+                            android:textColor="@android:color/white"
+                            android:textSize="20dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:typeFace="BOLD"
+                            tools:text="刘慈欣" />
+
+                        <com.sisyphe.framework.widget.SongTypefaceTextView
+                            android:id="@id/lib_account_author_details_top_name_en"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="@dimen/lib_framework_font_16"
+                            android:paddingRight="@dimen/lib_framework_font_16"
+                            android:textColor="@android:color/white"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_top_name"
+                            tools:text="Cixin Liu" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_account_author_details_top_part_info"
+                            android:layout_width="match_parent"
+                            android:layout_height="73dp"
+                            android:layout_marginTop="24dp"
+                            android:minHeight="73dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_top_name_en">
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_account_author_details_top_alias"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="@dimen/lib_framework_font_16"
+                                android:paddingRight="@dimen/lib_framework_font_16"
+                                android:textColor="@android:color/white"
+                                android:textSize="12dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                tools:text="别名/曾用名：荣华，本名张秀环，后改名为张廼莹 笔名萧红、悄吟、玲玲、田娣等。" />
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_account_author_details_top_international"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="@dimen/lib_framework_font_16"
+                                android:paddingRight="@dimen/lib_framework_font_16"
+                                android:textColor="@android:color/white"
+                                android:textSize="12dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_top_alias"
+                                tools:text="国籍：中国" />
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_account_author_details_top_birthday"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="@dimen/lib_framework_font_16"
+                                android:paddingRight="@dimen/lib_framework_font_16"
+                                android:textColor="@android:color/white"
+                                android:textSize="12dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_top_international"
+                                tools:text="出生日期：1963年6月23日" />
+
+                            <com.sisyphe.framework.widget.SongTypefaceTextView
+                                android:id="@id/lib_account_author_details_top_death_day"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:gravity="center_vertical"
+                                android:paddingLeft="@dimen/lib_framework_font_16"
+                                android:paddingRight="@dimen/lib_framework_font_16"
+                                android:textColor="@android:color/white"
+                                android:textSize="12dp"
+                                app:layout_constraintLeft_toLeftOf="parent"
+                                app:layout_constraintRight_toRightOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_top_birthday"
+                                tools:text="逝世日期：2063年6月23日" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <TextView
+                            android:id="@id/lib_account_author_details_top_introduce"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="26dp"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="@dimen/lib_framework_font_16"
+                            android:paddingRight="@dimen/lib_framework_font_16"
+                            android:textColor="@android:color/white"
+                            android:textSize="14dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_top_part_info"
+                            tools:text="介绍" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.core.widget.NestedScrollView>
+
+                <ImageView
+                    android:id="@id/lib_account_author_details_fold"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:background="@drawable/lib_account_shape_gradient_gray_black"
+                    android:paddingTop="58dp"
+                    android:paddingBottom="16dp"
+                    android:scaleType="center"
+                    android:src="@mipmap/lib_account_ic_no_fold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent" />
+
+                <ImageView
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:scaleType="fitXY"
+                    android:layout_marginBottom="24dp"
+                    android:layout_marginRight="-8dp"
+                    android:src="@mipmap/lib_user_ic_quotation_marks"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_account_author_details_comment_num"
+                    app:layout_constraintRight_toLeftOf="@id/lib_account_author_details_comment_num" />
+
+                <TextView
+                    android:id="@id/lib_account_author_details_comment_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="5dp"
+                    android:paddingRight="16dp"
+                    android:paddingBottom="@dimen/lib_framework_font_16"
+                    android:text="0"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/lib_framework_font_12"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_account_author_details_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never"
+                app:layout_behavior="@string/lib_user_behavior_author_scroll" />
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+        <com.sisyphe.framework.view.NormalTitleView
+            android:id="@id/lib_account_author_details_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.view.FailedView
+            android:id="@id/lib_account_author_details_empty_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_account_author_details_title"
+            tools:visibility="gone" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.scwang.smart.refresh.layout.SmartRefreshLayout>

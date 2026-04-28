@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="@layout/preview_layout">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_mirror_fragment_store_detail_best_selling_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="20dp"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:text="本店畅销"
+        android:textColor="@android:color/black"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_mirror_fragment_store_detail_best_selling_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text=""
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_best_selling_title" />
+
+    <TextView
+        android:id="@id/lib_mirror_fragment_store_detail_best_selling_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:drawableRight="@mipmap/lib_mirror_ic_store_right_arrow_small"
+        android:drawablePadding="4dp"
+        android:includeFontPadding="false"
+        android:text="查看更多"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_best_selling_description" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_mirror_fragment_store_detail_best_selling"
+        android:layout_width="0dp"
+        android:layout_height="253dp"
+        android:clipChildren="false"
+        android:overScrollMode="never"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_store_detail_best_selling_more" />
+
+</merge>

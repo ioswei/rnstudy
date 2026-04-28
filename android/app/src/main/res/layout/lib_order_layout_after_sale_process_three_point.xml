@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_order_layout_after_sale_process_one"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_layout_after_sale_process_title_one"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_after_sale_process_title_one"
+        app:layout_constraintRight_toRightOf="@id/lib_order_layout_after_sale_process_title_one"
+        tools:src="@drawable/lib_order_ic_after_sale_start" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#E5E5E5"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_after_sale_process_one"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_layout_after_sale_process_one"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_layout_after_sale_process_two"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_after_sale_process_one" />
+
+    <ImageView
+        android:id="@id/lib_order_layout_after_sale_process_two"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_layout_after_sale_process_title_two"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_after_sale_process_title_two"
+        app:layout_constraintRight_toRightOf="@id/lib_order_layout_after_sale_process_title_two"
+        tools:src="@drawable/lib_order_ic_after_sale_start" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#E5E5E5"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_after_sale_process_two"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_layout_after_sale_process_two"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_layout_after_sale_process_three"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_after_sale_process_two" />
+
+    <ImageView
+        android:id="@id/lib_order_layout_after_sale_process_three"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_layout_after_sale_process_title_three"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_after_sale_process_title_three"
+        app:layout_constraintRight_toRightOf="@id/lib_order_layout_after_sale_process_title_three"
+        tools:src="@drawable/lib_order_ic_after_sale_start" />
+
+    <com.sisyphe.framework.view.ThinTextView
+        android:id="@id/lib_order_layout_after_sale_process_title_one"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_layout_after_sale_process_title_two"
+        tools:text="提交申请" />
+
+    <com.sisyphe.framework.view.ThinTextView
+        android:id="@id/lib_order_layout_after_sale_process_title_two"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_after_sale_process_title_one"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_layout_after_sale_process_title_one"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_layout_after_sale_process_title_three"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_after_sale_process_title_one"
+        tools:text="提交申请" />
+
+    <com.sisyphe.framework.view.ThinTextView
+        android:id="@id/lib_order_layout_after_sale_process_title_three"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_after_sale_process_title_two"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_layout_after_sale_process_title_two"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_after_sale_process_title_two"
+        tools:text="提交申请" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

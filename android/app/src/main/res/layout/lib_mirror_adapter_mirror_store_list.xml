@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    app:clickable="true">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_mirror_adapter_mirror_store_list_container_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_mirror_ic_shape_mirror_list_item"
+            android:paddingLeft="12dp"
+            android:paddingRight="0dp"
+            android:paddingBottom="11dp">
+
+            <TextView
+                android:id="@id/lib_mirror_adapter_mirror_store_list_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginRight="16dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_mirror_adapter_mirror_store_list_cut_line"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="重庆西西弗全球概念店" />
+
+            <TextView
+                android:id="@id/lib_mirror_adapter_mirror_store_list_address"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:drawablePadding="4dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                app:drawableLeftCompat="@drawable/lib_mirror_ic_location"
+                app:layout_constraintLeft_toLeftOf="@id/lib_mirror_adapter_mirror_store_list_title"
+                app:layout_constraintRight_toRightOf="@id/lib_mirror_adapter_mirror_store_list_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_mirror_store_list_title"
+                tools:text="重庆市渝中区瑞天路58号" />
+
+            <LinearLayout
+                android:id="@id/lib_mirror_adapter_mirror_store_list_tag_layout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal"
+                app:layout_constraintLeft_toLeftOf="@id/lib_mirror_adapter_mirror_store_list_title"
+                app:layout_constraintRight_toRightOf="@id/lib_mirror_adapter_mirror_store_list_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_mirror_store_list_address">
+
+                <TextView
+                    android:id="@id/lib_mirror_adapter_mirror_store_list_tag_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+                    android:background="@drawable/lib_mirror_store_shape_frame_corner"
+                    android:gravity="center"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp"
+                    android:textSize="10dp"
+                    android:visibility="gone"
+                    tools:text="自定义店铺"
+                    tools:textColor="#C9A063"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@id/lib_mirror_adapter_mirror_store_list_tag_opening_duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+                    android:layout_marginLeft="6dp"
+                    android:background="@drawable/lib_mirror_ic_shape_mirror_list_item_age"
+                    android:gravity="center"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp"
+                    android:textColor="#D7A462"
+                    android:textSize="10dp"
+                    tools:text="开业一年" />
+
+
+                <TextView
+                    android:id="@id/lib_mirror_adapter_mirror_store_list_tag_activity_in_progress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+                    android:layout_marginLeft="6dp"
+                    android:background="@drawable/lib_mirror_ic_shape_mirror_list_item_activity_in_progress"
+                    android:gravity="center"
+                    android:paddingLeft="6dp"
+                    android:visibility="gone"
+                    android:paddingRight="6dp"
+                    android:text="活动进行中"
+                    android:textColor="#046626"
+                    android:textSize="10dp" />
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@id/lib_mirror_adapter_mirror_store_list_barrier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:barrierDirection="left"
+                app:barrierMargin="-16dp"
+                app:constraint_referenced_ids="lib_mirror_adapter_mirror_store_list_action_go_detail,lib_mirror_adapter_mirror_store_list_action_distance,lib_mirror_adapter_mirror_store_list_action_nearest_tips" />
+
+            <TextView
+                android:id="@id/lib_mirror_adapter_mirror_store_list_action_go_detail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="进店看看"
+                android:textColor="#046626"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_mirror_adapter_mirror_store_list_action_distance"
+                app:layout_constraintLeft_toRightOf="@id/lib_mirror_adapter_mirror_store_list_barrier"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@id/lib_mirror_adapter_mirror_store_list_action_distance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="#999999"
+                android:textSize="12dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toTopOf="@id/lib_mirror_adapter_mirror_store_list_action_nearest_tips"
+                app:layout_constraintLeft_toRightOf="@id/lib_mirror_adapter_mirror_store_list_barrier"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_mirror_store_list_action_go_detail"
+                tools:text="1457.01km"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@id/lib_mirror_adapter_mirror_store_list_action_nearest_tips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="距离最近"
+                android:textColor="@android:color/black"
+                android:textSize="10dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toRightOf="@id/lib_mirror_adapter_mirror_store_list_barrier"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_mirror_store_list_action_distance"
+                tools:visibility="visible" />
+
+            <View
+                android:id="@id/lib_mirror_adapter_mirror_store_list_cut_line"
+                android:layout_width="0.5px"
+                android:layout_height="0dp"
+                android:layout_marginTop="12dp"
+                android:background="#F0F0F0"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_mirror_adapter_mirror_store_list_barrier"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

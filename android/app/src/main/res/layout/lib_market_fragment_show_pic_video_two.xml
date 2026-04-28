@@ -1,0 +1,156 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lib_market_video_root_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_market_video_video_canvas"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:minHeight="200dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <VideoView
+            android:id="@+id/lib_market_video_video_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_market_video_control_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/black"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@+id/lib_market_video_control_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/lib_framework_font_16"
+            android:src="@drawable/lib_market_ic_play_small"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_market_video_full_screen_button"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/lib_market_video_full_screen_button" />
+
+        <TextView
+            android:id="@+id/lib_market_video_start_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_market_video_full_screen_button"
+            app:layout_constraintLeft_toRightOf="@+id/lib_market_video_control_button"
+            app:layout_constraintTop_toTopOf="@+id/lib_market_video_full_screen_button"
+            tools:text="00:00" />
+
+        <com.warkiz.widget.IndicatorSeekBar
+            android:id="@+id/lib_market_video_progress_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            app:isb_indicator_color="@android:color/white"
+            app:isb_indicator_text_color="@android:color/white"
+            app:isb_seek_smoothly="true"
+            app:isb_show_indicator="none"
+            app:isb_show_tick_marks_type="oval"
+            app:isb_show_tick_texts="false"
+            app:isb_thumb_color="@android:color/white"
+            app:isb_thumb_size="8dp"
+            app:isb_thumb_text_color="@android:color/white"
+            app:isb_tick_marks_color="@android:color/white"
+            app:isb_tick_marks_size="2dp"
+            app:isb_tick_texts_color="@android:color/white"
+            app:isb_tick_texts_size="2sp"
+            app:isb_ticks_count="1"
+            app:isb_track_background_color="#40FFFFFF"
+            app:isb_track_background_size="2dp"
+            app:isb_track_progress_color="@android:color/white"
+            app:isb_track_progress_size="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@+id/lib_market_video_start_time"
+            app:layout_constraintRight_toLeftOf="@+id/lib_market_video_end_time"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_market_video_end_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_market_video_full_screen_button"
+            app:layout_constraintRight_toLeftOf="@+id/lib_market_video_full_screen_button"
+            app:layout_constraintTop_toTopOf="@+id/lib_market_video_full_screen_button"
+            tools:text="59:59" />
+
+        <ImageView
+            android:id="@+id/lib_market_video_full_screen_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:src="@drawable/lib_market_ic_full_screen_small"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/lib_market_video_first_frame"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/lib_market_video_play_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/lib_framework_ic_video_player"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/lib_market_tv_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_30"
+        android:drawableLeft="@drawable/lib_framework_ic_back_light"
+        android:padding="@dimen/lib_framework_dimen_16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ProgressBar
+        android:id="@id/lib_market_progressbar_video_loading_two"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

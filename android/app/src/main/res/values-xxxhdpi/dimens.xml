@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="unicorn_navigator_bar_icon">28dp</dimen>
+    <dimen name="unicorn_navigator_bar_padding">40dp</dimen>
+</resources>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:minHeight="247dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_framework_shape_white_corner12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_logoff_dialog_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="注销亲情卡"
+            android:textColor="#333333"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_layout_family_card_logoff_dialog_verification_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:paddingBottom="@dimen/lib_framework_dimen_24"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_title"
+            tools:visibility="visible">
+
+            <View
+                android:layout_width="@dimen/lib_framework_dimen_4"
+                android:layout_height="@dimen/lib_framework_font_15"
+                android:background="@color/lib_framework_theme_color"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_title"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_layout_family_card_logoff_dialog_verification_title" />
+
+            <TextView
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_verification_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/lib_framework_font_13"
+                android:text="请验证你的身份"
+                android:textColor="@android:color/black"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_verification_phone_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_font_16"
+                android:text="手机号"
+                android:textColor="@android:color/black"
+                android:textSize="@dimen/lib_framework_font_13"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_title" />
+
+            <TextView
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_verification_phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                android:layout_marginTop="@dimen/lib_framework_font_16"
+                android:textColor="@color/lib_framework_theme_color"
+                android:textSize="@dimen/lib_framework_font_13"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_layout_family_card_logoff_dialog_verification_phone_label"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_title"
+                tools:text="+86 135****7364" />
+
+            <TextView
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_verification_code_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_font_16"
+                android:text="输入验证码："
+                android:textColor="#333333"
+                android:textSize="@dimen/lib_framework_font_13"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_phone" />
+
+            <EditText
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_verification_code"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/lib_framework_dimen_40"
+                android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                android:background="@drawable/lib_user_selector_gray_line_radius_4"
+                android:hint="请输入验证码"
+                android:inputType="number"
+                android:maxEms="8"
+                android:paddingLeft="@dimen/lib_framework_dimen_12"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
+                android:textSize="@dimen/lib_framework_dimen_12"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_code_label" />
+
+            <TextView
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_send_code"
+                android:layout_width="83dp"
+                android:layout_height="@dimen/lib_framework_dimen_40"
+                android:background="@drawable/lib_user_shape_green_line_radius_4"
+                android:gravity="center"
+                android:text="发送验证码"
+                android:textColor="@color/lib_framework_theme_color"
+                android:textSize="@dimen/lib_framework_dimen_12"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_code"
+                app:layout_constraintRight_toRightOf="@id/lib_user_layout_family_card_logoff_dialog_verification_code"
+                app:layout_constraintTop_toTopOf="@id/lib_user_layout_family_card_logoff_dialog_verification_code" />
+
+            <TextView
+                android:id="@id/lib_user_layout_family_card_logoff_dialog_code_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_6"
+                android:drawableLeft="@drawable/lib_user_ic_hint"
+                android:drawablePadding="@dimen/lib_framework_dimen_4"
+                android:text="请输入密码："
+                android:textColor="#E91231"
+                android:textSize="@dimen/lib_framework_dimen_10"
+                android:visibility="invisible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_send_code"
+                tools:visibility="visible" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0F0F0"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_layout_family_card_today_limit_dialog_ok"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="13dp"
+            android:text="取消"
+            android:textColor="#999999"
+            android:textSize="14dp"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_logoff_dialog_verification_container"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_layout_family_card_today_limit_dialog_ok" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_ok"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_framework_shape_gray_right_bottom_corners_12"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="13dp"
+            android:enabled="false"
+            android:text="确认注销"
+            android:textColor="#999999"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_layout_family_card_today_limit_dialog_cancel"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

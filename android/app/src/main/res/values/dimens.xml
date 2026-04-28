@@ -1,0 +1,168 @@
+<resources>
+    <dimen name="font_btn_huge">18sp</dimen>
+    <dimen name="space_small">10dp</dimen>
+    <dimen name="space_normal">13dp</dimen>
+    <dimen name="font_large">16sp</dimen>
+
+    <dimen name="dimen_0">0dp</dimen>
+    <dimen name="dimen_1">1dp</dimen>
+    <dimen name="dimen_2">2dp</dimen>
+    <dimen name="dimen_3">3dp</dimen>
+    <dimen name="dimen_4">4dp</dimen>
+    <dimen name="dimen_5">5dp</dimen>
+    <dimen name="dimen_6">6dp</dimen>
+    <dimen name="dimen_7">7dp</dimen>
+    <dimen name="dimen_8">8dp</dimen>
+    <dimen name="dimen_9">9dp</dimen>
+    <dimen name="dimen_10">10dp</dimen>
+    <dimen name="dimen_12">12dp</dimen>
+    <dimen name="dimen_13">13dp</dimen>
+    <dimen name="dimen_14">14dp</dimen>
+    <dimen name="dimen_15">15dp</dimen>
+    <dimen name="dimen_16">16dp</dimen>
+    <dimen name="dimen_18">18dp</dimen>
+    <dimen name="dimen_20">20dp</dimen>
+    <dimen name="dimen_21">21dp</dimen>
+    <dimen name="dimen_22">22dp</dimen>
+    <dimen name="dimen_25">25dp</dimen>
+    <dimen name="dimen_26">26dp</dimen>
+    <dimen name="dimen_27">27dp</dimen>
+    <dimen name="dimen_30">30dp</dimen>
+    <dimen name="dimen_32">32dp</dimen>
+    <dimen name="dimen_35">35dp</dimen>
+    <dimen name="dimen_38">38dp</dimen>
+    <dimen name="dimen_40">40dp</dimen>
+    <dimen name="dimen_43">43dp</dimen>
+    <dimen name="dimen_45">45dp</dimen>
+    <dimen name="dimen_46">46dp</dimen>
+    <dimen name="dimen_47">47dp</dimen>
+    <dimen name="dimen_50">50dp</dimen>
+    <dimen name="dimen_52">52dp</dimen>
+    <dimen name="dimen_55">55dp</dimen>
+    <dimen name="dimen_56">56dp</dimen>
+    <dimen name="dimen_60">60dp</dimen>
+    <dimen name="dimen_62">62dp</dimen>
+    <dimen name="dimen_66">66dp</dimen>
+    <dimen name="dimen_70">70dp</dimen>
+    <dimen name="dimen_74">74dp</dimen>
+    <dimen name="dimen_75">75dp</dimen>
+    <dimen name="dimen_84">84dp</dimen>
+    <dimen name="dimen_90">90dp</dimen>
+    <dimen name="dimen_105">105dp</dimen>
+    <dimen name="dimen_110">110dp</dimen>
+    <dimen name="dimen_120">120dp</dimen>
+    <dimen name="dimen_160">160dp</dimen>
+    <dimen name="dimen_180">180dp</dimen>
+
+    <dimen name="size_12">12sp</dimen>
+    <dimen name="size_14">14sp</dimen>
+    <dimen name="size_15">15sp</dimen>
+    <dimen name="size_16">16sp</dimen>
+    <dimen name="size_17">17sp</dimen>
+    <dimen name="size_20">20sp</dimen>
+    <dimen name="size_30">30sp</dimen>
+
+    <dimen name="font_10">10dp</dimen>
+    <dimen name="font_12">12dp</dimen>
+    <dimen name="font_14">14dp</dimen>
+    <dimen name="font_15">15dp</dimen>
+    <dimen name="font_16">16dp</dimen>
+    <dimen name="font_17">17dp</dimen>
+
+    <dimen name="lib_market_card_margin">15dp</dimen>
+    <dimen name="lib_market_card_content_margin">20dp</dimen>
+    <dimen name="lib_market_card_margin_top">12dp</dimen>
+    <dimen name="lib_market_status_bar_height">24dp</dimen>
+
+
+    <dimen name="lib_market_font_15">15dp</dimen>
+    <dimen name="lib_market_font_16">16dp</dimen>
+    <dimen name="lib_market_font_17">17dp</dimen>
+    <dimen name="lib_market_font_20">20dp</dimen>
+
+    <dimen name="lib_read_card_margin">15dp</dimen>
+    <dimen name="lib_read_card_content_margin">20dp</dimen>
+    <dimen name="lib_read_card_margin_top">12dp</dimen>
+
+    <dimen name="lib_read_font_12">12dp</dimen>
+    <dimen name="lib_read_font_13">13dp</dimen>
+    <dimen name="lib_read_font_14">14dp</dimen>
+    <dimen name="lib_read_font_15">15dp</dimen>
+    <dimen name="lib_read_font_16">16dp</dimen>
+    <dimen name="lib_read_font_17">17dp</dimen>
+    <dimen name="lib_read_font_18">18dp</dimen>
+    <dimen name="lib_read_font_20">20dp</dimen>
+    <dimen name="lib_read_font_40">40dp</dimen>
+    <dimen name="lib_read_font_80">80dp</dimen>
+
+    <dimen name="lib_read_dimen_5">5dp</dimen>
+    <dimen name="lib_read_dimen_10">10dp</dimen>
+    <dimen name="lib_read_dimen_12">12dp</dimen>
+    <dimen name="lib_read_dimen_30">30dp</dimen>
+    <dimen name="lib_read_dimen_15">15dp</dimen>
+    <dimen name="lib_read_dimen_16">16dp</dimen>
+    <dimen name="lib_read_dimen_18">18dp</dimen>
+    <dimen name="lib_read_dimen_24">24dp</dimen>
+    <dimen name="lib_read_dimen_32">32dp</dimen>
+    <dimen name="lib_read_dimen_52">52dp</dimen>
+
+    <dimen name="lib_read_dimen_53">53dp</dimen>
+    <dimen name="lib_read_dimen_37">37dp</dimen>
+    <dimen name="lib_read_dimen_31">31dp</dimen>
+    <dimen name="lib_read_dimen_8">8dp</dimen>
+    <dimen name="lib_read_dimen_20">20dp</dimen>
+    <dimen name="lib_read_dimen_47">47dp</dimen>
+    <dimen name="lib_read_dimen_0">0dp</dimen>
+    <dimen name="lib_read_dimen_4">4dp</dimen>
+    <dimen name="lib_read_dimen_2">2dp</dimen>
+    <dimen name="lib_read_dimen_1">1dp</dimen>
+    <dimen name="lib_read_dimen_6">6dp</dimen>
+    <dimen name="lib_read_dimen_40">40dp</dimen>
+    <dimen name="lib_read_dimen_70">70dp</dimen>
+
+    <dimen name="lib_read_dimen_appbar_height">180dp</dimen>
+    <dimen name="lib_read_dimen_toolbar_height">60dp</dimen>
+    <dimen name="lib_read_dimen_normal_space">10dp</dimen>
+
+    <dimen name="lib_read_focus_top_space">140dp</dimen>
+
+    <dimen name="lib_user_card_margin">15dp</dimen>
+    <dimen name="lib_user_card_content_margin">20dp</dimen>
+    <dimen name="lib_user_card_margin_top">12dp</dimen>
+
+    <dimen name="lib_user_font_12">12dp</dimen>
+    <dimen name="lib_user_font_13">13dp</dimen>
+    <dimen name="lib_user_font_14">14dp</dimen>
+    <dimen name="lib_user_font_15">15dp</dimen>
+    <dimen name="lib_user_font_16">16dp</dimen>
+    <dimen name="lib_user_font_17">17dp</dimen>
+    <dimen name="lib_user_font_20">20dp</dimen>
+    <dimen name="lib_user_font_40">40dp</dimen>
+    <dimen name="lib_user_font_80">80dp</dimen>
+
+    <dimen name="lib_user_dimen_5">5dp</dimen>
+    <dimen name="lib_user_dimen_10">10dp</dimen>
+    <dimen name="lib_user_dimen_30">30dp</dimen>
+    <dimen name="lib_user_dimen_15">15dp</dimen>
+    <dimen name="lib_user_dimen_16">16dp</dimen>
+    <dimen name="lib_user_dimen_18">18dp</dimen>
+    <dimen name="lib_user_dimen_32">32dp</dimen>
+    <dimen name="lib_user_dimen_52">52dp</dimen>
+
+    <dimen name="lib_user_dimen_53">53dp</dimen>
+    <dimen name="lib_user_dimen_37">37dp</dimen>
+    <dimen name="lib_user_dimen_31">31dp</dimen>
+    <dimen name="lib_user_dimen_8">8dp</dimen>
+    <dimen name="lib_user_dimen_20">20dp</dimen>
+    <dimen name="lib_user_dimen_47">47dp</dimen>
+    <dimen name="lib_user_dimen_0">0dp</dimen>
+    <dimen name="lib_user_dimen_4">4dp</dimen>
+    <dimen name="lib_user_dimen_2">2dp</dimen>
+    <dimen name="lib_user_dimen_1">1dp</dimen>
+    <dimen name="lib_user_dimen_6">6dp</dimen>
+    <dimen name="lib_user_dimen_40">40dp</dimen>
+
+    <dimen name="lib_mirror_dimen_appbar_height">180dp</dimen>
+    <dimen name="lib_mirror_dimen_toolbar_height">81dp</dimen>
+    <dimen name="lib_mirror_dimen_store_tab_text_style_size">10dp</dimen>
+</resources>

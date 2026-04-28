@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M0,0h24v24h-24z"
+        android:strokeAlpha="0"
+        android:strokeWidth="1"
+        android:fillColor="#000000"
+        android:fillType="nonZero"
+        android:strokeColor="#00000000"
+        android:fillAlpha="0" />
+    <path
+        android:pathData="M5.7778,10.6466C5.9928,10.6466 6.2046,10.6986 6.3952,10.7981L6.3952,10.7981L12.0309,13.7423L17.6012,10.8103C17.927,10.6388 18.2915,10.6156 18.6174,10.7168C18.9433,10.8179 19.2306,11.0434 19.4021,11.3692C19.5029,11.5607 19.5556,11.7738 19.5556,11.9902L19.5556,11.9902L19.5556,17.7222C19.5556,18.0904 19.4063,18.4237 19.165,18.665C18.9237,18.9063 18.5904,19.0556 18.2222,19.0556L18.2222,19.0556L5.7778,19.0556C5.4096,19.0556 5.0763,18.9063 4.835,18.665C4.5937,18.4237 4.4444,18.0904 4.4444,17.7222L4.4444,17.7222L4.4444,11.9799C4.4444,11.6117 4.5937,11.2784 4.835,11.0371C5.0763,10.7958 5.4096,10.6466 5.7778,10.6466Z"
+        android:strokeWidth="0.888888889"
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:fillType="evenOdd" />
+    <path
+        android:pathData="M10.1667,7.25L12.7381,7.25"
+        android:strokeWidth="0.88"
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M10.1667,9.75L14.1667,9.75"
+        android:strokeWidth="0.88"
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M7.1111,11.0909L7.1111,6.3182C7.1111,5.314 7.907,4.5 8.8889,4.5L15.1111,4.5C16.093,4.5 16.8889,5.314 16.8889,6.3182L16.8889,11.0909"
+        android:strokeWidth="0.888888889"
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ViewStub
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_standard_view_stub"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout="@layout/lib_framework_layout_mirror_store_bill_brand_standard"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ViewStub
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_travel_view_stub"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout="@layout/lib_framework_layout_mirror_store_bill_brand_travel"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ViewStub
+        android:id="@id/lib_framework_layout_mirror_store_bill_brand_win_will_view_stub"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout="@layout/lib_framework_layout_mirror_store_bill_brand_win_will"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

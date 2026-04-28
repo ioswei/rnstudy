@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View
+        android:id="@id/lib_mirror_dialog_select_store_root_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_dialog_select_store_root"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="103dp"
+        android:background="@drawable/lib_mirror_shape_gradient_white_gray"
+        android:paddingTop="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_mirror_dialog_select_store_back"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="16dp"
+            android:src="@drawable/lib_mirror_ic_drop_down"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_mirror_dialog_select_store_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:text="选择门店"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_dialog_select_store_back"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_dialog_select_store_back"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_dialog_select_store_back" />
+
+        <TextView
+            android:id="@id/lib_mirror_dialog_select_store_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:drawableLeft="@drawable/lib_mirror_ic_location_two"
+            android:drawablePadding="4dp"
+            android:hint="定位失败"
+            android:textColor="#000000"
+            android:textColorHint="#000000"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_dialog_select_store_search"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_dialog_select_store_search" />
+
+        <EditText
+            android:id="@id/lib_mirror_dialog_select_store_search"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_mirror_shape_gray_corners_18"
+            android:drawableLeft="@drawable/lib_mirror_ic_search_two"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:hint="搜索西西弗门店"
+            android:paddingLeft="15dp"
+            android:paddingRight="44dp"
+            android:textColor="#000000"
+            android:textColorHint="#999999"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_dialog_select_store_location"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_dialog_select_store_title" />
+
+        <ImageView
+            android:id="@id/lib_mirror_dialog_select_store_search_clear"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:scaleType="center"
+            android:src="@mipmap/lib_framework_ic_title_clear"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_dialog_select_store_search"
+            app:layout_constraintRight_toRightOf="@id/lib_mirror_dialog_select_store_search"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_dialog_select_store_search"
+            tools:visibility="visible" />
+
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout
+            android:id="@id/lib_mirror_dialog_select_store_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_dialog_select_store_search">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@id/lib_mirror_dialog_select_store_head_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#989898"
+                    android:textSize="16dp"
+                    android:paddingBottom="8dp"
+                    android:textStyle="bold"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginRight="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="附近门店" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_mirror_dialog_select_store_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginRight="16dp"
+                    android:overScrollMode="never"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:visibility="visible"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_dialog_select_store_head_content"
+                    tools:itemCount="10" />
+
+                <com.sisyphe.framework.view.FailedView
+                    android:id="@id/lib_mirror_dialog_select_store_failed"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="gone" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_mirror_dialog_select_store_hint_cl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_dialog_select_store_search"
+            tools:visibility="gone">
+
+            <com.lihang.ShadowLayout
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_marginTop="200dp"
+                android:layout_marginBottom="-3dp"
+                app:hl_cornerRadius="4dp"
+                app:hl_shadowColor="#14000000"
+                app:hl_shadowLimit="8dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_mirror_dialog_select_store_hint_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </com.lihang.ShadowLayout>
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="-8dp"
+                android:src="@drawable/lib_mirror_shape_triangle_green"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_mirror_dialog_select_store_hint_content"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/lib_framework_shape_green_radius_4_two"
+                android:paddingLeft="12dp"
+                android:paddingTop="11dp"
+                android:paddingRight="80dp"
+                android:paddingBottom="11dp"
+                android:text="定位未开启，开启后查看附近门店"
+                android:textColor="#FFFFFF"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_mirror_dialog_select_store_open_location"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="8dp"
+                android:background="@drawable/lib_framework_shape_white_corner14"
+                android:paddingLeft="8dp"
+                android:paddingTop="5dp"
+                android:paddingRight="8dp"
+                android:paddingBottom="5dp"
+                android:text="开启定位"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_mirror_dialog_select_store_hint_content"
+                app:layout_constraintRight_toRightOf="@id/lib_mirror_dialog_select_store_hint_content"
+                app:layout_constraintTop_toTopOf="@id/lib_mirror_dialog_select_store_hint_content" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

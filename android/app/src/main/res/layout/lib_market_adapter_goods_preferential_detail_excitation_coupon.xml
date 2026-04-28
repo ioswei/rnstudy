@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_group_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="10dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_group_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:paddingLeft="8dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <View
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_group_title_div"
+            android:layout_width="44dp"
+            android:layout_height="0.1dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_group_title_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="6dp"
+            android:text="附赠:"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_group_title_div"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:background="@drawable/lib_search_card_bg_second_white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_group_title">
+
+        <ImageView
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_selector"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:scaleType="center"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_image_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="6dp"
+            android:padding="8dp"
+            android:src="@drawable/lib_framework_pld_excitation_coupon"
+            app:book_radius="4dp"
+            app:book_width="90dp"
+            app:cardCornerRadius="4dp"
+            app:cardElevation="8dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_selector"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_num"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginEnd="8dp"
+            android:gravity="right|top"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_display_name"
+            tools:text="x2" />
+
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_display_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/lib_framework_dimen_6"
+            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+            android:layout_marginEnd="16dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_image_view"
+            app:layout_constraintRight_toLeftOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_num"
+            app:layout_constraintTop_toTopOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_image_view"
+            app:typeFace="BOLD"
+            tools:text="这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟" />
+
+        <TextView
+            android:id="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_over"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:layout_marginLeft="7dp"
+            android:background="@drawable/lib_market_shape_light_red_radius2_0dc50000"
+            android:paddingLeft="8dp"
+            android:paddingTop="3dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="3dp"
+            android:text="已领完"
+            android:textColor="#C50000"
+            android:textSize="10dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_image_view"
+            app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_goods_preferential_detail_excitation_coupon_image_view"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

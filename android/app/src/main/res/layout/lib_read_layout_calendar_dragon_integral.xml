@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:padding="32dp">
+
+    <ImageView
+        android:id="@id/lib_read_layout_calendar_dragon_mask_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/lib_read_ic_dragon_integral_bg"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_layout_calendar_dragon_value_box"
+        android:layout_width="82dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.BarlowFontTextView
+            android:id="@id/lib_read_layout_calendar_dragon_money_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="2dp"
+            android:text="+"
+            android:textColor="#046626"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_dragon_money"
+            app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_dragon_money"
+            app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_dragon_money"
+            app:typeFont="BOLD_ITALIC" />
+
+        <com.sisyphe.framework.widget.BarlowFontTextView
+            android:id="@id/lib_read_layout_calendar_dragon_money"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#046626"
+            android:textSize="32dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFont="BOLD_ITALIC"
+            tools:text="20" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_read_layout_calendar_dragon_integral_dash_line"
+        android:layout_width="1dp"
+        android:layout_height="58dp"
+        android:background="@drawable/lib_read_ic_dragon_integral_dash_line"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_layout_calendar_dragon_value_box"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@id/lib_read_layout_calendar_dragon_integral_icon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="18dp"
+        android:textColor="#2C2F2D"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_layout_calendar_dragon_integral_dash_line"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@mipmap/lib_read_ic_dragon_integral_bg" />
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_dragon_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="16dp"
+        android:textColor="#2C2F2D"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_dragon_integral_icon"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_layout_calendar_dragon_integral_icon"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_dragon_integral_icon"
+        tools:text="西西弗积分" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

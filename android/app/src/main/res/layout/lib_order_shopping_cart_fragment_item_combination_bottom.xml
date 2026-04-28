@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_order_fragment_shopping_cart_item_child"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="8dp"
+    android:layout_marginRight="8dp"
+    android:foreground="?android:selectableItemBackground"
+    android:longClickable="true"
+    android:tag="item_child">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_fragment_shopping_cart_item_child_cl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_order_shopping_cart_item_ic_corner_shape_white_bottom"
+        android:paddingLeft="40dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="组合价："
+            android:textColor="#000000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_count"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_count" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="-0.5dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="￥"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="@dimen/lib_framework_font_12"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_label"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_label"
+            app:layout_constraintTop_toTopOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_label"
+            app:typeFace="BOLD" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="-1dp"
+            android:ellipsize="end"
+            android:gravity="bottom"
+            android:maxLines="1"
+            android:text="@string/lib_order_shopping_cart_rmb_total"
+            android:textColor="@color/lib_framework_price_color"
+            android:textSize="14dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_label"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_symbol"
+            app:typeFace="BOLD"
+            tools:text="0.00" />
+
+        <com.sisyphe.framework.view.CounterView
+            android:id="@id/lib_order_shopping_cart_fragment_item_combination_bottom_count"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="12dp"
+            app:layout_constraintBottom_toTopOf="@id/shopping_cart_gift_view"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:layout="lib_framework_counter_view" />
+
+        <TextView
+            android:id="@id/lib_order_shopping_cart_fragment_item_combination_bottom_hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/lib_order_ic_exclamatory_mark"
+            android:drawablePadding="3dp"
+            android:singleLine="true"
+            android:textColor="#E91231"
+            android:textSize="11dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:layout_marginBottom="20dp"
+            tools:text="组合中含缺货商品，不支持成组购买" />
+
+        <com.sisyphe.order.activity.shopping.view.ShoppingCartGiftView
+            android:id="@id/shopping_cart_gift_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_count"
+            app:layout_constraintStart_toStartOf="@id/lib_order_shopping_cart_fragment_item_combination_bottom_price_label"
+            tools:background="@android:color/holo_purple"
+            tools:layout_height="28dp"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_order_fragment_shopping_cart_item_child_divide"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#FFF0F0F0"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_fragment_shopping_cart_item_child_cl"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

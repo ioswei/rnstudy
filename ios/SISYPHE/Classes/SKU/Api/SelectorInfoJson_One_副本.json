@@ -1,0 +1,77 @@
+{
+    "result": {},
+    "commandName": "",
+    "code": "000",
+    "data": {
+        "salePropertyList": [
+            {
+                "propertyName": "规格",
+                "propertyValues": [
+               
+                    {
+                        "defaultChecked": true,
+                        "showText": "春花知晓"
+                    },
+                   
+                ]
+            }
+        ],
+        "comboInfoList": [
+            {
+                "imgUrl": "",
+                "salePropertyStatus": "NORMAL",
+                "comboAmount": 0,
+                "comboName": "春花组合商品销售",
+                "comboPrice": 7,
+                "comboType": "FIXED_COMBO",
+                "comboGroupList": [
+                    {
+                        "comboGroupDetails": [
+                            {
+                                "spuCode": "BK0000000006A5CA3",
+                                "skuCode": "BK0000000006A5CA3001"
+                            }
+                        ],
+                        "comboGroupName": "商品4",
+                        "comboGroupCode": "TCN00000035750001",
+                        "optionalNum": 1
+                    },
+                    {
+                        "comboGroupDetails": [
+                            {
+                                "spuCode": "BK0000000006A5C4C",
+                                "skuCode": "BK0000000006A5C4C001"
+                            }
+                        ],
+                        "comboGroupName": "商品3",
+                        "comboGroupCode": "TCN00000035750000",
+                        "optionalNum": 1
+                    },
+                ],
+                "discountAmount": -44,
+                "comboPurpose": "",
+                "comboCode": "TCN0000003575"
+            }
+        ],
+        "skuInfoList": [
+            {
+                "imgUrl": "https://oss-common.test.sisyphe.tech/product_center/upload/fe7d49c476ff30f77919e1277febf4c0.jpg",
+                "salePropertyStatus": "NORMAL",
+                "saleProperty": "春花知晓",
+                "salePrice": 12,
+                "authorName": "HFL作者011",
+                "spuType": 1,
+                "spuCode": "BK0000000006A5C4C",
+                "standardPrice": 12,
+                "pressName": "重庆出版社123",
+                "skuCode": "BK0000000006A5C4C001",
+                "spuName": "春花知晓前端展示名称",
+                "comboCodeList": ["TCN0000003575"]
+            }
+        ]
+    },
+    "authToken": "",
+    "id": "",
+    "message": "",
+    "timestamp": ""
+}

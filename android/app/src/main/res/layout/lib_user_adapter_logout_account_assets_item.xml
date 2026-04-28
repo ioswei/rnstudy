@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="20dp"
+        android:paddingTop="20dp"
+        android:paddingRight="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_adapter_logout_account_assets_item_ico"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_user_logout_account_assets_ico_press"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_assets_item_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:textSize="14dp"
+            android:textColor="#000000"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_logout_account_assets_item_ico"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_logout_account_assets_item_ico"
+            tools:text="账号处于安全状态" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_assets_item_desc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="4dp"
+            android:textSize="12dp"
+            android:textColor="#7A7A7A"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_logout_account_assets_item_title"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_logout_account_assets_item_ico"
+            tools:text="账号处于正常状态，没有发生被盗、被封等风险" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_logout_account_assets_item_more_detail"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="4dp"
+            android:textSize="12dp"
+            android:textColor="#DFA450"
+            android:text="了解详情并手动确认>"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_logout_account_assets_item_desc"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_logout_account_assets_item_ico" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

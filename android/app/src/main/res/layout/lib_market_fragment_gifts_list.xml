@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.sisyphe.framework.view.NormalTitleView
+        android:id="@id/lib_market_fragment_gifts_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:height="44dp" />
+
+    <TextView
+        android:id="@id/lib_market_fragment_gifts_list_num"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#1ADFA450"
+        android:gravity="center"
+        android:paddingTop="@dimen/lib_framework_dimen_8"
+        android:paddingBottom="@dimen/lib_framework_dimen_8"
+        android:text="已选择0件商品，最多可领取0件"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_gifts_list_title" />
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_market_fragment_gifts_list_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_fragment_gifts_list_confirm"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_gifts_list_num">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_market_fragment_gifts_list_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+            android:clipToPadding="false"
+            android:paddingTop="12dp" />
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    <TextView
+        android:id="@id/lib_market_fragment_gifts_list_confirm"
+        style="@style/lib_framework_common_button"
+        android:layout_width="88dp"
+        android:layout_marginRight="@dimen/lib_framework_font_16"
+        android:layout_marginBottom="4dp"
+        android:text="完成"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_market_fragment_gifts_list_failed"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

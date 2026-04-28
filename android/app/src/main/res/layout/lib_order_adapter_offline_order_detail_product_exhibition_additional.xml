@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:book_ratio="1.5"
+        app:book_width="80dp"
+        app:cardCornerRadius="4dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_purple" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="12dp"
+        android:layout_marginRight="4dp"
+        android:maxLines="2"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_cover"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_number"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_cover"
+        tools:text="橙香黑咖茉莉花茶" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#999999"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        tools:text="x1" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_author"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#666666"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        app:typeFace="REGULAR"
+        tools:text="[日]太宰治" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_press"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#666666"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_author"
+        app:typeFace="REGULAR"
+        tools:text="江苏凤凰出版社" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_price_symbol"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="#C50000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_price"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_title"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_price"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:textColor="#C50000"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_cover"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_price_symbol"
+        app:typeFace="BOLD"
+        tools:text="39.00" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_after_sale_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="20dp"
+        android:text="售后成功"
+        android:textColor="#FF999999"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_order_detail_product_exhibition_additional_price"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

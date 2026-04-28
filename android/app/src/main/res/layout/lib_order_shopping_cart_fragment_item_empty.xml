@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/lib_order_fragment_shopping_cart_item_empty"
+    android:tag="item_empty"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@id/lib_order_fragment_shopping_cart_no_data"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#FFFAFAFA"
+        android:gravity="center"
+        android:minHeight="254dp"
+        android:orientation="vertical"
+        android:visibility="visible"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_order_fragment_shopping_cart_no_data_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/lib_framework_v2_buy_car" />
+
+        <TextView
+            android:id="@id/lib_order_fragment_shopping_cart_no_data_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="购物车是空的，再去逛逛吧"
+            android:textColor="#40000000"
+            android:textSize="@dimen/lib_framework_font_14" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

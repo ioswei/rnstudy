@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="8dp"
+    android:layout_marginRight="8dp"
+    android:background="#FFFFFF"
+    android:padding="12dp">
+
+    <CheckBox
+        android:id="@id/lib_order_fragment_shopping_cart_combination_head_checkbox"
+        style="@style/lib_order_shopping_cart_checkbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingRight="12dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_order_fragment_shopping_cart_combination_head_type"
+        android:layout_width="wrap_content"
+        android:layout_height="16dp"
+        android:background="@drawable/lib_order_shopping_cart_shape_corner_red_tag_two"
+        android:gravity="center"
+        android:minWidth="48dp"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:text="每满"
+        android:textColor="#D90000"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_fragment_shopping_cart_combination_head_checkbox"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="每满" />
+
+    <TextView
+        android:id="@id/lib_order_fragment_shopping_cart_combination_head_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="12dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_fragment_shopping_cart_combination_head_type"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_fragment_shopping_cart_combination_head_switch"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="满200元减15元" />
+
+    <TextView
+        android:id="@id/lib_order_fragment_shopping_cart_combination_head_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_order_shape_white_stroke"
+        android:paddingLeft="8dp"
+        android:paddingTop="2dp"
+        android:paddingRight="8dp"
+        android:paddingBottom="2dp"
+        android:text="换活动"
+        android:textColor="#333333"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

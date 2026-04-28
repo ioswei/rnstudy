@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".activity.card.CardPackagesActivity">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_user_activity_card_packages_header_amount_bg"
+        android:layout_width="0dp"
+        android:layout_height="296dp"
+        app:heightWeight="296"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_user_ic_card_packages_header_bg"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <View
+        android:id="@id/lib_user_activity_card_packages_header_amount_white_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:elevation="1dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_card_packages_header_amount_bg"
+        app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_card_packages_header_amount_bg"
+        app:layout_constraintRight_toRightOf="@id/lib_user_activity_card_packages_header_amount_bg"
+        app:layout_constraintTop_toTopOf="@id/lib_user_activity_card_packages_header_amount_bg" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@id/lib_user_activity_card_packages_header_amount_guide_line_bottom"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_end="77dp" />
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="296dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+        android:layout_marginRight="@dimen/lib_framework_dimen_10"
+        app:heightWeight="126"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_activity_card_packages_header_amount_guide_line_bottom"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:widthWeight="347">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/lib_user_ic_card_packages_header_drawer"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@id/lib_user_activity_card_packages_header_amount_guide_line_center"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.6825" />
+
+        <TextView
+            android:id="@id/lib_user_activity_card_packages_header_amount_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="3dp"
+            android:text="当前总余额"
+            android:textColor="#000000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_card_packages_header_amount_money"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_activity_card_packages_header_amount_money" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_user_activity_card_packages_header_amount_money"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="7dp"
+            android:layout_marginTop="16dp"
+            android:text="0.00"
+            android:textColor="#046626"
+            android:textSize="20dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD" />
+
+        <TextView
+            android:id="@id/lib_user_activity_card_packages_header_amount_money_unit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="3dp"
+            android:text="元"
+            android:textColor="#000000"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_card_packages_header_amount_money"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_activity_card_packages_header_amount_money" />
+
+        <TextView
+            android:id="@id/lib_user_activity_card_packages_header_family_card_notify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="2dp"
+            android:text="(不包含亲情卡)"
+            android:textColor="#94897D"
+            android:textSize="8dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_card_packages_header_amount_money_unit"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_activity_card_packages_header_amount_money_unit"
+            app:layout_constraintTop_toTopOf="@id/lib_user_activity_card_packages_header_amount_money_unit" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:gravity="center"
+            android:text="* 卡包内所有信息、数据均来自西西弗线下门店，\n阅读卡、礼品卡仅限线下门店使用"
+            android:textColor="#7A7A7A"
+            android:textSize="10dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_activity_card_packages_header_amount_money" />
+
+        <TextView
+            android:id="@id/lib_user_activity_card_packages_header_question"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/lib_framework_dimen_18"
+            android:drawableRight="@drawable/lib_framework_ic_quesion_white"
+            android:drawablePadding="@dimen/lib_framework_dimen_4"
+            android:gravity="center"
+            android:paddingTop="@dimen/lib_framework_dimen_10"
+            android:paddingBottom="@dimen/lib_framework_dimen_12"
+            android:text="使用说明"
+            android:textColor="@color/lib_framework_white"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_activity_card_packages_header_amount_guide_line_center" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <View
+        android:id="@id/lib_user_activity_card_packages_header_mantle"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

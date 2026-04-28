@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#CC000000">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_dismiss_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="-8dp"
+        android:padding="4dp"
+        android:src="@drawable/lib_read_ic_close_black"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_title"
+        app:layout_constraintRight_toRightOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_main_body"
+        app:tint="@android:color/white" />
+
+    <TextView
+        android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_rank"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="今日龙字已点亮" />
+
+    <TextView
+        android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_rank"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#A6FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_main_body"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_title"
+        tools:text="你是全国第8位点亮的书友" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_main_body"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_check_all"
+        app:layout_constraintDimensionRatio="h,335:538"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_rank"
+        tools:layout_marginLeft="50dp"
+        tools:layout_marginRight="50dp">
+
+        <ImageView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_main_mask"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@mipmap/lib_read_ic_dialog_calendar_dragon_word_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_widget"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="58dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginRight="58dp"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="#2196F3" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_dragon_introduce_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_widget"
+            app:typeFace="BOLD"
+            tools:text="魏晋南北朝时期的“龙”" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_month"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_dragon_introduce_title">
+
+            <TextView
+                android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_dragon_introduce_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="30dp"
+                android:layout_marginBottom="16dp"
+                android:ellipsize="end"
+                android:lineSpacingExtra="2dp"
+                android:overScrollMode="always"
+                android:textColor="#2E2825"
+                android:textSize="12sp"
+                tools:text="秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。秦汉时期的书法艺术中，对于“龙”字的书写和解读凸显了独特的美学观念和文化价值。" />
+
+        </androidx.core.widget.NestedScrollView>
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_month"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="1dp"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_day"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_day"
+            app:typeFace="REGULAR"
+            tools:text="11" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="28dp"
+            android:layout_marginBottom="32dp"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:typeFace="REGULAR"
+            tools:text="28" />
+
+        <View
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_division"
+            android:layout_width=".5dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:background="#B93A21"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_day"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_month"
+            app:layout_constraintTop_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_month" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_week"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_lunar"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_division"
+            app:layout_constraintTop_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_division"
+            app:layout_constraintVertical_chainStyle="spread"
+            app:typeFace="BOLD"
+            tools:text="星期五" />
+
+        <TextView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_special_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:background="@mipmap/lib_read_ic_dragon_word_special_bg"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:textSize="8sp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_week"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_week"
+            app:layout_constraintTop_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_week"
+            tools:text="重阳" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_lunar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_division"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_week"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_week"
+            app:typeFace="REGULAR"
+            tools:text="农历十月十六日" />
+
+        <ImageView
+            android:id="@id/lib_read_dialog_calendar_dragon_word_logo"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginRight="28dp"
+            android:src="@mipmap/lib_read_ic_dragon_word_logo"
+            app:layout_constraintBottom_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_day"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_month" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_read_dialog_calendar_dragon_word_dragon_word_check_all"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/lib_read_ic_dialog_calendar_dragon_word_check_all_achievement_shape"
+        android:gravity="center"
+        android:paddingLeft="46dp"
+        android:paddingRight="46dp"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_dialog_calendar_dragon_word_dragon_word_main_body"
+        tools:text="查看全部点亮" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

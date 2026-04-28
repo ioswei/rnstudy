@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="12dp">
+
+    <TextView
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_single_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#2B382F"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_to_store"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="初音未来限量黑胶唱片开售" />
+
+
+    <TextView
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_single_list_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="距离最近 12km"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_title" />
+
+    <TextView
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_single_list_to_store"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="进店看看"
+        android:textColor="#046626"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_content"
+        app:layout_constraintEnd_toStartOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_arrow"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_title" />
+
+
+    <ImageView
+        android:id="@id/lib_mirror_adapter_campaign_mirror_store_single_list_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/lib_mirror_adapter_campaign_mirror_store_single_list_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_title" />
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="12dp"
+        android:background="#e1e1e1"
+        android:paddingBottom="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_adapter_campaign_mirror_store_single_list_content" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

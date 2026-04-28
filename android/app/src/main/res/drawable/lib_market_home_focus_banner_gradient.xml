@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" >
+  <!--
+    startColor：渐变颜色的开始值。
+    centerColor：渐变颜色的中间值。【此为可选参数】
+    endColor：渐变颜色的结束值。
+    type：渐变类型。linear：线性渐变。radial：圆形渐变。sweep：扫描渐变。
+    angle：渐变的角度，默认为0。【此为可选参数】
+        0：从左往右开始渐变。
+        45：从左下角往右上角开始渐变。
+        90：从下往上开始渐变。
+        135：从右下角往左上角开始渐变。
+        180：从右往左开始渐变。
+        225：从右上角往左下角开始渐变。
+        270：从上往下开始渐变。
+        315：从左上角往右下角开始渐变。
+        360：从左往右开始渐变。
+   -->
+  <gradient
+      android:startColor="#0A6DB5"
+      android:centerColor="#0A6DB5"
+      android:endColor="#FFFFFF"
+      android:angle="270"
+      android:type="linear" />
+</shape>

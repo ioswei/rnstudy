@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lib_framework_white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_group_product_list_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="75dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_market_activity_group_product_list_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_market_ic_nav_back_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_activity_group_product_list_title"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginStart="92dp"
+            android:layout_marginEnd="92dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@android:color/black"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:text="少儿" />
+
+        <com.sisyphe.framework.widget.ShoppingCartView
+            android:id="@id/lib_market_activity_group_product_list_shopping_cart"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.market.activity.view.ProductCommonFilterBarView
+        android:id="@id/lib_market_activity_group_product_list_filter_screen_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FAFAFA"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_group_product_list_action_bar"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@+id/smart_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_activity_group_product_list_filter_screen_bar">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_market_activity_group_product_list_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_market_activity_group_product_list_fail"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/smart_refresh"
+        tools:visibility="gone"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_culture_adapter_qa_subjective_choice_must_answer"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:src="@drawable/lib_culture_adapter_ic_qa_must_answer"
+        android:text="*"
+        app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_qa_subjective_ask_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_qa_subjective_ask_title" />
+
+    <TextView
+        android:id="@id/lib_culture_adapter_qa_subjective_index_number"
+        android:layout_width="wrap_content"
+        android:gravity="start|top"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:textColor="#E6000000"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_qa_subjective_ask_title"
+        app:layout_constraintStart_toEndOf="@id/lib_culture_adapter_qa_subjective_choice_must_answer"
+        app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_qa_subjective_ask_title"
+        tools:text="1." />
+
+    <TextView
+        android:id="@id/lib_culture_adapter_qa_subjective_ask_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textColor="#E6000000"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_culture_adapter_qa_subjective_index_number"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="下列哪本书不是白茶写的？" />
+
+    <EditText
+        android:id="@id/lib_culture_adapter_qa_subjective_answer"
+        android:layout_width="0dp"
+        android:layout_height="90dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_culture_ic_qa_subjective_answer_bg"
+        android:gravity="top"
+        android:hint="请填写"
+        android:maxLength="250"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingTop="10dp"
+        android:textColor="#E6000000"
+        android:textColorHint="#33000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_qa_subjective_ask_title" />
+
+    <TextView
+        android:id="@id/lib_culture_adapter_qa_subjective_counter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#999999"
+        android:textSize="12dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_qa_subjective_answer"
+        tools:text="0/250" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

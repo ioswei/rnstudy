@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_view_comment_dynamic_book_list_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_framework_shape_gray_corners_2_two"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@id/lib_framework_view_comment_dynamic_book_list_user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="西西弗书店视频号 的视频：" />
+
+    <com.sisyphe.comments.view.CommentTextView
+        android:id="@id/lib_framework_view_comment_dynamic_book_list_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_comment_dynamic_book_list_user"
+        tools:text="她比诗歌更有诗意，对话一个奇妙的人" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_framework_view_comment_dynamic_book_list_cover"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_comment_dynamic_book_list_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_comment_dynamic_book_list_title"
+        app:round="4dp"
+        tools:background="@color/lib_framework_green"
+        tools:layout_height="80dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

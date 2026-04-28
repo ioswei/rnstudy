@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_market_view_limit_buy_hint_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawablePadding="@dimen/lib_framework_dimen_8"
+        android:drawableTint="#E91331"
+        android:paddingLeft="@dimen/lib_framework_dimen_12"
+        android:paddingTop="@dimen/lib_framework_dimen_7"
+        android:paddingRight="@dimen/lib_framework_dimen_12"
+        android:paddingBottom="@dimen/lib_framework_dimen_7"
+        android:text="限购：每个用户可购买最大数量为n（已购买2）"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_backgroundColor="#FEF4F4"
+        app:st_leftDrawable="@drawable/lib_framework_ic_gray_warning"
+        app:st_radius="4dp"
+        app:st_strokeColor="#7FE91331"
+        app:st_strokeWidth="0.5dp"
+        app:st_textColor="#E91331" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

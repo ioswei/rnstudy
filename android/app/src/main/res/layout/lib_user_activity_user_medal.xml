@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#EEF3F0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_user_activity_user_medal_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="280dp"
+                android:background="@drawable/lib_user_activity_user_medal_top_bg"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/lib_user_activity_user_medal_left_icon"
+                    android:layout_width="26dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="114dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/lib_user_activity_medal_left_icon"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toLeftOf="@id/lib_user_activity_user_medal_center_text"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_activity_user_medal_center_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:text="我的勋章"
+                    android:textColor="#FFFAF5"
+                    android:textSize="28dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_user_medal_left_icon"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_activity_user_medal_left_icon"
+                    app:layout_constraintRight_toLeftOf="@id/lib_user_activity_user_medal_right_icon"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_activity_user_medal_left_icon" />
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/lib_user_activity_user_medal_right_icon"
+                    android:layout_width="26dp"
+                    android:layout_height="32dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/lib_user_activity_medal_right_icon"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_activity_user_medal_center_text"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_activity_user_medal_left_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="记录每一次阅读成就"
+                    android:textColor="#FFFAF5"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_user_activity_user_medal_center_text" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <com.lihang.ShadowLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_marginTop="208dp"
+                android:layout_marginRight="8dp"
+                app:hl_cornerRadius="4dp"
+                app:hl_shadowColor="#0D046626"
+                app:hl_shadowHiddenTop="true"
+                app:hl_shadowLimit="8dp"
+                app:hl_shadowOffsetY="6dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="100dp">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_user_activity_user_medal_rv"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:overScrollMode="never"
+                        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:spanCount="3"
+                        tools:itemCount="9"
+                        tools:listitem="@layout/lib_user_adapter_user_medal_item" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.lihang.ShadowLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <!-- title bar 顶部标题-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_activity_user_medal_title_bar"
+        android:layout_width="0dp"
+        android:layout_height="88dp"
+        android:alpha="0"
+        android:elevation="4dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_user_activity_user_medal_title_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="我的勋章"
+            android:textColor="#000000"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_user_activity_user_medal_back"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/lib_user_back_white"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_activity_user_medal_title_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_activity_user_medal_title_bar"
+        app:tint="#ffffff" />
+
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@id/lib_user_activity_user_medal_market_image"
+        android:layout_width="0dp"
+        android:layout_height="75dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:super_radius="8dp"
+        tools:src="@mipmap/lib_framework_pld_banner_square" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

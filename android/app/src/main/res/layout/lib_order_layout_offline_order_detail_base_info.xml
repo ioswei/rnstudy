@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_card_type_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="卡类型"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_card_type"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_base_info_card_type" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_card_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="储值卡" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_card_type_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="
+        lib_order_layout_offline_order_detail_base_info_card_type_title,
+        lib_order_layout_offline_order_detail_base_info_card_type"
+        tools:ignore="UnknownId"
+        tools:visibility="visible" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="订单编码"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="查看订单编码"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code_indicator"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_card_type" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code_indicator"
+        android:layout_width="14dp"
+        android:layout_height="10dp"
+        android:layout_marginTop="1dp"
+        android:scaleType="centerInside"
+        android:paddingLeft="4dp"
+        android:src="@drawable/lib_order_ic_right_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code"
+        app:tint="#046626" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="下单时间"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_order_time"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_base_info_order_time" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_order_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_check_out_order_code"
+        tools:text="2023-02-09 10:52:23" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_pay_time_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="支付时间"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_pay_time"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_base_info_pay_time" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_pay_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info_order_time"
+        tools:text="2023-02-09 10:52:23" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/lib_order_layout_offline_order_detail_base_info_pay_time_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="
+        lib_order_layout_offline_order_detail_base_info_pay_time_title,
+        lib_order_layout_offline_order_detail_base_info_pay_time"
+        tools:ignore="UnknownId" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/lib_mirror_win_will_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.sisyphe.framework.widget.SuperImageView
+                android:id="@+id/topView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scaleType="fitXY"
+                app:layout_constraintTop_toTopOf="parent"
+                app:super_ratio="1.221" />
+
+            <com.sisyphe.framework.widget.SuperImageView
+                android:id="@+id/winWillTitleName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="60dp"
+                android:layout_marginTop="110dp"
+                android:layout_marginEnd="60dp"
+                android:scaleType="fitXY"
+                android:src="@mipmap/lib_mirror_ic_win_will_store_name"
+                app:layout_constraintEnd_toEndOf="@id/topView"
+                app:layout_constraintStart_toStartOf="@id/topView"
+                app:layout_constraintTop_toTopOf="@id/topView"
+                app:super_ratio="0.3077" />
+
+            <TextView
+                android:id="@id/lib_mirror_win_will_location_small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="13dp"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_2"
+                android:alpha="0.7"
+                android:drawableLeft="@mipmap/lib_mirror_ic_win_will_location_small"
+                android:drawablePadding="@dimen/lib_framework_dimen_6"
+                android:drawableTint="@android:color/white"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxWidth="300dp"
+                android:text="地址： "
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/lib_framework_font_12"
+                app:layout_constraintLeft_toLeftOf="@id/winWillTitleName"
+                app:layout_constraintRight_toRightOf="@id/winWillTitleName"
+                app:layout_constraintTop_toBottomOf="@id/winWillTitleName" />
+
+            <LinearLayout
+                android:id="@id/lib_mirror_activity_stroe_info_age_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                app:layout_constraintLeft_toLeftOf="@id/winWillTitleName"
+                app:layout_constraintRight_toRightOf="@id/winWillTitleName"
+                app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_location_small">
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="4dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="4dp"
+                    android:text="西西弗总部概念店"
+                    android:textColor="#EA6900"
+                    android:textSize="@dimen/lib_framework_font_12"
+                    app:st_backgroundColor="#21EA6900"
+                    app:st_radiusHalfHeightEnable="true"
+                    app:st_strokeColor="#EA6900"
+                    app:st_strokeWidth="0.5dp" />
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_15"
+                app:layout_constraintTop_toTopOf="@id/lib_mirror_win_will_contact_view">
+
+                <com.sisyphe.mirror.view.TextureShaderView
+                    android:id="@+id/textureView"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:background="#00BCD4"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:texture_drawable="@mipmap/lib_mirror_ic_win_will_index_texture"
+                    app:texture_radius="20dp" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@id/lib_mirror_find_book_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_10"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_50"
+                    android:drawablePadding="@dimen/lib_framework_dimen_6"
+                    android:text="找书地图"
+                    android:textColor="#DBE6FF"
+                    android:textSize="@dimen/lib_framework_font_14"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/lib_mirror_hot_theme_layout"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:st_topDrawable="@mipmap/lib_mirror_ic_win_will_index_find_book"
+                    app:st_topDrawableHeight="58dp"
+                    app:st_topDrawableWidth="53dp" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@id/lib_mirror_hot_theme_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_50"
+                    android:drawablePadding="@dimen/lib_framework_dimen_6"
+                    android:text="热门主题"
+                    android:textColor="#DBE6FF"
+                    android:textSize="@dimen/lib_framework_font_14"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/lib_mirror_new_book_layout"
+                    app:layout_constraintStart_toEndOf="@id/lib_mirror_find_book_layout"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:st_topDrawable="@mipmap/lib_mirror_ic_win_will_index_hot_theme"
+                    app:st_topDrawableHeight="58dp"
+                    app:st_topDrawableWidth="53dp" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@id/lib_mirror_new_book_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="@dimen/lib_framework_dimen_6"
+                    android:text="新书上架"
+                    android:textColor="#DBE6FF"
+                    android:textSize="@dimen/lib_framework_font_14"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/lib_mirror_book_art_layout"
+                    app:layout_constraintStart_toEndOf="@id/lib_mirror_hot_theme_layout"
+                    app:layout_constraintTop_toTopOf="@id/lib_mirror_hot_theme_layout"
+                    app:st_topDrawable="@mipmap/lib_mirror_ic_win_will_index_new_arrive"
+                    app:st_topDrawableHeight="58dp"
+                    app:st_topDrawableWidth="53dp" />
+
+                <com.sisyphe.framework.widget.supertext.SuperTextView
+                    android:id="@id/lib_mirror_book_art_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_10"
+                    android:drawablePadding="@dimen/lib_framework_dimen_6"
+                    android:text="不二生活"
+                    android:textColor="#DBE6FF"
+                    android:textSize="@dimen/lib_framework_font_14"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/lib_mirror_new_book_layout"
+                    app:layout_constraintTop_toTopOf="@id/lib_mirror_hot_theme_layout"
+                    app:st_topDrawable="@mipmap/lib_mirror_ic_win_will_index_book_art"
+                    app:st_topDrawableHeight="58dp"
+                    app:st_topDrawableWidth="53dp" />
+
+
+                <!--初音活动-->
+                <com.sisyphe.mirror.view.StoreHatsuneBannerView
+                    android:id="@id/lib_mirror_fragment_win_will_index_hatsune_ad_frame_layout"
+                    android:layout_width="0dp"
+                    android:layout_height="163dp"
+                    android:layout_marginTop="24dp"
+                    android:paddingBottom="10dp"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_hot_theme_layout" />
+
+
+                <com.sisyphe.mirror.view.MirrorBannerView
+                    android:id="@id/lib_mirror_fragment_win_will_banner_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_32"
+                    android:minHeight="@dimen/lib_framework_dimen_10"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_win_will_index_hatsune_ad_frame_layout"
+                    tools:background="@android:color/black" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/theme_find"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_32"
+                    android:background="@drawable/lib_mirror_win_will_index_title_layer"
+                    android:gravity="bottom"
+                    android:letterSpacing="0.2"
+                    android:paddingLeft="@dimen/lib_framework_dimen_32"
+                    android:paddingBottom="@dimen/lib_framework_dimen_4"
+                    android:text="「主题探索」"
+                    android:textColor="#FFF8DD"
+                    android:textSize="@dimen/lib_framework_font_16"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_win_will_banner_layout"
+                    app:typeFace="BOLD" />
+
+                <!--主题探索板块-->
+                <com.sisyphe.mirror.view.WinWillThemView
+                    android:id="@id/lib_mirror_fragment_win_will_theme_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_16"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    app:layout_constraintTop_toBottomOf="@id/theme_find" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/question"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_32"
+                    android:background="@drawable/lib_mirror_win_will_index_title_layer"
+                    android:gravity="bottom"
+                    android:letterSpacing="0.2"
+                    android:paddingLeft="@dimen/lib_framework_dimen_32"
+                    android:paddingBottom="@dimen/lib_framework_dimen_4"
+                    android:text="「天地千问 阅世界 见真实」"
+                    android:textColor="#FFF8DD"
+                    android:textSize="@dimen/lib_framework_font_16"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_fragment_win_will_theme_view"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.view.MyRectangle
+                    android:id="@+id/question_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_16"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                    android:layout_marginEnd="@dimen/lib_framework_dimen_16"
+                    app:heightWeight="474"
+                    app:layout_constraintTop_toBottomOf="@id/question"
+                    app:widthWeight="1035">
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@id/lib_mirror_win_will_question_layer"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@mipmap/lib_mirror_ic_win_will_question_outer_bg"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:riv_corner_radius="@dimen/lib_framework_dimen_4" />
+
+                    <TextView
+                        android:id="@+id/more_question"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/lib_framework_dimen_24"
+                        android:clickable="false"
+                        android:focusable="false"
+                        android:text="查看更多"
+                        android:textColor="#1E120A"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintBottom_toBottomOf="@id/numberTag"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/numberTag" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="@dimen/lib_framework_dimen_2"
+                        android:src="@mipmap/lib_framework_ic_coupon_arrow_right"
+                        android:tint="#1E120A"
+                        app:layout_constraintBottom_toBottomOf="@id/more_question"
+                        app:layout_constraintStart_toEndOf="@id/more_question"
+                        app:layout_constraintTop_toTopOf="@id/more_question"
+                        tools:ignore="UseAppTint" />
+
+                    <ImageView
+                        android:id="@+id/numberTag"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                        android:src="@mipmap/lib_share_ic_question_card_order"
+                        android:tint="#1E120A"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:ignore="UseAppTint" />
+
+                    <com.sisyphe.mirror.view.NumberImageView
+                        android:id="@id/lib_mirror_win_will_question_number"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/lib_framework_dimen_42"
+                        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+                        app:layout_constraintBottom_toBottomOf="@id/numberTag"
+                        app:layout_constraintStart_toStartOf="@id/numberTag"
+                        app:number_color="#1E120A"
+                        app:number_size="@dimen/lib_framework_dimen_10" />
+
+                    <View
+                        android:id="@id/lib_mirror_card_win_will_space"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/lib_framework_dimen_6"
+                        app:layout_constraintBottom_toTopOf="@id/lib_mirror_card_win_will_question_name" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:src="@mipmap/lib_mirror_ic_qustion_card_index_small"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_card_win_will_space" />
+
+                    <TextView
+                        android:id="@id/lib_mirror_card_win_will_question_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                        android:layout_marginEnd="14dp"
+                        android:ellipsize="end"
+                        android:maxLines="3"
+                        android:textColor="#FFE1C9"
+                        android:textSize="@dimen/lib_framework_font_14"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/numberTag"
+                        tools:gravity="left"
+                        tools:text="" />
+
+                    <TextView
+                        android:id="@id/lib_mirror_card_win_will_question_comment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_mirror_ic_win_will_question_card_comment_small_white"
+                        android:drawablePadding="@dimen/lib_framework_dimen_4"
+                        android:padding="@dimen/lib_framework_dimen_16"
+                        android:text="0"
+                        android:textColor="#FFE1C9"
+                        android:textSize="@dimen/lib_framework_font_12"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent" />
+
+                </com.sisyphe.framework.view.MyRectangle>
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/feature"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_32"
+                    android:background="@drawable/lib_mirror_win_will_index_title_layer"
+                    android:gravity="bottom"
+                    android:letterSpacing="0.2"
+                    android:paddingLeft="@dimen/lib_framework_dimen_32"
+                    android:paddingBottom="@dimen/lib_framework_dimen_4"
+                    android:text="「特色专区」"
+                    android:textColor="#FFF8DD"
+                    android:textSize="@dimen/lib_framework_font_16"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/question_card"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.mirror.view.RecyclerViewPager
+                    android:id="@+id/lib_mirror_win_will_feature"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/lib_framework_dimen_4"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:orientation="horizontal"
+                    android:overScrollMode="never"
+                    android:paddingEnd="@dimen/lib_framework_dimen_16"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    app:layout_constraintTop_toBottomOf="@id/feature"
+                    tools:listitem="@layout/lib_mirror_adapter_win_will_feature" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/introduction"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_32"
+                    android:background="@drawable/lib_mirror_win_will_index_title_layer"
+                    android:gravity="bottom"
+                    android:letterSpacing="0.2"
+                    android:paddingLeft="@dimen/lib_framework_dimen_32"
+                    android:paddingBottom="@dimen/lib_framework_dimen_4"
+                    android:text="「关于问闻书店」"
+                    android:textColor="#FFF8DD"
+                    android:textSize="@dimen/lib_framework_font_16"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_win_will_feature"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SuperImageView
+                    android:id="@id/lib_mirror_fragment_index_bottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_15"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_16"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_15"
+                    android:layout_marginBottom="30dp"
+                    android:scaleType="fitXY"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/introduction"
+                    app:super_ratio="0.432" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_mirror_fragment_index_bottom_container"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_mirror_fragment_index_bottom"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_mirror_fragment_index_bottom"
+                    app:layout_constraintRight_toRightOf="@id/lib_mirror_fragment_index_bottom"
+                    app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_index_bottom"
+                    app:layout_constraintVertical_bias="0.43">
+
+                    <TextView
+                        android:id="@+id/lib_mirror_fragment_index_bottom1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableTop="@mipmap/lib_mirror_ic_win_will_index_bottom1"
+                        android:drawablePadding="5dp"
+                        android:gravity="center"
+                        android:text="问闻初心"
+                        android:textColor="#1E120A"
+                        android:textSize="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/lib_mirror_fragment_index_bottom2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:drawableTop="@mipmap/lib_mirror_ic_win_will_index_bottom2"
+                        android:drawablePadding="5dp"
+                        android:gravity="center"
+                        android:text="书店命名"
+                        android:textColor="#1E120A"
+                        android:textSize="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toRightOf="@id/lib_mirror_fragment_index_bottom1"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_index_bottom1" />
+
+                    <TextView
+                        android:id="@+id/lib_mirror_fragment_index_bottom3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:drawableTop="@mipmap/lib_mirror_ic_win_will_index_bottom3"
+                        android:drawablePadding="5dp"
+                        android:gravity="center"
+                        android:text="空间主题"
+                        android:textColor="#1E120A"
+                        android:textSize="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toRightOf="@id/lib_mirror_fragment_index_bottom2"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_index_bottom2" />
+
+                    <TextView
+                        android:id="@+id/lib_mirror_fragment_index_bottom4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:drawableTop="@mipmap/lib_mirror_ic_win_will_index_bottom4"
+                        android:drawablePadding="5dp"
+                        android:gravity="center"
+                        android:text="主题设计"
+                        android:textColor="#1E120A"
+                        android:textSize="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toRightOf="@id/lib_mirror_fragment_index_bottom3"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_index_bottom3" />
+
+                    <TextView
+                        android:id="@+id/lib_mirror_fragment_index_bottom5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                        android:drawableTop="@mipmap/lib_mirror_ic_win_will_index_bottom5"
+                        android:drawablePadding="5dp"
+                        android:gravity="center"
+                        android:text="设计者说"
+                        android:textColor="#1E120A"
+                        android:textSize="@dimen/lib_framework_dimen_12"
+                        app:layout_constraintLeft_toRightOf="@id/lib_mirror_fragment_index_bottom4"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_index_bottom4" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@id/lib_mirror_win_will_introduction_more"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/lib_framework_dimen_6"
+                    android:clickable="false"
+                    android:drawableRight="@mipmap/lib_framework_ic_coupon_arrow_right"
+                    android:drawablePadding="2dp"
+                    android:drawableTint="#1E120A"
+                    android:focusable="false"
+                    android:gravity="center"
+                    android:padding="@dimen/lib_framework_dimen_10"
+                    android:text="查看更多"
+                    android:textColor="#1E120A"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_mirror_fragment_index_bottom"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_mirror_fragment_index_bottom"
+                    app:layout_constraintRight_toRightOf="@id/lib_mirror_fragment_index_bottom" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_mirror_find_book_hint_cl"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginRight="16dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_mirror_find_book_layout">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="48dp"
+                        android:layout_marginTop="-8dp"
+                        android:src="@drawable/lib_framework_shape_triangle_white"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_mirror_find_book_hint_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:background="@drawable/lib_framework_shape_radius_white_4"
+                        android:paddingLeft="12dp"
+                        android:paddingTop="10dp"
+                        android:paddingRight="90dp"
+                        android:paddingBottom="10dp"
+                        android:text="快速定位店内图书具体位置"
+                        android:textColor="#000000"
+                        android:textSize="14dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_mirror_find_book_hint_try"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="34dp"
+                        android:background="@drawable/lib_framework_shape_green_button_bg_12"
+                        android:paddingLeft="8dp"
+                        android:paddingTop="4dp"
+                        android:paddingRight="8dp"
+                        android:paddingBottom="4dp"
+                        android:text="试一试"
+                        android:textColor="#ffffff"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_find_book_hint_content"
+                        app:layout_constraintRight_toRightOf="@id/lib_mirror_find_book_hint_content"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_find_book_hint_content" />
+
+                    <ImageView
+                        android:id="@id/lib_mirror_find_book_hint_close"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:padding="8dp"
+                        android:src="@drawable/lib_framework_ic_dialog_close"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_find_book_hint_try"
+                        app:layout_constraintLeft_toRightOf="@id/lib_mirror_find_book_hint_try"
+                        app:layout_constraintTop_toTopOf="@id/lib_mirror_find_book_hint_try" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/lib_mirror_win_will_contact_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="@id/topView"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent">
+
+                <ImageView
+                    android:id="@id/lib_mirror_win_will_location_button"
+                    android:layout_width="@dimen/lib_framework_dimen_36"
+                    android:layout_height="@dimen/lib_framework_dimen_36"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/lib_mirror_ic_win_will_location_button"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@id/lib_mirror_win_will_phone_button"
+                    android:layout_width="@dimen/lib_framework_dimen_36"
+                    android:layout_height="@dimen/lib_framework_dimen_36"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/lib_mirror_ic_win_will_phone_button"
+                    app:layout_constraintLeft_toRightOf="@id/lib_mirror_win_will_location_button"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@id/lib_mirror_win_will_share_button"
+                    android:layout_width="@dimen/lib_framework_dimen_36"
+                    android:layout_height="@dimen/lib_framework_dimen_36"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_24"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/lib_mirror_ic_win_will_share_button"
+                    app:layout_constraintLeft_toRightOf="@id/lib_mirror_win_will_phone_button"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <View
+        android:id="@+id/lib_mirror_fragment_win_will_store_title_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="#050B1B"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_fragment_win_will_store_title"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_win_will_store_title" />
+
+    <com.sisyphe.framework.view.SearchTitleXView
+        android:id="@id/lib_mirror_fragment_win_will_store_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

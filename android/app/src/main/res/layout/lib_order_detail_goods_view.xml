@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@+id/lib_order_detail_goods_view_image_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="9.4dp"
+        app:book_radius="4dp"
+        app:book_width="80dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="6.6dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/lib_order_detail_goods_view_image_view_for_integral"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:visibility="gone"
+        tools:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_goods_view_image_view"/>
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_order_detail_goods_view_display_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_6"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:layout_marginEnd="12dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintRight_toLeftOf="@+id/lib_order_detail_goods_view_state_cl"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_goods_view_image_view"
+        app:typeFace="BOLD"
+        tools:text="这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟这本书的名字有点长哟" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_order_detail_goods_view_author_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_12"
+        android:ellipsize="end"
+        android:lines="1"
+        android:textColor="#A6000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_goods_view_display_name"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_detail_goods_view_state_cl"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods_view_display_name"
+        app:typeFace="REGULAR"
+        tools:text="[中]汤姆·司机" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_order_detail_goods_view_press_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:lines="1"
+        android:textColor="#A6000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_goods_view_display_name"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_detail_goods_view_state_cl"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods_view_author_name"
+        app:typeFace="REGULAR"
+        tools:text="中国出版社" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_detail_goods_view_state_cl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_goods_view_display_name">
+
+        <TextView
+            android:id="@+id/lib_order_detail_goods_view_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:gravity="center"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="部分发货"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/lib_order_detail_goods_view_status_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods_view_status"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:text="已退款"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/lib_order_detail_goods_view_num"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:gravity="right|top"
+            android:textColor="#999999"
+            android:textSize="12dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_order_detail_goods_view_status_bottom"
+            tools:text="x2" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/lib_order_detail_goods_view_skuAttribute"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/lib_framework_dimen_24"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/lib_order_shape_gray_radius_2_two"
+        android:gravity="center"
+        android:lines="1"
+        android:paddingLeft="@dimen/lib_framework_dimen_8"
+        android:paddingTop="@dimen/lib_framework_dimen_1"
+        android:paddingRight="@dimen/lib_framework_dimen_8"
+        android:paddingBottom="@dimen/lib_framework_dimen_1"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_goods_view_display_name"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods_view_press_name"
+        tools:text="属性"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/lib_order_redeem_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+        android:text="换购价"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_detail_goods_view_display_name"
+        tools:visibility="visible" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/price_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_price"
+        app:layout_constraintTop_toTopOf="@id/lib_order_detail_goods_view_price"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_redeem_price"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/lib_order_detail_goods_view_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintLeft_toRightOf="@id/price_tag"
+        app:typeFace="BOLD"
+        tools:text="250.41" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@+id/line_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+        android:textColor="#40000000"
+        android:textSize="12dp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_detail_goods_view_price"
+        app:typeFace="BOLD"
+        tools:text="¥500.88" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@+id/lib_order_detail_goods_view_refund_button"
+        android:layout_width="68dp"
+        android:layout_height="@dimen/lib_framework_dimen_30"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+        android:gravity="center"
+        android:text="申请售后"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintRight_toRightOf="parent"
+        app:st_radius="@dimen/lib_framework_dimen_4"
+        app:st_rippleEnable="true"
+        app:st_strokeColor="#C1C1C1"
+        app:st_strokeWidth="0.5dp"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/lib_order_detail_goods_view_num_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_8"
+        android:gravity="right|top"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_detail_goods_view_image_view"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:text="x2"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/lib_order_detail_goods_view_group_style_two"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="lib_order_detail_goods_view_line, lib_order_detail_goods_view_control"
+        tools:ignore="UnknownId"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_order_detail_goods_view_line"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="6dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods_view_image_view" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_order_detail_goods_view_control"
+        android:layout_width="68dp"
+        android:layout_height="@dimen/lib_framework_dimen_30"
+        android:layout_marginTop="@dimen/lib_framework_font_12"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+        android:gravity="center"
+        android:text="申请售后"
+        android:textColor="#000000"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_detail_goods_view_line"
+        app:st_radius="@dimen/lib_framework_dimen_4"
+        app:st_rippleEnable="true"
+        app:st_strokeColor="#C1C1C1"
+        app:st_strokeWidth="0.5dp"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

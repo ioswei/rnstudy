@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FBF8F0">
+
+    <com.sisyphe.market.view.themebook.zoomFrame.ZoomLayout
+        android:id="@id/lib_market_activity_theme_book_search_anim_zoom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true"
+        tools:ignore="MissingConstraints">
+
+        <com.sisyphe.market.view.themebook.BookAnimView
+            android:id="@id/lib_market_activity_theme_book_search_anim_book_anim_view"
+            android:layout_width="20000dp"
+            android:layout_height="20000dp" />
+
+    </com.sisyphe.market.view.themebook.zoomFrame.ZoomLayout>
+
+
+    <!--以下为动画无关的布局-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_theme_book_search_anim_look_around"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="6dp"
+        android:layout_marginBottom="63dp"
+        android:background="@drawable/lib_market_activity_theme_book_search_anim_ic_corner_shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_market_activity_theme_book_search_anim_my_theme"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@id/lib_market_activity_theme_book_search_anim_look_around_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:text="随便看看"
+            android:textColor="#046626"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@id/lib_market_activity_theme_book_search_anim_look_around_ic"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:id="@id/lib_market_activity_theme_book_search_anim_look_around_ic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/app_name"
+            android:src="@mipmap/lib_market_activity_theme_book_search_anim_ic_who_can_see"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/lib_market_activity_theme_book_search_anim_look_around_title"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_activity_theme_book_search_anim_my_theme"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/lib_market_activity_theme_book_search_anim_ic_corner_shape"
+        android:gravity="center"
+        android:textColor="#046626"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_theme_book_search_anim_look_around"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/lib_market_activity_theme_book_search_anim_look_around">
+
+
+        <TextView
+            android:id="@id/lib_market_activity_theme_book_search_anim_my_theme_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:text="我的主题"
+            android:textColor="#046626"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@id/lib_market_activity_theme_book_search_anim_my_theme_ic"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:id="@id/lib_market_activity_theme_book_search_anim_my_theme_ic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/app_name"
+            android:src="@mipmap/lib_market_activity_theme_book_search_anim_ic_my_theme"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/lib_market_activity_theme_book_search_anim_my_theme_title"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <ImageView
+        android:id="@id/lib_market_activity_theme_book_search_anim_back"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="60dp"
+        android:padding="3dp"
+        android:src="@drawable/lib_market_ic_nav_back_dark"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:text="主题选书"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_theme_book_search_anim_back"
+        app:layout_constraintStart_toEndOf="@id/lib_market_activity_theme_book_search_anim_back"
+        app:layout_constraintTop_toTopOf="@id/lib_market_activity_theme_book_search_anim_back" />
+
+    <ImageView
+        android:id="@id/lib_market_activity_theme_book_search_anim_search"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginEnd="16dp"
+        android:src="@mipmap/lib_market_activity_theme_book_search_anim_search"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_activity_theme_book_search_anim_back"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_market_activity_theme_book_search_anim_load_dialog"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerInParent="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="book_flipping_green.json"
+        app:lottie_loop="true" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

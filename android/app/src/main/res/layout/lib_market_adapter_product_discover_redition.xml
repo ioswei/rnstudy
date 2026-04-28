@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingLeft="4dp"
+    android:paddingRight="4dp">
+
+<!--    <com.sisyphe.framework.view.SisypheBookCover-->
+<!--        android:id="@id/lib_market_adapter_product_discover_redition_cover"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:book_width="90dp"-->
+<!--        app:book_ratio="1.5"-->
+<!--        app:book_radius="4dp"-->
+<!--        app:cardElevation="4dp"-->
+<!--        tools:src="@mipmap/lib_framework_new_book_pld"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--支持封面、运营标签-->
+    <com.sisyphe.framework.view.SisypheBookShadowCover
+        android:id="@id/lib_market_adapter_product_discover_redition_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cover_show_top_shadow="true"
+        app:cover_show_left_shadow="true"
+        app:cover_shadow_width="90dp"
+        app:cover_shadow_model="LIGHT"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_discover_redition_press"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        tools:text="作家出版社xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:textColor="#000"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_product_discover_redition_cover"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_product_discover_redition_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_discover_redition_cover" />
+
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_discover_redition_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        tools:text="2021-12-8"
+        android:textColor="#000"
+        android:textSize="12dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_product_discover_redition_cover"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@id/lib_market_adapter_product_discover_redition_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_discover_redition_press" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

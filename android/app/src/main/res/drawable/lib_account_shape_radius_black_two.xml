@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#7f000000" />
+    <corners android:radius="2dp" />
+    <item android:name="android:shadowColor">#7f000000</item>
+    <item android:name="android:shadowDx">5</item>
+    <item android:name="android:shadowDy">5</item>
+    <item android:name="android:shadowRadius">10</item>
+</shape>

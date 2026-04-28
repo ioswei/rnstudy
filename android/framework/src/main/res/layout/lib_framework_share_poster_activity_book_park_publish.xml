@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_framework_share_poster_activity_book_park_publish_ic_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_framework_share_poster_activity_book_park_publish_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="24dp"
+            android:src="@mipmap/lib_framework_share_poster_activity_book_park_publish_ic_logo"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_framework_share_poster_activity_book_park_publish_brand"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginRight="20dp"
+            android:src="@mipmap/lib_framework_share_poster_activity_book_park_publish_ic_brand"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_logo" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_framework_share_poster_activity_book_park_publish_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_framework_share_poster_activity_book_park_publish_ic_corner"
+            android:elevation="4dp"
+            android:paddingTop="22dp"
+            android:translationZ="4dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_brand">
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_publish_press_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing=".3"
+                android:textColor="#333333"
+                android:textSize="18dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:typeFace="BOLD"
+                tools:text="磨铁文化" />
+
+            <ImageView
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_cut_line"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="11dp"
+                android:src="@mipmap/lib_framework_share_poster_activity_book_park_publish_ic_cut_line"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_poster_activity_book_park_publish_recommend_count"
+                app:layout_constraintRight_toRightOf="@id/lib_framework_share_poster_activity_book_park_publish_recommend_count"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_publish_press_name" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_recommend_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:letterSpacing=".1"
+                android:textColor="#0F0704"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_cut_line"
+                app:typeFace="BOLD"
+                tools:text="为你推荐了23本好书" />
+
+            <com.sisyphe.framework.view.SisypheBookShadowCover
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_fifth_book"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="-44dp"
+                app:cover_shadow_color="#4D000000"
+                app:cover_shadow_limit="4dp"
+                app:cover_shadow_width="78dp"
+                app:cover_show_top_shadow="false"
+                app:cover_shadow_height="117dp"
+                app:cover_shadow_radius="0dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_first_book"
+                app:layout_constraintRight_toRightOf="@id/lib_framework_share_poster_activity_book_park_publish_third_book" />
+
+            <com.sisyphe.framework.view.SisypheBookShadowCover
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_fourth_book"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="-48dp"
+                app:cover_shadow_color="#4D000000"
+                app:cover_shadow_limit="4dp"
+                app:cover_shadow_width="78dp"
+                app:cover_show_top_shadow="false"
+                app:cover_shadow_height="117dp"
+                app:cover_shadow_radius="0dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_second_book"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_poster_activity_book_park_publish_second_book" />
+
+            <com.sisyphe.framework.view.SisypheBookShadowCover
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_third_book"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="-32dp"
+                app:cover_shadow_color="#4D000000"
+                app:cover_shadow_limit="4dp"
+                app:cover_shadow_width="87dp"
+                app:cover_show_top_shadow="false"
+                app:cover_shadow_height="131dp"
+                app:cover_shadow_radius="0dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_first_book"
+                app:layout_constraintLeft_toRightOf="@id/lib_framework_share_poster_activity_book_park_publish_first_book" />
+
+            <com.sisyphe.framework.view.SisypheBookShadowCover
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_second_book"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="-57dp"
+                app:cover_shadow_color="#4D000000"
+                app:cover_shadow_limit="4dp"
+                app:cover_shadow_width="87dp"
+                app:cover_show_top_shadow="false"
+                app:cover_shadow_height="131dp"
+                app:cover_shadow_radius="0dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_first_book"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_poster_activity_book_park_publish_first_book" />
+
+            <com.sisyphe.framework.view.SisypheBookShadowCover
+                android:id="@id/lib_framework_share_poster_activity_book_park_publish_first_book"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                app:cover_shadow_color="#4D000000"
+                app:cover_shadow_limit="4dp"
+                app:cover_shadow_width="96dp"
+                app:cover_show_top_shadow="false"
+                app:cover_shadow_height="144dp"
+                app:cover_shadow_radius="0dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_recommend_count" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-8dp"
+                android:scaleType="fitXY"
+                android:src="@mipmap/lib_framework_share_poster_activity_book_park_publish_ic_desktop"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_first_book" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.sisyphe.share.view.ShareBottomView
+            android:id="@id/lib_framework_share_poster_activity_book_park_publish_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:layout_marginTop="24dp"
+            android:background="@android:color/white"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_framework_share_poster_activity_book_park_publish_container" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

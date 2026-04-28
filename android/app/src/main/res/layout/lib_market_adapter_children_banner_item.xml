@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.card.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="5dp"
+    app:cardPreventCornerOverlap="false"
+    app:cardUseCompatPadding="true"
+    app:contentPadding="0dp"
+    app:endColor="#0Cf7f7f7"
+    app:startColor="#66C9C9C9">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@id/lib_market_children_banner_item_card"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@mipmap/lib_framework_new_book_pld"
+            app:super_radius="12dp" />
+
+        <TextView
+            android:id="@id/lib_market_children_banner_title"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginStart="9dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center_vertical"
+            android:text="阅读计划"
+            android:textColor="#000"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@id/lib_market_children_banner_sub_title"
+            android:layout_width="wrap_content"
+            android:layout_height="17dp"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:text="涨知识 扩眼界"
+            android:textColor="#333333"
+            android:textSize="10dp"
+            app:layout_constraintStart_toStartOf="@id/lib_market_children_banner_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_children_banner_title"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.sisyphe.framework.widget.card.CardView>

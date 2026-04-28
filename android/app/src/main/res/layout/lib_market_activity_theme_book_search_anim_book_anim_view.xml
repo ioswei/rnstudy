@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--背景扩散效果-->
+    <com.sisyphe.market.view.themebook.BgColorAnim
+        android:id="@+id/bg_color_anim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!--线-->
+    <com.sisyphe.market.view.themebook.LineImageView
+        android:id="@+id/lineImageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true" />
+
+    <!--圆形头像布局-->
+    <FrameLayout
+        android:id="@+id/layoutPoints"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center_vertical" />
+
+</RelativeLayout>

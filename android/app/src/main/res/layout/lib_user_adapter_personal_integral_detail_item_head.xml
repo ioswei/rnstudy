@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:id="@id/lib_user_personal_integral_detail_head_banner_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="3.75"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="3.75">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_user_personal_integral_detail_head_xbanner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:isAutoPlay="false"
+            app:isHandLoop="true"
+            app:isShowIndicatorOnlyOne="true"
+            app:isShowNumberIndicator="true"
+            app:numberIndicatorBacgroud="@drawable/lib_user_shape_gray"
+            app:pointTopBottomPadding="16dp"
+            app:pointsPosition="RIGHT"
+            app:tipTextSize="12sp" />
+
+        <View
+            android:id="@id/lib_user_personal_integral_detail_head_placeholder"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@mipmap/lib_framework_pld_banner_square"
+            android:visibility="visible" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_detail_head_integral"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:textColor="#FFD7A462"
+        android:textFontWeight="500"
+        android:textSize="16sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_detail_head_banner_view"
+        tools:text="10积分" />
+
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_detail_head_name"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="5dp"
+        android:background="#FFFFFF"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="8dp"
+        android:textColor="#000000"
+        android:textFontWeight="500"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_detail_head_integral"
+        tools:text="知更鸟女孩特别印刷版" />
+
+    <View
+        android:id="@id/lib_user_personal_integral_detail_head_div"
+        android:layout_width="match_parent"
+        android:layout_height="12dp"
+        android:background="#FAFAFA"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_detail_head_name" />
+
+    <View
+        android:layout_width="3dp"
+        android:layout_height="16dp"
+        android:layout_marginRight="8dp"
+        android:background="#046626"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_user_personal_integral_detail_head_desc"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_personal_integral_detail_head_desc"
+        app:layout_constraintTop_toTopOf="@id/lib_user_personal_integral_detail_head_desc" />
+
+    <TextView
+        android:id="@id/lib_user_personal_integral_detail_head_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:text="礼品介绍"
+        android:textColor="#010101"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_personal_integral_detail_head_div" />
+</androidx.constraintlayout.widget.ConstraintLayout>

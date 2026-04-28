@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_adapter_integral_lucky_draw_going_more_cl"
+        android:layout_width="match_parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingTop="10dp"
+        android:layout_height="wrap_content">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="-6dp"
+            android:layout_marginEnd="-6dp"
+            android:layout_marginBottom="-10dp"
+            android:background="@mipmap/lib_user_ic_integral_award_shadow_card_bg"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            app:layout_constraintEnd_toEndOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            app:layout_constraintStart_toStartOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content" />
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            app:heightWeight="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="1">
+
+            <View
+                android:id="@id/lib_user_adapter_integral_lucky_draw_going_more_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/lib_user_ic_integral_award_one_card_bg"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@id/lib_user_adapter_integral_lucky_draw_going_more_award"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_adapter_integral_lucky_draw_going_more_grade"
+                android:layout_width="47dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="6dp"
+                android:background="@mipmap/lib_user_ic_integral_award_one_bg"
+                android:gravity="center"
+                android:textSize="10dp"
+                app:layout_constraintStart_toStartOf="@id/lib_user_adapter_integral_lucky_draw_going_more_bg"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_integral_lucky_draw_going_more_bg"
+                tools:text="一等奖" />
+
+        </com.sisyphe.framework.view.MyRectangle>
+
+        <TextView
+            android:id="@id/lib_user_adapter_integral_lucky_draw_going_more_describe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="12dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@color/lib_framework_theme_color"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            app:layout_constraintStart_toStartOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_integral_lucky_draw_going_more_content"
+            tools:text="满200减20优惠券" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

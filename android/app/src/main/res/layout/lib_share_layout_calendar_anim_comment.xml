@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <com.lihang.ShadowLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:clickable="false"
+        app:hl_cornerRadius="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_framework_view_share_comment_all_root"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_framework_shape_green_radius_8"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@id/lib_share_layout_calendar_anim_comment_bg_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="70dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/lib_share_ic_calendar_comment_bottom"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_framework_view_share_comment_all_cl_show_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/lib_share_layout_calendar_anim_comment_object_cl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="24dp"
+                        android:paddingTop="23dp"
+                        android:paddingEnd="24dp"
+                        android:paddingBottom="16dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@id/lib_read_view_calendar_anim_comment_top_title_view_book_bg"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <ImageView
+                                android:id="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_iv"
+                                android:layout_width="39dp"
+                                android:layout_height="54dp"
+                                android:contentDescription="@string/app_name"
+                                android:src="@mipmap/lib_share_calendar_anim_book_bg"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                            <TextView
+                                android:id="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_mouth"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:textColor="#000000"
+                                android:textSize="7dp"
+                                app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_iv"
+                                app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_iv"
+                                app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_iv"
+                                tools:text="十月" />
+
+
+                            <ImageView
+                                android:id="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_day"
+                                android:layout_width="29dp"
+                                android:layout_height="22dp"
+                                android:layout_marginTop="5dp"
+                                android:src="@drawable/lib_framework_calendar_anim_ic_day_1_norm"
+                                android:textColor="#046626"
+                                android:textSize="28dp"
+                                app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_iv"
+                                app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_iv"
+                                app:layout_constraintTop_toBottomOf="@id/lib_read_view_calendar_anim_comment_top_title_view_book_mouth" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <TextView
+                            android:id="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:text="阅历问答"
+                            android:textColor="#80ffffff"
+                            android:textSize="9dp"
+                            app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_content"
+                            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_bg"
+                            app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_bg"
+                            app:layout_constraintVertical_chainStyle="packed" />
+
+                        <TextView
+                            android:id="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_content"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:ellipsize="end"
+                            android:maxLines="2"
+                            android:textColor="#FFFFFF"
+                            android:textSize="12dp"
+                            app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_bg"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_bg"
+                            app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_comment_top_title_view_book_title"
+                            tools:text="新的一年，你希望遇见怎样的自样的自见怎样的自样的自见怎样的自样的自" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/lib_share_layout_calendar_anim_comment_content_cl"
+                        android:layout_width="@dimen/lib_framework_dimen_0"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_layout_calendar_anim_comment_object_cl">
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="270dp"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <com.sisyphe.framework.view.TextureShaderView
+                            android:id="@id/lib_framework_view_share_comment_all_card_bg"
+                            android:layout_width="@dimen/lib_framework_dimen_0"
+                            android:layout_height="@dimen/lib_framework_dimen_0"
+                            android:background="@drawable/lib_framework_share_shape_white_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:textureRadius="@dimen/lib_framework_dimen_8"
+                            tools:background="@drawable/lib_share_bitmap_comment_card_bg" />
+
+                        <TextView
+                            android:id="@id/lib_share_view_share_comment_all_tv_comment_num_label"
+                            android:layout_width="@dimen/lib_framework_dimen_0"
+                            android:layout_height="wrap_content"
+                            android:paddingLeft="@dimen/lib_framework_font_16"
+                            android:paddingTop="@dimen/lib_framework_font_16"
+                            android:paddingBottom="@dimen/lib_framework_dimen_6"
+                            android:singleLine="true"
+                            android:text="书友回答"
+                            android:textColor="#000000"
+                            android:textSize="11dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@id/lib_framework_view_share_comment_all_tv_comment_num"
+                            android:layout_width="@dimen/lib_framework_dimen_0"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="4dp"
+                            android:paddingTop="@dimen/lib_framework_font_16"
+                            android:paddingRight="@dimen/lib_framework_font_16"
+                            android:paddingBottom="@dimen/lib_framework_dimen_6"
+                            android:singleLine="true"
+                            android:textColor="#7A7A7A"
+                            android:textSize="10dp"
+                            app:layout_constraintLeft_toRightOf="@id/lib_share_view_share_comment_all_tv_comment_num_label"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:text="(12)" />
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@id/lib_framework_view_share_comment_all_rv_comment"
+                            android:layout_width="@dimen/lib_framework_dimen_0"
+                            android:layout_height="wrap_content"
+                            android:paddingBottom="8dp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_share_comment_all_tv_comment_num"
+                            tools:itemCount="1"
+                            tools:listitem="@layout/lib_share_item_comment_style_one" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <com.sisyphe.share.view.ShareBottomViewNew
+                        android:id="@id/lib_share_layout_activity_poster_bottom_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="86dp"
+                        android:layout_marginTop="16dp"
+                        android:background="#FFFFFF"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/lib_share_layout_calendar_anim_comment_content_cl" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.core.widget.NestedScrollView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+</merge>

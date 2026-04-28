@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_view_goods_vertical_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="@dimen/lib_framework_dimen_4"
+    android:paddingRight="@dimen/lib_framework_dimen_12"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintTop_toTopOf="parent"/>
+
+<!--    &lt;!&ndash;封面部分&ndash;&gt;-->
+<!--    <com.sisyphe.framework.view.SisypheBookCover-->
+<!--        android:id="@id/lib_framework_view_goods_vertical_cover"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:book_radius="@dimen/lib_framework_dimen_4"-->
+<!--        app:book_width="@dimen/lib_framework_dimen_80"-->
+<!--        app:cardCornerRadius="4dp"-->
+<!--        app:cardElevation="8dp"-->
+<!--        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent">-->
+
+<!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_adv_model"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="center_horizontal|bottom"-->
+<!--            android:layout_margin="@dimen/lib_framework_dimen_6"-->
+<!--            tools:visibility="visible">-->
+
+<!--            <com.sisyphe.framework.view.blur.RoundCornerBlurView-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="0dp"-->
+<!--                android:src="@drawable/lib_framework_product_label_bg"-->
+<!--                app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_vertical_adv"-->
+<!--                app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_goods_vertical_adv"-->
+<!--                app:layout_constraintRight_toRightOf="@id/lib_framework_view_goods_vertical_adv"-->
+<!--                app:layout_constraintTop_toTopOf="@id/lib_framework_view_goods_vertical_adv"-->
+<!--                app:realtimeBlurRadius="25"-->
+<!--                app:realtimeBlurRoundCornerRadius="4dp"-->
+<!--                app:realtimeOverlayColor="#66666666" />-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_framework_view_goods_vertical_adv"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:gravity="center"-->
+<!--                android:padding="4dp"-->
+<!--                android:singleLine="true"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:textSize="10dp"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent"-->
+<!--                tools:text="励志" />-->
+<!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_cover_label"-->
+<!--            android:layout_width="80dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="center_horizontal|bottom">-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_framework_view_goods_vertical_age"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="22dp"-->
+<!--                android:layout_marginBottom="@dimen/lib_framework_dimen_6"-->
+<!--                android:background="@drawable/lib_framework_ic_orange_bg"-->
+<!--                android:gravity="bottom"-->
+<!--                android:paddingLeft="8dp"-->
+<!--                android:paddingRight="8dp"-->
+<!--                android:paddingBottom="2dp"-->
+<!--                android:text="3-6岁"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:textSize="10dp"-->
+<!--                android:visibility="gone"-->
+<!--                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                app:layout_constraintRight_toRightOf="parent"-->
+<!--                tools:visibility="visible" />-->
+
+<!--            <TextView-->
+<!--                android:id="@id/lib_framework_view_goods_vertical_version"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="16dp"-->
+<!--                android:layout_marginLeft="4dp"-->
+<!--                android:layout_marginRight="4dp"-->
+<!--                android:layout_marginBottom="4dp"-->
+<!--                android:background="@drawable/lib_framework_shape_gray_corners_2"-->
+<!--                android:ellipsize="end"-->
+<!--                android:gravity="center"-->
+<!--                android:paddingLeft="6dp"-->
+<!--                android:paddingRight="6dp"-->
+<!--                android:singleLine="true"-->
+<!--                android:textColor="#FFFFFF"-->
+<!--                android:textSize="10dp"-->
+<!--                android:visibility="visible"-->
+<!--                app:layout_constrainedWidth="true"-->
+<!--                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                app:layout_constraintHorizontal_bias="0"-->
+<!--                app:layout_constraintHorizontal_chainStyle="packed"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintRight_toRightOf="parent"-->
+<!--                tools:text="2022-8出版2022-8出版"-->
+<!--                tools:visibility="visible" />-->
+
+<!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--    </com.sisyphe.framework.view.SisypheBookCover>-->
+
+<!--    &lt;!&ndash;图书&ndash;&gt;-->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/lib_framework_view_goods_vertical_title_container"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_cover"-->
+<!--        app:layout_constraintRight_toRightOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="@id/lib_framework_view_goods_vertical_cover">-->
+<!--        &lt;!&ndash;图书标题&ndash;&gt;-->
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_title"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="4dp"-->
+<!--            android:layout_marginTop="@dimen/lib_framework_dimen_10"-->
+<!--            android:ellipsize="end"-->
+<!--            android:maxLines="2"-->
+<!--            android:textColor="#000000"-->
+<!--            android:textSize="@dimen/lib_framework_font_14"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            app:layout_constraintVertical_chainStyle="spread_inside"-->
+<!--            app:typeFace="BOLD"-->
+<!--            tools:ignore="SpUsage"-->
+<!--            tools:text="我是这本书的名字我有一点我是这我是这本书的名字我有一点我是这我是这本书的名字我有一点我是这" />-->
+
+<!--        &lt;!&ndash;作者&ndash;&gt;-->
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_author"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="2dp"-->
+<!--            android:ellipsize="end"-->
+<!--            android:gravity="center_vertical"-->
+<!--            android:maxLines="1"-->
+<!--            android:textColor="#7A7A7A"-->
+<!--            android:textSize="12dp"-->
+<!--            app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_goods_vertical_title"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_goods_vertical_title"-->
+<!--            app:typeFace="REGULAR"-->
+<!--            tools:ignore="SpUsage"-->
+<!--            tools:text="[英]柯律格（Craig Clunas）[英]柯律格（Craig Clunas）[英]柯律格（Craig Clunas）[英]柯律格（Craig Clunas）" />-->
+<!--        &lt;!&ndash;出版社&ndash;&gt;-->
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_publisher"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="4dp"-->
+<!--            android:ellipsize="end"-->
+<!--            android:maxLines="1"-->
+<!--            android:textColor="#7A7A7A"-->
+<!--            android:textSize="12dp"-->
+<!--            app:layout_constraintLeft_toLeftOf="@id/lib_framework_view_goods_vertical_title"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/lib_framework_view_goods_vertical_author"-->
+<!--            app:typeFace="REGULAR"-->
+<!--            tools:text="中国出版社中国出版社中国出版社中国出版社中国出版社中国出版社" />-->
+
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--    &lt;!&ndash;文创&ndash;&gt;-->
+<!--    &lt;!&ndash;    <androidx.constraintlayout.widget.ConstraintLayout&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_width="0dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_height="wrap_content"&ndash;&gt;-->
+<!--    &lt;!&ndash;        app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_cover"&ndash;&gt;-->
+<!--    &lt;!&ndash;        app:layout_constraintRight_toRightOf="parent"&ndash;&gt;-->
+<!--    &lt;!&ndash;        app:layout_constraintTop_toTopOf="@id/lib_framework_view_goods_vertical_cover"&ndash;&gt;-->
+<!--    &lt;!&ndash;        tools:visibility="gone">&ndash;&gt;-->
+<!--    &lt;!&ndash;        &lt;!&ndash;文创标题&ndash;&gt;&ndash;&gt;-->
+<!--    &lt;!&ndash;        <com.sisyphe.framework.widget.SongTypefaceTextView&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:id="@id/lib_framework_view_goods_vertical_cultural_title"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_width="0dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_height="wrap_content"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_marginStart="3dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_marginTop="@dimen/lib_framework_dimen_10"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:ellipsize="end"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:maxLines="2"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:textColor="#000000"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:textSize="@dimen/lib_framework_font_14"&ndash;&gt;-->
+<!--    &lt;!&ndash;            app:layout_constraintLeft_toLeftOf="parent"&ndash;&gt;-->
+<!--    &lt;!&ndash;            app:layout_constraintRight_toRightOf="parent"&ndash;&gt;-->
+<!--    &lt;!&ndash;            app:layout_constraintTop_toTopOf="parent"&ndash;&gt;-->
+<!--    &lt;!&ndash;            app:layout_constraintVertical_chainStyle="spread_inside"&ndash;&gt;-->
+<!--    &lt;!&ndash;            app:typeFace="BOLD"&ndash;&gt;-->
+<!--    &lt;!&ndash;            tools:ignore="SpUsage"&ndash;&gt;-->
+<!--    &lt;!&ndash;            tools:text="我是这本书的名字我有一点我是这我是这本书的名字我有一点我是这我是这本书的名字我有一点我是这" />&ndash;&gt;-->
+
+<!--    &lt;!&ndash;    </androidx.constraintlayout.widget.ConstraintLayout>&ndash;&gt;-->
+
+
+<!--    &lt;!&ndash;价格&ndash;&gt;-->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/lib_framework_view_goods_vertical_price"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginLeft="4dp"-->
+<!--        android:paddingRight="2dp"-->
+<!--        app:layout_constraintBottom_toTopOf="@id/lib_framework_view_goods_vertical_tag_container"-->
+<!--        app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_cover"-->
+<!--        app:layout_constraintRight_toLeftOf="@id/lib_framework_view_goods_vertical_state"-->
+<!--        tools:visibility="visible">-->
+
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_money_symbol"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:maxLines="2"-->
+<!--            android:text="￥"-->
+<!--            android:textColor="@color/lib_framework_price_color"-->
+<!--            android:textSize="12dp"-->
+<!--            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_vertical_money_number"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:typeFace="BOLD" />-->
+
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_money_number"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="2dp"-->
+<!--            android:ellipsize="end"-->
+<!--            android:maxLines="1"-->
+<!--            android:textColor="@color/lib_framework_price_color"-->
+<!--            android:textSize="14dp"-->
+<!--            app:layout_constrainedWidth="true"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintHorizontal_bias="0"-->
+<!--            app:layout_constraintHorizontal_chainStyle="packed"-->
+<!--            app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_money_symbol"-->
+<!--            app:layout_constraintRight_toLeftOf="@id/lib_framework_view_goods_vertical_pricing"-->
+<!--            app:typeFace="BOLD"-->
+<!--            tools:text="2323232323232323.00" />-->
+
+<!--        <com.sisyphe.framework.widget.SongTypefaceTextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_pricing"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="12dp"-->
+<!--            android:ellipsize="end"-->
+<!--            android:maxLines="1"-->
+<!--            android:textColor="#CCCCCC"-->
+<!--            android:textSize="@dimen/lib_framework_font_12"-->
+<!--            android:visibility="visible"-->
+<!--            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_vertical_money_number"-->
+<!--            app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_money_number"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            tools:text="￥ 0.00" />-->
+
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--    &lt;!&ndash;标签容器&ndash;&gt;-->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/lib_framework_view_goods_vertical_tag_container"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        android:layout_marginLeft="4dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_vertical_cover"-->
+<!--        app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_cover"-->
+<!--        app:layout_constraintRight_toLeftOf="@id/lib_framework_view_goods_vertical_state"-->
+<!--        tools:visibility="visible">-->
+<!--        &lt;!&ndash;预售标签&ndash;&gt;-->
+<!--        <TextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_presale"-->
+<!--            android:layout_width="22dp"-->
+<!--            android:layout_height="14dp"-->
+<!--            android:layout_marginRight="8dp"-->
+<!--            android:background="@drawable/lib_framework_shape_red_light_button_bg"-->
+<!--            android:gravity="center"-->
+<!--            android:text="预售"-->
+<!--            android:textColor="#D81616"-->
+<!--            android:textSize="9dp"-->
+<!--            android:visibility="gone"-->
+<!--            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            tools:visibility="visible" />-->
+<!--        &lt;!&ndash;营销标签&ndash;&gt;-->
+<!--        <com.sisyphe.framework.view.FlowLayout-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_activity"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="2dp"-->
+<!--            android:paddingTop="4dp"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            app:layout_constraintLeft_toRightOf="@id/lib_framework_view_goods_vertical_presale"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            tools:visibility="visible" />-->
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--    &lt;!&ndash;失效、未开售等按钮&ndash;&gt;-->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/lib_framework_view_goods_vertical_state"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:layout_constraintBottom_toTopOf="@id/lib_framework_view_goods_vertical_tag_container"-->
+<!--        app:layout_constraintRight_toRightOf="parent"-->
+<!--        tools:visibility="visible">-->
+
+<!--        <com.sisyphe.framework.view.GoodsListVerticalItemPreSaleView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_ys_text"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginBottom="@dimen/lib_framework_dimen_12"-->
+<!--            android:visibility="gone"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            tools:visibility="gone" />-->
+
+<!--        <TextView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_invalid_tag"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginBottom="@dimen/lib_framework_dimen_12"-->
+<!--            android:background="@drawable/lib_share_shape_gray_radius_2"-->
+<!--            android:gravity="center"-->
+<!--            android:paddingLeft="@dimen/lib_framework_dimen_12"-->
+<!--            android:paddingTop="@dimen/lib_framework_dimen_6"-->
+<!--            android:paddingRight="@dimen/lib_framework_dimen_12"-->
+<!--            android:paddingBottom="@dimen/lib_framework_dimen_6"-->
+<!--            android:text="已失效"-->
+<!--            android:textColor="#C1C1C1"-->
+<!--            android:textSize="12dp"-->
+<!--            android:visibility="gone"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintRight_toLeftOf="@id/lib_framework_view_goods_vertical_ys_text"-->
+<!--            tools:visibility="gone" />-->
+
+<!--        <com.sisyphe.framework.view.IconFontView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_cart"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="4dp"-->
+<!--            android:text="@string/lib_framework_icon_cart"-->
+<!--            android:textColor="@color/lib_framework_theme_color"-->
+<!--            android:textSize="24dp"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintRight_toRightOf="parent" />-->
+
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--    &lt;!&ndash;查看更多&ndash;&gt;-->
+<!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--        android:id="@id/lib_framework_view_goods_vertical_more_bar"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        android:visibility="gone"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintRight_toRightOf="parent">-->
+
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="查看更多"-->
+<!--            android:textColor="#D7A462"-->
+<!--            android:textSize="12dp"-->
+<!--            app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_goods_vertical_more_arrow"-->
+<!--            app:layout_constraintRight_toLeftOf="@id/lib_framework_view_goods_vertical_more_arrow"-->
+<!--            app:layout_constraintTop_toTopOf="@id/lib_framework_view_goods_vertical_more_arrow" />-->
+
+<!--        <ImageView-->
+<!--            android:id="@id/lib_framework_view_goods_vertical_more_arrow"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:src="@drawable/lib_framework_orange_right_arrow"-->
+<!--            app:layout_constraintRight_toRightOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent" />-->
+<!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--</androidx.constraintlayout.widget.ConstraintLayout>-->

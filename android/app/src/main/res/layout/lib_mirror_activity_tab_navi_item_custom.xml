@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+
+    <ImageView
+        android:id="@id/lib_mirror_store_home_tab_ico"
+        android:layout_width="@dimen/lib_framework_dimen_26"
+        android:layout_height="@dimen/lib_framework_dimen_26"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:src="@drawable/lib_mirror_store_mirror_ic_store_normal" />
+
+    <TextView
+        android:id="@id/lib_mirror_store_home_tab_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="11dp"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_store_home_tab_ico"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:text="店铺" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

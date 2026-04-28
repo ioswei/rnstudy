@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_topic_detail_list_filter_tips"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/lib_market_ic_topic_detail_list_filter_description_bg"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_market_topic_detail_list_filter_tips_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="10dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_market_ic_topic_detail_list_filter_tips_icon"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_market_topic_detail_list_filter_tips_icon_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="10dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_market_ic_topic_detail_list_filter_tips_icon_bottom"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <TextView
+            android:id="@id/lib_market_topic_detail_list_filter_sub_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-16dp"
+            android:layout_marginRight="12dp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="20dp"
+            android:textColor="@android:color/black"
+            android:textSize="12dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_market_topic_detail_list_filter_tips_icon"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_topic_detail_list_filter_tips_icon"
+            tools:text="这里是一些书单介绍的东西这里是一些书单介绍的东西这里是 一些书单介绍的东西这里是一些书单介绍的东西" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <RadioGroup
+        android:id="@id/lib_market_topic_detail_list_filter_radio_group"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:background="@android:color/transparent"
+        android:orientation="horizontal"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_topic_detail_list_filter_tips">
+
+        <RadioButton
+            android:id="@id/lib_market_topic_detail_list_filter_default"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:background="@android:color/transparent"
+            android:button="@null"
+            android:checked="true"
+            android:foreground="@android:color/transparent"
+            android:paddingLeft="16dp"
+            android:paddingRight="12dp"
+            android:text="默认"
+            android:textColor="@color/lib_market_color_topic_detail_list_filter_radio_group"
+            android:textSize="14dp" />
+
+        <RadioButton
+            android:id="@id/lib_market_topic_detail_list_filter_sale"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:background="@android:color/transparent"
+            android:button="@null"
+            android:paddingLeft="12dp"
+            android:paddingRight="16dp"
+            android:text="销量"
+            android:textColor="@color/lib_market_color_topic_detail_list_filter_radio_group"
+            android:textSize="14dp" />
+
+    </RadioGroup>
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_market_topic_detail_list_header_board_shadow"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <View
+        android:id="@+id/lib_order_title_status_bar"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--标题-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_order_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_action_bar_height"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_title_status_bar">
+
+        <ImageView
+            android:id="@+id/iv_nav_back"
+            android:layout_width="@dimen/lib_framework_action_bar_height"
+            android:layout_height="@dimen/lib_framework_action_bar_height"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_framework_ic_back_dark"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_nav_title"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="等待支付结果"
+            android:textColor="#000000"
+            android:textSize="18dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/ib_right"
+            android:layout_width="@dimen/lib_framework_action_bar_height"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            app:layout_constraintLeft_toRightOf="@id/tv_nav_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--应付金额付款返回结果页-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_order_pay_result_normal_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_title_bar">
+
+        <ImageView
+            android:id="@+id/lib_order_pay_result_status_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_40"
+            android:src="@drawable/lib_order_pay_result_ic_wait"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_order_pay_result_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_32"
+            android:text="支付结果"
+            android:textColor="#000000"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_pay_result_status_image" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/lib_order_pay_reslut_desc_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_pay_result_status">
+
+            <TextView
+                android:id="@+id/lib_order_pay_reslut_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                android:gravity="center"
+                android:paddingLeft="43dp"
+                android:paddingRight="43dp"
+                android:text="正在等待支付结果返回，如果您已付款成功可以在 “我的-我的订单”页面查看订单进度"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@id/lib_order_activity_order_pay_result_action_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_20"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_pay_reslut_desc_container">
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@+id/lib_order_pay_to_market"
+                android:layout_width="96dp"
+                android:layout_height="30dp"
+                android:layout_marginRight="@dimen/lib_framework_dimen_12"
+                android:gravity="center"
+                android:text="返回商城"
+                android:textSize="@dimen/lib_framework_font_14"
+                android:visibility="gone"
+                app:st_radius="4dp"
+                app:st_rippleColor="#FF9800"
+                app:st_rippleEnable="true"
+                app:st_strokeColor="#BFBFBF"
+                app:st_strokeWidth="0.5dp"
+                app:st_textColor="#72000000"
+                tools:visibility="visible" />
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@+id/lib_order_pay_to_order_detail"
+                android:layout_width="96dp"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:text="查看订单"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:st_radius="4dp"
+                app:st_rippleColor="#FF9800"
+                app:st_rippleEnable="true"
+                app:st_strokeColor="#7A7A7A"
+                app:st_strokeWidth="0.5dp"
+                app:st_textColor="#7A7A7A" />
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@+id/lib_order_pay_to_order_again"
+                android:layout_width="96dp"
+                android:layout_height="30dp"
+                android:layout_marginLeft="@dimen/sobot_xlistview_ts_layout_width_12"
+                android:gravity="center"
+                android:text="重新支付"
+                android:textSize="@dimen/lib_framework_font_14"
+                android:visibility="gone"
+                app:st_radius="4dp"
+                app:st_rippleColor="#FF9800"
+                app:st_rippleEnable="true"
+                app:st_strokeColor="#C50000"
+                app:st_strokeWidth="0.5dp"
+                app:st_textColor="#C50000"
+                tools:visibility="visible" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <!--预付金额付款返回结果页-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_order_pay_result_pre_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_title_bar">
+
+        <!--成功图标-->
+        <ImageView
+            android:id="@id/lib_order_activity_predetermine_result_status_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="52dp"
+            android:src="@drawable/lib_order_pay_predetermine_result_ic_success"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--预订的门店展示名称-->
+        <TextView
+            android:id="@id/lib_order_activity_predetermine_result_store"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginRight="16dp"
+            android:gravity="center"
+            android:textColor="#333333"
+            android:textSize="15dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_activity_predetermine_result_status_image"
+            tools:text="您已在问闻书店 (西西弗总部概念店)成功预订以下商品:" />
+
+        <!--商品信息-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_activity_predetermine_result_product_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_framework_share_shape_stroke_white"
+            android:minHeight="120dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_activity_predetermine_result_store">
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@id/lib_order_activity_predetermine_result_product_cover"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                app:book_width="96dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_order_activity_predetermine_result_product_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="12dp"
+                android:textColor="#000000"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_activity_predetermine_result_product_cover"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_order_activity_predetermine_result_product_cover"
+                tools:text="初音未来黑胶唱片" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_activity_predetermine_result_product_money_symbol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_marginBottom="12dp"
+                android:text="￥"
+                android:textColor="#C50000"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_activity_predetermine_result_product_cover"
+                app:typeFace="BOLD" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_activity_predetermine_result_product_money"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="11dp"
+                android:textColor="#C50000"
+                android:textSize="17dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toRightOf="@id/lib_order_activity_predetermine_result_product_money_symbol"
+                app:typeFace="BOLD"
+                tools:text="23.00" />
+
+            <TextView
+                android:id="@id/lib_order_activity_predetermine_result_product_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="12dp"
+                android:layout_marginBottom="11dp"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:text="x1" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@id/lib_order_activity_predetermine_result_notify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="54dp"
+            android:text="详情信息请查看门店订单"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_activity_predetermine_result_product_container" />
+
+        <TextView
+            android:id="@id/lib_order_activity_predetermine_result_jump_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/lib_framework_share_shape_stroke_green_r4"
+            android:paddingStart="52dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="52dp"
+            android:paddingBottom="8dp"
+            android:text="查看门店订单"
+            android:textColor="#046626"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_activity_predetermine_result_notify" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

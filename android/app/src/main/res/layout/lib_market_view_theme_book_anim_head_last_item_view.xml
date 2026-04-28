@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <View
+        android:layout_width="59dp"
+        android:layout_height="99dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_view_theme_book_anim_head_last_item_view_rank3_bg"
+        android:layout_width="59dp"
+        android:layout_height="83dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_framework_new_book_pld"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="3dp" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_view_theme_book_anim_head_last_item_view_rank2_bg"
+        android:layout_width="59dp"
+        android:layout_height="83dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="3dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_framework_new_book_pld"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="3dp" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_view_theme_book_anim_head_last_item_view_rank1_bg"
+        android:layout_width="59dp"
+        android:layout_height="83dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_framework_new_book_pld"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="3dp" />
+
+
+    <com.lihang.ShadowLayout
+        android:id="@+id/lib_market_view_theme_book_anim_head_last_item_view_shadow"
+        android:layout_width="89dp"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:clickable="false"
+        app:hl_cornerRadius="4dp"
+        app:hl_shadowColor="#4D000000"
+        app:hl_shadowLimit="4dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@id/lib_market_view_theme_book_anim_head_last_item_view_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:maxLines="2"
+                android:paddingTop="4dp"
+                android:text="百科大大大大阿达阿萨大大阿达都是全书"
+                android:textColor="#000000"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/lib_market_view_theme_book_anim_head_last_item_view_count"
+                app:layout_constraintStart_toStartOf="parent" />
+
+
+            <TextView
+                android:id="@id/lib_market_view_theme_book_anim_head_last_item_view_count"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginBottom="4dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="15本"
+                android:textColor="#000000"
+                android:textSize="9sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </com.lihang.ShadowLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

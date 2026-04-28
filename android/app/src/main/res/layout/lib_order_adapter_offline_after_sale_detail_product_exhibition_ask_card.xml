@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="12dp">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_cover"
+        android:layout_width="80dp"
+        android:layout_height="120dp"
+        app:book_ratio="1.5"
+        app:cardCornerRadius="4dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_orange_dark" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="4dp"
+        android:textColor="#E6000000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_cover"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_number"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_cover"
+        app:typeFace="BOLD"
+        tools:text="我是这本书的名字我有一点我是这本书的名字我有一点" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="20dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FF7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_title"
+        tools:text="x2" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_card_number"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:lineSpacingExtra="18dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FF7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_title"
+        app:typeFace="REGULAR"
+        tools:text="卡号：12*****23等" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_price_symbol"
+        android:layout_width="8dp"
+        android:layout_height="wrap_content"
+        android:text="¥"
+        android:textColor="#FFC50000"
+        android:textSize="12dp"
+        android:includeFontPadding="false"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_price"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_price"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_title"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:textColor="#FFC50000"
+        android:textSize="14dp"
+        android:includeFontPadding="false"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_cover"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_after_sale_detail_product_exhibition_price_symbol"
+        app:typeFace="BOLD"
+        tools:text="256.40" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

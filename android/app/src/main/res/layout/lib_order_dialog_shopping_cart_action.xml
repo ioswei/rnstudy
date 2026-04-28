@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fitsSystemWindows="true">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_order_ic_bottom_sheet_background_top_corner"
+        app:heightWeight="8.7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:widthWeight="7.5">
+
+        <TextView
+            android:id="@id/lib_order_dialog_shopping_cart_action_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_font_16"
+            android:maxLines="1"
+            android:text="优惠活动"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_16"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.order.activity.view.ActivityPreferentialView
+            android:id="@id/lib_order_dialog_shopping_cart_action_preferential"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@android:color/white"
+            android:visibility="gone"
+            app:layout_constrainedHeight="true"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_dialog_shopping_cart_action_commit"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_shopping_cart_action_title"
+            app:layout_constraintVertical_bias="0" />
+
+        <com.sisyphe.framework.view.FailedView
+            android:id="@id/lib_order_dialog_shopping_cart_action_failed"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="@dimen/lib_framework_dimen_0"
+            android:layout_marginTop="@dimen/lib_framework_dimen_10"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_shopping_cart_action_title" />
+
+        <TextView
+            android:id="@id/lib_order_dialog_shopping_cart_action_commit"
+            style="@style/lib_framework_common_button_two"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginBottom="16dp"
+            android:text="确 定"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@id/lib_order_dialog_shopping_cart_action_loading"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F0F0">
+
+    <!--固定-背景高斯模糊-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_focus_new_book_cover_layout"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#F3F3F4" />
+
+        <ImageView
+            android:id="@id/lib_read_activity_focus_new_book_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0.65"
+            android:scaleType="centerCrop" />
+
+        <eightbitlab.com.blurview.BlurView
+            android:id="@id/lib_read_activity_focus_new_book_cover_blur"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:blurOverlayColor="#4DFFFFFF" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--固定-标题栏模块-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_activity_focus_new_book_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--返回-->
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_read_activity_focus_new_book_title_bar_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="16dp"
+            android:paddingTop="10dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="10dp"
+            android:src="@drawable/lib_read_back_black_left_arrow"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="新书速递"
+            android:textColor="#000000"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--分享-->
+        <com.sisyphe.framework.view.ShareImageView
+            android:id="@id/lib_read_activity_focus_new_book_title_bar_share"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            app:share_size="BIG"
+            app:share_color="BLACK"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_new_book_title_bar_cart"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--购物车-->
+        <com.sisyphe.framework.widget.ShoppingCartView
+            android:id="@id/lib_read_activity_focus_new_book_title_bar_cart"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_title_bar">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            app:elevation="0dp"
+            app:layout_behavior="com.sisyphe.framework.AppBarLayoutBehavior">
+
+            <com.google.android.material.appbar.CollapsingToolbarLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed">
+
+                <!--人气新品-滑出-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_read_activity_focus_new_book_container_slide_out"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    tools:background="#000000">
+
+                    <TextView
+                        android:id="@id/lib_read_activity_focus_new_book_container_slide_out_mark"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/lib_read_new_book_hot_mark_bg"
+                        android:gravity="center"
+                        android:paddingTop="5dp"
+                        android:text="人气新品"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/lib_read_activity_focus_new_book_container_slide_out_recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="253dp"
+                        android:layout_marginTop="-16dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:elevation="5dp"
+                        android:overScrollMode="never"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_container_slide_out_mark" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+            <!--前台分类-吸顶部分-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <HorizontalScrollView
+                    android:id="@id/lib_read_activity_focus_new_book_container_ceiling_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F0F0F0"
+                    android:orientation="horizontal"
+                    android:scrollbars="none"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <RadioGroup
+                        android:id="@id/lib_read_activity_focus_new_book_container_ceiling_container_radio_group"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:background="@android:color/holo_green_light" />
+
+                </HorizontalScrollView>
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/lib_read_ic_store_category_mask"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <!--底部列表部分-->
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout
+            android:id="@id/lib_read_activity_focus_new_book_container_waterfall_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"
+            app:srlEnableLoadMore="true"
+            app:srlEnableNestedScrolling="true"
+            app:srlEnableRefresh="false">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_read_activity_focus_new_book_container_waterfall_recycler_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#F0F0F0"
+                    android:clipToPadding="false"
+                    android:paddingLeft="8dp"
+                    android:paddingBottom="16dp" />
+                <!--分类-失败模块-->
+                <com.sisyphe.framework.view.FailedView
+                    android:id="@id/lib_read_activity_focus_new_book_category_product_fail"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:visibility="gone" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <!--失败模块-->
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_read_activity_focus_new_book_bottom_fail"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_title_bar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

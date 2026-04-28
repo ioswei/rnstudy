@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#000000">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="220"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="375">
+
+        <ImageView
+            android:id="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@mipmap/lib_mirror_ic_win_will_small_ten_theme_mantle"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_cover"
+            app:layout_constraintLeft_toLeftOf="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_cover"
+            app:layout_constraintRight_toRightOf="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_cover"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_cover" />
+    </com.sisyphe.framework.view.MyRectangle>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_title_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingLeft="24dp"
+        android:paddingTop="12dp"
+        android:paddingRight="24dp"
+        android:paddingBottom="22dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_round"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFF8DD"
+            android:textSize="28dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:typeFace="BOLD"
+            tools:text="虚构的真实" />
+
+        <TextView
+            android:id="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_sub_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="30dp"
+            android:layout_marginBottom="22dp"
+            android:gravity="center"
+            android:textColor="#B3FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_title"
+            tools:text="虚构与现实的交织，理智与情感的分野，在字里行间，体验一场场感性" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_mirror_activity_win_will_ten_theme_x_item_head_round"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        android:background="@drawable/lib_mirror_shape_gray_top_radius"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

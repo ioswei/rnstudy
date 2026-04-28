@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#F7F7F7"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <View
+        android:id="@id/lib_framework_title_search_status_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_font_20"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.motion.widget.MotionLayout
+        android:id="@+id/lib_mirror_store_title_container"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        app:layoutDescription="@xml/lib_framework_search_title_scene"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_title_search_status_bar"
+        tools:showPaths="true">
+
+        <ImageView
+            android:id="@id/lib_framework_iv_title_x_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="center"
+            android:src="@drawable/lib_framework_ic_title_back_dark" />
+
+        <EditText
+            android:id="@id/lib_framework_et_title_x_content"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:background="@drawable/lib_framework_shape_title_search_x_bg"
+            android:drawableLeft="@drawable/lib_framework_ic_title_search_gray"
+            android:drawablePadding="@dimen/dp_4"
+            android:hint="请输入搜索内容"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:paddingLeft="@dimen/lib_framework_font_12"
+            android:paddingRight="@dimen/lib_framework_dimen_32"
+            android:singleLine="true"
+            android:textColor="@android:color/black"
+            android:textColorHint="#B2B2B0"
+            android:textSize="@dimen/lib_framework_font_14" />
+
+        <TextView
+            android:id="@id/lib_framework_iv_title_x_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="搜索"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/lib_framework_font_14" />
+
+        <ImageView
+            android:id="@id/lib_framework_iv_title_x_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/lib_framework_dimen_8"
+            android:src="@mipmap/lib_framework_ic_title_clear"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@id/lib_framework_iv_title_x_scan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/lib_framework_dimen_8"
+            android:src="@drawable/lib_framework_scan_ico_main"
+            android:visibility="visible"
+            app:tint="#999999"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.motion.widget.MotionLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

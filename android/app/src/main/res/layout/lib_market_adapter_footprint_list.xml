@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_market_adapter_footprint_list_cover"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:book_radius="4dp"
+        android:layout_marginTop="8dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:background="@android:color/holo_purple" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_footprint_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="-4dp"
+        android:layout_marginEnd="8dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_footprint_list_cover"
+        tools:text="镖人" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_footprint_list_money_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="#C50000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_footprint_list_money"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_footprint_list_title"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_footprint_list_money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#C50000"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_footprint_list_money_symbol"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_footprint_list_title"
+        app:typeFace="BOLD"
+        tools:text="43.99" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@id/lib_market_adapter_footprint_list_activity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_footprint_list_title"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_footprint_list_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_footprint_list_money"
+        tools:background="@android:color/holo_red_light"
+        tools:layout_height="28dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+framework module GTSDK {
+  umbrella header "GeTuiSDK.h"
+  export *
+
+  module * { export * }
+}

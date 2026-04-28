@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FAFAFA"
+    android:fitsSystemWindows="true">
+
+    <TextView
+        android:id="@id/lib_user_activity_personal_privacy_tag"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="40dp"
+        android:paddingLeft="16dp"
+        android:text="个人主页"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@id/lib_user_activity_personal_privacy_item_line"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/lib_framework_dividing_line_height"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="#FFF0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_privacy_tag" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_activity_personal_privacy_item"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingRight="@dimen/lib_framework_dimen_10"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_privacy_item_line">
+
+        <TextView
+            android:id="@id/lib_user_activity_personal_privacy_item_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:text="允许别人查看我发布的评论"
+            android:textColor="#000000"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_activity_personal_privacy_item_describe"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_activity_personal_privacy_item_cb"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <TextView
+            android:id="@id/lib_user_activity_personal_privacy_item_describe"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_4"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#7A7A7A"
+            android:visibility="gone"
+            android:textSize="@dimen/lib_framework_dimen_10"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_activity_personal_privacy_item_cb"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_privacy_item_name"
+            tools:text="开启后将为您展示个性化推荐内容和服务"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@id/lib_user_activity_personal_privacy_item_cb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:src="@drawable/lib_user_ic_checkbox_white_green_open"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@id/lib_user_activity_personal_privacy_item_black_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_fragment_personal_ic_more_gray"
+            android:visibility="gone"
+            android:paddingRight="@dimen/lib_framework_dimen_4"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:visibility="visible"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

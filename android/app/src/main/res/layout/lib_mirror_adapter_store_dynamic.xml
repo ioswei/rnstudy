@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <View
+        android:id="@+id/shadow"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/lib_framework_dimen_7"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_7"
+        android:layout_marginTop="@dimen/lib_framework_font_17"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:background="@drawable/lib_mirror_ic_store_card_shadow_bg" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/viewBg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/lib_framework_dimen_9"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_9"
+        android:layout_marginBottom="@dimen/lib_framework_font_13"
+        android:layout_marginTop="@dimen/lib_framework_dimen_5"
+        app:layout_constraintTop_toTopOf="@id/shadow"
+        app:layout_constraintBottom_toBottomOf="@id/shadow"
+        app:layout_constraintStart_toStartOf="@id/shadow"
+        app:layout_constraintEnd_toEndOf="@id/shadow"
+        app:super_radius="@dimen/lib_framework_dimen_8"
+        android:background="@color/lib_framework_white" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/lib_mirror_store_dynamic_inner_recycler"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_30"
+        android:layout_marginStart="@dimen/lib_framework_dimen_12"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_12"
+        app:layout_constraintStart_toStartOf="@id/viewBg"
+        app:layout_constraintEnd_toEndOf="@id/viewBg"
+        app:layout_constraintTop_toTopOf="@id/viewBg"
+        android:minHeight="150dp"
+        android:orientation="horizontal"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+    <TextView
+        android:id="@id/lib_mirror_fragment_store_detail_best_selling_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginEnd="@dimen/lib_framework_dimen_8"
+        android:layout_marginTop="@dimen/lib_framework_dimen_16"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_22"
+        android:text="查看更多"
+        android:textColor="#000000"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/viewBg"
+        app:layout_constraintRight_toRightOf="@id/viewBg"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_store_dynamic_inner_recycler"
+        app:layout_constraintBottom_toBottomOf="@id/viewBg"
+        app:drawableTint="@color/lib_framework_green" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_4"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_store_detail_best_selling_more"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_fragment_store_detail_best_selling_more"
+        app:layout_constraintStart_toEndOf="@id/lib_mirror_fragment_store_detail_best_selling_more"
+        android:src="@mipmap/lib_mirror_ic_store_more"
+        android:tint="#000000"
+        tools:ignore="UseAppTint" />
+
+    <ImageView
+        android:id="@+id/lib_mirror_store_dynamic_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_30"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:src="@mipmap/lib_mirror_ic_store_dynamic_new" />
+
+    <ImageView
+        android:id="@+id/lib_mirror_store_dynamic_tag_new"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="56dp"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_store_dynamic_tag"
+        android:src="@mipmap/lib_mirror_ic_store_dynamic_new_arrive" />
+
+    <TextView
+        android:id="@+id/lib_mirror_store_dynamic_month"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="十\n一\n月"
+        android:textSize="@dimen/lib_framework_dimen_10"
+        android:textColor="@color/lib_framework_white"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintVertical_bias="0.39"
+        app:layout_constraintHorizontal_bias="0.1613" />
+
+    <TextView
+        android:id="@+id/lib_mirror_store_dynamic_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="@dimen/lib_framework_dimen_18"
+        android:textColor="#333333"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintBottom_toBottomOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintStart_toStartOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintEnd_toEndOf="@id/lib_mirror_store_dynamic_tag"
+        app:layout_constraintVertical_bias="0.4706"
+        app:layout_constraintHorizontal_bias="0.6923" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

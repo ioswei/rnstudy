@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!--分类部分-->
+    <net.lucode.hackware.magicindicator.MagicIndicator
+        android:id="@id/lib_read_activity_focus_new_book_tab_fragment_indicator"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/transparent"
+        android:paddingStart="16dp"
+        android:clipToPadding="false"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tabBackground="@android:color/transparent"
+        app:tabIndicatorColor="#E91231"
+        tools:background="#E91231"
+        tools:layout_height="40dp" />
+
+    <!--tab容器-->
+    <androidx.viewpager.widget.ViewPager
+        android:id="@id/lib_read_activity_focus_new_book_tab_fragment_view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_tab_fragment_indicator"
+        tools:background="@color/lib_framework_purple" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

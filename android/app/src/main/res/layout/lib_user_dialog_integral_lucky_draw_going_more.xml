@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="66dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scaleType="fitXY"
+            android:src="@drawable/lib_user_integral_action_lucky_dialog_bg_top_green"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="-2dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/lib_user_integral_action_lucky_dialog_bg_center_green"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_bottom"
+            app:layout_constraintEnd_toEndOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintStart_toStartOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top" />
+
+
+        <ImageView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title_bg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_user_ic_integral_lucky_more_title_one"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title" />
+
+        <!--标题-->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="谢谢参与"
+            android:textColor="#053C25"
+            android:textSize="18dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:typeFace="BOLD" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_sub_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="*请在活动结束前去往“中奖记录”兑奖"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            app:layout_constraintStart_toStartOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_title"
+            tools:visibility="visible" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_center_content"
+            android:layout_width="0dp"
+            android:layout_height="345dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="16dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_commit"
+            app:layout_constraintEnd_toEndOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintStart_toStartOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top_sub_title" />
+
+        <Button
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_commit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_framework_shape_green_button_bg_radius_4"
+            android:text="我知道了"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_center_content" />
+
+        <ImageView
+            android:id="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_bottom"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-1dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/lib_user_integral_action_lucky_dialog_bg_bottom_green"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_top"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_lucky_draw_going_more_bg_commit" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

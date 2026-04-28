@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_market_dialog_goods_preferential_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="248dp"
+        android:background="@drawable/lib_market_shape_white_top"
+        android:paddingBottom="@dimen/lib_framework_font_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_market_dialog_goods_preferential_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_font_16"
+            android:drawablePadding="3dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="优惠券" />
+
+        <TextView
+            android:id="@id/lib_market_dialog_goods_preferential_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="@dimen/lib_framework_font_16"
+            android:background="@drawable/lib_market_shape_yellow_line_radius_4"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:paddingLeft="@dimen/lib_framework_font_12"
+            android:paddingTop="3dp"
+            android:paddingRight="@dimen/lib_framework_font_12"
+            android:paddingBottom="3dp"
+            android:text="优惠券、代金券均为一次性使用，不兑现、不找零、不挂失，过期不补"
+            android:textColor="#D7A462"
+            android:textSize="10dp"
+            android:visibility="gone"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_goods_preferential_title"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@id/lib_market_dialog_goods_preferential_hint_label"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginTop="-7.5dp"
+            android:background="@drawable/lib_market_shape_triangle"
+            android:visibility="gone"
+            app:layout_constraintRight_toRightOf="@id/lib_market_dialog_goods_preferential_title"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_goods_preferential_title"
+            tools:visibility="visible" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_market_dialog_goods_preferential_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginLeft="@dimen/lib_framework_font_16"
+            android:layout_marginTop="@dimen/lib_framework_font_16"
+            android:layout_marginRight="@dimen/lib_framework_font_16"
+            app:layout_constrainedHeight="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_goods_preferential_hint"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <com.sisyphe.framework.view.FailedView
+            android:id="@id/lib_market_dialog_goods_preferential_failed"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="@dimen/lib_framework_dimen_0"
+            android:layout_marginTop="@dimen/lib_framework_dimen_10"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_goods_preferential_title" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

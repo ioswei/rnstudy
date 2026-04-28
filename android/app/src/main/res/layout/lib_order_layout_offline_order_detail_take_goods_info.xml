@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:paddingBottom="10dp">
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_mode_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingBottom="2dp"
+        android:text="提货方式："
+        android:textColor="#FF000000"
+        android:textSize="14dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_mode"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_take_goods_info_mode_title"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_take_goods_info_mode_title"
+        tools:text="到店自提" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_store_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingBottom="2dp"
+        android:text="提货门店："
+        android:textColor="#FF000000"
+        android:textSize="14dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_take_goods_info_mode_title" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_store"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_take_goods_info_store_title"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_take_goods_info_store_title"
+        tools:text="问闻书店问闻书店问闻书店问闻书店（西西弗总部概念店）" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_opening_hours_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingBottom="2dp"
+        android:text="营业时间："
+        android:textColor="#FF000000"
+        android:textSize="14dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_take_goods_info_store" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_opening_hours"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_take_goods_info_opening_hours_title"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_take_goods_info_opening_hours_title"
+        tools:text="10:00 - 21:00" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_phone_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingBottom="2dp"
+        android:text="联系电话："
+        android:textColor="#FF000000"
+        android:textSize="14dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_take_goods_info_opening_hours_title" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_phone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_order_layout_offline_order_detail_take_goods_info_phone_title"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_take_goods_info_phone_title"
+        tools:text="023-88888888" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_pay_time_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingBottom="1dp"
+        android:text="支付尾款并提货时间："
+        android:textColor="#FF000000"
+        android:textSize="14dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_take_goods_info_phone_title" />
+
+    <TextView
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_pay_time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:lineHeight="20dp"
+        android:textColor="#7A7A7A"
+        android:textSize="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_take_goods_info_pay_time_title"
+        tools:text="2023年9月31日 10:00:00 至 2023年10月2日 11:00:0011:00:0011:00:0011:00:00" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/lib_order_layout_offline_order_detail_take_goods_info_pay_time_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="
+        lib_order_layout_offline_order_detail_take_goods_info_pay_time_title,
+        lib_order_layout_offline_order_detail_take_goods_info_pay_time"
+        tools:ignore="UnknownId" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

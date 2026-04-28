@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.supertext.SuperTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp"
+    android:id="@id/lib_market_children_tag_text_view"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingStart="10dp"
+    android:paddingEnd="10dp"
+    app:st_backgroundColor="#2E000000"
+    app:st_radius="9dp"
+    tools:text="ddddddsdsds"
+    android:textSize="10dp"
+    android:gravity="center_vertical">
+
+</com.sisyphe.framework.widget.supertext.SuperTextView>

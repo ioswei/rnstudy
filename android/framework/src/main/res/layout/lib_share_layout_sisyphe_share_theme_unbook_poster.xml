@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@id/lib_share_theme_no_book_poster_bg"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:background="@android:color/white"
+        android:scaleType="centerCrop"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@id/lib_share_theme_no_book_poster_bg_bottom"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@id/lib_share_theme_no_book_poster_bg_bottom"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_0"
+        android:background="@android:color/white"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintRight_toRightOf="@+id/lib_framework_share_mark_qr"
+        app:layout_constraintTop_toTopOf="@+id/lib_framework_share_mark_qr"
+        tools:visibility="visible" />
+
+    <!-- 背景封面 -->
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/lib_framework_share_cover_image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/lib_framework_ic_default_bg"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:riv_corner_radius_top_left="8dp"
+        app:riv_corner_radius_top_right="8dp" />
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/lib_framework_share_shape_gray_mantle"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_cover_image"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_cover_image"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_share_cover_image"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_share_cover_image" />
+    <!-- 日期 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_framework_share_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:paddingLeft="16dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_cover_image"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.STFontTextView
+            android:id="@+id/lib_framework_share_time_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="bottom"
+            android:paddingTop="3dp"
+            android:textColor="#FFFFFF"
+            android:textSize="60dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            tools:text="21" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@+id/lib_framework_share_time_week"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_marginLeft="8dp"
+            android:gravity="bottom"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_time_date"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_share_time_date"
+            tools:text="周\n三" />
+
+        <com.sisyphe.framework.view.STFontTextView
+            android:id="@+id/lib_framework_share_time_year_month"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginBottom="2dp"
+            android:gravity="bottom"
+            android:paddingTop="@dimen/lib_framework_font_3"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_share_time_date"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_share_time_week"
+            tools:text="2020.07" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- 文字描述+书封列表 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="24dp"
+        android:paddingRight="15dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_cover_image"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_share_cover_image">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/lib_framework_share_ic_quotation_marks"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_share_content_title"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@+id/lib_framework_share_content_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#FFFFFF"
+            android:textSize="20dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_share_content_desc"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:typeFace="BOLD"
+            tools:text="那些聪明人在读什么书？" />
+
+        <TextView
+            android:id="@+id/lib_framework_share_content_desc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:ellipsize="end"
+            android:gravity="left"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="4"
+            android:textColor="#FFFFFF"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:text="“枕边书“开始时一般会问采访对象喜欢在什么时间、什么地点读书。" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- 底标二维码 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_framework_share_mark_qr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_share_shape_white_bottom_mark_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_cover_image"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_share_cover_image">
+
+        <ImageView
+            android:layout_width="79dp"
+            android:layout_height="45dp"
+            android:layout_marginLeft="19dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="24dp"
+            android:src="@drawable/lib_framework_ic_sisyphe_logo"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/lib_framework_share_mark_qr_image"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginRight="19dp"
+            android:layout_marginBottom="4dp"
+            android:src="@drawable/lib_framework_ic_qr_placeholder"
+            app:layout_constraintBottom_toTopOf="@id/lib_framework_share_mark_qr_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_framework_share_mark_qr_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="扫码查看文章"
+            android:textColor="#A6000000"
+            android:textSize="9dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_share_mark_qr_image"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_share_mark_qr_image" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

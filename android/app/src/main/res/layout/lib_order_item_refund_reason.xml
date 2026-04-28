@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/lib_order_tv_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/lib_order_selector_refund_reason"
+        android:drawablePadding="@dimen/lib_framework_font_12"
+        android:paddingLeft="@dimen/lib_framework_dimen_16"
+        android:paddingTop="@dimen/lib_framework_font_12"
+        android:paddingRight="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="@dimen/lib_framework_font_12"
+        android:singleLine="true"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="这是一个原因" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

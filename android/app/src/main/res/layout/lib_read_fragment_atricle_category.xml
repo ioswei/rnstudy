@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFAFAFA">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_read_activity_article_category_parent_recycler_view"
+        android:layout_width="@dimen/lib_framework_dimen_category_first_width"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:itemCount="3"
+        tools:listitem="@layout/lib_framework_category_parent_item" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_read_activity_article_category_child_recycler_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_activity_article_category_parent_recycler_view"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_activity_article_category_parent_recycler_view"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_activity_article_category_parent_recycler_view"
+        tools:itemCount="5"
+        tools:listitem="@layout/lib_read_activity_article_category_normal_item" />
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_read_activity_article_category_fail"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_read_activity_article_category_progress"
+        android:layout_width="@dimen/lib_framework_dimen_50"
+        android:layout_height="@dimen/lib_framework_dimen_50"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="book_flipping_green.json"
+        app:lottie_loop="true" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

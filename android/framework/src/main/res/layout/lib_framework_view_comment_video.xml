@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_framework_view_comment_video_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_framework_shape_gray_corners_2_two"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@id/lib_framework_view_comment_video_user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="西西弗书店视频号 的视频：" />
+
+    <TextView
+        android:id="@id/lib_framework_view_comment_video_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_comment_video_user"
+        tools:text="她比诗歌更有诗意，对话一个奇妙的人" />
+
+    <TextView
+        android:id="@id/lib_framework_view_comment_video_describe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_comment_video_title"
+        tools:text="她的诗具有自然力般的作用，复苏了一个大陆的命运与梦想，她的诗具有自然力般的作用。" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_framework_view_comment_video_cover"
+        android:layout_width="214dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="12dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/lib_comments_video_comment_pld"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_view_comment_video_describe"
+        app:round="4dp" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/lib_framework_shape_gray_corners_4_three"
+        app:layout_constraintStart_toStartOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintEnd_toEndOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_comment_video_cover"/>
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:src="@drawable/lib_framework_ic_video_player"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintEnd_toEndOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintStart_toStartOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_view_comment_video_cover"
+        app:round="4dp" />
+
+    <TextView
+        android:id="@id/lib_framework_view_comment_video_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="6dp"
+        android:layout_marginBottom="6dp"
+        android:textColor="#FFFFFF"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_view_comment_video_cover"
+        app:layout_constraintEnd_toEndOf="@id/lib_framework_view_comment_video_cover"
+        tools:text="40:00" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

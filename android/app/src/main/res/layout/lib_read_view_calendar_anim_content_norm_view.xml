@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tool="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#ffffff"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_norm_view_bg"
+        app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_norm_view_bg"
+        app:layout_constraintStart_toStartOf="@id/lib_read_view_calendar_anim_content_norm_view_bg"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_norm_view_bg" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_read_view_calendar_anim_content_norm_view_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="10dp"
+        android:background="@mipmap/lib_read_calendar_anim_norm_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!--日期-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_read_view_calendar_anim_view_title_mouth_title_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_view_title_mouth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_view_title"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tool:text="十月" />
+
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_view_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_view_title_mouth"
+                app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_title_mouth"
+                tool:text="星期四" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <ImageView
+            android:id="@id/lib_read_view_calendar_anim_view_day"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="44dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="44dp"
+            android:gravity="center"
+            android:scaleType="fitCenter"
+            app:layout_constraintDimensionRatio="188:140"
+            app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_alert_right"
+            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_alert_left"
+            app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_title_mouth_title_layout" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_view_day_describe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="38dp"
+            android:layout_marginEnd="38dp"
+            android:layout_marginBottom="19.5dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="3"
+            android:textColor="#046626"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_norm_view_boundary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tool:text="有哪些环境上的变化，让你想明白了哪些重要的事？" />
+
+
+        <View
+            android:id="@id/lib_read_view_calendar_anim_content_norm_view_boundary"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintDimensionRatio="343:340"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <LinearLayout
+            android:id="@id/lib_read_view_calendar_anim_content_view_alert_left"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_norm_view_boundary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_title_mouth_title_layout">
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_view_alert_left_0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:ems="1"
+                android:gravity="center_horizontal"
+                android:maxEms="1"
+                android:textColor="#999999"
+                android:textSize="10sp"
+                tool:text="癸酉年" />
+
+            <TextView
+                android:layout_width="2dp"
+                android:layout_height="2dp"
+                android:layout_gravity="center"
+
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/lib_read_calendar_anim_norm_dot"
+                android:ellipsize="end"
+                android:gravity="center_horizontal"
+                android:textSize="10sp" />
+
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_view_alert_left_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:ems="1"
+                android:gravity="center_horizontal"
+                android:maxEms="1"
+                android:textColor="#999999"
+                android:textSize="10sp"
+                tool:text="农历冬月二十" />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_view_alert_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            android:ems="1"
+            android:textColor="#999999"
+            android:textSize="9sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_title_mouth_title_layout"
+            tool:text="吃早餐多运动不熬夜常反思" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_view_alert_festival_norm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:ems="1"
+            android:textColor="#333333"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_alert_right"
+            app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_alert_right"
+            tool:text="重阳节" />
+
+
+        <View
+            android:id="@id/lib_read_view_calendar_anim_view_day_line"
+            android:layout_width="0dp"
+            android:layout_height="0.5dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginEnd="24dp"
+            android:background="#81B292"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_norm_view_boundary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+
+        <ScrollView
+            android:id="@id/lib_read_view_calendar_anim_content_norm_view_scroll"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="17dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_view_day_line">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.sisyphe.comments.view.CommentTextView
+                    android:id="@id/lib_read_view_calendar_anim_view_day_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:textColor="#333333"
+                    android:textSize="12sp"
+                    tool:text="不管将离我们而去的这一年，有多少喜悦、欢乐、幸运、遗憾，失算和痛苦，此刻都已经跑到身后，我们面对着驾驭着春风而来的新的一年。" />
+            </LinearLayout>
+        </ScrollView>
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_norm_view_scroll_placeholder"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:clickable="true"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_norm_view_scroll"
+            app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_content_norm_view_scroll"
+            app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_norm_view_scroll"
+            app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_norm_view_scroll" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_read_view_calendar_anim_content_norm_view_bottom_area"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="20dp"
+                android:contentDescription="@string/app_name"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tool:src="@mipmap/lib_read_calendar_dragon_font" />
+
+
+            <ImageView
+                android:id="@id/lib_read_view_calendar_anim_content_view_punch_in_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="20dp"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/lib_read_calendar_punch_in"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_view_has_punch_in"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/ic_calendar_signed_in"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:text="今日已签到"
+                android:textColor="#ffffff"
+                android:textSize="10sp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tool:visibility="visible" />
+
+
+            <com.lihang.ShadowLayout
+                android:id="@id/lib_read_view_calendar_anim_content_view_book_sl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="18dp"
+                app:clickable="false"
+                app:hl_shadowColor="#4D000000"
+                app:hl_shadowLimit="4dp"
+                app:hl_shadowOffsetX="2dp"
+                app:hl_shadowOffsetY="2dp"
+                app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_read_view_calendar_anim_content_view_book"
+                    android:layout_width="28dp"
+                    android:layout_height="42dp"
+                    android:scaleType="centerCrop"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.lihang.ShadowLayout>
+
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_view_book_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="2dp"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:maxLines="2"
+                android:textColor="#333333"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_content_view_book_content"
+                app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_sl"
+                app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                tool:text="《深度思考：不断逼近问题的本质》" />
+
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_view_book_content"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:singleLine="true"
+                android:textColor="#999999"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_sl"
+                app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_book_title"
+                tool:text="《深度思考：不断逼近问题的本质》" />
+
+
+            <View
+                android:id="@id/lib_read_view_calendar_anim_content_norm_view_book_message"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_title"
+                app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_content_view_dragon_fount" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <!--5大点击区域配置-->
+        <TextView
+            android:id="@+id/lib_read_view_calendar_anim_content_view_book_content_click_1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_day_describe"
+            app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_view_day"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_view_book_content_click_2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_day"
+            app:layout_constraintEnd_toStartOf="@+id/lib_read_view_calendar_anim_content_view_book_content_click_3"
+            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_content_view_book_content_click_1"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_view_book_content_click_3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_day_describe"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_view_day"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_view_book_content_click_4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_view_day"
+            app:layout_constraintEnd_toEndOf="@+id/lib_read_view_calendar_anim_view_day"
+            app:layout_constraintStart_toStartOf="@+id/lib_read_view_calendar_anim_view_day"
+            app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_view_day" />
+
+
+        <TextView
+            android:id="@id/lib_read_view_calendar_anim_content_view_book_content_click_5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_day_line"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_content_view_book_content_click_1" />
+
+
+        <com.sisyphe.read.view.CustomConstraintInterceptView
+            android:id="@id/lib_read_view_calendar_anim_content_norm_view_store_house_base_parent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <!--开心收下-->
+        <com.sisyphe.read.view.CustomConstraintInterceptView
+            android:id="@id/lib_read_view_calendar_anim_content_norm_view_store_house_parent"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#ffffff"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_view_day_line"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@id/lib_read_view_calendar_anim_content_norm_view_store_house"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:lottie_fileName="openGif/GiftBoxAnimation-green.json"
+                app:lottie_imageAssetsFolder="openGif/normImage/" />
+
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_norm_view_store_house_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="22dp"
+                android:text="你发现了一个藏在今天的彩蛋！"
+                android:textColor="#046626"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/lib_read_view_calendar_anim_content_norm_view_store_house_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+
+            <TextView
+                android:id="@id/lib_read_view_calendar_anim_content_norm_view_store_house_content"
+                android:layout_width="164dp"
+                android:layout_height="44dp"
+                android:layout_marginBottom="19dp"
+                android:background="@drawable/lib_read_calendar_anim_get_storehouse"
+                android:gravity="center"
+                android:text="开心收下"
+                android:textColor="#ffffff"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+        </com.sisyphe.read.view.CustomConstraintInterceptView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="10dp"
+        android:src="@mipmap/lib_read_calendar_anim_shadow"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

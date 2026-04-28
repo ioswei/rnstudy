@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/item_ll_focus_type_first_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_order_cl_order_num"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/lib_framework_dimen_16"
+        android:paddingTop="@dimen/lib_framework_dimen_8"
+        android:paddingEnd="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_8">
+
+        <TextView
+            android:id="@+id/lib_order_tv_num"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            android:lines="1"
+            android:textColor="#7A7A7A"
+            android:textSize="@dimen/lib_framework_font_12"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_order_statu"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@+id/tv_order_statu"
+            app:layout_constraintTop_toTopOf="@+id/tv_order_statu"
+            tools:text="订单号：DD232432" />
+
+        <TextView
+            android:id="@+id/tv_order_statu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:lines="1"
+            android:textColor="#7a7a7a"
+            android:textSize="@dimen/lib_framework_font_12"
+            android:textStyle="bold"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="已发货" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@color/lib_order_color_bg_base_gray" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@id/lib_order_fragment_list_item_goods_recycler_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="21dp"
+            android:background="@drawable/lib_framework_shape_gray_corners_4_five"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_fragment_list_item_goods_recycler"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/lib_order_fragment_list_item_goods_recycler"
+            app:layout_constraintTop_toTopOf="@id/lib_order_fragment_list_item_goods_recycler" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_order_fragment_list_item_goods_recycler"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="21dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_fragment_list_item_price"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:itemCount="1"
+            tools:listitem="@layout/lib_order_adapter_goods_cover"
+            tools:orientation="horizontal"
+            tools:visibility="visible" />
+
+        <View
+            android:layout_width="21dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_framework_shape_gradient_white_transparent"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_fragment_list_item_goods_recycler"
+            app:layout_constraintEnd_toEndOf="@id/lib_order_fragment_list_item_goods_recycler_bg"
+            app:layout_constraintTop_toTopOf="@id/lib_order_fragment_list_item_goods_recycler" />
+
+        <LinearLayout
+            android:id="@id/lib_order_fragment_list_item_goods"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="7dp"
+            android:layout_marginRight="16dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <com.sisyphe.framework.view.SisypheBookCover
+                android:id="@+id/sdv_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:book_radius="4dp"
+                app:book_width="80dp"
+                app:cardCornerRadius="4dp"
+                app:cardElevation="8dp" />
+
+            <LinearLayout
+                android:id="@+id/ll_show_goodmsg_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_3"
+                android:layout_marginTop="@dimen/lib_framework_dimen_12"
+                android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+                android:orientation="vertical">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/tv_display_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="#D9000000"
+                    android:textSize="14dp"
+                    app:typeFace="BOLD"
+                    tools:text="测试标题有点多测试标题有点多测试标题有点多测试标题有点多测试标题有点多测试标题有点多" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/tv_author_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_4"
+                    android:ellipsize="end"
+                    android:lines="1"
+                    android:textColor="#A6000000"
+                    android:textSize="12dp"
+                    app:typeFace="REGULAR"
+                    tools:text="[中]保尔柯察金" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/tv_press_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_2"
+                    android:lines="1"
+                    android:textColor="#A6000000"
+                    android:textSize="12dp"
+                    app:typeFace="REGULAR"
+                    tools:text="测试出版社" />
+
+                <TextView
+                    android:id="@+id/tv_skuAttribute"
+                    android:layout_width="wrap_content"
+                    android:layout_height="24dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/lib_order_shape_gray_radius_2_two"
+                    android:gravity="center"
+                    android:lines="1"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:text=""
+                    android:textColor="#7A7A7A"
+                    android:textSize="12dp"
+                    android:visibility="gone"
+                    tools:text="规格"
+                    tools:visibility="visible" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_fragment_list_item_price"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_12"
+            android:gravity="right"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/tv_order_good_num"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:lines="1"
+                android:textColor="#7A7A7A"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/lib_order_fragment_list_item_more"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="共x件" />
+
+            <ImageView
+                android:id="@id/lib_order_fragment_list_item_more"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:src="@drawable/lib_framework_ic_go_gray_12"
+                app:layout_constraintBottom_toBottomOf="@id/tv_order_good_num"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_order_good_num" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@id/tv_order_good_num"
+                android:layout_marginRight="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv_order_good_num">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_marginRight="2dp"
+                    android:layout_marginBottom="1dp"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:text="¥"
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@+id/tv_order_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:lines="1"
+                    android:textColor="#000000"
+                    android:textSize="17dp"
+                    app:typeFace="BOLD"
+                    tools:text="0.01" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@color/lib_order_color_bg_base_gray" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:gravity="right|center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/bt_request_invoice"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_gray_light"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/lib_order_request_invoice"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/bt_order_edit_invoice"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_gray_light"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/lib_order_edit_invoice"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/bt_order_show_detail"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_gray_light"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/lib_order_show_detail"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/bt_order_delete"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_gray_light"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/lib_order_delete"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/bt_order_extend_receipt"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_gray_light"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/lib_order_extend_receipt"
+            android:textColor="#000000"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/bt_order_comfirm_receipt"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_green_stroke_bg1"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/lib_order_comfirm_receipt"
+            android:textColor="@color/lib_framework_white"
+            android:textSize="@dimen/lib_framework_font_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/bt_order_comfirm_pay"
+            android:layout_width="80dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="12dp"
+            android:background="@drawable/lib_order_shape_green_stroke_bg1"
+            android:button="@null"
+            android:gravity="center"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:text="立即支付"
+            android:textColor="@color/lib_framework_white"
+            android:textSize="@dimen/lib_framework_font_14"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="#FAFAFA" />
+
+</LinearLayout>

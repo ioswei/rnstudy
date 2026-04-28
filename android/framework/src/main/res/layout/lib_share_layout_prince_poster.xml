@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="ResourceName">
+
+    <!-- 背景封面 -->
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_share_prince_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_ratio="1.5522"
+        app:super_radius="@dimen/lib_framework_dimen_8" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_share_prince_user_image"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_inner_stroke_width="0.5dp"
+        app:super_radius="@dimen/lib_framework_dimen_16"
+        app:super_stroke_color="#C1C1C1" />
+
+    <TextView
+        android:id="@+id/lib_share_prince_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="来自"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="12dp"
+        android:alpha="0.76"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_prince_user_name"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_share_prince_user_name"
+        app:layout_constraintTop_toTopOf="@id/lib_share_prince_user_name" />
+
+    <TextView
+        android:id="@+id/lib_share_prince_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="7dp"
+        android:textColor="#046626"
+        android:textSize="15dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_prince_tag"
+        app:layout_constraintRight_toLeftOf="@id/lib_share_prince_tag2"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_prince_user_image"
+        tools:text="nolenolenz" />
+
+    <TextView
+        android:id="@+id/lib_share_prince_tag2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:text="的邀请函"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="12dp"
+        android:alpha="0.76"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_prince_user_name"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_prince_user_name"
+        app:layout_constraintTop_toTopOf="@id/lib_share_prince_user_name" />
+
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="我是第"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="15dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_prince_title"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_share_prince_title" />
+
+    <com.sisyphe.framework.widget.BarlowFontTextView
+        android:id="@+id/lib_share_prince_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:layout_marginRight="@dimen/lib_framework_dimen_4"
+        android:ellipsize="end"
+        android:gravity="left"
+        android:maxLines="2"
+        android:textColor="#F44C16"
+        android:textSize="18dp"
+        app:layout_constraintLeft_toRightOf="@id/text1"
+        app:layout_constraintRight_toLeftOf="@id/text2"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_prince_user_name"
+        app:typeFont="BOLD_ITALIC"
+        tools:text="80" />
+
+    <TextView
+        android:id="@+id/text2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="名"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="15dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_prince_title"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_prince_title"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <TextView
+        android:id="@+id/text3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_2"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:gravity="center"
+        android:text="成功入住B612星球的居民"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="15dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_prince_title" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginRight="24dp"
+        android:lineSpacingExtra="@dimen/lib_framework_dimen_3"
+        android:gravity="center"
+        android:text="邀你参与《小王子》MINI纪念版订阅活动，\n和我一起守护小王子的童心宇宙吧！"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text3" />
+
+    <ImageView
+        android:layout_width="76dp"
+        android:layout_height="43dp"
+        android:layout_marginLeft="19dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/lib_framework_ic_sisyphe_logo"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+    <ImageView
+        android:id="@+id/lib_share_prince_qr_image"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="19dp"
+        android:src="@drawable/lib_framework_ic_qr_placeholder"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <TextView
+        android:id="@+id/lib_share_prince_qr_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="8dp"
+        android:gravity="right"
+        android:text="识别二维码\n查看新书详情"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_share_prince_qr_image"
+        app:layout_constraintRight_toLeftOf="@id/lib_share_prince_qr_image" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,33 @@
+{
+  "easyGoVersion": "1.0",
+  "client": "com.sisyphe.mobile",
+  "logicEntities": [
+    {
+      "head": {
+        "function": "magicwindow",
+        "require": true
+      },
+      "body": {
+        "mode": "1",
+        "supportVideoFullscreen": "true",
+        "activityPairs": [
+          {
+            "from": "com.sisyphe.mobile.MainActivity",
+            "to": "com.sisyphe.mobile.ui.personal.order.OrderIndexActivity"
+          }
+        ],
+        "defaultDualActivities": {
+          "mainPage": "com.sisyphe.mobile.MainActivity",
+          "relatedPage": "com.sisyphe.mobile.ui.personal.order.OrderIndexActivity"
+        },
+        "transActivities": [
+          "com.sisyphe.mobile.ui.personal.order.OrderIndexActivity"
+        ],
+        "UX": {
+          "supportRotationUxCompat": "true",
+          "isDraggable": "true"
+        }
+      }
+    }
+  ]
+}

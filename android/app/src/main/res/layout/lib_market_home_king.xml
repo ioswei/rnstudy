@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#00000000">
+
+    <com.stx.xhb.androidx.XBanner
+        android:id="@id/lib_market_home_king_banner"
+        android:layout_width="match_parent"
+        android:layout_height="97dp"
+        app:clipChildrenLeftMargin="16dp"
+        app:clipChildrenRightMargin="16dp"
+        app:clipChildrenTopBottomMargin="0dp"
+        app:isAutoPlay="false"
+        app:isClipChildrenMode="false"
+        app:isClipChildrenModeLessThree="false"
+        app:isHandLoop="false"
+        app:isShowIndicatorOnlyOne="false"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:pointLeftRightPadding="6dp"
+        app:pointNormal="@drawable/lib_market_shape_circle_point_gray6"
+        app:pointSelect="@drawable/lib_market_shape_circle_point_green"
+        app:pointTopBottomPadding="4dp"
+        app:pointsPosition="CENTER"
+        app:pointsVisibility="true"
+        app:tipTextSize="12dp"
+        app:viewpagerMargin="9dp"
+        tools:background="@color/lib_framework_orange" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

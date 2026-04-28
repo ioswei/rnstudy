@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <declare-styleable name="SwitchButton">
+        <attr name="buttonColor" format="reference|color" />
+    </declare-styleable>
+
+    <declare-styleable name="NoScrollViewPager">
+        <attr name="isCanScroll" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="StickyNestedScrollView">
+        <attr name="stuckShadowHeight" format="dimension" />
+        <attr name="stuckShadowDrawable" format="reference" />
+    </declare-styleable>
+    <!--少儿馆解锁图书进度条样式-->
+    <declare-styleable name="ChildBookLockProgressBarStyle" tools:ignore="ResourceName">
+        <attr name="startColor" format="color" />
+        <attr name="endColor" format="color" />
+        <attr name="backgroundColor" format="color" />
+        <attr name="textColor" format="color" />
+    </declare-styleable>
+    <declare-styleable name="lib_indoor_IndoorView">
+        <attr name="show_theme" format="enum">
+            <enum name="collapsed" value="0" />
+            <enum name="expanded" value="1" />
+        </attr>
+    </declare-styleable>
+</resources>

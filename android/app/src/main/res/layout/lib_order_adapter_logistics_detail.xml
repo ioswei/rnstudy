@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:paddingRight="@dimen/lib_framework_dimen_12"
+        android:background="@color/lib_framework_white"
+        tools:ignore="RtlSymmetry">
+
+        <TextView
+            android:id="@+id/lib_order_logistics_dash_top"
+            android:layout_width="@dimen/lib_framework_dimen_32"
+            android:layout_height="0dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/lib_order_adapter_logistics_dot"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:background="@drawable/lib_order_shape_dash_line2" />
+
+        <TextView
+            android:id="@+id/lib_order_logistics_dash_bottom"
+            android:layout_width="@dimen/lib_framework_dimen_32"
+            android:layout_height="0dp"
+            app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_logistics_dot"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:background="@drawable/lib_order_shape_dash_line2" />
+
+        <ImageView
+            android:id="@+id/lib_order_adapter_logistics_dot"
+            android:layout_width="32dp"
+            android:layout_height="8dp"
+            android:src="@drawable/lib_order_ic_wuliu_point"
+            android:layout_marginTop="@dimen/lib_framework_dimen_7"
+            app:layout_constraintTop_toTopOf="@id/lib_order_adapter_logistics_container"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/lib_order_adapter_logistics_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/lib_framework_dimen_18"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_logistics_dot"
+            app:layout_constraintRight_toRightOf="parent">
+
+            <TextView
+                android:id="@+id/lib_order_adapter_logistics_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingBottom="@dimen/lib_framework_dimen_4"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:text="已签收"
+                android:textSize="@dimen/lib_framework_font_14"
+                android:textColor="@color/lib_framework_black" />
+
+            <TextView
+                android:id="@+id/lib_order_adapter_logistics_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_logistics_status"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_logistics_status"
+                app:layout_constraintRight_toRightOf="parent"
+                android:text="快件在【宁波集散中心2】已装车,准备发往【杭州余杭仓前经济开发中心营业点】"
+                android:textColor="#7A7A7A"
+                android:textSize="@dimen/lib_framework_font_14" />
+
+            <TextView
+                android:id="@+id/lib_order_adapter_logistics_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_logistics_text"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_logistics_status"
+                app:layout_constraintRight_toRightOf="parent"
+                android:layout_marginTop="@dimen/lib_framework_dimen_4"
+                android:text="2019年10月13日 17:55:24"
+                android:textColor="#CCCCCC"
+                android:textSize="@dimen/lib_framework_font_12" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

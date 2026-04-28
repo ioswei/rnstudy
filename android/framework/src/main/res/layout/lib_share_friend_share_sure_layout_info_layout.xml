@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/lib_share_sure_dialog_good_layout"
+    android:layout_width="238dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_share_shape_friend_sure_dialog_share_content_bg"
+    android:padding="8dp">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_share_friend_share_sure_layout_info_layout_cover"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:scaleType="fitCenter"
+        android:background="@drawable/lib_framework_shape_white_radius_4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="4dp"/>
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_share_friend_share_sure_layout_info_layout_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@color/picture_color_black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_friend_share_sure_layout_info_layout_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_share_friend_share_sure_layout_info_layout_cover"
+        app:typeFace="BOLD"
+        tools:text="我是标题" />
+
+    <TextView
+        android:id="@id/lib_share_friend_share_sure_layout_info_layout_desc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_friend_share_sure_layout_info_layout_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_friend_share_sure_layout_info_layout_title"
+        tools:text="我是作者/描述" />
+
+    <TextView
+        android:id="@id/lib_share_friend_share_sure_layout_info_layout_publish"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_share_friend_share_sure_layout_info_layout_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_share_friend_share_sure_layout_info_layout_desc"
+        tools:text="我是出版社" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

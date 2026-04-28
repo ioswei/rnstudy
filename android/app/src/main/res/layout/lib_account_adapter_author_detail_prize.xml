@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:paddingBottom="@dimen/lib_framework_font_16"
+    tools:ignore="ResourceName">
+
+    <TextView
+        android:id="@id/lib_account_adapter_author_detail_prize_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:textColor="#FF333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题标题大大菲艾斯" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="20dp"
+        android:background="@drawable/lib_account_shape_gradient_transparent_white"
+        app:layout_constraintBottom_toBottomOf="@id/lib_account_adapter_author_detail_prize_fold"
+        app:layout_constraintEnd_toEndOf="@id/lib_account_adapter_author_detail_prize_fold"
+        app:layout_constraintStart_toStartOf="@id/lib_account_adapter_author_detail_prize_fold" />
+
+    <TextView
+        android:id="@id/lib_account_adapter_author_detail_prize_fold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableRight="@drawable/lib_framework_selector_fold_yellow"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:paddingLeft="56dp"
+        android:paddingTop="20dp"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:text="展开"
+        android:textColor="@color/lib_framework_orange"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="@id/lib_account_adapter_author_detail_prize_content"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="#FFFFFF"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="16dp">
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#7F7F7F"
+        android:textSize="12dp"
+        android:includeFontPadding="false"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="售后单号：535312345" />
+
+    <TextView
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        android:includeFontPadding="false"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_code"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_code"
+        tools:text="退款" />
+
+    <View
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_cut_line"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/lib_order_color_bg_base_gray"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_code" />
+
+    <com.sisyphe.order.activity.view.OfflineAfterSaleOrderProductExhibitionView
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_product_exhibition"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_cut_line"
+        tools:background="@android:color/holo_purple"
+        tools:layout_height="96dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="2dp"
+        android:text="退款金额："
+        android:textColor="#000000"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price_symbol"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="2dp"
+        android:text="￥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="16dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_product_exhibition"
+        app:typeFace="BOLD"
+        tools:text="0.00" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_explain_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/lib_order_adapter_offline_after_sale_order_record_list_ic_explain_shape"
+        android:padding="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_price">
+
+        <TextView
+            android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_explain_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/picture_color_black"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="待退货寄回" />
+
+        <TextView
+            android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_explain"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="16dp"
+            android:ellipsize="end"
+            android:lines="1"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_explain_status"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_explain_indicator"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="已完成退款，实际到账时间可能存在延迟" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_order_adapter_offline_after_sale_order_record_list_after_sale_explain_indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_order_ic_right_arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="#7A7A7A" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

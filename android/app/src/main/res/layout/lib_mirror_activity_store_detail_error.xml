@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/store_error_bg" />
+
+        <ImageView
+            android:layout_width="245dp"
+            android:layout_height="260dp"
+            android:layout_marginLeft="40dp"
+            android:layout_marginBottom="60dp"
+            android:src="@drawable/store_error_txt"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_status_bar_height"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <!-- 返回按钮和右侧按钮 -->
+        <com.sisyphe.framework.view.IconFontView
+            android:id="@id/lib_mirror_activity_store_error_navi_bar_back"
+            android:layout_width="50dp"
+            android:layout_height="45dp"
+            android:gravity="center"
+            android:text="@string/lib_framework_icon_left_back"
+            android:textColor="@android:color/white"
+            android:textSize="@dimen/lib_framework_dimen_24"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+        <!-- 预留标题 -->
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@id/lib_mirror_activity_store_error_navi_bar_title"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@android:color/white"
+            android:textSize="18dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_mirror_activity_store_error_navi_bar_back"
+            app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_store_error_navi_bar_right_btn"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_error_navi_bar_back"
+            tools:text="title" />
+        <!-- 预留右按钮 -->
+        <LinearLayout
+            android:id="@id/lib_mirror_activity_store_error_navi_bar_right_btn"
+            android:layout_width="50dp"
+            android:layout_height="45dp"
+            android:layout_gravity="right"
+            android:orientation="horizontal"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_error_navi_bar_back">
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

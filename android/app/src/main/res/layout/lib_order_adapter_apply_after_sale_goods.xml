@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="8dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_order_adapter_apply_after_sale_goods_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:book_radius="4dp"
+        app:book_width="60dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="0.1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_apply_after_sale_goods_price_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/lib_framework_dimen_4"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_apply_after_sale_goods_price"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_adapter_apply_after_sale_goods_cover"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_adapter_apply_after_sale_goods_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_adapter_apply_after_sale_goods_price_tag"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_adapter_apply_after_sale_goods_cover"
+        app:typeFace="BOLD"
+        tools:text="250.41" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

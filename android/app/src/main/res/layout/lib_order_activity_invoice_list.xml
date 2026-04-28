@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@id/lib_order_activity_invoice_list_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_order_activity_invoice_list_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="center_vertical|left"
+            android:scaleType="center"
+            android:src="@drawable/lib_framework_ic_back_dark"
+            tools:ignore="RtlHardcoded" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="西西弗发票服务"
+            android:textColor="@android:color/black"
+            android:textSize="18dp" />
+
+        <TextView
+            android:id="@id/lib_order_activity_invoice_list_again_invoice"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:layout_marginEnd="16dp"
+            android:gravity="center"
+            android:text="换开发票"
+            android:textColor="#046626"
+            android:textSize="14dp"
+            android:visibility="gone"
+            tools:visibility="visible"
+            tools:ignore="RtlHardcoded" />
+
+        <TextView
+            android:id="@id/lib_order_activity_invoice_list_cancel_invoice"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:layout_marginEnd="16dp"
+            android:gravity="center"
+            android:text="取消开票"
+            android:textColor="#046626"
+            android:textSize="14dp"
+            android:visibility="gone"
+            tools:visibility="gone"
+            tools:ignore="RtlHardcoded" />
+
+    </FrameLayout>
+
+
+    <!--查询到已申请换开发票后，显示此提示条(跑马灯效果),跑马灯提示-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_invoice_list_tips"
+        android:layout_width="0dp"
+        android:layout_height="28dp"
+        android:background="#1ADFA450"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_invoice_list_action_bar"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@id/lib_order_activity_invoice_list_tips_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="12dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_order_ic_tips"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_invoice_list_tips_content"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            android:clickable="true"
+            android:ellipsize="marquee"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:gravity="center_vertical"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:maxLines="1"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textColor="#E91331"
+            android:textSize="13dp"
+            android:textStyle="bold"
+            tools:text="该订单存在处理中的负数发票申请单（可能发生了售后或申请了换开），请稍后查看结果。"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_activity_invoice_list_tips_icon"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/lib_order_activity_invoice_list_refresh_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_invoice_list_tips">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_order_activity_invoice_list_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#FAFAFA"
+            android:overScrollMode="never"
+            tools:itemCount="2"
+            tools:listitem="@layout/lib_order_adapter_invoice_list" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.sisyphe.framework.view.NormalTitleView
+        android:id="@id/lib_order_layout_offline_order_detail_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_order_layout_offline_order_detail_scroll_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="46dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_title">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FAFAFA"
+            android:paddingBottom="8dp">
+
+            <!-- 头部信息 -->
+            <com.sisyphe.framework.widget.MirrorStoreBillBrandView
+                android:id="@id/lib_order_layout_offline_order_detail_header"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:layout_height="200dp" />
+
+            <!-- 取餐码 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailMealsInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_meal_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_header" />
+
+            <!-- 商品信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailProductListExhibitionView
+                android:id="@id/lib_order_layout_offline_order_detail_product_list_exhibition"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="8dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_meal_info"
+                tools:layout_height="200dp" />
+
+            <!-- 提货信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailTakeGoodsInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_take_goods_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:visibility="gone"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_product_list_exhibition"
+                tools:visibility="visible" />
+
+            <!-- 状态信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailStateInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_state_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_take_goods_info" />
+
+            <!-- 订单信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailBaseInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_base_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_state_info" />
+
+            <!-- 支付信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailPayInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_pay_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_base_info" />
+
+            <!-- 发票信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailInvoiceInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_invoice_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_pay_info" />
+
+            <!-- 积分信息 -->
+            <com.sisyphe.order.activity.view.OfflineOrderDetailIntegralInfoView
+                android:id="@id/lib_order_layout_offline_order_detail_integral_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFFFFF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_invoice_info" />
+
+            <!--            <com.sisyphe.order.activity.view.OfflineOrderDetailDailyAccountView-->
+            <!--                android:id="@id/lib_order_layout_offline_order_detail_daily_account"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="8dp"-->
+            <!--                app:layout_constraintLeft_toLeftOf="parent"-->
+            <!--                app:layout_constraintRight_toRightOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_product_list_exhibition" />-->
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:id="@id/lib_order_layout_offline_order_detail_action_bar"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:textColor="#00FFFFFF"-->
+    <!--        app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--        app:layout_constraintRight_toRightOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        tools:layout_height="88dp">-->
+
+    <!--        <androidx.constraintlayout.utils.widget.ImageFilterView-->
+    <!--            android:id="@id/lib_order_layout_offline_order_detail_nav_back"-->
+    <!--            android:layout_width="44dp"-->
+    <!--            android:layout_height="44dp"-->
+    <!--            android:scaleType="centerInside"-->
+    <!--            android:src="@drawable/lib_order_ic_nav_back_light"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@id/lib_order_layout_offline_order_detail_title"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="44dp"-->
+    <!--            android:gravity="center"-->
+    <!--            android:text="订单详情"-->
+    <!--            android:textColor="#00FFFFFF"-->
+    <!--            android:textSize="18dp"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent" />-->
+
+    <!--        <androidx.constraintlayout.utils.widget.ImageFilterView-->
+    <!--            android:id="@id/lib_order_layout_offline_order_detail_custom_services_button"-->
+    <!--            android:layout_width="44dp"-->
+    <!--            android:layout_height="44dp"-->
+    <!--            android:scaleType="centerInside"-->
+    <!--            android:src="@drawable/lib_order_ic_customer_service"-->
+    <!--            android:visibility="invisible"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintRight_toRightOf="parent"-->
+    <!--            app:tint="@android:color/white" />-->
+
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_action_button" />
+
+    <com.sisyphe.order.activity.view.OfflineOrderDetailActionButtonView
+        android:id="@id/lib_order_layout_offline_order_detail_action_button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

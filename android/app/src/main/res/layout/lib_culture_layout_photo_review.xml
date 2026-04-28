@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@id/lib_culture_layout_culture_photo_review_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:text="活动回顾"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_culture_layout_culture_photo_review_text_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_culture_ic_layout_photo_review_shape"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_culture_layout_culture_photo_review_title"
+        app:layout_constraintRight_toRightOf="@id/lib_culture_layout_culture_photo_review_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_culture_layout_culture_photo_review_title">
+
+        <TextView
+            android:id="@id/lib_culture_layout_culture_photo_review_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lineHeight="18dp"
+            android:lineSpacingMultiplier="1.2"
+            android:maxLines="5"
+            android:paddingLeft="16dp"
+            android:paddingTop="12dp"
+            android:paddingRight="16dp"
+            android:textColor="@android:color/black"
+            android:textSize="14sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="中国内地男歌手、原创音乐人。90年代中国摇滚领军人物，与窦唯、何勇并称为“魔岩三杰”。1993年发行首张个人专辑《一颗不肯媚俗的心》，1994年5月发行第二张专辑《孤独的人是可耻的》，是中国摇滚乐的奠基人之一，为了摇滚的发… " />
+
+        <TextView
+            android:id="@id/lib_culture_layout_culture_photo_review_text_expand_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="-12dp"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:text="展开"
+            android:textColor="#E79522"
+            android:textSize="14dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_culture_layout_culture_photo_review_gallery"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_culture_layout_culture_photo_review_text_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="288dp"
+    android:paddingEnd="6dp">
+    <!-- 代码中修改了padding值 -->
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_market_adapter_home_category_floor_goods_big_cover_shadow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-8dp"
+        android:layout_marginTop="-10dp"
+        app:clickable="false"
+        app:hl_shadowColor="#66000000"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_market_adapter_home_category_floor_goods_big_cover"
+            android:layout_width="122dp"
+            android:layout_height="183dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </com.lihang.ShadowLayout>
+
+    <TextView
+        android:id="@id/lib_market_adapter_home_category_floor_goods_big_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#058732"
+        android:gravity="center"
+        android:minWidth="27dp"
+        android:textColor="#FFFFFF"
+        android:textSize="9dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="标签"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_home_category_floor_goods_big_label_marketing"
+        android:layout_width="19dp"
+        android:layout_height="19dp"
+        android:background="@drawable/lib_market_ic_red_a_quarter"
+        android:minWidth="27dp"
+        android:paddingStart="3dp"
+        android:paddingTop="1dp"
+        android:textColor="#FFFFFF"
+        android:textSize="9dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="赠"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_home_category_floor_goods_big_price_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-1dp"
+        android:text="￥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="9dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_home_category_floor_goods_big_cover_shadow" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_home_category_floor_goods_big_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.00"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_home_category_floor_goods_big_price_label"
+        app:layout_constraintStart_toEndOf="@id/lib_market_adapter_home_category_floor_goods_big_price_label" />
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_market_adapter_home_category_floor_goods_big_describe_shadow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="-8dp"
+        android:layout_marginTop="2dp"
+        app:clickable="true"
+        app:hl_layoutBackground="#00FFFFFF"
+        app:hl_shadowColor="#66000000"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintEnd_toEndOf="@id/lib_market_adapter_home_category_floor_goods_big_cover_shadow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_home_category_floor_goods_big_price">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_market_adapter_home_category_floor_goods_big_describe_cl"
+            android:layout_width="match_parent"
+            android:background="#D9FFFFFF"
+            android:layout_height="wrap_content"
+            android:padding="6dp">
+
+            <TextView
+                android:id="@id/lib_market_adapter_home_category_floor_goods_big_describe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lines="3"
+                android:maxLines="3"
+                android:textColor="#046626"
+                android:textSize="11dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="这是一个了解中国历史的好机会，这是一个了解中国历史的。"
+                tools:visibility="invisible" />
+
+            <TextView
+                android:id="@id/lib_market_adapter_home_category_floor_goods_big_goods_one"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#046626"
+                android:textSize="11dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="1.轰隆隆" />
+
+            <TextView
+                android:id="@id/lib_market_adapter_home_category_floor_goods_big_goods_two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#046626"
+                android:textSize="11dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_home_category_floor_goods_big_goods_one"
+                tools:text="1.轰隆隆" />
+
+            <TextView
+                android:id="@id/lib_market_adapter_home_category_floor_goods_big_goods_three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#046626"
+                android:textSize="11dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_home_category_floor_goods_big_goods_two"
+                tools:text="1.轰隆隆" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

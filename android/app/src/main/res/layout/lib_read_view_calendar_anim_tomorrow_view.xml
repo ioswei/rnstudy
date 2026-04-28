@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tool="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_tomorrow_view_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="24dp"
+        android:text="今天是2024年第"
+        android:textColor="#80FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_tomorrow_view_title_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="-2dp"
+        android:textColor="#ffffff"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_tomorrow_view_title"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_tomorrow_view_title"
+        tool:Text="100" />
+
+
+    <TextView
+        android:id="@id/lib_read_view_calendar_anim_tomorrow_view_title_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:text="天"
+        android:textColor="#80FFFFFF"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@+id/lib_read_view_calendar_anim_tomorrow_view_title"
+        app:layout_constraintStart_toEndOf="@+id/lib_read_view_calendar_anim_tomorrow_view_title_count"
+        app:layout_constraintTop_toTopOf="@+id/lib_read_view_calendar_anim_tomorrow_view_title" />
+
+    <ImageView
+        android:id="@id/lib_read_view_calendar_anim_tomorrow_view_content_line"
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="17dp"
+        android:layout_marginEnd="30dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_read_calendar_book_anim_tomorrow_line"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_tomorrow_view_title_day" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="30dp"
+        android:text="        每日一问、一书摘、一唠叨\n引发思考，触发感动，与你相伴"
+        android:textColor="#80FFFFFF"
+        android:textSize="8sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lib_read_view_calendar_anim_tomorrow_view_content_line" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

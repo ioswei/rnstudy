@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:paddingBottom="@dimen/lib_framework_font_16">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/lib_framework_dividing_line_height"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_market_view_category_one"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/lib_framework_dividing_line_height"
+        android:layout_marginBottom="@dimen/lib_framework_font_16"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_view_category_confirm"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_view_category_two"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="@dimen/lib_framework_dividing_line_height"
+        android:layout_height="0dp"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_category_one"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_category_one"
+        app:layout_constraintTop_toTopOf="@id/lib_market_view_category_one" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_market_view_category_two"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/lib_framework_dividing_line_height"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_view_category_one"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_category_one"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_view_category_one" />
+
+    <TextView
+        android:id="@id/lib_market_view_category_reset"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_16"
+        android:background="@drawable/lib_framework_shape_green_radius_4"
+        android:gravity="center"
+        android:paddingTop="@dimen/lib_framework_font_12"
+        android:paddingBottom="@dimen/lib_framework_font_12"
+        android:text="重置"
+        android:textColor="@color/lib_framework_theme_color"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_weight="0.4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_view_category_confirm" />
+
+    <TextView
+        android:id="@id/lib_market_view_category_confirm"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_16"
+        android:layout_marginRight="@dimen/lib_framework_font_16"
+        android:background="@drawable/lib_framework_shape_green_radius_4_two"
+        android:gravity="center"
+        android:paddingTop="@dimen/lib_framework_font_12"
+        android:paddingBottom="@dimen/lib_framework_font_12"
+        android:text="确定"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_weight="0.6"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_view_category_reset"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

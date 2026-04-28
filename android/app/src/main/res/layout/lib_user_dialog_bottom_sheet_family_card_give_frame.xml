@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_framework_ic_bottom_sheet_background_top_corner">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <!--卡片内容部分-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent">
+
+            <!--卡片封面banner-->
+            <com.stx.xhb.androidx.XBanner
+                android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_banner"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="46dp"
+                app:clipChildrenLeftMargin="25dp"
+                app:clipChildrenRightMargin="25dp"
+                app:viewpagerMargin="2dp"
+                app:isAutoPlay="false"
+                app:isClipChildrenMode="true"
+                app:isClipChildrenModeLessThree="true"
+                app:isHandLoop="false"
+                app:layout_constraintDimensionRatio="375:220"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:pointsVisibility="false"
+                tools:background="@color/lib_framework_purple" />
+
+            <!--赠送记录-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_frame_card_count_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="33dp"
+                android:paddingRight="33dp"
+                android:visibility="gone"
+                tools:visibility="visible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_banner">
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_count_left"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="该卡还能赠送 "
+                    android:textColor="#999999"
+                    android:textSize="11dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_count_value"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#046626"
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_count_left"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_count_right"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" 张亲情卡"
+                    android:textColor="#999999"
+                    android:textSize="11dp"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_count_value"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_record"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="赠送记录"
+                    android:textColor="#999999"
+                    android:textSize="11dp"
+                    app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_record_arrow"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_record_arrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/lib_user_small_arrow_more"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_record"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_record" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--卡片内容，填写部分-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_card_content_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_give_frame_frame_card_count_container"
+                tools:background="@color/lib_framework_yellow"
+                tools:layout_height="430dp"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

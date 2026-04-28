@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:ignore="MissingDefaultResource"
+    android:background="@drawable/lib_framework_shape_white_corner8">
+
+    <TextView
+        android:id="@+id/lib_market_dialog_presale_notice_title"
+        android:layout_width="270dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:paddingTop="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_16"
+        android:gravity="center"
+        android:text="取消提醒"
+        android:textSize="@dimen/lib_framework_font_16"
+        android:textColor="#333333" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_presale_notice_title"
+        app:layout_constraintRight_toRightOf="@id/lib_market_dialog_presale_notice_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_presale_notice_title" />
+
+    <TextView
+        android:id="@+id/lib_market_dialog_presale_notice_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_presale_notice_title"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_presale_notice_title"
+        app:layout_constraintRight_toRightOf="@id/lib_market_dialog_presale_notice_title"
+        android:paddingTop="@dimen/lib_framework_dimen_16"
+        android:paddingBottom="@dimen/lib_framework_dimen_16"
+        android:gravity="center"
+        android:text="取消后，将不接收预售开始提醒通知"
+        android:textSize="@dimen/lib_framework_font_14"
+        android:textColor="#7A7A7A" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_presale_notice_title"
+        app:layout_constraintRight_toRightOf="@id/lib_market_dialog_presale_notice_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_presale_notice_content" />
+
+    <TextView
+        android:id="@+id/lib_market_dialog_presale_notice_cancel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_presale_notice_content"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_dialog_presale_notice_content"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_dialog_presale_notice_sure"
+        android:paddingTop="@dimen/lib_framework_dimen_12"
+        android:paddingBottom="@dimen/lib_framework_dimen_12"
+        android:gravity="center"
+        android:text="取消"
+        android:textSize="@dimen/lib_framework_font_14"
+        android:textColor="#999999" />
+
+    <TextView
+        android:id="@+id/lib_market_dialog_presale_notice_sure"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_presale_notice_content"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_dialog_presale_notice_cancel"
+        app:layout_constraintRight_toRightOf="@id/lib_market_dialog_presale_notice_content"
+        android:paddingTop="@dimen/lib_framework_dimen_12"
+        android:paddingBottom="@dimen/lib_framework_dimen_12"
+        android:gravity="center"
+        android:text="确认"
+        android:textSize="@dimen/lib_framework_font_14"
+        android:textColor="#1B8649" />
+
+    <View
+        android:layout_width="0.5dp"
+        android:layout_height="0dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_dialog_presale_notice_cancel"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_dialog_presale_notice_content"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_dialog_presale_notice_cancel" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

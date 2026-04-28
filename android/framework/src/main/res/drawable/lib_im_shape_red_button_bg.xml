@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#AA9E1E23"> <!--波纹颜色-->
+    <item>
+        <shape xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="#FFE91331" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+</ripple>

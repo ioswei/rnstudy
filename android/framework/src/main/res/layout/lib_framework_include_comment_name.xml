@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@id/lib_framework_include_comment_name_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingTop="@dimen/lib_framework_dimen_2"
+        android:paddingBottom="@dimen/lib_framework_dimen_2"
+        android:singleLine="true"
+        android:textColor="#4D7A7A7A"
+        android:textSize="12dp"
+        android:visibility="visible"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_include_comment_name_name_cancel_label"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="我的名字"
+        tools:visibility="visible" />
+
+    <include
+        android:id="@id/lib_framework_include_comment_name_name_cancel_label"
+        layout="@layout/lib_framework_include_user_cancel_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_include_comment_name_name"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_include_comment_name_name_replay"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_framework_include_comment_name_name_replay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingTop="@dimen/lib_framework_dimen_2"
+        android:paddingBottom="@dimen/lib_framework_dimen_2"
+        android:singleLine="true"
+        android:text="回复"
+        android:textColor="#FF7A7A7A"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_include_comment_name_name_cancel_label"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_include_comment_name_name_by"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_framework_include_comment_name_name_by"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingTop="@dimen/lib_framework_dimen_2"
+        android:paddingBottom="@dimen/lib_framework_dimen_2"
+        android:singleLine="true"
+        android:textColor="#FF7A7A7A"
+        android:textSize="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_include_comment_name_name_replay"
+        app:layout_constraintRight_toLeftOf="@id/lib_framework_include_comment_name_name_cancel_label_by"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="我的名字"
+        tools:visibility="visible" />
+
+    <include
+        android:id="@id/lib_framework_include_comment_name_name_cancel_label_by"
+        layout="@layout/lib_framework_include_user_cancel_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_include_comment_name_name_by"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

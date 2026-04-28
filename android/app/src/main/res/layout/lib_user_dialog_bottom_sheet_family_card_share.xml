@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_framework_ic_bottom_sheet_blue_background_top_corner_16">
+
+    <!--卡片内容部分-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="375:732"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="23dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginRight="25dp"
+        android:clickable="true"
+        app:hl_cornerRadius="8dp"
+        app:hl_shadowColor="#000000"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="-2dp"
+        app:hl_shadowOffsetY="1dp"
+        app:layout_constraintDimensionRatio="315:200.5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar">
+
+        <ImageView
+            android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"/>
+
+    </com.lihang.ShadowLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="23dp"
+        android:background="@mipmap/lib_user_card_family_get_success_tag"
+        app:layout_constraintRight_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container" />
+
+    <ImageView
+        android:layout_width="87dp"
+        android:layout_height="87dp"
+        android:layout_marginRight="-64dp"
+        android:layout_marginBottom="-64dp"
+        android:background="@drawable/lib_user_shape_triangle_blue"
+        app:layout_constraintBottom_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container" />
+
+    <ImageView
+        android:layout_width="87dp"
+        android:layout_height="87dp"
+        android:layout_marginLeft="-64dp"
+        android:layout_marginTop="-64dp"
+        android:background="@drawable/lib_user_shape_triangle_blue_bottom"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container" />
+
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_desc1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:gravity="center"
+        android:text="还差一步，即可完成赠送"
+        android:textColor="#333333"
+        android:textSize="18dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_container" />
+
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_desc2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="21dp"
+        android:gravity="center"
+        android:text="请分享给TA，让TA来领取吧！"
+        android:textColor="#333333"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_desc1" />
+
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:text="领取有效期  22 : 56 : 23"
+        android:textColor="#5D856B"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_desc2" />
+
+    <!--分割线-->
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0.1dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="16dp"
+        android:background="#4D90957D"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_desc1" />
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0.1dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="16dp"
+        android:background="#4D90957D"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_desc2" />
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0.1dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="16dp"
+        android:background="#4D90957D"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_time" />
+
+
+    <!--分享按鈕-->
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_copy"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="44dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/shape_blue_frame_stroke_22"
+        android:gravity="center"
+        android:paddingTop="11dp"
+        android:paddingBottom="11dp"
+        android:text="复制链接"
+        android:textColor="#046626"
+        android:textSize="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_wechat"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_time" />
+
+    <TextView
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_card_wechat"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginRight="44dp"
+        android:background="@drawable/shape_blue_corner_22"
+        android:gravity="center"
+        android:paddingTop="11dp"
+        android:paddingBottom="11dp"
+        android:text="微信分享"
+        android:textColor="#FFFFFF"
+        android:textSize="16dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_copy"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_card_time" />
+
+
+    <!--标题栏-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_share_container">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="12dp"
+            android:src="@drawable/lib_user_back_white"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_title"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_title"
+            app:tint="@android:color/black" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="赠送亲情卡"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingRight="12dp"
+            android:src="@drawable/lib_user_close_ico"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_bottom_sheet_family_card_share_title_bar_title"
+            app:tint="@android:color/black" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@mipmap/lib_user_card_card_detail_family_share_bottom"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

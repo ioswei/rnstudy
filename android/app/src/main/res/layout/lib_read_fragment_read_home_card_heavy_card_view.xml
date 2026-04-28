@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="380dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_read_heavy_card_view_cover_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                app:riv_corner_radius="6dp" />
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="bottom"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_framework_ic_mask_corner"
+                app:riv_corner_radius="6dp" />
+        </FrameLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            tools:background="@android:color/darker_gray">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/lib_read_heavy_card_view_auto_recycle_view"
+                android:gravity="bottom"
+                android:orientation="vertical">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_read_heavy_card_view_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="@android:color/white"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    app:typeFace="BOLD"
+                    tools:text="那些聪明人在读什么书？" />
+
+                <TextView
+                    android:id="@id/lib_read_heavy_card_view_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/lib_framework_card_margin_top"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="#99FFFFFF"
+                    android:textSize="12dp"
+                    tools:text="那些聪明人，那些博览群书的人，那些本身便是优秀作家的人，在空闲时…" />
+            </LinearLayout>
+
+            <com.sisyphe.framework.widget.AutoRecyclerView
+                android:id="@id/lib_read_heavy_card_view_auto_recycle_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="@dimen/lib_framework_card_margin_top"
+                android:minWidth="60dp"
+                app:direction="left"
+                app:timeInterval="3000" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="@dimen/lib_framework_card_margin_top">
+
+                <TextView
+                    android:id="@id/lib_read_heavy_card_view_thumbs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginRight="16dp"
+                    android:drawableLeft="@drawable/lib_read_card_ico_thumbs_white"
+                    android:drawablePadding="6dp"
+                    android:gravity="center"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="10dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toLeftOf="@id/lib_read_heavy_card_view_collection"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="123" />
+
+                <TextView
+                    android:id="@id/lib_read_heavy_card_view_collection"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginRight="16dp"
+                    android:drawableLeft="@drawable/lib_read_card_ico_collection_white"
+                    android:drawablePadding="6dp"
+                    android:gravity="center"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="10dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="123" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_heavy_card_view_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="28dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/lib_framework_ic_tag_heavy_rect"
+        android:gravity="center"
+        android:text="重磅"
+        android:textColor="@android:color/white"
+        android:textSize="12dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:typeFace="BOLD" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

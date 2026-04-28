@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_framework_shape_gray_line_radius_2"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:paddingLeft="@dimen/lib_framework_dimen_4"
+    android:paddingTop="@dimen/lib_framework_dimen_2"
+    android:paddingRight="@dimen/lib_framework_dimen_4"
+    android:paddingBottom="@dimen/lib_framework_dimen_2"
+    android:text="用户已注销"
+    android:textColor="#FF7A7A7A"
+    android:textSize="@dimen/lib_framework_dimen_10">
+
+</TextView>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rl_bg_focus"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/text_primary_white">
+
+    <RelativeLayout
+        android:id="@+id/rl_empty_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="60dp" />
+
+    <LinearLayout
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingBottom="31dp">
+
+        <LinearLayout
+            android:id="@+id/ll_vip_scan_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/iv_member_code"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_s_code" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@+id/tv_member_code"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/the_member_code"
+                android:textSize="15sp"
+                app:typeFace="BOLD" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_vip_scan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="50dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/iv_scan"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_s_scan" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@+id/tv_scan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/scan"
+                android:textSize="15sp"
+                app:typeFace="BOLD" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="@dimen/space_small">
+
+
+        <ImageView
+            android:id="@+id/iv_common_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end" />
+
+        <ImageView
+            android:id="@+id/iv__common_pic_dialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_normal" />
+
+        <TextView
+            android:id="@+id/tv_common_title_dialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="21dp"
+            android:text=""
+            android:textColor="@color/theme"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_common_content_dialog"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="21dp"
+            android:gravity="center"
+            android:paddingStart="@dimen/space_normal"
+            android:paddingEnd="@dimen/space_normal"
+            android:text=""
+            android:textColor="@color/theme"
+            android:textSize="@dimen/font_large" />
+
+        <TextView
+            android:id="@+id/tv_common_submit_dialog"
+            style="@style/CommonButton"
+            android:layout_marginTop="21dp"
+            android:layout_marginBottom="21dp"
+            android:gravity="center"
+            android:text=""
+            android:textStyle="bold" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:background="@drawable/lib_framework_shape_white_corner12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_hint_title_container"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lib_framework_dimen_50"
+            android:background="@mipmap/lib_user_card_hint_bg"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/lib_framework_dimen_20"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_hint_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+                android:layout_marginRight="@dimen/lib_framework_dimen_16"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textColor="#D9000000"
+                android:textSize="@dimen/lib_framework_dimen_16"
+                android:visibility="visible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:text="温馨提示" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/lib_user_dialog_card_hint_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_hint_title_container">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_dialog_card_hint_content_cl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/lib_framework_font_16"
+                android:paddingRight="@dimen/lib_framework_font_16">
+
+                <TextView
+                    android:id="@id/lib_user_dialog_card_hint_loss"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_weight="1"
+                    android:gravity="start|center_vertical"
+                    android:paddingTop="@dimen/lib_framework_font_16"
+                    android:text="如解绑，卡片实名信息将被删除，该卡中包含的亲情卡也将作废。根据相关法律规定，余额超过1000元的储值卡必须进行实名认证，因此您前往门店充值时卡余额将无法超过1000元，如充值较大金额，届时需要绑定一个新账号作为实名认证方式。"
+                    android:textColor="#333333"
+                    android:textSize="@dimen/lib_framework_font_14"
+                    android:visibility="visible"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_card_hint_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/lib_framework_dimen_30"
+            android:paddingBottom="@dimen/lib_framework_font_16"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_card_hint_content">
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_hint_cancel_button"
+                style="@style/lib_framework_common_button_one"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/lib_framework_font_16"
+                android:layout_marginTop="@dimen/lib_framework_dimen_0"
+                android:layout_marginRight="@dimen/lib_framework_dimen_8"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="取消解绑"
+                android:textSize="@dimen/lib_framework_font_14"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_card_hint_sure_button"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <TextView
+                android:id="@id/lib_user_dialog_card_hint_sure_button"
+                style="@style/lib_framework_common_button_two"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                android:layout_marginTop="@dimen/lib_framework_dimen_0"
+                android:layout_marginRight="@dimen/lib_framework_font_16"
+                android:gravity="center"
+                android:text="继续解绑"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_card_hint_cancel_button"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

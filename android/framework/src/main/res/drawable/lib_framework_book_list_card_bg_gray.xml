@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="345dp" android:height="233dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#F0F0F0" />
+            <corners android:radius="4dp" />
+            <item android:name="android:shadowColor">#F0F0F0</item>
+            <item android:name="android:shadowDx">5</item>
+            <item android:name="android:shadowDy">5</item>
+            <item android:name="android:shadowRadius">10</item>
+        </shape>
+    </item>
+</selector>

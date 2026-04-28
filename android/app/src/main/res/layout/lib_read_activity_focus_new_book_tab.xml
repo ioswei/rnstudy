@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!--固定-3大tab（点击切换）-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_read_activity_focus_new_book_tab1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:gravity="center"
+            android:paddingTop="8dp"
+            android:paddingBottom="6dp"
+            android:text="图书新品"
+            android:textColor="#7A7A7A"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_new_book_tab2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_read_activity_focus_new_book_tab2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="8dp"
+            android:paddingBottom="6dp"
+            android:text="少儿新品"
+            android:textColor="#7A7A7A"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_activity_focus_new_book_tab1"
+            app:layout_constraintRight_toLeftOf="@id/lib_read_activity_focus_new_book_tab3"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_read_activity_focus_new_book_tab3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:gravity="center"
+            android:paddingTop="8dp"
+            android:paddingBottom="6dp"
+            android:text="文创新品"
+            android:textColor="#7A7A7A"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_read_activity_focus_new_book_tab2"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--分割线-->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="0.5dp"
+            android:background="#F0F0F0"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_tab1"/>
+
+        <!--指示器1-->
+        <TextView
+            android:id="@id/lib_read_activity_focus_new_book_tab_indicator1"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:background="@drawable/lib_read_shape_corner_green_2"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_activity_focus_new_book_tab1"
+            app:layout_constraintRight_toRightOf="@id/lib_read_activity_focus_new_book_tab1"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_tab1"/>
+
+        <!--指示器2-->
+        <TextView
+            android:id="@id/lib_read_activity_focus_new_book_tab_indicator2"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:background="@drawable/lib_read_shape_corner_green_2"
+            android:visibility="invisible"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_activity_focus_new_book_tab2"
+            app:layout_constraintRight_toRightOf="@id/lib_read_activity_focus_new_book_tab2"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_tab2"/>
+
+        <!--指示器3-->
+        <TextView
+            android:id="@id/lib_read_activity_focus_new_book_tab_indicator3"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:background="@drawable/lib_read_shape_corner_green_2"
+            android:visibility="invisible"
+            app:layout_constraintLeft_toLeftOf="@id/lib_read_activity_focus_new_book_tab3"
+            app:layout_constraintRight_toRightOf="@id/lib_read_activity_focus_new_book_tab3"
+            app:layout_constraintTop_toBottomOf="@id/lib_read_activity_focus_new_book_tab3"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

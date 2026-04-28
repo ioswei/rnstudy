@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.SwipeItemLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="16dp"
+    android:layout_marginTop="12dp"
+    android:layout_marginRight="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:background="@drawable/lib_culture_ic_applicant_list_add_bg"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_applicant_list_name_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="姓名"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_my_applicant_list_name"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_culture_adapter_my_applicant_list_guide_line"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_my_applicant_list_name" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_applicant_list_card_type"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#7A7A7A"
+            android:textSize="12dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_culture_adapter_my_applicant_list_card_number"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_culture_adapter_my_applicant_list_guide_line"
+            app:layout_constraintTop_toTopOf="@id/lib_culture_adapter_my_applicant_list_card_number"
+            tools:text="港澳居民来往内地通行证" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@id/lib_culture_adapter_my_applicant_list_guide_line"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="80dp" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_applicant_list_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_culture_adapter_my_applicant_list_card_number"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_applicant_list_guide_line"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="spread"
+            tools:text="周某某" />
+
+        <TextView
+            android:id="@id/lib_culture_adapter_my_applicant_list_card_number"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_culture_adapter_my_applicant_list_guide_line"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_culture_adapter_my_applicant_list_name"
+            tools:text="500000000000000000" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <FrameLayout
+        android:id="@id/lib_culture_adapter_my_applicant_list_delete_view"
+        android:layout_width="wrap_content"
+        android:layout_height="76dp"
+        android:layout_marginLeft="16dp"
+        android:background="#E91331">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="26dp"
+            android:layout_marginRight="26dp"
+            android:gravity="center"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text="删除"
+            android:textColor="@android:color/white"
+            android:textSize="14dp" />
+
+    </FrameLayout>
+
+</com.sisyphe.framework.widget.SwipeItemLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="bottom"
+    tools:background="#FF9900">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lib_market_layout_heavy_want_button"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="center"
+        android:scaleType="centerInside"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_fileName="heavy_want_light.json" />
+
+    <ImageView
+        android:id="@id/lib_market_layout_heavy_want_button_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/gap_like_line"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@id/lib_market_layout_heavy_want_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="-6dp"
+        android:textColor="@android:color/white"
+        android:textSize="9dp"
+        app:layout_constraintStart_toEndOf="@id/lib_market_layout_heavy_want_button_icon"
+        app:layout_constraintTop_toTopOf="@id/lib_market_layout_heavy_want_button_icon"
+        tools:text="2778" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

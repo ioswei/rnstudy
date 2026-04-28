@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.SwipeItemLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/lib_framework_white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_framework_layout_video_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/lib_framework_dimen_12"
+        android:paddingBottom="@dimen/lib_framework_dimen_12">
+
+        <com.sisyphe.framework.widget.SuperImageView
+            android:id="@+id/lib_framework_layout_video_cover"
+            android:layout_width="178dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_10"
+            android:scaleType="centerCrop"
+            android:src="@drawable/lib_comments_video_comment_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:super_radius="@dimen/lib_framework_dimen_4"
+            app:super_ratio="0.5618" />
+
+        <TextView
+            android:id="@+id/lib_framework_layout_video_duration"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@mipmap/lib_framework_ic_video_item_mask"
+            android:gravity="end"
+            android:paddingLeft="8dp"
+            android:paddingTop="11dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="8dp"
+            android:textColor="#D8FFFFFF"
+            android:textSize="@dimen/lib_framework_dimen_10"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_video_cover"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_video_cover"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_layout_video_cover"
+            tools:text="1:04:12" />
+
+        <com.sisyphe.framework.widget.SongTypefaceTextView
+            android:id="@+id/lib_framework_layout_video_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_12"
+            android:layout_marginTop="@dimen/lib_framework_dimen_3"
+            android:layout_marginRight="@dimen/lib_framework_dimen_10"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/lib_framework_black"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_video_cover"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_layout_video_cover"
+            app:typeFace="BOLD"
+            tools:text="和日食记的一天：森林君子-美丽竹子精灵的VLog日常美丽竹子精灵的VLog日常美丽竹子精灵的VLog日常" />
+
+        <TextView
+            android:id="@+id/lib_framework_layout_video_collection"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingEnd="@dimen/lib_framework_dimen_4"
+            android:layout_marginBottom="@dimen/lib_framework_dimen_3"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_dimen_12"
+            android:text="收藏于"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_video_cover"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_video_title" />
+
+        <TextView
+            android:id="@+id/lib_framework_layout_video_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_dimen_12"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_video_collection"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_video_collection"
+            tools:text="2022-08-19" />
+
+        <TextView
+            android:id="@+id/lib_framework_layout_video_praise"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+            android:text="赞过"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_dimen_12"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_video_date"
+            app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_video_date" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_delete_container"
+        android:layout_width="70dp"
+        android:layout_height="match_parent">
+
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="70dp"
+            android:layout_height="match_parent"
+            android:background="#E91331"
+            android:text="取消\n收藏"
+            android:textColor="@android:color/white"
+            android:textSize="16dp" />
+
+    </LinearLayout>
+
+
+</com.sisyphe.framework.widget.SwipeItemLayout>

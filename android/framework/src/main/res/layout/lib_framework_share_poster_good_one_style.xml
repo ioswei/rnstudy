@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_share_poster_calender_one_style_root"
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_share_poster_good_one_style_top_content"
+            android:layout_width="0dp"
+            android:layout_height="513dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_share_poster_good_one_style_bg_container"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/lib_share_poster_good_one_style_bg"
+                    android:layout_width="375dp"
+                    android:layout_height="0dp"
+                    android:background="#4D000000"
+                    android:scaleType="fitXY"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <eightbitlab.com.blurview.BlurView
+                    android:id="@id/lib_share_poster_good_one_style_blur"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:blurOverlayColor="#26000000"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_share_poster_good_one_style_bg"
+                    app:layout_constraintEnd_toEndOf="@id/lib_share_poster_good_one_style_bg"
+                    app:layout_constraintStart_toStartOf="@id/lib_share_poster_good_one_style_bg"
+                    app:layout_constraintTop_toTopOf="@id/lib_share_poster_good_one_style_bg" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <com.lihang.ShadowLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="52dp"
+                android:layout_marginEnd="18dp"
+                app:hl_cornerRadius="16dp"
+                app:hl_shadowHidden="true"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_share_poster_good_one_style_top_content_bg"
+                    android:layout_width="327dp"
+                    android:layout_height="437dp">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_product_texture_bg"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                    <View
+                        android:id="@id/lib_share_poster_good_one_style_div"
+                        android:layout_width="0dp"
+                        android:layout_height="24dp"
+                        android:visibility="gone"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_share_poster_good_one_style_person_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="32dp"
+                        android:layout_marginRight="16dp"
+                        android:textColor="#3C4D57"
+                        android:textSize="12dp"
+                        app:layout_constrainedWidth="true"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_poster_good_one_style_div"
+                        tools:text="小西西 推荐了一本好书xxxxxxxxxxxx" />
+
+                    <com.lihang.ShadowLayout
+                        android:id="@id/lib_share_poster_good_one_style_book_shadow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_marginTop="32dp"
+                        app:hl_shadowColor="#CC7C7C7C"
+                        app:hl_shadowHiddenLeft="true"
+                        app:hl_shadowHiddenTop="true"
+                        app:hl_shadowLimit="14dp"
+                        app:hl_shadowOffsetX="4dp"
+                        app:hl_shadowOffsetY="4dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_poster_good_one_style_person_name">
+
+                        <androidx.constraintlayout.utils.widget.ImageFilterView
+                            android:id="@id/lib_share_poster_good_one_style_book_cover"
+                            android:layout_width="142dp"
+                            android:layout_height="213dp"
+                            android:scaleType="fitCenter"
+                            tools:src="@mipmap/lib_framework_new_book_pld" />
+
+                    </com.lihang.ShadowLayout>
+
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_share_poster_good_one_style_book_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="24dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginRight="24dp"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:textColor="#333333"
+                        android:textSize="20dp"
+                        app:layout_constrainedWidth="true"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_poster_good_one_style_book_shadow"
+                        app:typeFace="BOLD"
+                        tools:text="无规则的游戏" />
+
+                    <TextView
+                        android:id="@+id/lib_share_poster_good_one_style_book_author"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="24dp"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginRight="24dp"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:textColor="#7A7A7A"
+                        android:textSize="12dp"
+                        app:layout_constrainedWidth="true"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_share_poster_good_one_style_book_name"
+                        tools:text="[美] 约翰•布罗 | fdfd" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.lihang.ShadowLayout>
+
+            <com.sisyphe.framework.view.UserHeadView
+                android:id="@id/lib_share_poster_good_one_style_user_avatar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="32dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_framework_man"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_border_color="#FFFFFF"
+                app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+                app:riv_corner_radius="20dp" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.sisyphe.share.view.ShareBottomView
+            android:id="@id/lib_share_poster_good_one_style_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:background="#ffffff"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_good_one_style_top_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

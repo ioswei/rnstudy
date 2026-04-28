@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lib_account_shape_radius_white"
+    android:paddingBottom="@dimen/lib_framework_font_12"
+    tools:ignore="ResourceName">
+
+    <com.sisyphe.framework.view.GoodsListVerticalItemView
+        android:id="@id/lib_account_adapter_author_detail_goods_only_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+    <TextView
+        android:id="@id/lib_account_adapter_author_detail_goods_only_describe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_12"
+        android:layout_marginTop="@dimen/lib_framework_dimen_4"
+        android:layout_marginRight="@dimen/lib_framework_font_12"
+        android:background="@drawable/lib_account_shape_radius_gray"
+        android:padding="@dimen/lib_framework_font_12"
+        android:textColor="@android:color/black"
+        android:textSize="@dimen/lib_framework_font_12"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_account_adapter_author_detail_goods_only_content"
+        tools:text="参与翻译"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

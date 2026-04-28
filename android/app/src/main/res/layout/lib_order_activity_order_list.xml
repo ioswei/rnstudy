@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_order_list_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        android:visibility="visible"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_order_activity_order_list_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_order_ic_nav_back_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_order_list_title"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/lib_framework_dimen_36"
+            android:background="@drawable/lib_order_shape_order_list_gray"
+            android:drawableLeft="@drawable/lib_framework_ic_title_search_gray"
+            android:drawablePadding="4dp"
+            android:gravity="left|center_vertical"
+            android:maxLines="1"
+            android:paddingLeft="12dp"
+            android:paddingRight="@dimen/lib_framework_font_16"
+            android:text="商品名称/订单号"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_activity_order_list_nav_back"
+            app:layout_constraintRight_toLeftOf="@id/lib_order_activity_order_list_more_button"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.view.IconFontView
+            android:id="@id/lib_order_activity_order_list_more_button"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:text="@string/lib_framework_icon_more"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/lib_framework_dimen_24"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <net.lucode.hackware.magicindicator.MagicIndicator
+        android:id="@id/lib_order_activity_order_list_tab_layout"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_order_list_action_bar"
+        tools:background="@android:color/holo_red_light" />
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@id/lib_order_activity_order_list_view_pager"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_order_list_tab_layout" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

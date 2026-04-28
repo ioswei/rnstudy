@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <com.sisyphe.framework.view.FailedView
+        android:id="@id/lib_user_adapter_detail_null_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingTop="@dimen/lib_framework_dimen_5"
+        android:paddingBottom="@dimen/lib_framework_dimen_5"
+        android:text="余额明细"
+        android:textColor="#333333"
+        android:textSize="@dimen/lib_framework_font_15"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

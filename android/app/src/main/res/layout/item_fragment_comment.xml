@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_15"
+        android:layout_marginTop="@dimen/dimen_18"
+        android:layout_marginBottom="@dimen/dimen_18">
+
+        <ImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="@dimen/dimen_40"
+            android:layout_height="@dimen/dimen_40"
+            android:layout_marginRight="@dimen/dimen_12"
+            android:src="@drawable/pld_avatar_male" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@+id/iv_avatar"
+            android:text="name"
+            android:textColor="@color/color999999"
+            android:textSize="@dimen/font_12" />
+
+        <TextView
+            android:id="@+id/tv_comment_reply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_name"
+            android:layout_marginTop="@dimen/dimen_3"
+            android:layout_marginRight="@dimen/dimen_15"
+            android:layout_toRightOf="@+id/iv_avatar"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:text="--"
+            android:textColor="@color/color333333"
+            android:textSize="@dimen/font_14" />
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/tv_comment_reply"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/dimen_15"
+            android:layout_toRightOf="@+id/tv_name"
+            android:gravity="right"
+            android:text="--年--月--日 --：--"
+            android:textColor="@color/color999999"
+            android:textSize="@dimen/font_12" />
+
+        <TextView
+            android:id="@+id/tv_comment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_comment_reply"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="@dimen/dimen_15"
+            android:layout_toRightOf="@+id/iv_avatar"
+            android:background="@drawable/bg_fifteen"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="3"
+            android:minHeight="@dimen/dimen_50"
+            android:padding="@dimen/dimen_12"
+            android:textSize="@dimen/font_12" />
+    </RelativeLayout>
+</LinearLayout>

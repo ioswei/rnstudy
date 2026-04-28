@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:ignore="MissingDefaultResource">
+
+    <!--内容-->
+    <FrameLayout
+        android:id="@id/lib_mirror_activity_shanghai_trade_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_mirror_activity_shanghai_trade_tab_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <!--分割线阴影-->
+    <View
+        android:id="@id/lib_mirror_activity_shanghai_trade_tab_line"
+        android:layout_width="0dp"
+        android:layout_height="5dp"
+        android:background="@drawable/lib_mirror_shape_winwill_navi_shadow"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/lib_mirror_activity_shanghai_trade_tab_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+    <!--底部导航-->
+    <com.sisyphe.mirror.view.MirrorTabNaviView
+        android:id="@id/lib_mirror_activity_shanghai_trade_tab_bar"
+        android:layout_width="0dp"
+        android:layout_height="65dp"
+        android:background="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:tabIndicatorHeight="0dp"
+        app:tabRippleColor="@android:color/transparent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,3 @@
+package com.sisyphe.indoormap.event
+
+class IndoorSearchHistoryUpdateEvent

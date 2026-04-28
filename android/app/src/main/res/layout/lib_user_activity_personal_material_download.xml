@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <FrameLayout
+        android:id="@id/lib_user_activity_personal_material_download_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_user_activity_personal_material_download_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="center_vertical|left"
+            android:scaleType="center"
+            android:src="@drawable/lib_framework_ic_back_dark" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="个人信息下载"
+            android:textColor="@android:color/black"
+            android:textSize="18dp" />
+
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_user_activity_personal_material_download_render_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:elevation="1dp"
+        android:overScrollMode="never"
+        android:visibility="invisible"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_action_bar"
+        tools:visibility="visible">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingBottom="24dp">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/lib_user_activity_personal_material_download_watermark"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_personal_material_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="24dp"
+                android:text="个人资料"
+                android:textColor="@android:color/black"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_nick_name_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="昵称"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_personal_material_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_personal_material_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_nick_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_activity_personal_material_download_render_view_device_info_title"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_nick_name_title"
+                tools:text="西西弗小哥哥" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_gender_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="性别"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_nick_name_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_nick_name_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_gender"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_nick_name"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_gender_title"
+                tools:text="女" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_age_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="年龄"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_gender_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_gender_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_age"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_gender"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_age_title"
+                tools:text="90后" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_city_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="城市"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_age_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_age_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_city"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_age"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_city_title"
+                tools:text="南京市" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_avatar_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="头像"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_city_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_city_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_avatar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_city"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_avatar_title"
+                tools:text="https://www.baidu.com" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_theme_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="个人主页\n背景图"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_avatar_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_avatar" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_theme"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_avatar"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_theme_title"
+                tools:text="https://www.baidu.com" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_slogan_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="个人简介"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_theme_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_theme" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_slogan"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_theme"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_slogan_title"
+                tools:text="我思故我在" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_device_info_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="68dp"
+                android:text="设备信息"
+                android:textColor="@android:color/black"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_slogan_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_slogan_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_device_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="设备型号"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_device_info_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_device_info_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_device"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_device_title"
+                tools:text="OPPO R11" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_os_name_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="操作系统名称"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_device_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_device_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_os_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:text="Android"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_os_name_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_os_version_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="操作系统版本"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_os_name_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_os_name_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_os_version"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_os_version_title"
+                tools:text="Android 8.0" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_app_version_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="应用软件版本"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_activity_personal_material_download_render_view_os_version_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_render_view_os_version_title" />
+
+            <TextView
+                android:id="@id/lib_user_activity_personal_material_download_render_view_app_version"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:textColor="#333333"
+                android:textSize="14dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_activity_personal_material_download_render_view_app_version_title"
+                tools:text="1.4.6" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <TextView
+        android:id="@id/lib_user_activity_personal_material_download_tips"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#33D7A462"
+        android:paddingLeft="16dp"
+        android:paddingTop="12dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="12dp"
+        android:text="您的信息将生成为一张图片，支持保存至相册。如需复制您的具体信息，可在个人资料页、当前设备信息页长按进行复制。"
+        android:textColor="#D7A462"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_action_bar" />
+
+    <TextView
+        android:id="@id/lib_user_activity_personal_material_download_picture_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="12dp"
+        android:text="下载的图片包含信息"
+        android:textColor="#7A7A7A"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_tips" />
+
+    <TextView
+        android:id="@id/lib_user_activity_personal_material_download_personal_material_view"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/white"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:text="个人资料"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_picture_tips" />
+
+    <View
+        android:id="@id/lib_user_activity_personal_material_download_space"
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_personal_material_view" />
+
+    <TextView
+        android:id="@id/lib_user_activity_personal_material_download_device_info_view"
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:layout_gravity="center_vertical"
+        android:background="@android:color/white"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:text="当前设备信息"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_space" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_user_activity_personal_material_download_download_button"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="16dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="下载个人信息图片"
+        android:textColor="@android:color/white"
+        android:textSize="14dp"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        app:backgroundTint="#046626"
+        app:cornerRadius="4dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_user_activity_personal_material_download_device_info_view"
+        tools:visibility="gone" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="400dp"
+    android:background="#FFFFFF"
+    android:paddingTop="@dimen/lib_framework_dimen_16">
+
+    <ImageView
+        android:id="@id/lib_comments_item_no_data_icon"
+        android:layout_width="98dp"
+        android:layout_height="86dp"
+        android:src="@drawable/lib_comments_ic_comment_bg_icon"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_comments_item_no_data_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_font_16"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:paddingBottom="@dimen/lib_framework_font_16"
+        android:text="全部评论"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_comments_item_no_data_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"
+        android:drawableTop="@mipmap/lib_framework_v2_no_comment"
+        android:drawablePadding="@dimen/lib_framework_font_16"
+        android:text="还没有评论，写下你想说的吧"
+        android:textColor="#40000000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

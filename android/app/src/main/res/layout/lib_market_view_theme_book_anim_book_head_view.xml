@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="110dp"
+    android:layout_height="110dp"
+    tools:ignore="MissingDefaultResource">
+
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_view_theme_book_anim_book_head_view_write_bg"
+        android:layout_width="104dp"
+        android:layout_height="104dp"
+        android:contentDescription="@string/app_name"
+        android:src="#FFFFFF"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="50dp" />
+
+
+    <TextView
+        android:id="@id/lib_market_view_theme_book_anim_book_head_view_rounded_image_border"
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_view_theme_book_anim_book_head_view_rounded_image_bg"
+        android:layout_width="95dp"
+        android:layout_height="95dp"
+        android:contentDescription="@string/app_name"
+        android:src="@color/lib_framework_ic_color_drawer_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="50dp" />
+
+
+    <TextView
+        android:id="@id/lib_market_view_theme_book_anim_book_head_view_rounded_image_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:maxLines="2"
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp"
+        android:text="文学与想象"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@id/lib_market_view_theme_book_anim_book_head_view_rounded_image_count"
+        app:layout_constraintEnd_toEndOf="@+id/lib_market_view_theme_book_anim_book_head_view_rounded_image_bg"
+        app:layout_constraintStart_toStartOf="@+id/lib_market_view_theme_book_anim_book_head_view_rounded_image_bg"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@id/lib_market_view_theme_book_anim_book_head_view_rounded_image_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="160本"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/lib_market_view_theme_book_anim_book_head_view_rounded_image_bg"
+        app:layout_constraintStart_toStartOf="@+id/lib_market_view_theme_book_anim_book_head_view_rounded_image_bg"
+        app:layout_constraintTop_toBottomOf="@+id/lib_market_view_theme_book_anim_book_head_view_rounded_image_title" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        android:background="#ffffff"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.share.view.ShareTopView
+            android:id="@id/lib_share_poster_activity_style_top_view"
+            android:layout_width="0dp"
+            android:layout_height="76dp"
+            android:background="#ffffff"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_share_poster_activity_style_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="383dp"
+            android:paddingBottom="40dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_top_view"
+            tools:background="#000">
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_share_poster_activity_style_cover"
+                android:layout_width="375dp"
+                android:layout_height="492dp"
+                android:scaleType="centerCrop"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_share_poster_activity_style_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginRight="24dp"
+                android:textColor="#000000"
+                android:textSize="20dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_cover"
+                app:typeFace="BOLD"
+                tools:text="遇见梵高的内心世界遇见梵高的内心世界遇见梵高的内心世界遇见梵高的内心世界遇见梵高的内心世界" />
+
+            <TextView
+                android:id="@id/lib_share_poster_activity_style_descripe"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="#666666"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_activity_style_title"
+                app:layout_constraintRight_toRightOf="@id/lib_share_poster_activity_style_title"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_title"
+                tools:text="跟随这本书走进画家梵高的内心世界，看见不一样的他跟随这本书走进画家梵高的内心世界，看见不一样的他跟随这本书走进画家梵高的内心世界，看见不一样的他跟随这本书走进画家梵高的内心世界，看见不一样的他跟随这本书走进画家梵高的内心世界，看见不一样的他跟随这本书走进画家梵高的内心世界，看见不一样的他" />
+
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_share_poster_activity_style_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:drawablePadding="7dp"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_activity_style_descripe"
+                app:layout_constraintRight_toRightOf="@id/lib_share_poster_activity_style_descripe"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_descripe"
+                app:st_leftDrawable="@drawable/lib_share_ico_time"
+                tools:text="2021.10.26 14:30 - 16:30" />
+
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_share_poster_activity_style_addr"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="9dp"
+                android:drawablePadding="7dp"
+                android:textColor="#333333"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_share_poster_activity_style_time"
+                app:layout_constraintRight_toRightOf="@id/lib_share_poster_activity_style_time"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_time"
+                app:st_leftDrawable="@drawable/lib_share_ico_local"
+                tools:text="天津市河西区乐园道9号万象城b1大地厅" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:id="@id/lib_share_poster_activity_style_div"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginRight="24dp"
+            android:background="#F0F0F0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_content" />
+
+
+        <com.sisyphe.share.view.ShareBottomViewTwo
+            android:id="@id/lib_share_poster_activity_style_bottom_view"
+            android:layout_width="0dp"
+            android:layout_height="86dp"
+            android:background="#ffffff"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_poster_activity_style_div" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

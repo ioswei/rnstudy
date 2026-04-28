@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@null">
+
+
+    <!--储值卡总余额-->
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_user_adapter_card_packages_card_item_money_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="8dp"
+        android:visibility="gone"
+        app:hl_cornerRadius="7dp"
+        app:hl_shadowColor="#0F000000"
+        app:hl_shadowLimit="5dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="1dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="12dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="gone">
+
+            <!--阅读卡张数+余额-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_adapter_card_packages_card_item_normal_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+                <!--阅读卡-->
+                <ImageView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_normal_icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_user_adapter_card_packages_card_item_money_normal_svg_icon"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_normal_title" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:gravity="center_vertical"
+                    android:text="阅读卡"
+                    android:textColor="#000000"
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_normal_icon"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_normal_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:text="2张"
+                    android:textColor="#000000"
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_normal_title" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_money_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="5dp"
+                    android:text="总余额"
+                    android:textColor="#7A7A7A"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_normal_count"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_normal_title" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_money_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="7dp"
+                    android:textColor="#333333"
+                    android:textSize="13dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_money_title"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    tools:text="2000.30" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:text="元"
+                    android:textColor="#7A7A7A"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_normal_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_money_amount"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_normal_title" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <!--亲情卡张数-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_adapter_card_packages_card_item_family_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_card_packages_card_item_normal_container"
+                tools:visibility="visible">
+                <!--亲情卡-->
+                <ImageView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_family_icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_user_adapter_card_packages_card_item_money_family_svg_icon"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_family_title"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_family_title" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_family_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
+                    android:text="亲情卡"
+                    android:textColor="#000000"
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_family_icon"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_family_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:text="2张"
+                    android:textColor="#000000"
+                    android:textSize="11dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_family_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_family_title"
+                    app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_family_title" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="13dp">
+
+        <!--储值卡当前卡片-->
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_layout"
+            android:layout_width="0dp"
+            android:layout_height="217dp"
+            app:heightWeight="217"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="343"
+            tools:visibility="visible">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_framework_card_pld"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_corner_radius="8dp" />
+
+            <View
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_status_mantle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/lib_user_shape_white_card_packages_item_gray_status_mantle"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_money_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/lib_framework_dimen_28"
+                android:layout_marginLeft="11dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/lib_user_shape_white_card_packages_item_gray_radius"
+                android:paddingLeft="8dp"
+                android:paddingRight="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_card_money_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="1dp"
+                    android:text="当前余额："
+                    android:textColor="#FFFFFF"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_card_money"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_money_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_money_title"
+                    app:typeFace="BOLD"
+                    tools:text="30.50" />
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_card_money_unit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:paddingBottom="1dp"
+                    android:text="元"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_money_title"
+                    app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_money" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_detail"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/lib_framework_dimen_26"
+                android:layout_marginRight="11dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/lib_user_shape_white_card_packages_item_frame_radius"
+                android:drawableLeft="@drawable/lib_user_adapter_card_packages_card_item_card_editor_ico"
+                android:drawablePadding="3dp"
+                android:gravity="center_vertical"
+                android:paddingLeft="10dp"
+                android:paddingRight="12dp"
+                android:text="消费明细"
+                android:textColor="#FFFFFF"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="22dp"
+                android:layout_marginBottom="6dp"
+                android:drawableLeft="@drawable/lib_user_adapter_card_packages_card_item_card_status_frozen"
+                android:drawablePadding="6dp"
+                android:gravity="center_vertical"
+                android:textColor="#FFFFFF"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_number_container"
+                app:layout_constraintLeft_toLeftOf="parent"
+                tools:text="状态" />
+
+            <LinearLayout
+                android:id="@+id/lib_user_adapter_card_packages_card_item_card_number_container"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/lib_framework_dimen_26"
+                android:layout_marginLeft="12dp"
+                android:background="@drawable/lib_user_card_bg"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingLeft="@dimen/lib_framework_dimen_10"
+                android:paddingRight="@dimen/lib_framework_dimen_10"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_detail"
+                app:layout_constraintLeft_toLeftOf="parent">
+
+                <TextView
+                    android:id="@id/lib_user_adapter_card_packages_card_item_card_number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:textColor="@android:color/white"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_detail"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    tools:text="**** **** **** **** 7837" />
+
+                <TextView
+                    android:id="@+id/lib_user_adapter_card_packages_card_item_card_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+                    android:layout_marginBottom="@dimen/lib_framework_dimen_1"
+                    android:text="电子卡"
+                    android:textColor="@color/lib_framework_white"
+                    android:textSize="@dimen/lib_framework_dimen_10"
+                    android:visibility="gone"
+                    tools:visibility="visible" />
+            </LinearLayout>
+
+        </com.sisyphe.framework.view.MyRectangle>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_line"
+            android:layout_width="1dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.5"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_layout" />
+
+        <!--亲情卡信息-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_family_card"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_layout"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_adapter_card_packages_card_item_card_layout"
+            app:layout_constraintRight_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_layout"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_line"
+            tools:visibility="visible">
+
+            <net.center.blurview.ShapeBlurView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_family_card_blur"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:blur_corner_radius="8dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="#046626" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginLeft="-0.5dp"
+                android:layout_marginRight="-0.5dp"
+                android:layout_marginBottom="-0.5dp"
+                android:background="@drawable/lib_user_shape_corner_stroke_white_corner8"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_blur"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_blur"/>
+
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_family_card_avatar"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="24dp"
+                android:background="@android:color/white"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_framework_man"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_border_color="#80FFFFFF"
+                app:riv_border_width="1dp"
+                app:riv_corner_radius="180dp"
+                app:riv_mutate_background="true" />
+
+            <TextView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_family_card_nickname"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="6dp"
+                android:layout_marginRight="5dp"
+                android:maxLines="1"
+                android:textColor="#FFFFFF"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_avatar"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_avatar"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_avatar"
+                tools:text="哈哈哈哈哈..(**哈)送你的亲情卡" />
+
+            <TextView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="请在"
+                android:textColor="#FFFFFF"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_avatar"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_avatar" />
+
+            <TextView
+                android:id="@id/lib_user_adapter_card_packages_card_item_card_family_card_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="23:56:22"
+                android:textColor="#FFFFFF"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="内领取"
+                android:textColor="#FFFFFF"
+                android:textSize="12dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/shape_white_corners_18"
+                android:paddingLeft="12dp"
+                android:paddingTop="5dp"
+                android:paddingRight="12dp"
+                android:paddingBottom="5dp"
+                android:text="点击领取"
+                android:textColor="#046626"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_family_card_time_left" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_user_adapter_card_packages_card_item_card_family_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_gravity="right"
+        android:layout_marginTop="11dp"
+        android:layout_marginRight="9.5dp"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_family_tag_bg1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_user_adapter_card_packages_card_item_family_tag1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_adapter_card_packages_card_item_card_family_tag_count" />
+
+        <ImageView
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_family_tag_bg2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_user_adapter_card_packages_card_item_family_tag2"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_adapter_card_packages_card_item_card_family_tag_count"
+            app:layout_constraintRight_toRightOf="@id/lib_user_adapter_card_packages_card_item_card_family_tag_count"/>
+
+        <ImageView
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_family_tag_bg3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lib_user_adapter_card_packages_card_item_family_tag3"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_adapter_card_packages_card_item_card_family_tag_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingRight="4dp"
+            android:textColor="#FFFFFF"
+            android:textSize="10dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_adapter_card_packages_card_item_card_family_tag_bg2"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_adapter_card_packages_card_item_card_family_tag_bg3"
+            app:layout_constraintTop_toTopOf="@id/lib_user_adapter_card_packages_card_item_card_family_tag_bg2"
+            tools:text="含有2张亲情卡" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@id/lib_user_adapter_card_packages_card_item_card_family_tag1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:layout_marginTop="11dp"
+        android:layout_marginRight="8dp"
+        android:src="@drawable/lib_user_adapter_card_packages_card_tag_list"
+        android:visibility="gone" />
+
+</FrameLayout>

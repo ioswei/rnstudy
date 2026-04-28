@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/lib_framework_background_three">
+
+        <ImageView
+            android:id="@id/lib_framework_dialog_category_screen_shadow"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="#00000000"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_framework_dialog_category_screen_recycler_view"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/lib_framework_dialog_category_screen_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginLeft="75dp"
+            android:background="@color/lib_framework_background"
+            android:overScrollMode="never"
+            android:paddingTop="@dimen/lib_framework_dimen_22"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.view.FailedView
+            android:id="@id/lib_framework_dialog_category_screen_failed"
+            android:layout_width="@dimen/lib_framework_dimen_0"
+            android:layout_height="@dimen/lib_framework_dimen_0"
+            app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_category_screen_recycler_view"
+            app:layout_constraintLeft_toLeftOf="@id/lib_framework_dialog_category_screen_recycler_view"
+            app:layout_constraintRight_toRightOf="@id/lib_framework_dialog_category_screen_recycler_view"
+            app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_category_screen_recycler_view" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

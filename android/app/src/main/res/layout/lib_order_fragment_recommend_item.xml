@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="15dp">
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@+id/lib_order_recommend_cover"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:book_radius="4dp"
+        app:book_width="0dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_order_product_label"
+            android:layout_width="match_parent"
+            android:layout_height="22dp"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_margin="@dimen/lib_framework_dimen_4"
+            android:background="@drawable/lib_framework_product_shape_corner"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp"
+            android:textColor="#E6FFFFFF"
+            android:textSize="10dp"
+            tools:text="励志精选好书" />
+
+    </com.sisyphe.framework.view.SisypheBookCover>
+
+    <TextView
+        android:id="@id/lib_order_recommend_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_9"
+        android:layout_marginTop="-4dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_9"
+        android:ellipsize="end"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="1"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_recommend_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_order_recommend_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_recommend_cover"
+        tools:text="西西弗艺术家作家杯马克杯第" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_recommend_rmb_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:gravity="bottom"
+        android:paddingBottom="4dp"
+        android:text="¥"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_recommend_rmb_price"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_recommend_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_recommend_title"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_recommend_rmb_price"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginRight="@dimen/lib_framework_dimen_10"
+        android:ellipsize="end"
+        android:gravity="bottom"
+        android:lines="1"
+        android:textColor="@color/lib_framework_price_color"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_recommend_rmb_symbol"
+        app:layout_constraintRight_toRightOf="@id/lib_order_recommend_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_recommend_title"
+        app:typeFace="BOLD"
+        tools:text="100000000000000.00" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_order_recommend_rmb_price_start_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:gravity="center"
+        android:paddingTop="1dp"
+        android:text="起"
+        android:textColor="#7A7A7A"
+        android:textSize="10dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_recommend_rmb_price"
+        app:layout_constraintRight_toRightOf="@id/lib_order_recommend_title"
+        app:layout_constraintTop_toTopOf="@id/lib_order_recommend_rmb_price"
+        tools:visibility="visible" />
+
+    <com.sisyphe.framework.view.FlowLayout
+        android:id="@+id/lib_order_product_activity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_4"
+        app:layout_constraintLeft_toLeftOf="@id/lib_order_recommend_title"
+        app:layout_constraintRight_toRightOf="@id/lib_order_recommend_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_recommend_rmb_price" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--标题栏-->
+    <FrameLayout
+        android:id="@id/lib_order_activity_invoice_view_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:background="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@id/lib_order_activity_invoice_view_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="center_vertical|left"
+            android:scaleType="center"
+            android:src="@drawable/lib_framework_ic_back_dark"
+            tools:ignore="RtlHardcoded" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="西西弗发票服务"
+            android:textColor="@android:color/black"
+            android:textSize="18dp" />
+
+    </FrameLayout>
+
+    <!--跑马灯提示-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_activity_invoice_view_tips"
+        android:layout_width="0dp"
+        android:layout_height="28dp"
+        android:background="#1ADFA450"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_invoice_view_action_bar">
+
+        <ImageView
+            android:id="@id/lib_order_activity_invoice_view_tips_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="12dp"
+            android:scaleType="center"
+            android:src="@drawable/lib_order_ic_tips"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_order_activity_invoice_view_tips_content"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            android:clickable="true"
+            android:ellipsize="marquee"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:gravity="center_vertical"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:maxLines="1"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:text="温馨提示：发票为图片预览，无法作为报销凭证；如需报销请至邮箱下载源文件"
+            android:textColor="#E91331"
+            android:textSize="13dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_order_activity_invoice_view_tips_icon"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--发票内容PDF-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/lib_order_activity_invoice_view_save_button"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_activity_invoice_view_tips">
+
+        <androidx.compose.ui.platform.ComposeView
+            android:id="@id/lib_order_activity_invoice_view_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="-30dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@android:color/holo_green_dark" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--底部按钮-->
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_order_activity_invoice_view_save_button"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="24dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:text="保存至手机"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        android:theme="@style/Theme.MaterialComponents"
+        app:backgroundTint="@android:color/white"
+        app:cornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_order_activity_invoice_view_send_button" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_order_activity_invoice_view_send_button"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:text="发送至邮箱"
+        android:textColor="@android:color/white"
+        android:textSize="14dp"
+        android:theme="@style/Theme.MaterialComponents"
+        app:backgroundTint="#046626"
+        app:cornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_activity_invoice_view_save_button"
+        app:layout_constraintLeft_toRightOf="@id/lib_order_activity_invoice_view_save_button"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_order_activity_invoice_view_save_button" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

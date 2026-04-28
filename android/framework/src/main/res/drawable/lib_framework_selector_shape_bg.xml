@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="#1ADFA450" />
+            <corners android:radius="@dimen/lib_framework_font_16" />
+            <stroke android:color="#FFDFA450" android:width="@dimen/lib_framework_dimen_1" />
+        </shape>
+    </item>
+
+    <item android:state_selected="false">
+        <shape>
+            <solid android:color="#FFF0F0F0" />
+            <corners android:radius="@dimen/lib_framework_font_16" />
+            <stroke android:color="#FFF0F0F0" android:width="@dimen/lib_framework_dimen_1" />
+        </shape>
+    </item>
+</selector>

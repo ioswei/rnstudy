@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sisyphe.framework.widget.SongTypefaceTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lib_read_fragment_focus_theme_item_title_tv"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="16dp"
+    android:paddingTop="16dp"
+    android:paddingBottom="6dp"
+    android:text="精选文章"
+    android:textColor="@android:color/black"
+    android:textSize="18dp"
+    app:typeFace="BOLD" />

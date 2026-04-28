@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_culture_activity_culture_apply_success_nav_back"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:scaleType="center"
+        android:src="@drawable/lib_framework_ic_back_light"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@android:color/black"
+        tools:layout_marginTop="44dp" />
+
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_culture_ic_apply_success_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/lib_culture_activity_culture_apply_ic_gradient"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toTopOf="@id/lib_culture_activity_culture_apply_success_bottom_bar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_nav_back">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="4dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_culture_activity_culture_apply_success_header"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.utils.widget.ImageFilterView
+                    android:id="@id/lib_culture_activity_culture_apply_success_status_icon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/check_circle_filled"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_culture_activity_culture_apply_success_status"
+                    app:layout_constraintEnd_toStartOf="@id/lib_culture_activity_culture_apply_success_status"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_culture_activity_culture_apply_success_status"
+                    app:tint="#046626" />
+
+                <TextView
+                    android:id="@id/lib_culture_activity_culture_apply_success_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="报名成功"
+                    android:textColor="#E6000000"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/lib_culture_activity_culture_apply_success_status_icon"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_culture_activity_culture_apply_success_tips"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="请在活动开始前15分到场，过期作废"
+                    android:textColor="#E6000000"
+                    android:textSize="14dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_status" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_culture_activity_culture_apply_success_qr_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="24dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="24dp"
+                android:background="@drawable/lib_culture_ic_apply_success_gradient_bg"
+                android:elevation="1dp"
+                android:paddingBottom="6dp"
+                android:translationZ="10dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_header">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/lib_culture_ic_apply_success_bg"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="32dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.sisyphe.framework.widget.SongTypefaceTextView
+                        android:id="@id/lib_culture_activity_culture_apply_success_name"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="32dp"
+                        android:gravity="center"
+                        android:textColor="@android:color/black"
+                        android:textSize="16dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:typeFace="BOLD"
+                        tools:text="许巍·《无尽光芒》签售会标题 在这里最多写两行" />
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:id="@id/lib_culture_activity_culture_apply_success_time_icon"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_marginEnd="2dp"
+                        android:src="@drawable/history"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_culture_activity_culture_apply_success_time"
+                        app:layout_constraintEnd_toStartOf="@id/lib_culture_activity_culture_apply_success_time"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/lib_culture_activity_culture_apply_success_time"
+                        app:tint="#667A7A7A" />
+
+                    <TextView
+                        android:id="@id/lib_culture_activity_culture_apply_success_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="2dp"
+                        android:layout_marginTop="16dp"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:textColor="#667A7A7A"
+                        android:textSize="12dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/lib_culture_activity_culture_apply_success_time_icon"
+                        app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_name"
+                        tools:text="2021.10.26 14:30 - 16:30" />
+
+                    <!--                    <androidx.constraintlayout.utils.widget.ImageFilterView-->
+                    <!--                        android:id="@id/lib_culture_activity_culture_apply_success_address_icon"-->
+                    <!--                        android:layout_width="12dp"-->
+                    <!--                        android:layout_height="12dp"-->
+                    <!--                        android:layout_marginTop="3dp"-->
+                    <!--                        android:layout_marginEnd="2dp"-->
+                    <!--                        android:src="@drawable/local_line"-->
+                    <!--                        app:layout_constraintEnd_toStartOf="@id/lib_culture_activity_culture_apply_success_address"-->
+                    <!--                        app:layout_constraintHorizontal_chainStyle="spread"-->
+                    <!--                        app:layout_constraintStart_toStartOf="parent"-->
+                    <!--                        app:layout_constraintTop_toTopOf="@id/lib_culture_activity_culture_apply_success_address"-->
+                    <!--                        app:tint="#667A7A7A" />-->
+
+                    <TextView
+                        android:id="@id/lib_culture_activity_culture_apply_success_address"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:textColor="#667A7A7A"
+                        android:textSize="12dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_time"
+                        tools:text="天津市河西区乐园道9号万象城b1大厅地址最多两排如果不够还可以再加" />
+
+                    <View
+                        android:id="@id/lib_culture_activity_culture_apply_success_dash_line"
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="32dp"
+                        android:background="#FFF0F0F0"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_address" />
+
+                    <ImageView
+                        android:id="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        android:layout_width="180dp"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="32dp"
+                        app:layout_constraintDimensionRatio="1:1"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_dash_line"
+                        tools:src="@mipmap/lib_culture_ic_qr_code_default" />
+
+                    <ImageView
+                        android:id="@id/lib_culture_activity_culture_apply_success_qr_code_default"
+                        android:layout_width="128dp"
+                        android:layout_height="128dp"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        app:layout_constraintEnd_toEndOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        app:layout_constraintStart_toStartOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        app:layout_constraintTop_toTopOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        tools:src="@drawable/lib_culture_ic_verify_over"
+                        tools:visibility="visible" />
+
+                    <TextView
+                        android:id="@id/lib_culture_activity_culture_apply_success_refresh_content"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="二维码有效期1分钟"
+                        android:textColor="#99000000"
+                        android:textSize="12dp"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toStartOf="@id/lib_culture_activity_culture_apply_success_refresh_button"
+                        app:layout_constraintStart_toStartOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        tools:visibility="visible" />
+
+                    <TextView
+                        android:id="@id/lib_culture_activity_culture_apply_success_refresh_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/lib_culture_ic_refresh"
+                        android:drawablePadding="4dp"
+                        android:text="刷新"
+                        android:textColor="#E6000000"
+                        android:textSize="12dp"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toEndOf="@id/lib_culture_activity_culture_apply_success_qr_code"
+                        app:layout_constraintStart_toEndOf="@id/lib_culture_activity_culture_apply_success_refresh_content"
+                        app:layout_constraintTop_toTopOf="@id/lib_culture_activity_culture_apply_success_refresh_content"
+                        tools:visibility="visible" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@id/lib_culture_activity_culture_apply_success_rule_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="入场须知"
+                android:textColor="#E6000000"
+                android:textSize="12dp"
+                android:textStyle="bold"
+                app:layout_constraintRight_toRightOf="@id/lib_culture_activity_culture_apply_success_qr_view"
+                app:layout_constraintStart_toStartOf="@id/lib_culture_activity_culture_apply_success_qr_view"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_qr_view" />
+
+            <TextView
+                android:id="@id/lib_culture_activity_culture_apply_success_rule"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="20dp"
+                android:textColor="#66000000"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_culture_activity_culture_apply_success_qr_view"
+                app:layout_constraintRight_toRightOf="@id/lib_culture_activity_culture_apply_success_qr_view"
+                app:layout_constraintTop_toBottomOf="@id/lib_culture_activity_culture_apply_success_rule_title"
+                tools:text="这里可以说明二维码是用于入场验票，还是用于领取书票，以及说明检票时间、入场相关规则等许多许多许多许多想说的东西都 在这里可以说。" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_culture_activity_culture_apply_success_bottom_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingStart="24dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@id/lib_culture_activity_culture_apply_success_cancel_button"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginRight="6dp"
+            android:backgroundTint="@android:color/white"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:text="取消报名"
+            android:textColor="#E6000000"
+            android:textSize="14dp"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            app:cornerRadius="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_culture_activity_culture_apply_success_share_button"
+            app:strokeColor="#F0F0F0"
+            app:strokeWidth="1dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@id/lib_culture_activity_culture_apply_success_share_button"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="@color/lib_framework_theme_color"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:text="分享一下"
+            android:textColor="@android:color/white"
+            android:textSize="14dp"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            app:cornerRadius="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_culture_activity_culture_apply_success_cancel_button"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

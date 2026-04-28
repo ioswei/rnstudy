@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_mirror_fragment_mirror_store_index_collapsing_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.amap.api.maps.TextureMapView
+                android:id="@id/lib_mirror_fragment_mirror_store_index_map_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginBottom="114dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:background="@drawable/lib_mirror_fragment_mirror_store_index_shadow"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_mirror_fragment_mirror_store_index_action_bar"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:background="@android:color/holo_red_dark">
+
+                <ImageView
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_nav_button"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_search_button_bg"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/chevron_left"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_mirror_fragment_mirror_store_index_search_button"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_mirror_store_index_search_button"
+                    tools:visibility="visible" />
+
+                <FrameLayout
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_select_city_button_view"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_marginLeft="16dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_mirror_fragment_mirror_store_index_search_button"
+                    app:layout_constraintLeft_toRightOf="@id/lib_mirror_fragment_mirror_store_index_nav_button"
+                    app:layout_constraintTop_toTopOf="@id/lib_mirror_fragment_mirror_store_index_search_button"
+                    tools:background="@android:color/holo_orange_light">
+
+                    <TextView
+                        android:id="@id/lib_mirror_fragment_mirror_store_index_select_city_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center_vertical|right"
+                        android:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_select_city_button_bg"
+                        android:drawableRight="@drawable/lib_framework_ic_down_arrow_black"
+                        android:drawablePadding="6dp"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical|left"
+                        android:maxLines="1"
+                        android:paddingLeft="12dp"
+                        android:paddingRight="13dp"
+                        android:singleLine="true"
+                        android:textColor="@android:color/black"
+                        android:textSize="14dp"
+                        tools:text="贵阳市" />
+
+                </FrameLayout>
+
+                <ImageView
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_search_button"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_search_button_bg"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_share_search_icon"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <com.sisyphe.mirror.fragment.view.MirrorStoreUserIndicatorMiniView
+                android:id="@id/lib_mirror_fragment_mirror_store_index_user_indicator_view"
+                android:layout_width="37dp"
+                android:layout_height="37dp"
+                android:visibility="gone"
+                tools:layout_constraintLeft_toLeftOf="parent"
+                tools:layout_constraintTop_toTopOf="parent"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@id/lib_mirror_fragment_mirror_store_index_bottom_sheet"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:behavior_expandedOffset="0dp"
+            app:behavior_fitToContents="false"
+            app:behavior_halfExpandedRatio=".49"
+            app:behavior_hideable="false"
+            app:behavior_peekHeight="176dp"
+            app:layout_behavior="@string/bottom_sheet_behavior">
+
+            <FrameLayout
+                android:id="@id/lib_mirror_fragment_mirror_store_index_float_view"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp">
+
+                <ImageView
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_anchor_point"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_gravity="center_vertical|right"
+                    android:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_anchor_bg"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/lib_mirror_fragment_mirror_store_index_ic_anchor_button"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_permission_deny_tips_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_permission_deny_tips_shape"
+                    android:visibility="gone"
+                    tools:visibility="gone">
+
+                    <TextView
+                        android:id="@id/lib_mirror_fragment_mirror_store_index_permission_deny_view_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="12dp"
+                        android:textColor="@android:color/white"
+                        android:textSize="12dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="定位服务未开启，无法查看附近的门店" />
+
+                    <TextView
+                        android:id="@id/lib_mirror_fragment_mirror_store_index_permission_deny_open_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="24dp"
+                        android:gravity="center"
+                        android:paddingLeft="8dp"
+                        android:paddingRight="8dp"
+                        android:textSize="12dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toLeftOf="@id/lib_mirror_fragment_mirror_store_index_permission_deny_view_close_button"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_permission_deny_open_button_shape"
+                        tools:text="去开启"
+                        tools:textColor="@android:color/white" />
+
+                    <FrameLayout
+                        android:id="@id/lib_mirror_fragment_mirror_store_index_permission_deny_view_close_button"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.utils.widget.ImageFilterView
+                            android:layout_width="10dp"
+                            android:layout_height="10dp"
+                            android:layout_gravity="center"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/lib_framework_ic_dialog_close"
+                            android:tint="@android:color/white" />
+
+                    </FrameLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_store_list_recycler_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/lib_mirror_fragment_mirror_store_index_ic_store_list_recycler_view_shape"
+                    android:overScrollMode="never"
+                    tools:itemCount="10"
+                    tools:listitem="@layout/lib_mirror_adapter_mirror_store_list" />
+
+                <com.sisyphe.mirror.fragment.view.StickItemView
+                    android:id="@id/lib_mirror_fragment_mirror_store_index_stick_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+        <View
+            android:id="@id/lib_mirror_fragment_mirror_store_index_mask_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            app:layout_anchor="@id/lib_mirror_fragment_mirror_store_index_collapsing_view"
+            app:layout_anchorGravity="center"
+            tools:visibility="visible" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.sisyphe.mirror.fragment.dialog.MirrorStoreClickableBubbleView
+        android:id="@id/lib_mirror_fragment_mirror_store_index_clickable_bubble_view"
+        android:layout_width="0dp"
+        android:layout_height="175dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:visibility="visible" />
+
+    <com.sisyphe.framework.view.PermissionDialog
+        android:id="@id/lib_mirror_fragment_mirror_store_index_permission"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

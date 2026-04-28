@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover"
+            android:layout_width="0dp"
+            android:layout_height="83dp"
+            android:layout_marginRight="9dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/lib_framework_new_book_pld"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_border_color="#ffc0c0c0"
+            app:riv_border_width="0.2px"
+            app:riv_corner_radius="4dp" />
+
+        <ImageView
+            android:layout_width="11dp"
+            android:layout_height="0dp"
+            android:layout_gravity="right"
+            android:layout_marginTop="1dp"
+            android:layout_marginBottom="2dp"
+            android:background="@drawable/lib_mirror_store_book_pld_mirror_right"
+            app:layout_constraintBottom_toBottomOf="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:text="中国艺术"
+        android:textColor="#666666"
+        android:textSize="10dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover_layout"
+        app:layout_constraintRight_toRightOf="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover_layout"
+        app:layout_constraintTop_toBottomOf="@id/lib_mirror_activity_store_detail_grid_bookshelf_item_cover_layout" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

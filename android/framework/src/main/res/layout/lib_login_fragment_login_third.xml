@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="32dp"
+    tools:ignore="ResourceName">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/lib_login_fragment_bottom_third_wechat"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/ic_wechat"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lib_login_fragment_bottom_third_phone"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/lib_login_fragment_bottom_third_phone"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/ic_one_key_login"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_login_fragment_bottom_third_wechat"
+        tools:visibility="visible" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_login_fragment_login_third_phone_alert"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/lib_login_fragment_bottom_third_phone"
+        app:layout_constraintEnd_toEndOf="@+id/lib_login_fragment_bottom_third_phone"
+        app:layout_constraintStart_toStartOf="@+id/lib_login_fragment_bottom_third_phone"
+        tools:visibility="visible">
+
+        <ImageView
+            android:layout_width="53dp"
+            android:layout_height="23dp"
+            android:src="@drawable/lib_framework_login_phone_alert"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="53dp"
+            android:layout_height="20dp"
+            android:gravity="center"
+            android:src="@drawable/lib_framework_login_phone_alert"
+            android:text="一键登录"
+            android:textColor="#ffffff"
+            android:textSize="10.sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

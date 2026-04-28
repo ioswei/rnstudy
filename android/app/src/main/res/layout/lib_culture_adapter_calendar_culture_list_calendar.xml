@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.haibin.calendarview.CalendarLayout
+        android:id="@id/lib_culture_adapter_calendar_culture_list_calendar_cl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#ffffff"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.haibin.calendarview.CalendarView
+            android:id="@id/lib_culture_adapter_calendar_culture_list_calendar_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:paddingTop="@dimen/lib_framework_font_12"
+            android:paddingBottom="@dimen/lib_framework_font_16"
+            app:calendar_height="34dp"
+            app:current_day_text_color="@color/lib_framework_yellow"
+            app:day_text_size="14dp"
+            app:month_view="com.sisyphe.culture.widget.MyMonthView"
+            app:month_view_show_mode="mode_only_current"
+            app:scheme_text_color="@android:color/black"
+            app:select_mode="range_mode"
+            app:selected_text_color="@android:color/white"
+            app:selected_theme_color="#FF206D36"
+            app:week_background="#FFFAFAFA"
+            app:week_bar_view="com.sisyphe.culture.widget.MyWeekBar" />
+
+    </com.haibin.calendarview.CalendarLayout>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="#F0F0F0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

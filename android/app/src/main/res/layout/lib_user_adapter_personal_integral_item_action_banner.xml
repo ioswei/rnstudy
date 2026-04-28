@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:heightWeight="100"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:widthWeight="250">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_user_adapter_personal_integral_item_action_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="5dp"
+            app:clipChildrenLeftMargin="16dp"
+            app:clipChildrenRightMargin="16dp"
+            app:clipChildrenTopBottomMargin="1dp"
+            app:isAutoPlay="false"
+            app:isClipChildrenMode="true"
+            app:isClipChildrenModeLessThree="true"
+            app:isHandLoop="false"
+            app:pointsVisibility="true"
+            app:isShowIndicatorOnlyOne="false"
+            app:pointNormal="@drawable/lib_user_shape_indicator_normal"
+            app:pointSelect="@drawable/lib_user_shape_indicator_selected"
+            app:pointsPosition="CENTER"
+            app:viewpagerMargin="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!--        <com.sisyphe.banner.Banner-->
+        <!--            android:id="@id/lib_user_adapter_personal_integral_item_action_banner"-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="match_parent"-->
+        <!--            android:elevation="5dp"-->
+        <!--            app:isBannerAutoPlay="true"-->
+        <!--            app:isBannerClipChildrenMode="true"-->
+        <!--            app:isBannerClipChildrenModeLessThree="false"-->
+        <!--            app:bannerClipChildrenLeftRightMargin="16dp"-->
+        <!--            app:isBannerHandLoop="false"-->
+        <!--            app:isBannerLoop="false"-->
+        <!--            app:bannerPointsVisibility="true"-->
+        <!--            app:isBannerShowIndicatorOnlyOne="true"-->
+        <!--            app:bannerPointLeftRightPadding="2dp"-->
+        <!--            app:bannerPointTopBottomPadding="1dp"-->
+        <!--            app:bannerPointNormal="@drawable/lib_user_shape_indicator_normal"-->
+        <!--            app:bannerPointSelect="@drawable/lib_user_shape_indicator_selected"-->
+        <!--            app:bannerPointsPosition="CENTER"-->
+        <!--            app:bannerViewpagerMargin="16dp"-->
+        <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+        <!--            app:layout_constraintLeft_toLeftOf="parent"-->
+        <!--            app:layout_constraintTop_toTopOf="parent" />-->
+    </com.sisyphe.framework.view.MyRectangle>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

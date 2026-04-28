@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="64dp">
+
+    <ImageView
+        android:id="@id/lib_mirror_activity_win_will_category_parent_item_navi_indicator"
+        android:layout_width="8dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="8dp"
+        android:paddingRight="4dp"
+        android:src="@drawable/lib_mirror_ic_orange_indicator_circle"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="@id/lib_mirror_activity_win_will_category_parent_item_navi_title"
+        app:layout_constraintRight_toLeftOf="@id/lib_mirror_activity_win_will_category_parent_item_navi_title"
+        tools:visibility="visible" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_mirror_activity_win_will_category_parent_item_navi_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:textSize="12dp"
+        android:lineSpacingExtra="5dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="4dp"
+        app:typeFace="BOLD"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:text="美，想象\n以及创造力"
+        tools:textColor="#DFA450" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

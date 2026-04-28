@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!--取景框-->
+            <androidx.camera.view.PreviewView
+                android:id="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                android:layout_width="309dp"
+                android:layout_height="420dp"
+                android:layout_marginTop="20dp"
+                android:hardwareAccelerated="true"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!--半透明蒙层-->
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@mipmap/lib_framework_scan_ic_preview_view_bg_tr"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintRight_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view" />
+
+            <!--识别框-->
+            <com.king.zxing.ViewfinderView
+                android:id="@id/lib_framework_dialog_isbn_scan_qr_view_finder_view"
+                android:layout_width="219dp"
+                android:layout_height="222dp"
+                app:cornerColor="#088726"
+                app:frameHeight="222dp"
+                app:frameWidth="219dp"
+                app:gridHeight="0dp"
+                app:laserColor="#088726"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view" />
+
+            <!--4白色圆角蒙层-->
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@mipmap/lib_framework_scan_ic_preview_view_bg"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintRight_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view" />
+
+            <!--4白色圆角蒙层-->
+            <View
+                android:id="@id/lib_framework_dialog_isbn_scan_qr_view_mantle"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@drawable/lib_framework_black"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintRight_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view" />
+
+            <!--未收录，控件-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_bar"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintLeft_toLeftOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintRight_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view"
+                tools:visibility="visible">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_waring"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/lib_framework_scan_ico_waring"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:text="暂无法识别"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_un_scan_waring" />
+
+                    <TextView
+                        android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="请对准ISBN条码/门店查询台二维码"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_un_scan_title" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_feedback_bar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:background="@drawable/lib_framework_shape_white_4"
+                        android:paddingStart="12dp"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="6dp"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_un_scan_desc">
+
+                        <TextView
+                            android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_feedback_bar_desc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="没搜到？告诉我们想找的书"
+                            android:textColor="#181818"
+                            android:textSize="12dp"
+                            app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_un_scan_feedback_bar_commit"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_un_scan_feedback_bar_commit" />
+
+                        <TextView
+                            android:id="@id/lib_framework_dialog_isbn_scan_qr_un_scan_feedback_bar_commit"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="34dp"
+                            android:background="@drawable/lib_framework_scan_green_commit"
+                            android:paddingStart="4dp"
+                            android:paddingTop="3dp"
+                            android:paddingEnd="4dp"
+                            android:paddingBottom="3dp"
+                            android:text="提交反馈"
+                            android:textColor="#FFFFFF"
+                            android:textSize="12dp"
+                            app:layout_constraintLeft_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_un_scan_feedback_bar_desc"
+                            app:layout_constraintTop_toTopOf="parent" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--底部文案-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_framework_dialog_isbn_scan_qr_desc_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="17dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_surface_view">
+
+                <ImageView
+                    android:id="@id/lib_framework_dialog_isbn_scan_qr_bar_tag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_framework_scan_ic_bar_tag"
+                    android:visibility="gone"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:text="相机请对准ISBN条码"
+                    android:textColor="#181818"
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_bar_tag"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="支持识别ISBN条码/西西弗门店查询台二维码"
+                android:textColor="#666666"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_desc_layout" />
+
+            <!--切换按钮-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_framework_dialog_isbn_scan_qr_switch_model"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="57dp"
+                android:background="@drawable/lib_framework_scan_shape_green_corner_stroke"
+                android:padding="12dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_desc_layout">
+
+                <ImageView
+                    android:id="@id/lib_framework_dialog_isbn_scan_qr_switch_model_ico"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/lib_framework_scan_ico_editor"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@id/lib_framework_dialog_isbn_scan_qr_switch_model_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:text="切换手动录入"
+                    android:textColor="#046626"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_framework_dialog_isbn_scan_qr_switch_model_ico"
+                    app:layout_constraintLeft_toRightOf="@id/lib_framework_dialog_isbn_scan_qr_switch_model_ico"
+                    app:layout_constraintTop_toTopOf="@id/lib_framework_dialog_isbn_scan_qr_switch_model_ico" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <com.lihang.ShadowLayout
+        android:id="@id/lib_read_view_new_book_category_item_shadow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        app:clickable="false"
+        app:hl_cornerRadius="4dp"
+        app:hl_shadowColor="#33666666"
+        app:hl_shadowLimit="4dp"
+        app:hl_shadowOffsetX="2dp"
+        app:hl_shadowOffsetY="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_read_view_new_book_category_item_info"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="24dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_read_view_new_book_category_item_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginBottom="2dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_read_view_new_book_category_item_author"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:typeFace="BOLD"
+                tools:text="涉过愤怒的海涉过愤怒的海涉过愤怒的海涉过愤怒的海涉过愤怒的海涉过愤怒的海" />
+
+            <TextView
+                android:id="@id/lib_read_view_new_book_category_item_author"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginBottom="2dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#999999"
+                android:textSize="11dp"
+                app:layout_constraintBottom_toTopOf="@id/lib_read_view_new_book_category_item_label"
+                app:layout_constraintEnd_toEndOf="@id/lib_read_view_new_book_category_item_title"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:text="[美]老晃·老晃 著" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_read_view_new_book_category_item_label"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="16dp"
+                app:layoutManager="com.google.android.flexbox.FlexboxLayoutManager"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/lib_read_view_new_book_category_item_label_num"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:itemCount="1" />
+
+            <TextView
+                android:id="@id/lib_read_view_new_book_category_item_label_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:textColor="#666666"
+                android:textSize="10dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/lib_read_view_new_book_category_item_label"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_read_view_new_book_category_item_label"
+                tools:text="等6项"
+                tools:visibility="visible" />
+
+            <View
+                android:id="@id/lib_read_view_new_book_category_item_info_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.lihang.ShadowLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

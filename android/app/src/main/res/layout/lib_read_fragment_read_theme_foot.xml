@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lib_read_fragment_focus_theme_item_title_tv"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/lib_framework_dimen_navi_bar"
+    android:orientation="vertical" />

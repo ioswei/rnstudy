@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:paddingTop="@dimen/lib_framework_font_12">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/lib_market_item_goods_comment_head"
+        android:layout_width="@dimen/lib_framework_dimen_28"
+        android:layout_height="@dimen/lib_framework_dimen_28"
+        android:src="@drawable/lib_framework_man"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_border_color="#FFE4E4E4"
+        app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+        app:riv_corner_radius="@dimen/lib_framework_font_14" />
+
+    <TextView
+        android:id="@id/lib_market_item_goods_comment_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#FF7A7A7A"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_item_goods_comment_head"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_item_goods_comment_head"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_item_goods_comment_cancel_label"
+        app:layout_constraintTop_toTopOf="@id/lib_market_item_goods_comment_head"
+        tools:text="第比利斯的雨" />
+
+    <include
+        android:id="@id/lib_market_item_goods_comment_cancel_label"
+        layout="@layout/lib_framework_include_user_cancel_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_4"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_item_goods_comment_name"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_item_goods_comment_name"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_item_goods_comment_name"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@id/lib_market_item_goods_comment_content"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:textColor="#FF333333"
+        android:textSize="@dimen/lib_framework_font_14"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_item_goods_comment_head"
+        tools:text="是我的一个好朋友是我门的的影响全球万家庭的教养宝典出版界的销售奇迹，世界上译本最多的书之一你们是我的一个好朋友是我门的书本…" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

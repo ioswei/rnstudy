@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tv_register"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="@dimen/dimen_25"
+        android:layout_marginTop="@dimen/dimen_30"
+        android:layout_marginRight="@dimen/dimen_25"
+        android:background="@drawable/shape_enable_red_button"
+        android:gravity="center"
+        android:text="@string/text_register"
+        android:textColor="@color/color_ff_90"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+</LinearLayout>

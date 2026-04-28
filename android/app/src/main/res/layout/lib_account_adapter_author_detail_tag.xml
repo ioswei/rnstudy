@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="@color/lib_framework_background"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_account_adapter_author_detail_tag_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_8"
+        android:background="@android:color/white"
+        android:paddingLeft="@dimen/lib_framework_font_16"
+        android:paddingTop="@dimen/lib_framework_font_16"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:paddingBottom="@dimen/lib_framework_font_16"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/lib_framework_pld_product"
+        android:textColor="@android:color/black"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/lib_account_adapter_author_detail_tag_describe"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="标题" />
+
+    <TextView
+        android:id="@id/lib_account_adapter_author_detail_tag_describe"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:drawableRight="@drawable/lib_account_ic_go_black"
+        android:drawablePadding="@dimen/lib_framework_dimen_4"
+        android:gravity="center_vertical"
+        android:paddingRight="@dimen/lib_framework_font_16"
+        android:textColor="@android:color/black"
+        android:textSize="@dimen/lib_framework_font_12"
+        app:layout_constraintBottom_toBottomOf="@id/lib_account_adapter_author_detail_tag_content"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_account_adapter_author_detail_tag_content"
+        tools:text="描述" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".activity.GiftsListActivity">
+
+<!--    <com.scwang.smart.refresh.layout.SmartRefreshLayout-->
+<!--        android:id="@id/lib_market_fragment_cultural_museum_refresh_layout"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="0dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent">-->
+
+
+<!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent">-->
+<!--            &lt;!&ndash;固定-标题栏模块&ndash;&gt;-->
+<!--            <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                android:id="@id/lib_market_fragment_cultural_museum_title_bar"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent"-->
+<!--                tools:background="@color/lib_framework_purple">-->
+
+<!--                <View-->
+<!--                    android:id="@id/lib_market_fragment_cultural_museum_ceiling"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="0dp"-->
+<!--                    android:alpha="0"-->
+<!--                    android:background="@android:color/white"-->
+<!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                    app:layout_constraintRight_toRightOf="parent"-->
+<!--                    app:layout_constraintTop_toTopOf="@id/lib_market_fragment_cultural_museum_top_bar" />-->
+
+<!--                &lt;!&ndash;状态栏高度占位&ndash;&gt;-->
+<!--                <View-->
+<!--                    android:id="@id/lib_market_fragment_cultural_museum_top_bar"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="1dp"-->
+<!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                &lt;!&ndash;顶部栏&ndash;&gt;-->
+<!--                <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                    android:id="@id/lib_market_fragment_cultural_museum_search_model"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:paddingTop="27dp"-->
+<!--                    android:visibility="visible"-->
+<!--                    app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                    app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_top_bar">-->
+
+<!--                    &lt;!&ndash; 搜索框及分类导航条 - 吸顶栏 &ndash;&gt;-->
+<!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                        android:id="@id/lib_market_fragment_cultural_museum_search_bar"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                        app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                        &lt;!&ndash;搜索框&ndash;&gt;-->
+<!--                        &lt;!&ndash;                <com.lihang.ShadowLayout&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:id="@id/lib_market_fragment_cultural_museum_search_box_shadow"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_width="0dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_height="wrap_content"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_marginStart="12dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_marginEnd="12dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:hl_cornerRadius="20dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:hl_layoutBackground="#CCEEEEEE"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:hl_shadowColor="#CCEEEEEE"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:hl_shadowLimit="8dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:hl_shadowOffsetX="0dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:hl_shadowOffsetY="0dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:layout_constraintBottom_toBottomOf="parent"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:layout_constraintLeft_toLeftOf="parent"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:layout_constraintRight_toLeftOf="@id/lib_market_fragment_cultural_museum_search_model_car_num"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:layout_constraintTop_toTopOf="parent">&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@id/lib_market_fragment_cultural_museum_search_box_shadow"-->
+<!--                            android:layout_width="0dp"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginStart="8dp"-->
+<!--                            android:layout_marginEnd="8dp"-->
+<!--                            android:paddingTop="12dp"-->
+<!--                            android:paddingBottom="12dp"-->
+<!--                            android:paddingEnd="8dp"-->
+<!--                            android:paddingStart="8dp"-->
+<!--                            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                            app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                            app:layout_constraintRight_toLeftOf="@id/lib_market_fragment_cultural_museum_search_model_car_num"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            &lt;!&ndash;                    <com.sisyphe.framework.widget.supertext.SuperTextView&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:id="@id/lib_market_fragment_cultural_museum_search_model_font"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:layout_width="match_parent"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:layout_height="36dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:background="@drawable/lib_market_shape_corner_dark_gray_translucent"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:drawablePadding="4dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:gravity="center_vertical"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:includeFontPadding="false"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:paddingStart="13dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        android:paddingTop="1.5dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        app:st_leftDrawableHeight="18dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        app:st_leftDrawableWidth="18dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        app:layout_constraintTop_toTopOf="parent"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                        app:layout_constraintLeft_toLeftOf="parent"/>&ndash;&gt;-->
+<!--                            <ImageView-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="36dp"-->
+<!--                                android:background="@drawable/lib_market_shape_corner_dark_gray_translucent"-->
+<!--                                android:drawablePadding="4dp"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:includeFontPadding="false"-->
+<!--                                android:paddingStart="13dp"-->
+<!--                                android:paddingTop="1.5dp"-->
+<!--                                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent"-->
+<!--                                app:st_leftDrawableHeight="18dp"-->
+<!--                                app:st_leftDrawableWidth="18dp" />-->
+
+<!--                            <androidx.constraintlayout.utils.widget.ImageFilterView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_search_icon"-->
+<!--                                android:layout_width="@dimen/lib_framework_dimen_20"-->
+<!--                                android:layout_height="@dimen/lib_framework_dimen_20"-->
+<!--                                android:layout_marginStart="@dimen/lib_framework_dimen_12"-->
+<!--                                android:layout_marginTop="8dp"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:src="@drawable/lib_search_ic_search_icon_dark"-->
+<!--                                android:tint="@color/lib_framework_black"-->
+<!--                                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <com.sisyphe.framework.widget.MarqueeView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_marquee"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="@dimen/lib_framework_dimen_36"-->
+<!--                                android:layout_marginStart="38dp"-->
+<!--                                app:layout_constraintLeft_toLeftOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent"-->
+<!--                                app:mvAnimDuration="500"-->
+<!--                                app:mvDirection="bottom_to_top"-->
+<!--                                app:mvGravity="left"-->
+<!--                                app:mvInterval="3000"-->
+<!--                                app:mvSingleLine="true"-->
+<!--                                app:mvTextColor="#B2FFFFFF"-->
+<!--                                app:mvTextSize="@dimen/lib_framework_font_14" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                        &lt;!&ndash;                </com.lihang.ShadowLayout>&ndash;&gt;-->
+<!--                        &lt;!&ndash;搜索文案图标&ndash;&gt;-->
+
+<!--                        <androidx.constraintlayout.utils.widget.ImageFilterView-->
+<!--                            android:id="@id/lib_market_fragment_cultural_museum_scan"-->
+<!--                            android:layout_width="36dp"-->
+<!--                            android:layout_height="36dp"-->
+<!--                            android:layout_marginEnd="18dp"-->
+<!--                            android:padding="@dimen/lib_framework_dimen_8"-->
+<!--                            android:src="@drawable/lib_framework_scan_ico_main"-->
+<!--                            app:layout_constraintBottom_toBottomOf="@id/lib_market_fragment_cultural_museum_search_box_shadow"-->
+<!--                            app:layout_constraintRight_toRightOf="@id/lib_market_fragment_cultural_museum_search_box_shadow"-->
+<!--                            app:layout_constraintTop_toTopOf="@id/lib_market_fragment_cultural_museum_search_box_shadow" />-->
+
+<!--                        &lt;!&ndash;购物车&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@id/lib_market_fragment_cultural_museum_search_model_car_num"-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="0dp"-->
+<!--                            android:layout_marginRight="6dp"-->
+<!--                            app:layout_constraintBottom_toBottomOf="@id/lib_market_fragment_cultural_museum_search_box_shadow"-->
+<!--                            app:layout_constraintRight_toRightOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="@id/lib_market_fragment_cultural_museum_search_box_shadow">-->
+
+<!--                            <androidx.constraintlayout.utils.widget.ImageFilterView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_search_model_car"-->
+<!--                                android:layout_width="24dp"-->
+<!--                                android:layout_height="24dp"-->
+<!--                                android:layout_marginRight="10dp"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:padding="2dp"-->
+<!--                                android:src="@drawable/lib_framework_comm_shoppingcart_ico"-->
+<!--                                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                                app:layout_constraintRight_toRightOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <com.sisyphe.framework.view.BadgeTextView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_car_num"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginTop="-4dp"-->
+<!--                                android:gravity="center"-->
+<!--                                android:textColor="@android:color/white"-->
+<!--                                android:textSize="@dimen/lib_framework_dimen_12"-->
+<!--                                android:visibility="gone"-->
+<!--                                app:layout_constraintRight_toRightOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="@id/lib_market_fragment_cultural_museum_search_model_car"-->
+<!--                                tools:text="99+"-->
+<!--                                tools:visibility="visible" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--                </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--            &lt;!&ndash;复杂滚动控件（支持吸顶和列表跟随），此处吸顶上部直接滚出，底部列表跟随吸顶滚动&ndash;&gt;-->
+<!--            <androidx.coordinatorlayout.widget.CoordinatorLayout-->
+<!--                android:id="@id/lib_market_fragment_cultural_museum_content_cl"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="0dp"-->
+<!--                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_title_bar">-->
+
+<!--                <com.google.android.material.appbar.AppBarLayout-->
+<!--                    android:id="@id/lib_market_fragment_cultural_museum_app_bar"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:background="@android:color/transparent"-->
+<!--                    app:elevation="0dp"-->
+<!--                    app:layout_behavior="com.sisyphe.framework.AppBarLayoutBehavior"-->
+<!--                    tools:background="@color/lib_framework_red">-->
+<!--                    &lt;!&ndash;                    app:layout_behavior="@string/appbar_scrolling_view_behavior">&ndash;&gt;-->
+
+<!--                    <com.google.android.material.appbar.CollapsingToolbarLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        app:layout_scrollFlags="scroll|exitUntilCollapsed">-->
+<!--                        &lt;!&ndash;滑出内容，布局存放位置&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content">-->
+<!--                            &lt;!&ndash;金刚区，需求描述：1.根据后台配置数量，前台有两种样式（固定、横滑）；2.超过10个时，显示横滑提示条（10个时隐藏横提示条）&ndash;&gt;-->
+<!--                            <com.sisyphe.market.activity.view.cultural.CulturalMuseumKingDistrictView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_king_district_view"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+<!--                            &lt;!&ndash;banner和广告模块，需求描述：- 固定：banner1 、banner2、文创畅销榜；- 可配置：下方2个图片广告区域。注意：广告图片区域在没有配置时隐藏此区域&ndash;&gt;-->
+<!--                            <com.sisyphe.market.activity.view.cultural.CulturalMuseumBannerAdvView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_banner_adv_view"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_king_district_view" />-->
+<!--                            &lt;!&ndash;营销营销楼层区&ndash;&gt;-->
+<!--                            <com.sisyphe.market.activity.view.cultural.CulturalMuseumMarketingView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_marketing_view"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_banner_adv_view" />-->
+
+<!--                            &lt;!&ndash;重点推荐商品区&ndash;&gt;-->
+<!--                            <com.sisyphe.market.activity.view.cultural.CulturalMuseumImportantView-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_important_view"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_marketing_view" />-->
+
+<!--                            &lt;!&ndash;更多推荐（标题文案，跟随滑出）&ndash;&gt;-->
+<!--                            <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                                android:id="@id/lib_market_fragment_cultural_museum_recommend_title_cl"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:paddingTop="12dp"-->
+<!--                                android:paddingBottom="20dp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_important_view">-->
+
+<!--                                <View-->
+<!--                                    android:layout_width="74dp"-->
+<!--                                    android:layout_height="1.5dp"-->
+<!--                                    android:layout_marginEnd="14dp"-->
+<!--                                    android:background="@drawable/lib_market_shape_orange_gradient_left"-->
+<!--                                    app:layout_constraintBottom_toBottomOf="@id/lib_market_fragment_cultural_museum_recommend_title"-->
+<!--                                    app:layout_constraintEnd_toStartOf="@id/lib_market_fragment_cultural_museum_recommend_title"-->
+<!--                                    app:layout_constraintTop_toTopOf="@id/lib_market_fragment_cultural_museum_recommend_title" />-->
+
+<!--                                <TextView-->
+<!--                                    android:id="@id/lib_market_fragment_cultural_museum_recommend_title"-->
+<!--                                    android:layout_width="wrap_content"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="更多推荐"-->
+<!--                                    android:textColor="#333333"-->
+<!--                                    android:textSize="16dp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                    app:layout_constraintStart_toStartOf="parent"-->
+<!--                                    app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                                <View-->
+<!--                                    android:layout_width="74dp"-->
+<!--                                    android:layout_height="1.5dp"-->
+<!--                                    android:layout_marginStart="14dp"-->
+<!--                                    android:background="@drawable/lib_market_shape_orange_gradient_right"-->
+<!--                                    app:layout_constraintBottom_toBottomOf="@id/lib_market_fragment_cultural_museum_recommend_title"-->
+<!--                                    app:layout_constraintStart_toEndOf="@id/lib_market_fragment_cultural_museum_recommend_title"-->
+<!--                                    app:layout_constraintTop_toTopOf="@id/lib_market_fragment_cultural_museum_recommend_title" />-->
+
+<!--                            </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                    </com.google.android.material.appbar.CollapsingToolbarLayout>-->
+
+<!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content">-->
+
+<!--                        &lt;!&ndash;吸顶内容，布局存放位置&ndash;&gt;-->
+<!--                        <net.lucode.hackware.magicindicator.MagicIndicator-->
+<!--                            android:id="@id/lib_market_fragment_cultural_museum_recommend_indicator"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="36dp"-->
+<!--                            android:paddingLeft="4dp"-->
+<!--                            android:paddingRight="4dp"-->
+<!--                            app:layout_constraintStart_toStartOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent"-->
+<!--                            app:tabIndicatorColor="#DFA450" />-->
+
+<!--                        <View-->
+<!--                            android:id="@id/lib_market_fragment_cultural_museum_recommend_indicator_divide"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="2dp"-->
+<!--                            android:layout_marginTop="10dp"-->
+<!--                            android:visibility="invisible"-->
+<!--                            android:background="#1AC0C0C0"-->
+<!--                            tools:visibility="visible"-->
+<!--                            app:layout_constraintStart_toStartOf="parent"-->
+<!--                            app:layout_constraintTop_toBottomOf="@id/lib_market_fragment_cultural_museum_recommend_indicator" />-->
+
+<!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                </com.google.android.material.appbar.AppBarLayout>-->
+<!--                &lt;!&ndash;列表内容，布局存放位置&ndash;&gt;-->
+<!--                <androidx.viewpager.widget.ViewPager-->
+<!--                    android:id="@id/lib_market_fragment_cultural_museum_recommend_pager"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    app:layout_behavior="@string/appbar_scrolling_view_behavior"-->
+<!--                    tools:background="@color/lib_framework_blue" />-->
+
+<!--            </androidx.coordinatorlayout.widget.CoordinatorLayout>-->
+
+<!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--    </com.scwang.smart.refresh.layout.SmartRefreshLayout>-->
+</androidx.constraintlayout.widget.ConstraintLayout>

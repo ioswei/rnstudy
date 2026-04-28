@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_framework_icon_share"></string>
+    <string name="lib_framework_icon_service"></string>
+    <string name="lib_framework_entry_fragment_icon_selected"></string>
+    <string name="lib_framework_entry_fragment_icon"></string>
+    <string name="lib_framework_shopping_cart_fragment_icon_selected"></string>
+    <string name="lib_framework_shopping_cart_fragment_icon"></string>
+    <string name="lib_framework_personal_fragment_icon_selected"></string>
+    <string name="lib_framework_personal_fragment_icon"></string>
+    <string name="lib_framework_close_icon_black"></string>
+    <string name="lib_framework_icon_cart"></string>
+    <string name="lib_framework_icon_collection"></string>
+    <string name="lib_framework_icon_collection_solid"></string>
+    <string name="lib_framework_icon_more"></string>
+    <string name="lib_framework_icon_go"></string>
+    <string name="lib_framework_icon_right_back"></string>
+    <string name="lib_framework_icon_left_back"></string>
+    <string name="lib_framework_icon_add"></string>
+    <string name="lib_framework_icon_top_arrow"></string>
+    <string name="lib_framework_icon_down_arrow"></string>
+    <string name="lib_framework_icon_market_category_more"></string>
+    <string name="lib_framework_ico_right_arrow"></string>
+</resources>

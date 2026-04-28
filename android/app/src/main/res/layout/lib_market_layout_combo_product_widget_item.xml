@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:paddingRight="16dp">
+
+    <TextView
+        android:id="@id/lib_market_layout_combo_product_widget_item_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="6dp"
+        android:background="@drawable/lib_market_layout_combo_product_widget_item_ic_selected"
+        android:maxLines="1"
+        android:paddingLeft="22dp"
+        android:paddingTop="6dp"
+        android:paddingRight="22dp"
+        android:paddingBottom="6dp"
+        android:singleLine="true"
+        android:textColor="#046626"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_market_layout_combo_product_widget_item_tag"
+        tools:text="暗夜黑套装" />
+
+    <TextView
+        android:id="@id/lib_market_layout_combo_product_widget_item_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="-15dp"
+        android:background="@drawable/lib_market_layout_combo_product_widget_item_ic_tag_select"
+        android:paddingLeft="6dp"
+        android:paddingTop="2dp"
+        android:paddingRight="6dp"
+        android:paddingBottom="2dp"
+        android:text="缺货"
+        android:textColor="@android:color/white"
+        android:textSize="10dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

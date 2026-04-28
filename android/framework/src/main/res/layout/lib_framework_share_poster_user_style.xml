@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.MyRectangle
+            android:id="@id/lib_share_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:heightWeight="11"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:widthWeight="7">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_share_user_poster"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!-- 用于展示背景 -->
+                <ImageView
+                    android:id="@id/lib_share_user_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/lib_share_user_homepage_bg"
+                    android:visibility="visible" />
+
+                <!-- 用于分享背景 -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_26"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_80"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_26"
+                    android:background="@drawable/lib_share_shape_user_homepage_bg"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_share_user_hint"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:layout_width="128dp"
+                    android:layout_height="38dp"
+                    android:layout_marginBottom="37dp"
+                    android:background="@drawable/lib_share_ic_write_semicircle"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_share_user_head"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_user_head"
+                    app:layout_constraintRight_toRightOf="@id/lib_share_user_head" />
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:layout_width="@dimen/dp_72"
+                    android:layout_height="@dimen/dp_72"
+                    android:background="@android:color/white"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_share_user_head"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_share_user_head"
+                    app:layout_constraintRight_toRightOf="@id/lib_share_user_head"
+                    app:layout_constraintTop_toTopOf="@id/lib_share_user_head"
+                    app:riv_mutate_background="true"
+                    app:riv_oval="true" />
+
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/lib_share_user_head"
+                    android:layout_width="68dp"
+                    android:layout_height="68dp"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_50"
+                    android:background="@android:color/white"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/lib_framework_man"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_mutate_background="true"
+                    app:riv_oval="true" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_share_user_nick"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_50"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_50"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:singleLine="true"
+                    android:text="Hi,欢迎来到西西弗书店"
+                    android:textColor="@android:color/black"
+                    android:textSize="@dimen/lib_framework_dimen_18"
+                    app:layout_constraintTop_toBottomOf="@id/lib_share_user_head"
+                    app:typeFace="BOLD" />
+
+                <TextView
+                    android:id="@id/lib_share_user_autograph"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_50"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_50"
+                    android:ellipsize="end"
+                    android:gravity="center|top"
+                    android:lineSpacingExtra="@dimen/lib_framework_dimen_4"
+                    android:maxLines="2"
+                    android:text="这个人很懒，什么都没有介绍。"
+                    android:textColor="#FF666666"
+                    android:textSize="@dimen/lib_framework_font_12"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_share_user_nick" />
+
+                <com.sisyphe.framework.view.MyRectangle
+                    android:id="@id/lib_share_user_mr_qr"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="108dp"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_22"
+                    android:layout_marginRight="108dp"
+                    android:background="@drawable/lib_share_shape_user_homepage_qr_bg"
+                    android:padding="@dimen/lib_framework_dimen_6"
+                    app:heightWeight="1"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_share_user_autograph"
+                    app:widthWeight="1">
+
+                    <ImageView
+                        android:id="@+id/lib_share_user_qr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/lib_framework_ic_qr_placeholder"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </com.sisyphe.framework.view.MyRectangle>
+
+                <TextView
+                    android:id="@id/lib_share_user_hint"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/lib_framework_dimen_42"
+                    android:layout_marginTop="@dimen/lib_framework_dimen_8"
+                    android:layout_marginRight="@dimen/lib_framework_dimen_42"
+                    android:gravity="center"
+                    android:paddingBottom="34dp"
+                    android:text="打开西西弗APP  查看我的更多分享"
+                    android:textColor="#FFC1C1C1"
+                    android:textSize="@dimen/lib_framework_dimen_10"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_share_user_mr_qr" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/lib_framework_dimen_20"
+                    android:src="@mipmap/lib_share_user_homepage_label"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.sisyphe.framework.view.MyRectangle>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

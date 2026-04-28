@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+    android:layout_marginRight="@dimen/lib_framework_dimen_8"
+    android:layout_marginTop="@dimen/lib_framework_dimen_3"
+    android:layout_marginBottom="@dimen/lib_framework_dimen_3"
+    android:background="@drawable/lib_mirror_card_bg_second_white"
+    android:paddingEnd="@dimen/lib_framework_dimen_8"
+    tools:ignore="RtlSymmetry">
+
+    <com.sisyphe.framework.view.GoodsListVerticalItemView
+        android:id="@id/lib_mirror_activity_win_will_products_item_data"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

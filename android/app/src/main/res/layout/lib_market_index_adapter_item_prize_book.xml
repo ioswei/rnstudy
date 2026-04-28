@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@id/lib_market_index_adapter_item_prize_book_title"
+        android:layout_width="76dp"
+        android:layout_height="29dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_market_shape_gray_sub_title_bg"
+        android:gravity="center"
+        android:text="世界奖项"
+        android:textColor="#333333"
+        android:textSize="13dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_market_index_adapter_item_prize_book_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:clipToPadding="false"
+        android:paddingLeft="16dp"
+        android:paddingRight="3dp"
+        android:paddingBottom="21dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_prize_book_title"
+        app:layout_constraintVertical_bias="0" />
+
+    <View
+        android:id="@id/lib_market_index_adapter_item_prize_book_div"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:background="#F9F9F9"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_index_adapter_item_prize_book_recycler_view" />
+</androidx.constraintlayout.widget.ConstraintLayout>

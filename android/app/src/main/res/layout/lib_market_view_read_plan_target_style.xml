@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@id/lib_market_view_read_plan_target_textview"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxWidth="88dp"
+        android:maxLines="1"
+        android:paddingLeft="7dp"
+        android:paddingRight="7dp"
+        android:textColor="#046626"
+        android:textSize="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:st_backgroundColor="#ffffff"
+        app:st_radius="7dp"
+        tools:text="满200减20元满200减20元满200减20元满200减20元满200减20元" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+  <path
+      android:pathData="M1.571,1.571L17,1.571L17,17L1.571,17Z"
+      android:strokeWidth="1"
+      android:fillColor="#000000"
+      android:fillAlpha="0.01"
+      android:fillType="evenOdd"
+      android:strokeColor="#00000000"/>
+  <path
+      android:pathData="M4.786,13.786L4.786,7.357C4.786,4.872 6.8,2.857 9.286,2.857C11.771,2.857 13.786,4.872 13.786,7.357L13.786,13.786"
+      android:strokeLineJoin="round"
+      android:strokeWidth="0.8775"
+      android:fillColor="#00000000"
+      android:strokeColor="#000000"
+      android:fillType="evenOdd"/>
+  <path
+      android:pathData="M2.857,13.786L15.714,13.786"
+      android:strokeLineJoin="round"
+      android:strokeWidth="0.8775"
+      android:fillColor="#00000000"
+      android:strokeColor="#000000"
+      android:fillType="evenOdd"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M10.893,14.107L10.893,13.786L7.679,13.786L7.679,14.107C7.679,14.995 8.398,15.714 9.286,15.714C10.173,15.714 10.893,14.995 10.893,14.107Z"
+      android:strokeLineJoin="round"
+      android:strokeWidth="0.8775"
+      android:fillColor="#00000000"
+      android:strokeColor="#000000"
+      android:fillType="evenOdd"/>
+</vector>

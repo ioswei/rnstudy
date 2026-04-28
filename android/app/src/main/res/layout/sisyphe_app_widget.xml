@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:layout_gravity="center"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@id/ai_app_widget_button"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="center"
+        android:layout_weight="1"
+        android:src="@drawable/ic_ai_actionbar_logo" />
+
+    <ImageView
+        android:id="@id/calendar_app_widget_button"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="center"
+        android:layout_weight="1"
+        android:src="@drawable/lib_framework_svg_calendar_white"
+        app:tint="@android:color/white" />
+
+    <ImageView
+        android:id="@id/user_app_widget_button"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="center"
+        android:layout_weight="1"
+        android:src="@drawable/ic_ai_input_recommend_vip_code"
+        android:tint="@android:color/white" />
+
+</LinearLayout>

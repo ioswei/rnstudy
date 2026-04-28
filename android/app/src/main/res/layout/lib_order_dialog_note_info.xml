@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="@dimen/lib_framework_dimen_16"
+    android:background="@drawable/lib_order_shape_dialog_common_bg">
+
+    <TextView
+        android:id="@id/lib_order_dialog_note_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="订单备注"
+        android:textColor="#000000"
+        android:textSize="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <ImageView
+        android:id="@+id/lib_order_dialog_note_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@id/lib_order_dialog_note_title"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_dialog_note_title"
+        app:layout_constraintRight_toRightOf="parent"
+        android:padding="@dimen/lib_framework_dimen_16"
+        android:src="@drawable/lib_order_ic_pop_close" />
+
+    <EditText
+        android:id="@+id/lib_order_dialog_note_edit"
+        android:layout_width="match_parent"
+        android:layout_height="124dp"
+        android:layout_marginTop="@dimen/lib_framework_dimen_24"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:maxLength="100"
+        android:inputType="textMultiLine"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_note_title"
+        android:background="@drawable/lib_order_dialog_note_edit_shape"
+        android:gravity="left"
+        android:padding="@dimen/lib_framework_dimen_12"
+        android:hint="选填，付款后商家可见"
+        android:textColorHint="#CCCCCC"
+        android:textSize="@dimen/lib_framework_font_14"
+        android:textColor="@color/lib_framework_black" />
+
+    <TextView
+        android:id="@+id/lib_order_dialog_note_edit_brief"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_4"
+        app:layout_constraintRight_toRightOf="@id/lib_order_dialog_note_edit"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_note_edit"
+        android:text="0/100"
+        android:textColor="@color/lib_framework_black"
+        android:textSize="@dimen/lib_framework_font_12" />
+
+    <com.sisyphe.framework.widget.supertext.SuperTextView
+        android:id="@+id/lib_order_dialog_note_sure"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_dialog_note_edit"
+        android:layout_marginTop="100dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        app:st_backgroundColor="#046626"
+        app:st_radius="@dimen/lib_framework_dimen_4"
+        app:st_rippleEnable="true"
+        app:st_textColor="@color/lib_framework_white"
+        android:gravity="center"
+        android:text="确 定"
+        android:textSize="@dimen/lib_framework_font_14" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_action_bar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_nav_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/lib_order_ic_nav_back_light"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@android:color/black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:text="电子小票预览"
+            android:textColor="@android:color/black"
+            android:textSize="18dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_cut_line"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#DCDCDC"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_action_bar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_scroll_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_cut_line">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_scroll_view_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_begin="24dp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_end="24dp" />
+
+            <ImageView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_logo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                android:src="@mipmap/lib_order_layout_offline_order_detail_ticket_preview_ic_logo"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_code_bar"
+                android:layout_width="0dp"
+                android:layout_height="86dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginRight="32dp"
+                android:scaleType="fitXY"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_logo"
+                tools:background="@android:color/holo_purple" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_order_code"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:letterSpacing=".12"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_code_bar"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_code_bar"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_code_bar"
+                app:typeFace="BOLD"
+                tools:text="37K0J76B01TF0K0JC4S" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_station_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textColor="#363636"
+                android:textSize="18dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_order_code"
+                app:typeFace="BOLD"
+                tools:text="重庆东原点-书店" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_create_order_time_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="下单时间："
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_station_name"
+                app:typeFace="BOLD" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_create_order_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_create_order_time_title"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_create_order_time_title"
+                app:typeFace="BOLD"
+                tools:text="2023-02-10 18:03:24" />
+
+            <View
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_one"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_create_order_time_title" />
+
+            <View
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_two"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="1dp"
+                android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_one" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_product_header"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_two">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_goods"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="商品"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:minWidth="40dp"
+                    android:text="单价"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_goods"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_goods"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_goods"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="30dp"
+                    android:minWidth="30dp"
+                    android:text="数量"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_price"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_price"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_price"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_discount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="43dp"
+                    android:gravity="center"
+                    android:minWidth="60dp"
+                    android:text="优惠"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_num"
+                    app:layout_constraintLeft_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_num"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_num"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_payable_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="right"
+                    android:minWidth="60dp"
+                    android:text="应收"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_discount"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_discount"
+                    app:typeFace="BOLD" />
+
+                <View
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_three"
+                    android:layout_width="0dp"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_goods"
+                    app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_payable_amount"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_tips_goods" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_product_list"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:overScrollMode="never"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_product_header"
+                tools:background="@android:color/holo_green_light"
+                tools:layout_height="120dp" />
+
+            <View
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_four"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_product_list" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_four">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="合计："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="3dp"
+                    android:layout_marginBottom="1dp"
+                    android:text="¥"
+                    android:textColor="@android:color/black"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_title"
+                    app:typeFace="BOLD"
+                    tools:text="69.00" />
+
+                <View
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_five"
+                    android:layout_width="0dp"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                    app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_title"
+                    app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_title" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 应付金额 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_total_amount_container">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="应付金额："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="3dp"
+                    android:layout_marginBottom="1dp"
+                    android:text="¥"
+                    android:textColor="@android:color/black"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount_title"
+                    app:typeFace="BOLD"
+                    tools:text="89.00" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 实付金额 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payable_amount_container">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="实收金额："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="3dp"
+                    android:layout_marginBottom="1dp"
+                    android:text="¥"
+                    android:textColor="@android:color/black"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount_title"
+                    app:typeFace="BOLD"
+                    tools:text="79.00" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 优惠金额 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_actual_amount_container"
+                tools:visibility="visible">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="优惠金额："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="3dp"
+                    android:layout_marginBottom="1dp"
+                    android:text="¥"
+                    android:textColor="@android:color/black"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount_title"
+                    app:typeFace="BOLD"
+                    tools:text="89.00" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 找零 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_amount_container"
+                tools:visibility="visible">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="找零："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="3dp"
+                    android:layout_marginBottom="1dp"
+                    android:text="¥"
+                    android:textColor="@android:color/black"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount_title"
+                    app:typeFace="BOLD"
+                    tools:text="0.01" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 抹零 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_change_amount_container"
+                tools:visibility="visible">
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="抹零："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount_symbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="3dp"
+                    android:layout_marginBottom="1dp"
+                    android:text="¥"
+                    android:textColor="@android:color/black"
+                    android:textSize="12dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount"
+                    app:layout_constraintRight_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount_title"
+                    app:typeFace="BOLD"
+                    tools:text="0.01" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_six"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_erase_amount_container" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="优惠活动："
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_six"
+                app:typeFace="BOLD" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_list"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:overScrollMode="never"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_title"
+                tools:background="@android:color/holo_orange_light"
+                tools:layout_height="80dp"
+                tools:layout_marginTop="4dp" />
+
+            <View
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_seven"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_discount_list" />
+
+            <com.sisyphe.framework.widget.SongTypefaceTextView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_payment_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="支付方式："
+                android:textColor="@android:color/black"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_seven"
+                app:typeFace="BOLD" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_payment_list"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:overScrollMode="never"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payment_title"
+                tools:background="@android:color/holo_blue_light"
+                tools:layout_height="80dp"
+                tools:layout_marginTop="4dp" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:layout_constraintLeft_toLeftOf="@id/lib_order_layout_offline_order_detail_ticket_preview_left_line"
+                app:layout_constraintRight_toRightOf="@id/lib_order_layout_offline_order_detail_ticket_preview_right_line"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_payment_list">
+
+                <View
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_eight"
+                    android:layout_width="0dp"
+                    android:layout_height="2dp"
+                    android:background="@drawable/lib_order_layout_offline_order_detail_ticket_preview_dash_line"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="本次积分："
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_dash_line_eight"
+                    app:typeFace="BOLD" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_integral"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintBottom_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_title"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_title"
+                    app:typeFace="BOLD"
+                    tools:text="43320.13" />
+
+                <com.sisyphe.framework.widget.SongTypefaceTextView
+                    android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_explain"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@android:color/black"
+                    android:textSize="14dp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_title"
+                    app:typeFace="MEDIUM"
+                    tools:text="（订单完成后7天内到账）" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_empty"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_order_layout_offline_order_detail_ticket_preview_integral_container" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="62dp"
+        android:background="@android:color/white"
+        android:elevation="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@id/lib_order_layout_offline_order_detail_ticket_preview_save_button"
+            android:layout_width="168dp"
+            android:layout_height="44dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:stateListAnimator="@null"
+            android:text="保存至相册"
+            android:textColor="#046626"
+            android:textSize="16dp"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            app:backgroundTint="@android:color/white"
+            app:cornerRadius="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeColor="#046626"
+            app:strokeWidth="1dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

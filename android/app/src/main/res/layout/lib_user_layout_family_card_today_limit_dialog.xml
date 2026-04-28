@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_52"
+        android:layout_marginRight="@dimen/lib_framework_dimen_52"
+        android:minHeight="247dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_framework_shape_white_corner12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="修改每日消费限额"
+            android:textColor="#333333"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="24dp"
+            android:text="设置每日消费限额"
+            android:textColor="#333333"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_today_limit_dialog_title" />
+        <!--限额-开关-->
+        <CheckBox
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_check"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/lib_user_check_selector"
+            android:button="@android:color/transparent"
+            android:checked="true"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_layout_family_card_today_limit_dialog_name"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_user_layout_family_card_today_limit_dialog_name" />
+
+        <!--限额编辑内容-->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_today_limit_dialog_name">
+
+            <!--限额-RMB符号-->
+            <TextView
+                android:id="@id/lib_user_layout_family_card_today_limit_dialog_symbol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                android:text="￥"
+                android:textColor="#000000"
+                android:textSize="12dp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_layout_family_card_today_limit_dialog_value"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="@id/lib_user_layout_family_card_today_limit_dialog_value" />
+
+            <!--限额-编辑框-->
+            <EditText
+                android:id="@id/lib_user_layout_family_card_today_limit_dialog_value"
+                android:layout_width="0dp"
+                android:layout_height="26dp"
+                android:layout_marginRight="12dp"
+                android:background="#00000000"
+                android:hint="请输入1~5000的整数"
+                android:inputType="number"
+                android:maxLength="5"
+                android:paddingLeft="3dp"
+                android:textColorHint="#B3999999"
+                android:textSize="12dp"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_layout_family_card_today_limit_dialog_symbol"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <!--编辑框底线-->
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:background="#1A333333"
+                app:layout_constraintLeft_toLeftOf="@id/lib_user_layout_family_card_today_limit_dialog_symbol"
+                app:layout_constraintRight_toRightOf="@id/lib_user_layout_family_card_today_limit_dialog_value"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_today_limit_dialog_value" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <!--限额提示-->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="* 限额修改后，限额即时生效，亲情卡用户将收到限额修改的消息通知；"
+            android:textColor="#999999"
+            android:textSize="11dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_layout_family_card_today_limit_dialog_container" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#F0F0F0"
+            app:layout_constraintBottom_toTopOf="@id/lib_user_layout_family_card_today_limit_dialog_ok"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="13dp"
+            android:text="取消"
+            android:textColor="#999999"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_layout_family_card_today_limit_dialog_ok" />
+
+        <TextView
+            android:id="@id/lib_user_layout_family_card_today_limit_dialog_ok"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/lib_user_shape_white_br_right_radius_8"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="13dp"
+            android:text="确定"
+            android:textColor="#999999"
+            android:textSize="14dp"
+            android:enabled="false"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_layout_family_card_today_limit_dialog_cancel"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <ImageView
+            android:layout_width="0.5dp"
+            android:layout_height="0dp"
+            android:background="#F0F0F0"
+            app:layout_constraintRight_toRightOf="@id/lib_user_layout_family_card_today_limit_dialog_cancel"
+            app:layout_constraintTop_toTopOf="@id/lib_user_layout_family_card_today_limit_dialog_cancel"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

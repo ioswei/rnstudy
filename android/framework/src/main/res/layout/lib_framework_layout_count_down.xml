@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center">
+
+    <ImageView
+        android:id="@id/lib_framework_layout_count_down_hour_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@mipmap/lib_framework_layout_count_down_ic_red" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_count_down_hour"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:text="00"
+        android:textColor="@android:color/white"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_hour_background"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_count_down_hour_background"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_layout_count_down_hour_background"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_hour_background" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_count_down_split_between_hour_and_minute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginBottom="2dp"
+        android:text=":"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_hour_background"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_count_down_hour_background"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_hour_background" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_count_down_minute_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_hour"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_count_down_split_between_hour_and_minute"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_hour"
+        tools:src="@mipmap/lib_framework_layout_count_down_ic_red" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_count_down_minute"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:text="00"
+        android:textColor="@android:color/white"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_minute_background"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_count_down_minute_background"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_layout_count_down_minute_background"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_minute_background" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_count_down_split_between_minute_and_second"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginBottom="2dp"
+        android:text=":"
+        android:textColor="@android:color/black"
+        android:textSize="13dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_minute_background"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_count_down_minute_background"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_minute_background" />
+
+    <ImageView
+        android:id="@id/lib_framework_layout_count_down_second_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_minute_background"
+        app:layout_constraintLeft_toRightOf="@id/lib_framework_layout_count_down_split_between_minute_and_second"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_minute_background"
+        tools:src="@mipmap/lib_framework_layout_count_down_ic_red" />
+
+    <TextView
+        android:id="@id/lib_framework_layout_count_down_second"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:text="00"
+        android:textColor="@android:color/white"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_framework_layout_count_down_second_background"
+        app:layout_constraintLeft_toLeftOf="@id/lib_framework_layout_count_down_second_background"
+        app:layout_constraintRight_toRightOf="@id/lib_framework_layout_count_down_second_background"
+        app:layout_constraintTop_toTopOf="@id/lib_framework_layout_count_down_second_background" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

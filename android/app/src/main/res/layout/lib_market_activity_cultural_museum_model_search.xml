@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#40E5E5E5"
+        android:padding="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <!--搜索框-->
+        <com.lihang.ShadowLayout
+            android:id="@id/lib_market_activity_cultural_museum_search_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            app:hl_cornerRadius="20dp"
+            app:hl_layoutBackground="#FFFFFF"
+            app:hl_shadowColor="#EBEBEB"
+            app:hl_shadowLimit="4dp"
+            app:hl_shadowOffsetY="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.sisyphe.framework.widget.supertext.SuperTextView
+                android:id="@id/lib_market_activity_cultural_museum_search_bar_font"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:alpha="0.85"
+                android:background="@drawable/lib_market_shape_corner_dark_white_translucent"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:includeFontPadding="false"
+                android:paddingStart="13dp"
+                android:paddingTop="1.5dp"
+                app:st_backgroundColor="@android:color/white"
+                app:st_leftDrawableHeight="18dp"
+                app:st_leftDrawableWidth="18dp" />
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@id/lib_market_activity_cultural_museum_search_bar_icon"
+                android:layout_width="@dimen/lib_framework_dimen_20"
+                android:layout_height="@dimen/lib_framework_dimen_20"
+                android:layout_marginStart="@dimen/lib_framework_dimen_12"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:src="@drawable/lib_search_ic_search_icon_dark"
+                android:tint="@color/lib_framework_black" />
+
+            <com.sisyphe.framework.widget.MarqueeView
+                android:id="@id/lib_market_activity_cultural_museum_search_bar_roll_marquee"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/lib_framework_dimen_36"
+                android:layout_marginStart="38dp"
+                app:mvAnimDuration="500"
+                app:mvDirection="bottom_to_top"
+                app:mvGravity="left"
+                app:mvInterval="3000"
+                app:mvSingleLine="true"
+                app:mvTextColor="#999999"
+                app:mvTextSize="@dimen/lib_framework_font_14" />
+
+        </com.lihang.ShadowLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

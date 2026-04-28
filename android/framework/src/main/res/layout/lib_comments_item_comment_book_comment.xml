@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FAFAFA">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/lib_framework_item_comment_book_comment_header_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingBottom="12dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.sisyphe.framework.view.UserFollowItemView
+            android:id="@id/lib_comments_item_comment_book_extract_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+            android:layout_marginTop="6dp"
+            android:layout_marginRight="@dimen/lib_framework_dimen_16"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.sisyphe.framework.view.BookSquareViewFour
+            android:id="@id/lib_comments_item_comment_book_extract_book"
+            android:layout_width="0dp"
+            android:layout_height="66dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginRight="16dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintBottom_toTopOf="@id/lib_comments_item_comment_book_extract_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_book_extract_user" />
+
+        <TextView
+            android:id="@id/lib_comments_item_comment_book_extract_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginRight="16dp"
+            android:letterSpacing="0.02"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#333333"
+            android:textSize="15dp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_book_extract_book"
+            tools:text="中国现在的人心中，不平和愤怒的分子太多了。直到现在我才明白其中的道理。" />
+
+        <TextView
+            android:id="@id/lib_comments_item_comment_book_extract_comment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginRight="16dp"
+            android:letterSpacing="0.02"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#7A7A7A"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_book_extract_content"
+            tools:text="书摘随记：很喜欢《鲁迅箴言》中的这三句话，改变了我许多。很喜欢这本书中的这三句话，改变了我许多。很喜欢这本书中的这三句话，改变了我许多。" />
+
+        <TextView
+            android:id="@id/lib_comments_item_comment_book_extract_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#C4C4C4"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toLeftOf="@id/lib_comments_item_comment_book_extract_comment"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_book_extract_comment"
+            tools:text="2022-11-30 16:28:22" />
+
+        <TextView
+            android:id="@id/lib_comments_item_comment_book_extract_ip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#C4C4C4"
+            android:textSize="14dp"
+            app:layout_constraintRight_toRightOf="@id/lib_comments_item_comment_book_extract_comment"
+            app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_book_extract_comment"
+            tools:text="来自 新疆乌鲁木齐" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.sisyphe.comments.view.BookCommentAndBookExtractRelatedView
+        android:id="@id/lib_framework_item_comment_book_comment_related_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_framework_item_comment_book_comment_header_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

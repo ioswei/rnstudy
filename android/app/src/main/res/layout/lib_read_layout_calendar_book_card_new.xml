@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_read_calendar_shadow"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_20"
+        android:layout_marginTop="@dimen/lib_framework_dimen_4"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:background="#D3C298"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="@id/lib_read_calendar_bg"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:id="@+id/lib_read_calendar_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginRight="@dimen/lib_framework_dimen_20"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_4"
+        android:background="#FFF8E7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:super_radius="@dimen/lib_framework_dimen_4" />
+
+    <com.sisyphe.framework.widget.SuperImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/lib_read_calendar_book_top_cal"
+        app:layout_constraintRight_toRightOf="@id/lib_read_calendar_bg"
+        app:layout_constraintTop_toTopOf="@id/lib_read_calendar_bg" />
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_card_ask"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_16"
+        android:layout_marginTop="@dimen/lib_framework_dimen_20"
+        android:layout_marginRight="@dimen/lib_framework_dimen_16"
+        android:textColor="#502D00"
+        android:textSize="@dimen/lib_read_font_14"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_calendar_bg"
+        app:layout_constraintRight_toRightOf="@id/lib_read_calendar_shadow"
+        app:layout_constraintTop_toTopOf="@id/lib_read_calendar_bg"
+        tools:text="你对美的感知，会随着时间改变吗？你对美的感知，会随着时间改变吗？你对美的感知，会随着" />
+
+    <View
+        android:id="@id/lib_read_layout_calendar_card_dash_line"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/lib_framework_font_13"
+        android:background="@drawable/lib_read_layout_card_horizontal_dash_line"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_layout_calendar_card_ask"
+        app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_card_ask"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_card_ask" />
+
+    <com.sisyphe.framework.widget.card.CardView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="@dimen/lib_framework_dimen_2"
+        app:cardElevation="6dp"
+        app:cardPreventCornerOverlap="false"
+        app:cardUseCompatPadding="false"
+        app:contentPadding="0dp"
+        app:endColor="#0Cf7f7f7"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_card_cover"
+        app:startColor="#33E9D6AB" />
+
+    <com.sisyphe.framework.view.SisypheBookCover
+        android:id="@id/lib_read_layout_calendar_card_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_12"
+        android:layout_marginRight="@dimen/lib_framework_dimen_6"
+        app:book_radius="4dp"
+        app:book_width="60dp"
+        app:cardCornerRadius="2dp"
+        app:cardElevation="6dp"
+        app:layout_constraintRight_toRightOf="@id/lib_read_calendar_bg"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_card_dash_line" />
+
+    <ImageView
+        android:layout_width="@dimen/lib_framework_dimen_36"
+        android:layout_height="@dimen/lib_framework_dimen_30"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_12"
+        android:layout_marginTop="@dimen/lib_framework_dimen_7"
+        android:src="@mipmap/lib_read_calendar_book_mark_left"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_calendar_bg"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_card_dash_line" />
+
+    <View
+        android:id="@+id/lib_read_layout_calendar_book_mark"
+        android:layout_width="@dimen/lib_framework_dimen_1"
+        android:layout_height="@dimen/lib_framework_dimen_1"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_20"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_card_excerpt"
+        app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_card_excerpt" />
+
+    <ImageView
+        android:layout_width="@dimen/lib_framework_dimen_36"
+        android:layout_height="@dimen/lib_framework_dimen_30"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_12"
+        android:layout_marginTop="@dimen/lib_framework_dimen_7"
+        android:src="@mipmap/lib_read_calendar_book_mark_right"
+        app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_book_mark" />
+
+    <TextView
+        android:id="@id/lib_read_layout_calendar_card_excerpt"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_7"
+        android:layout_marginRight="@dimen/lib_framework_dimen_3"
+        android:ellipsize="end"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="4dp"
+        android:maxLines="5"
+        android:textColor="#cc333333"
+        android:textSize="@dimen/lib_read_font_12"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintLeft_toLeftOf="@id/lib_read_layout_calendar_card_ask"
+        app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintVertical_bias="0"
+        tools:text="\t\t\t收买你到哪都难打女神奶奶俺仨你哦按奥奥丝氨酸那三妮三年是啊你塞尼酸奶是奶奶三酸奶您塞纳撒艾斯t收买你到哪都难打女神奶奶俺仨你哦按奥奥丝氨酸那三妮三年是啊你塞尼酸奶是奶奶三酸奶您塞纳撒艾斯t收买你到哪都难打女神奶奶俺仨你哦按奥奥丝氨酸那三妮三年是啊你塞尼酸奶是奶奶三酸奶您塞纳撒艾斯 四年安思安" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_layout_calendar_card_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="1dp"
+        android:textColor="#5C5C5C"
+        android:textSize="@dimen/lib_read_dimen_10"
+        app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_card_cover"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_card_cover"
+        app:typeFace="BOLD"
+        tools:text="《瓦尔登湖》" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="- 摘录自"
+        android:textColor="#7A7A7A"
+        android:textSize="@dimen/lib_read_dimen_10"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_card_title"
+        app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_card_title"
+        app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_card_title" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_layout_calendar_card_author"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:gravity="right"
+        android:textColor="#7A7A7A"
+        android:textSize="10dp"
+        app:layout_constraintRight_toLeftOf="@id/lib_read_layout_calendar_card_press"
+        app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_card_press"
+        app:typeFace="REGULAR"
+        tools:text="作者：德斯蒙德.图图" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_read_layout_calendar_card_press"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/lib_framework_dimen_3"
+        android:layout_marginRight="@dimen/lib_framework_dimen_5"
+        android:layout_marginBottom="@dimen/lib_framework_dimen_16"
+        android:ellipsize="end"
+        android:gravity="right"
+        android:paddingLeft="@dimen/lib_framework_dimen_10"
+        android:textColor="#7A7A7A"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_calendar_shadow"
+        app:layout_constraintRight_toRightOf="@id/lib_read_layout_calendar_card_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_read_layout_calendar_card_title"
+        app:typeFace="REGULAR"
+        tools:text="出版社" />
+
+    <View
+        android:layout_width="0.5dp"
+        android:layout_height="10dp"
+        android:layout_marginLeft="@dimen/lib_framework_dimen_5"
+        android:layout_marginTop="@dimen/lib_framework_dimen_1"
+        android:background="#7A7A7A"
+        app:layout_constraintBottom_toBottomOf="@id/lib_read_layout_calendar_card_author"
+        app:layout_constraintLeft_toRightOf="@id/lib_read_layout_calendar_card_author"
+        app:layout_constraintTop_toTopOf="@id/lib_read_layout_calendar_card_author" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

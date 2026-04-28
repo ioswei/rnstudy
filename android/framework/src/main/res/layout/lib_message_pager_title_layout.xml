@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="44dp">
+
+    <TextView
+        android:id="@id/lib_message_pager_title_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="测试" />
+
+    <com.sisyphe.framework.view.BadgeTextView
+        android:id="@id/lib_message_pager_number_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="11dp"
+        android:visibility="gone"
+        app:layout_constraintLeft_toRightOf="@id/lib_message_pager_title_tv"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="50" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

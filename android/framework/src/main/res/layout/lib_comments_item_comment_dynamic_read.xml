@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="12dp"
+    tools:ignore="ResourceName">
+
+    <com.sisyphe.framework.view.UserFollowItemView
+        android:id="@id/lib_comments_item_comment_dynamic_read_user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_dynamic_read_point"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/lib_framework_shape_brown_corners_14"
+        android:drawableLeft="@drawable/lib_framework_ic_earth"
+        android:drawablePadding="2dp"
+        android:gravity="center_vertical"
+        android:lineSpacingExtra="12dp"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:textColor="#674520"
+        android:textSize="12sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_user"
+        tools:text="在 阳台右手边的躺椅上面 读书" />
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_dynamic_read_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:letterSpacing="0.02"
+        android:lineSpacingExtra="4dp"
+        android:textColor="#333333"
+        android:textSize="15dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_point"
+        tools:text="中国现在的人心中，不平和愤怒的分子太多了。直到现在我才明白其中的道理。" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@id/lib_comments_item_comment_dynamic_read_cover"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginTop="12dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_content"
+        app:round="4dp"
+        tools:background="@color/lib_framework_green" />
+
+    <com.sisyphe.framework.view.BookSquareViewFour
+        android:id="@id/lib_comments_item_comment_dynamic_read_book"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_framework_shape_gray_corners_4_four"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_cover" />
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_dynamic_read_label"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/lib_framework_shape_brown_corners_14"
+        android:gravity="center_vertical"
+        android:lineSpacingExtra="12dp"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:text="# 阅读无处不在"
+        android:textColor="#674520"
+        android:textSize="12sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_book" />
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_dynamic_read_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#C4C4C4"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_label"
+        tools:text="2022-11-30 16:28:22" />
+
+    <TextView
+        android:id="@id/lib_comments_item_comment_dynamic_read_ip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#C4C4C4"
+        android:textSize="14dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_comments_item_comment_dynamic_read_label"
+        tools:text="来自 新疆乌鲁木齐" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

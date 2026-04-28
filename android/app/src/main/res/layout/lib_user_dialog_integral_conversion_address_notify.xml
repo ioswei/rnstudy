@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="270dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_user_shape_white_radius_12"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_conversion_address_notify_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="确定收货地址"
+            android:textColor="#333333"
+            android:textSize="16dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/lib_user_dialog_integral_conversion_address_notify_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="13dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginRight="13dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_title"
+            tools:visibility="invisible">
+
+            <!--收件人信息-->
+            <TextView
+                android:id="@id/lib_user_dialog_integral_conversion_address_notify_content_addressee_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:text="收件人"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_integral_conversion_address_notify_content_addressee"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_content_addressee_title"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_conversion_address_notify_content_phone_title"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_conversion_address_notify_content_addressee_title"
+                tools:text="周某某" />
+
+            <!--联系电话-->
+            <TextView
+                android:id="@id/lib_user_dialog_integral_conversion_address_notify_content_phone_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_horizontal"
+                android:text="联系电话"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_content_addressee_title" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_integral_conversion_address_notify_content_phone"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_content_phone_title"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_conversion_address_notify_content_phone_title"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_conversion_address_notify_content_phone_title"
+                tools:text="+86 123****2736" />
+
+            <!--收货地址-->
+            <TextView
+                android:id="@id/lib_user_dialog_integral_conversion_address_notify_content_address_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_horizontal"
+                android:text="收货地址"
+                android:textColor="#000000"
+                android:textSize="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_content_phone_title" />
+
+            <TextView
+                android:id="@id/lib_user_dialog_integral_conversion_address_notify_content_address"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_conversion_address_notify_content_address_title"
+                app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_conversion_address_notify_content_address_title"
+                tools:text="重庆市渝中区瑞天路58号 3栋29-3" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!--空地址，占位提示-->
+        <TextView
+            android:id="@id/lib_user_dialog_integral_conversion_address_notify_empty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14dp"
+            android:textColor="#7A7A7A"
+            android:text="暂无默认收货地址"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="@id/lib_user_dialog_integral_conversion_address_notify_content"
+            app:layout_constraintRight_toRightOf="@id/lib_user_dialog_integral_conversion_address_notify_content"
+            app:layout_constraintTop_toTopOf="@id/lib_user_dialog_integral_conversion_address_notify_content"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_content" />
+
+        <View
+            android:id="@id/lib_user_dialog_integral_conversion_notify_div"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="29dp"
+            android:background="#F0F0F0"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_address_notify_content" />
+
+        <View
+            android:id="@id/lib_user_dialog_integral_conversion_notify_div1"
+            android:layout_width="1dp"
+            android:layout_height="0dp"
+            android:background="#F0F0F0"
+            app:layout_constraintBottom_toBottomOf="@id/lib_user_dialog_integral_conversion_notify_btn_update"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_notify_div" />
+
+        <View
+            android:id="@id/lib_user_dialog_integral_conversion_notify_btn_commit_disable"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/lib_user_shape_integral_commit_disable_gray_bg"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_notify_div"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_conversion_notify_div1" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_conversion_notify_btn_update"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="13dp"
+            android:text="修改地址"
+            android:textColor="#66000000"
+            android:textSize="14dp"
+            app:layout_constraintHorizontal_chainStyle="spread"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/lib_user_dialog_integral_conversion_notify_btn_commit"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_notify_div" />
+
+        <TextView
+            android:id="@id/lib_user_dialog_integral_conversion_notify_btn_commit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="13dp"
+            android:text="确认提交"
+            android:textColor="#1B8649"
+            android:textSize="14dp"
+            app:layout_constraintLeft_toRightOf="@id/lib_user_dialog_integral_conversion_notify_btn_update"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lib_user_dialog_integral_conversion_notify_div" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <declare-styleable name="SongTypeFaceTextView" tools:ignore="ResourceName">
+        <attr name="typeFace">
+            <enum name="REGULAR" value="0" />
+            <enum name="MEDIUM" value="1" />
+            <enum name="BOLD" value="2" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="BarlowFontTextView" tools:ignore="ResourceName">
+        <attr name="typeFont">
+            <enum name="REGULAR" value="0" />
+            <enum name="MEDIUM" value="1" />
+            <enum name="BOLD" value="2" />
+            <enum name="BOLD_ITALIC" value="3" />
+            <enum name="MEDIUM_ITALIC" value="4" />
+        </attr>
+    </declare-styleable>
+
+    <!--自定义控件的主题样式-->
+    <declare-styleable name="MyRectangle" tools:ignore="ResourceName">
+        <attr name="widthWeight" format="float" />
+        <attr name="heightWeight" format="float" />
+    </declare-styleable>
+
+    <!--组件ui所有横排书单组件-->
+    <declare-styleable name="BookListCard" tools:ignore="ResourceName">
+        <attr name="hasInteractiveData" format="boolean" />
+        <attr name="sizeType" format="enum">
+            <enum name="l" value="0" />
+            <enum name="m" value="1" />
+            <enum name="s" value="2" />
+        </attr>
+        <attr name="coverBg" format="enum">
+            <enum name="white" value="0" />
+            <enum name="gary" value="1" />
+            <enum name="none" value="2" />
+        </attr>
+    </declare-styleable>
+
+    <!--实时高斯模糊效果-->
+    <declare-styleable name="RealtimeBlurView" tools:ignore="ResourceName">
+        <attr name="realtimeBlurRadius" format="float" />
+        <attr name="realtimeDownsampleFactor" format="float" />
+        <attr name="realtimeOverlayColor" format="color" />
+        <attr name="realtimeBlurRoundCornerRadius" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="TextureShaderView" tools:ignore="ResourceName">
+        <!--圆角-->
+        <attr name="textureRadius" format="dimension" />
+        <!--纹理背景-->
+        <attr name="textureDrawable" format="reference" />
+    </declare-styleable>
+
+    <!--卡片阴影-->
+    <declare-styleable name="CardViewShadow" tools:ignore="ResourceName">
+        <!-- Default Paint Color (color). -->
+        <attr name="startColor" format="reference|color" />
+        <!-- Selected Paint Color (color). -->
+        <attr name="endColor" format="reference|color" />
+        <attr name="topDelta" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="RvBanner" tools:ignore="ResourceName">
+        <!--轮播间隔时间-->
+        <attr name="rvb_interval" format="integer" />
+        <!--是否自动轮播-->
+        <attr name="rvb_autoPlaying" format="boolean" />
+        <!--是否循环滚动-->
+        <attr name="rvb_isLoop" format="boolean" />
+        <!--轮播内间距-->
+        <attr name="rvb_space" format="dimension|reference" />
+        <!--轮播图距离底部间距(为了让指示器不与图片重合)-->
+        <attr name="rvb_bottom_space" format="dimension|reference" />
+
+        <!--是否显示指示器-->
+        <attr name="rvb_showIndicator" format="boolean" />
+        <!--指示器选中图形-->
+        <attr name="rvb_indicatorSelectedSrc" format="color|reference" />
+        <!--指示器默认图形-->
+        <attr name="rvb_indicatorUnselectedSrc" format="color|reference" />
+        <!--指示器大小-->
+        <attr name="rvb_indicatorSize" format="dimension|reference" />
+        <!--指示器间隔-->
+        <attr name="rvb_indicatorSpace" format="dimension|reference" />
+        <!--指示器外间距-->
+        <attr name="rvb_indicatorMargin" format="dimension|reference" />
+        <!--指示器底部外间距-->
+        <attr name="rvb_indicatorBottomMargin" format="dimension|reference" />
+        <!--指示器位置-->
+        <attr name="rvb_indicatorGravity" format="enum">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="MarqueeViewStyle" tools:ignore="ResourceName">
+        <attr name="mvInterval" format="integer|reference" />
+        <attr name="mvAnimDuration" format="integer|reference" />
+        <attr name="mvTextSize" format="dimension|reference" />
+        <attr name="mvTextColor" format="color|reference" />
+        <attr name="mvSingleLine" format="boolean" />
+        <attr name="mvGravity">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <attr name="mvDirection">
+            <enum name="bottom_to_top" value="0" />
+            <enum name="top_to_bottom" value="1" />
+            <enum name="right_to_left" value="2" />
+            <enum name="left_to_right" value="3" />
+        </attr>
+    </declare-styleable>
+
+    <!--购物车图标-->
+    <declare-styleable name="ShoppingCartImageView" tools:ignore="ResourceName">
+        <!--图标的大小-->
+        <attr name="shopping_cart_size" format="enum">
+            <enum name="BIG" value="0" />
+            <enum name="MEDIUM" value="1" />
+            <enum name="SMALL" value="2" />
+            <enum name="CUSTOM" value="3" />
+        </attr>
+        <!--图标的颜色-->
+        <attr name="shopping_cart_color" format="enum">
+            <enum name="GREEN" value="-1" />
+            <enum name="WHITE" value="-2" />
+            <enum name="BLACK" value="-3" />
+            <enum name="CUSTOM" value="0" />
+        </attr>
+        <!--只有当图标的颜色为CUSTOM才起效果-->
+        <attr name="shopping_cart_tint_color" format="color" />
+    </declare-styleable>
+
+    <!--分享图标-->
+    <declare-styleable name="ShareImageView" tools:ignore="ResourceName">
+        <!--图标的大小-->
+        <attr name="share_size" format="enum">
+            <enum name="BIG" value="0" />
+            <enum name="MEDIUM" value="1" />
+            <enum name="SMALL" value="2" />
+            <enum name="CUSTOM" value="3" />
+        </attr>
+        <!--图标的颜色-->
+        <attr name="share_color" format="enum">
+            <enum name="GREEN" value="-1" />
+            <enum name="WHITE" value="-2" />
+            <enum name="BLACK" value="-3" />
+            <enum name="CUSTOM" value="0" />
+        </attr>
+        <!--只有当图标的颜色为CUSTOM才起效果-->
+        <attr name="share_tint_color" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="RoundImageView">
+
+        <!-- 圆角大小，如果只设置了此值，则默认会使用其作为所有圆角的值 -->
+        <attr name="riv_radius" format="dimension" />
+
+        <!-- 顶部左侧圆角大小 -->
+        <attr name="riv_topLeft_radius" format="dimension" />
+
+        <!-- 顶部右侧圆角大小 -->
+        <attr name="riv_topRight_radius" format="dimension" />
+
+        <!-- 底部左侧圆角大小 -->
+        <attr name="riv_bottomLeft_radius" format="dimension" />
+
+        <!-- 底部右侧圆角大小 -->
+        <attr name="riv_bottomRight_radius" format="dimension" />
+
+        <!-- 作为圆形图片，和 riv_radius 一起使用。
+             如果未设置 riv_radius，半径将取宽高最小值的一半 -->
+        <attr name="riv_roundAsCircle" format="boolean" />
+
+        <!-- 外边框颜色 -->
+        <attr name="riv_borderColor" format="color" />
+
+        <!-- 外边框宽度 -->
+        <attr name="riv_borderWidth" format="dimension" />
+
+    </declare-styleable>
+    <!--自定义格子密码输入框样式-->
+    <declare-styleable name="PasswordView">
+        <attr name="password_setViewBackground" format="reference|color"></attr>
+        <attr name="password_enableHideCode" format="boolean"></attr>
+        <attr name="password_enableHideBoxWhenNotInput" format="boolean"></attr>
+        <attr name="password_enableHideCodeSetText" format="string"></attr>
+        <attr name="password_enableCursor" format="boolean"></attr>
+        <attr name="password_showCursor" format="boolean"></attr>
+        <attr name="password_enableHighLight" format="boolean"></attr>
+        <attr name="password_enableSoftKeyboardAutoShow" format="boolean"></attr>
+        <attr name="password_enableSoftKeyboardAutoClose" format="boolean"></attr>
+        <attr name="password_enableLockTextView" format="boolean"></attr>
+        <attr name="password_text_setColor" format="color"></attr>
+        <attr name="password_text_setSize" format="integer"></attr>
+        <attr name="password_text_setInputType" format="integer">
+            <enum name="Number" value="200" />
+            <enum name="Phone" value="201" />
+            <enum name="Text" value="202" />
+            <enum name="DateTime" value="203" />
+        </attr>
+        <attr name="password_text_setIsBold" format="boolean"></attr>
+        <attr name="password_box_setNumber" format="integer"></attr>
+        <attr name="password_box_setMargin" format="integer"></attr>
+        <attr name="password_box_setSize" format="integer"></attr>
+
+        <attr name="password_box_notInput_backgroundDrawable" format="reference|color"></attr>
+        <attr name="password_box_locked_backgroundDrawable" format="reference|color"></attr>
+        <attr name="password_box_highLight_backgroundDrawable" format="reference|color"></attr>
+        <attr name="password_box_hasInput_backgroundDrawable" format="reference|color"></attr>
+
+        <attr name="password_cursorHeight" format="integer"></attr>
+        <attr name="password_cursorWidth" format="integer"></attr>
+        <attr name="password_cursorFrequencyMillisecond" format="integer"></attr>
+        <attr name="password_cursorBackgroundDrawable" format="reference|color"></attr>
+        <attr name="password_cursorColor" format="reference|color"></attr>
+    </declare-styleable>
+
+    <!--自定义格子密码输入框样式-->
+    <declare-styleable name="VerifySetPasswordView">
+        <attr name="password_softKeyboardAutoShow" format="boolean"></attr>
+        <attr name="password_softKeyboardAutoClose" format="boolean"></attr>
+    </declare-styleable>
+
+    <declare-styleable name="PdfView">
+        <!--预览页面清晰度质量-->
+        <attr name="quality" format="integer">
+            <!--低清晰度-->
+            <enum name="low" value="5" />
+            <!--普通清晰度-->
+            <enum name="medium" value="3" />
+            <!--高清-->
+            <enum name="high" value="1" />
+        </attr>
+        <!--是否暂时滚动跳-->
+        <attr name="isShow_ScrollBar" format="boolean"></attr>
+    </declare-styleable>
+
+    <declare-styleable name="OutlinedTextView">
+        <attr name="strokeColor" format="color" />
+        <attr name="strokeWidth" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="lib_login_NumberCodeView">
+        <attr name="codeTextColor" format="color|reference" />
+        <attr name="codeTextSize" format="reference|dimension" />
+        <attr name="frameSize" format="reference|dimension" />
+        <attr name="framePadding" format="reference|dimension" />
+        <attr name="codeLength" format="integer|reference" />
+        <attr name="frameDrawableId" format="reference" />
+        <attr name="normal" format="reference" />
+        <attr name="select" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="lib_login_SongTypeFaceTextView">
+        <attr name="typeStyle">
+            <enum name="REGULAR" value="0" />
+            <enum name="MEDIUM" value="1" />
+            <enum name="BOLD" value="2" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="VerificationView" tools:ignore="ResourceName">
+        <attr name="vTextSize" format="dimension" />
+        <attr name="vTextCount" format="integer" />
+        <attr name="vTextColor" format="color" />
+        <attr name="vBackgroundResource" format="reference" />
+        <attr name="vCursorDrawable" format="reference" />
+        <attr name="vBackgroundColor" format="color" />
+        <attr name="vAutoShowInputBoard" format="boolean" />
+        <attr name="vWidth" format="dimension" />
+        <attr name="vWidthPercent" format="float" />
+        <attr name="vLineColor" format="color" />
+        <attr name="vLineHeight" format="dimension" />
+    </declare-styleable>
+
+
+    <!--圆形-->
+    <attr name="round_as_circle" format="boolean" />
+    <!--全部圆角半径-->
+    <attr name="round_corner" format="integer|dimension" />
+    <!--针对各个角的半径-->
+    <attr name="round_corner_top_left" format="integer|dimension" />
+    <attr name="round_corner_top_right" format="integer|dimension" />
+    <attr name="round_corner_bottom_left" format="integer|dimension" />
+    <attr name="round_corner_bottom_right" format="integer|dimension" />
+
+    <!--描边颜色／半径-->
+    <attr name="stroke_color" format="color|reference" />
+    <attr name="stroke_width" format="integer|dimension" />
+
+    <!-- 是否剪裁 RCLayout 的背景 -->
+    <attr name="clip_background" format="boolean" />
+
+    <!--真正用于解析的属性-->
+    <declare-styleable name="SobotRCAttrs">
+        <attr name="round_as_circle" />
+        <attr name="round_corner" />
+        <attr name="round_corner_top_left" />
+        <attr name="round_corner_top_right" />
+        <attr name="round_corner_bottom_left" />
+        <attr name="round_corner_bottom_right" />
+        <attr name="stroke_color" />
+        <attr name="stroke_width" />
+        <attr name="clip_background" />
+    </declare-styleable>
+
+    <!--假体：用于提示-->
+    <declare-styleable name="SobotRCRelativeLayout">
+        <attr name="round_as_circle" />
+        <attr name="round_corner" />
+        <attr name="round_corner_top_left" />
+        <attr name="round_corner_top_right" />
+        <attr name="round_corner_bottom_left" />
+        <attr name="round_corner_bottom_right" />
+        <attr name="stroke_color" />
+        <attr name="stroke_width" />
+        <attr name="clip_background" />
+    </declare-styleable>
+
+    <!--假体：用于提示-->
+    <declare-styleable name="SobotRCImageView">
+        <attr name="round_as_circle" />
+        <attr name="round_corner" />
+        <attr name="round_corner_top_left" />
+        <attr name="round_corner_top_right" />
+        <attr name="round_corner_bottom_left" />
+        <attr name="round_corner_bottom_right" />
+        <attr name="stroke_color" />
+        <attr name="stroke_width" />
+        <attr name="clip_background" />
+    </declare-styleable>
+
+    <declare-styleable name="SobotMHLinearLayout">
+        <attr name="sobot_mhv_HeightRatio" format="float" />
+        <attr name="sobot_mhv_HeightDimen" format="dimension" />
+        <attr name="sobot_mhH_HeightRatio" format="float" />
+        <attr name="sobot_mhH_HeightDimen" format="dimension" />
+
+    </declare-styleable>
+
+    <declare-styleable name="ExpandableTextView">
+        <attr name="maxCollapsedLines" format="integer" />
+        <attr name="ExpandStrResId" format="reference" />
+        <attr name="CollapseStrResId" format="reference" />
+
+    </declare-styleable>
+
+    <declare-styleable name="GifView2">
+        <attr name="gif" format="reference" />
+        <attr name="paused" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="SemiCircleView">
+        <attr name="radius" format="dimension" /> <!-- 半径 -->
+        <attr name="color" format="color" /> <!-- 颜色 -->
+        <attr name="isLeftSemiCircle" format="boolean" /> <!-- 是否显示左半圆 -->
+    </declare-styleable>
+
+</resources>

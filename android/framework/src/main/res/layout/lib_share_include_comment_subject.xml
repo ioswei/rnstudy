@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lib_share_cl_subject_all"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintRight_toRightOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/lib_share_tv_title">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_share_cl_subject"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="wrap_content"
+        android:background="@drawable/lib_framework_share_shape_gray_line_bg"
+        android:padding="@dimen/lib_framework_dividing_line_height"
+        android:visibility="visible"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/lib_share_iv_subject_cover"
+            android:layout_width="60dp"
+            android:layout_height="@dimen/lib_framework_dimen_90"
+            android:scaleType="centerCrop"
+            android:src="@drawable/lib_share_ic_subject_cover_calendar"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_border_color="#FFCBCBCB"
+            app:riv_border_width="@dimen/lib_framework_dividing_line_height"
+            app:riv_corner_radius="@dimen/lib_framework_dimen_4" />
+
+        <ImageView
+            android:id="@id/lib_share_iv_subject_cover_video"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="6dp"
+            android:layout_marginBottom="6dp"
+            android:src="@drawable/lib_framework_ic_video_ico"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintRight_toRightOf="@id/lib_share_iv_subject_cover"
+            tools:visibility="visible" />
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/tv_comments_tv_subject_time_cl"
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="@dimen/dp_0"
+            android:background="@drawable/lib_share_shape_gray_radius_4"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintLeft_toLeftOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintRight_toRightOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintTop_toTopOf="@id/lib_share_iv_subject_cover">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/lib_share_iv_subject_cover_line"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.45" />
+
+            <com.sisyphe.framework.view.STFontTextView
+                android:id="@+id/tv_comments_tv_subject_time_two"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="bottom"
+                android:textColor="#FFFFFFFF"
+                android:textSize="@dimen/lib_framework_dimen_8"
+                app:layout_constraintBottom_toTopOf="@id/lib_share_iv_subject_cover_line"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                tools:text="8/ Tuesday" />
+
+            <com.sisyphe.framework.view.STFontTextView
+                android:id="@+id/tv_comments_tv_subject_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:paddingTop="2dp"
+                android:textColor="#FFFFFFFF"
+                android:textSize="@dimen/lib_framework_dimen_30"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lib_share_iv_subject_cover_line"
+                tools:text="27" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:id="@+id/lib_share_iv_subject_cover_shadow"
+            android:layout_width="@dimen/lib_framework_dimen_7"
+            android:layout_height="@dimen/lib_framework_dimen_86"
+            android:layout_marginLeft="59dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/lib_share_ic_subject_cover_shadow"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_share_iv_subject_cover" />
+
+        <TextView
+            android:id="@+id/lib_share_tv_subject_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:ellipsize="end"
+            android:lineSpacingExtra="4dp"
+            android:maxLines="2"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_12"
+            app:layout_constraintBottom_toTopOf="@+id/lib_share_tv_subject_type"
+            app:layout_constraintLeft_toRightOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:text="风景都是一样的，因为风景中最要紧的距离风景都是一样的，因为风景中最要紧的距离风景都是一样的，因为风景中最要紧的距离" />
+
+        <TextView
+            android:id="@+id/lib_share_tv_subject_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="@dimen/lib_framework_dimen_8"
+            android:background="@drawable/lib_share_shape_comment_subject_type_one"
+            android:paddingLeft="@dimen/lib_framework_dimen_8"
+            android:paddingRight="@dimen/lib_framework_dimen_8"
+            android:paddingBottom="1dp"
+            android:textSize="@dimen/lib_framework_dimen_10"
+            app:layout_constraintBottom_toBottomOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintLeft_toRightOf="@id/lib_share_iv_subject_cover"
+            app:layout_constraintTop_toBottomOf="@id/lib_share_tv_subject_content"
+            tools:text="阅历" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lib_share_cl_no_subject"
+        android:layout_width="@dimen/lib_framework_dimen_0"
+        android:layout_height="@dimen/lib_framework_dimen_90"
+        android:background="@drawable/lib_share_shape_comment_subject"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/lib_share_iv_no_subject_cover"
+            android:layout_width="60dp"
+            android:layout_height="48dp"
+            android:src="@drawable/lib_share_ic_no_subject_cover"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="@dimen/lib_framework_dividing_line_height"
+            android:layout_height="0dp"
+            android:background="#CBCBCB"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@+id/lib_share_iv_no_subject_cover"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/lib_share_tv_no_subject_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/lib_framework_dimen_8"
+            android:gravity="center"
+            android:singleLine="true"
+            android:text="— 该内容已被删除 —"
+            android:textColor="#999999"
+            android:textSize="@dimen/lib_framework_font_14"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@+id/lib_share_iv_no_subject_cover"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

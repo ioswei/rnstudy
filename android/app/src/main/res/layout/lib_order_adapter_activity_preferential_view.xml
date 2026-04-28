@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="28dp">
+
+    <ImageView
+        android:id="@id/lib_order_adapter_activity_preferential_select"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/lib_order_shopping_cart_ic_check_selected_normal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="28dp"
+        android:layout_marginLeft="8dp"
+        android:background="@drawable/ic_adapter_activity_preferential_background_unchecked"
+        app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_activity_preferential_select"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lib_order_adapter_activity_preferential_select"
+        app:layout_constraintTop_toTopOf="@id/lib_order_adapter_activity_preferential_select">
+
+        <TextView
+            android:id="@id/lib_order_adapter_activity_preferential_type"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:background="@drawable/ic_adapter_activity_preferential_background"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:textColor="#C50000"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="满减满折" />
+
+        <TextView
+            android:id="@id/lib_order_adapter_activity_preferential_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textColor="@android:color/black"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="@id/lib_order_adapter_activity_preferential_type"
+            app:layout_constraintStart_toEndOf="@id/lib_order_adapter_activity_preferential_type"
+            app:layout_constraintTop_toTopOf="@id/lib_order_adapter_activity_preferential_type"
+            tools:text="满300元减30元" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

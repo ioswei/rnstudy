@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_selected="true" android:drawable="@drawable/lib_market_icon_selected" android:state_enabled="true"/>
+
+    <item android:drawable="@drawable/lib_market_icon_unselected" android:state_selected="false" android:state_enabled="true"/>
+
+
+    <item android:drawable="@drawable/lib_framework_ic_check_selected_disable_two" android:state_enabled="false" />
+
+
+</selector>

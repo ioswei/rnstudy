@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="16dp"
+    android:layout_marginTop="12dp"
+    android:layout_marginRight="16dp"
+    android:background="#FAFAFA"
+    android:paddingBottom="16dp">
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_group_list_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="16dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="@android:color/black"
+        android:textSize="14dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="优惠组合名称" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/lib_market_adapter_product_group_list_recycler_view"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="8dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_group_list_title" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="145dp"
+        android:scaleType="fitXY"
+        android:src="@mipmap/lib_market_adapter_product_group_list_mask"
+        app:layout_constraintRight_toRightOf="@id/lib_market_adapter_product_group_list_recycler_view"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_product_group_list_recycler_view" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/lib_market_adapter_product_group_list_sure_button"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginRight="16dp"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:stateListAnimator="@null"
+        tools:text="加入购物车"
+        android:textAppearance="?attr/textAppearanceBody1"
+        android:textColor="@android:color/white"
+        android:textSize="14dp"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        app:backgroundTint="#046626"
+        app:cornerRadius="4dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_group_list_recycler_view" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_group_list_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="@android:color/black"
+        android:textSize="12dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_product_group_list_title"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_group_list_recycler_view"
+        tools:text="共 3 件，组合价：" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_product_group_list_money_symbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="1dp"
+        android:text="¥"
+        android:textColor="#C50000"
+        android:textSize="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_product_group_list_money"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_product_group_list_count"
+        app:typeFace="BOLD" />
+
+    <com.sisyphe.framework.widget.SongTypefaceTextView
+        android:id="@id/lib_market_adapter_product_group_list_money"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_marginRight="8dp"
+        android:textColor="#C50000"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/lib_market_adapter_product_group_list_count"
+        app:layout_constraintLeft_toRightOf="@id/lib_market_adapter_product_group_list_money_symbol"
+        app:layout_constraintRight_toLeftOf="@id/lib_market_adapter_product_group_list_sure_button"
+        app:layout_constraintTop_toTopOf="@id/lib_market_adapter_product_group_list_count"
+        app:typeFace="BOLD"
+        tools:text="52,300.00" />
+
+    <TextView
+        android:id="@id/lib_market_adapter_product_group_list_discount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:background="@drawable/lib_market_adapter_product_group_ic_discount_bg"
+        android:gravity="center"
+        android:paddingLeft="8dp"
+        android:paddingTop="2dp"
+        android:paddingRight="8dp"
+        android:paddingBottom="2dp"
+        android:textColor="#D19E58"
+        android:textSize="10dp"
+        app:layout_constraintLeft_toLeftOf="@id/lib_market_adapter_product_group_list_money_symbol"
+        app:layout_constraintTop_toBottomOf="@id/lib_market_adapter_product_group_list_money"
+        tools:text="立减 600.00" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

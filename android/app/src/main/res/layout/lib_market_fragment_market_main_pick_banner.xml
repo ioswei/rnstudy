@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <!--比例343*122-->
+    <com.sisyphe.framework.view.MyRectangle
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:heightWeight="122"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:widthWeight="343">
+
+        <com.stx.xhb.androidx.XBanner
+            android:id="@id/lib_market_fragment_main_pic_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="5dp"
+            app:clipChildrenLeftMargin="15dp"
+            app:clipChildrenRightMargin="15dp"
+            app:isAutoPlay="true"
+            app:isClipChildrenMode="true"
+            app:isClipChildrenModeLessThree="true"
+            app:isHandLoop="true"
+            app:isShowIndicatorOnlyOne="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:pointLeftRightPadding="2dp"
+            app:pointNormal="@drawable/lib_market_shape_circle_point"
+            app:pointSelect="@drawable/lib_market_ic_banner_selected_indicator"
+            app:pointsPosition="CENTER"
+            app:pointsVisibility="true"
+            app:tipTextSize="12dp"
+            app:viewpagerMargin="16dp" />
+
+    </com.sisyphe.framework.view.MyRectangle>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
